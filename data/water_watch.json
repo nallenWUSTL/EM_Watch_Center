@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "10:40 AM CT 11/29 four-lane run: nothing new or changed; no incident writes. AW ID probe 146788-146805 blank; next run probe from 146806. Ring 1 MAW alerts 146750, 146283, 144021, 146125, 146193, 143300, 146744 re-opened: still posted, unchanged, no boil advisory. stlwater.com outages (updated 6:30 AM 11/29): only previously listed items (Union/Brown est. restore 12/1 9:41 PM; Union Geraldine-Bircher; Southland-Finkman and N Broadway-Mallinckrodt overdue; work orders Prairie & MLK, Keokuk & S Spring, Potomac & Michigan); City boil-advisory page none. KFVS Heartland list still stamped 11/25. Eureka KSDK precautionary boil advisory still undated (48 hr from a Thursday 7:45 PM); not ingested; Tyson on well water. WashU emergency page no alerts; Med Campus facilities no water outage. Social lane: search returned no social posts. Not reached: MSD, Kirkwood, MO DNR, MoDOT, BJC, Cortex, Delmar Loop, Forest Park Forever, municipal pages (U City, Clayton, Ladue etc.), Post-Dispatch, STLPR.",
+    "note": "11:40 AM CT 11/29 four-lane run: nothing new or changed in St. Louis City/County. AW ID probe 146806-146818 all out of region (new: Champaign N Hickory St 146806/146810 added; Mt Prospect lift 146813 moved 146725 to monitoring; Gary IN, PA, NJ, KY items not tracked); 146819-146822 blank; next run probe from 146819. MAW alerts index rendered empty (JS), so Ring 1 MAW alerts not re-verified this run. stlwater outages still stamped 6:30 AM 11/29, same 4 outages and 6 work orders; City boil-advisory page none. KFVS Heartland list still stamped 11/25 (lists New Madrid Co. WD #2 and Pope Co. IL Millstone, not ingested). Eureka KSDK advisory still undated, no lift found; Tyson on well water. WashU emergency page no alerts; Med Campus facilities no water item (11/30 Mid Campus Center generator transfer, not water). Social lane: nothing surfaced. Not reached: MSD, Kirkwood, MO DNR, MoDOT, BJC, Cortex, Delmar Loop, Forest Park Forever, most municipal pages; MAW boil advisory page errored.",
     "open_count": 364,
-    "run_at": "2026-11-29T16:40:00Z",
-    "top_incident": "Ring 1: MAW main breaks in Clayton (146283, 144021), University City (146125/146193, 144457, 144507), Ladue (146750, 146744 investigation) and Richmond Heights (143300) still posted with no street or update (likely stale), impact possible (low); City work order N Kingshighway & Cabanne (~1 mi N of Medical Campus, opened 11/24) still listed, unchanged; no boil order in St. Louis City or County."
+    "run_at": "2026-11-29T17:40:00Z",
+    "top_incident": "Ring 1: MAW main breaks in Clayton (146283, 144021), University City (146125/146193, 144457, 144507), Ladue (146750, 146744 investigation) and Richmond Heights (143300) carried with no street or update (likely stale), impact possible (low); City work order N Kingshighway & Cabanne (~1.3 mi N of Medical Campus) still listed; no boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -553,6 +553,25 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 11:40 AM CT 11/29 (Lane 1 only, ID probe): main break from ~7:30 AM 11/29 (update 8:35 AM), boil order once service is restored. ~170 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-11-29T17:40:00Z",
+      "id": "ilaw-champaign-nhickoryst-20261129",
+      "last_updated": "2026-11-29T17:40:00Z",
+      "location": "N Hickory St, Champaign, IL (Champaign County; cross street not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/146806",
+        "https://alertsdetail.awapps.com/alert/146810"
+      ],
+      "status": "open",
+      "title": "Illinois American Water main break with boil order on restoration, N Hickory St, Champaign, IL (alerts 146806, 146810)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 1:45 PM CT 11/18 (Lane 1 only, ID probe): IAW alert 145580, main break from 1:10 PM 11/18, ~6-8 hr estimate, boil order once service is restored. ~170 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-18T19:45:00Z",
@@ -950,18 +969,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 9:45 AM CT 11/28 (Lane 1 only, ID probe): IAW alert 146725, main break from 9:00 AM 11/28, ~7 hr estimate, boil order once service is restored. ~280 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:40 AM CT 11/29 (Lane 1, ID probe): IAW alert 146813 posts a Mt. Prospect boil order lift (no street). This 11/28 break (146725) is the newest open Mt. Prospect event and most likely the one lifted, but the link is not confirmed, so moved to monitoring, not resolved. ~280 mi NE; no WashU asset; impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-28T15:45:00Z",
       "id": "ilaw-mtprospect-unlocated-20261128",
-      "last_updated": "2026-11-28T15:45:00Z",
+      "last_updated": "2026-11-29T17:40:00Z",
       "location": "Mt. Prospect, IL (Cook County, Chicago area; streets not published)",
       "ring": 3,
       "single_source": true,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/146725"
+        "https://alertsdetail.awapps.com/alert/146725",
+        "https://alertsdetail.awapps.com/alert/146813"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Illinois American Water main break with boil order on restoration, Mt. Prospect, IL (alert 146725)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
