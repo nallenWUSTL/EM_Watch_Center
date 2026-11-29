@@ -1,0 +1,201 @@
+{
+  "bluf": "NWS Wind Advisory for St. Louis City/County noon-8 PM (NW gusts to 45 mph) plus 1-1.5 in rain lands on a canopy weakened by the 7.3 in Thanksgiving snow during the peak student-return window; Ameren still had ~21,100 out Saturday, so restoration of new outages will be slow. Sweep routes, secure the 6200 Forsyth crane, check Tyson, send one return message before noon. No confirmed Ring 1 violence or WashU-specific threat (thin weekend coverage). Dec 11 federal funding deadline is the week's policy item.",
+  "briefing_url": "https://claude.ai/artifact/CEXYiBA1tfUtUnRnWmDi9u",
+  "date": "2026-11-29",
+  "dissents": [
+    {
+      "note": "Raised item 1 to Severity 3 and pre-noon decision.",
+      "title": "Underrated: hazard trees and limbs",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Converged with Infrastructure; now item 2.",
+      "title": "Underrated: Tyson unchecked",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "No winter products; ice stays at Monitor.",
+      "title": "Overrated: snow and ice roads",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Undated KSDK capacity story excluded; flu moved Today to This week; messaging kept in item 3.",
+      "title": "Overrated: flu surge on Medical Campus",
+      "verdict": "Partly adopted"
+    },
+    {
+      "note": "Severity 4-5, Low; hedged by generator/fuel checks and downed-line messaging.",
+      "title": "LPHC: limb on feeder line along campus corridor",
+      "verdict": "Carried"
+    }
+  ],
+  "lanes_quiet": [],
+  "lookahead": [
+    {
+      "date": "2026-11-29",
+      "dow": "Sun",
+      "loads": "Student return via Lambert/I-64; Ameren outages; Wild Lights, Garden Glow, Delmar Hall",
+      "stacked": true,
+      "wx": "Rain 1-1.5 in ending ~6 PM; NW gusts to 45 mph noon-8 PM"
+    },
+    {
+      "date": "2026-11-30",
+      "dow": "Mon",
+      "loads": "Classes resume; Steinberg Rink opening 6-10 PM; Metro bus schedule change",
+      "stacked": true,
+      "wx": "Sunny, cold; AM 20s, high upper 40s"
+    },
+    {
+      "date": "2026-12-01",
+      "dow": "Tue",
+      "loads": "MO bill pre-filing opens; Delmar Hall show; WashU recital",
+      "stacked": false,
+      "wx": "Partly sunny, low 50s"
+    },
+    {
+      "date": "2026-12-02",
+      "dow": "Wed",
+      "loads": "WashU WBB 7 PM Field House; Blues 7 PM; Pageant show; trolley tours begin",
+      "stacked": true,
+      "wx": "Dry, low 60s"
+    },
+    {
+      "date": "2026-12-03",
+      "dow": "Thu",
+      "loads": "Dirt Nationals at The Dome; Chaifetz show; Med Campus and voice recitals",
+      "stacked": true,
+      "wx": "Mid 60s; rain likely PM/night 50-70%"
+    },
+    {
+      "date": "2026-12-04",
+      "dow": "Fri",
+      "loads": "Blues 7 PM; Dirt Nationals; Festive Friday at Art Museum; Santa Jam",
+      "stacked": true,
+      "wx": "20% early rain; low 60s then cold front"
+    },
+    {
+      "date": "2026-12-05",
+      "dow": "Sat",
+      "loads": "WashU Holiday Celebration Concert 7:30 PM; Dirt Nationals; Wild Lights",
+      "stacked": false,
+      "wx": "Cooling toward normal; low confidence"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "active",
+      "summary": "Wind Advisory noon-8 PM, rain ends ~6 PM; cold dry Monday; rain likely Thu PM; no SPC risk, no quakes or flooding of note."
+    },
+    {
+      "name": "Life safety",
+      "pir": 2,
+      "status": "watch",
+      "summary": "No confirmed Ring 1 violence or WashU threat over the holiday (thin coverage); Nov 12 CWE Marketplace robbery advisory; national swatting pattern."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "watch",
+      "summary": "Early H1N1-driven flu season meets post-break dorm return; Missouri still low; no advisory, college outbreak or diversion; pecorino Listeria recall."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "active",
+      "summary": "Ameren restoration ongoing; MetroLink reduced service; KEV Drupal/MiCollab; BYOD ransomware targeting academic medicine; no CISA ED or boil order."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "watch",
+      "summary": "Classes resume Nov 30; last day of classes Dec 7; stacked evenings Dec 2 and Dec 4; no 5,000+ Ring 1 event; 6200 Forsyth opens winter 2027."
+    },
+    {
+      "name": "Policy, legal, funding",
+      "pir": 6,
+      "status": "watch",
+      "summary": "CR expires 10:59 PM CT Dec 11 (NFIP, OMB grant-rule hold too); Missouri pre-filing opens Dec 1; FY26 EMPG/HSGP conditions litigation."
+    }
+  ],
+  "posture": "Elevated",
+  "published_at": "2026-11-29T11:59:00Z",
+  "run_note": "Charter read 05:53 CT; all 7 lanes reported; Wind Advisory re-verified against NWS NPW ~06:00 CT; published ~06:00 CT.",
+  "title": "WashU EM Daily Intelligence Briefing, November 29, 2026",
+  "today_items": [
+    {
+      "action": "Pre-noon sweep of South 40, main pedestrian routes and parking for hung limbs; secure 6200 Forsyth crane; Facilities standby 2-9 PM; confirm generators/fuel.",
+      "confidence": "High",
+      "likelihood": "Occurring",
+      "owner": "Facilities, EM",
+      "pir": 1,
+      "rank": 1,
+      "severity": 3,
+      "source": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=NPWLSX&limit=1",
+      "title": "Wind Advisory + storm-weakened trees during student return",
+      "ttd": "Now"
+    },
+    {
+      "action": "Confirm WashU meters energized; Tyson status check (power, road, freezers); EH&S freezer alarm confirmation.",
+      "confidence": "Medium",
+      "likelihood": "Occurring",
+      "owner": "Facilities, EH&S",
+      "pir": 4,
+      "rank": 2,
+      "severity": 3,
+      "source": "https://www.stlpr.org/health-science-environment/2026-11-28/ameren-chipping-away-at-resolving-snow-storm-related-power-outages",
+      "title": "Ameren storm restoration (~21,100 out); Tyson status unchecked",
+      "ttd": "Today"
+    },
+    {
+      "action": "One welcome-back message: wind/downed-line safety, airport shuttle, stay home if sick + flu shot, safe Marketplace exchange at WUPD lobby.",
+      "confidence": "Medium",
+      "likelihood": "Occurring",
+      "owner": "Communications, Student Affairs",
+      "pir": 4,
+      "rank": 3,
+      "severity": 2,
+      "source": "https://www.metrostlouis.org/rider-alerts",
+      "title": "Return-travel friction: MetroLink Lambert stations closed, Blue Line truncated, wind delays",
+      "ttd": "Today"
+    },
+    {
+      "action": "Walk Film & Media and Dowd archive basements this evening and Monday morning.",
+      "confidence": "Medium",
+      "likelihood": "Medium",
+      "owner": "Facilities",
+      "pir": 1,
+      "rank": 4,
+      "severity": 2,
+      "source": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDLSX&limit=1",
+      "title": "West Campus below-grade archives water check after 1-1.5 in rain",
+      "ttd": "Today"
+    },
+    {
+      "action": "Confirm Drupal patching; check for MiCollab, Juniper SSR, MONAI Label incl. Medical Campus.",
+      "confidence": "Medium",
+      "likelihood": "Medium",
+      "owner": "WashU IT",
+      "pir": 4,
+      "rank": 5,
+      "severity": 3,
+      "source": "https://shattered.io/cisa-kev-10-exploited-flaws-mitel-micollab-danfoss-juniper-xen-orchestra-nov-26/",
+      "title": "CISA KEV: Drupal Core RCE and Mitel MiCollab exploited",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "Wind Advisory noon-8 PM over storm-weakened trees during student return: sweep South 40 and main routes for hung limbs and secure the 6200 Forsyth crane before noon.",
+  "unreachable": [
+    "SLMPD/Clayton/UCity/County PD release feeds",
+    "cisa.gov alert pages",
+    "stltoday (paywall)",
+    "happenings.washu.edu",
+    "MO DHSS and City flu dashboards",
+    "CDC wastewater",
+    "AirNow",
+    "api.weather.gov",
+    "poweroutage.us / Ring 1 Ameren counts",
+    "some KSDK and FOX2 articles"
+  ]
+}
