@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "7:45 PM CT 11/28 four-lane run: nothing new in any ring. Lane 1: AW alert IDs 146763-146790 blank (146763, 146765, 146770 opened individually); 146791-146800 not opened (next run start at 146763 again). St. Charles 146740 boil advisory still active (~48 hr from 11:15 AM 11/28); Ladue 146750 and 146744 still posted, no completion text. City Water outages page (7:30 PM refresh): active W Florissant & Union, Southland & Finkman, N Broadway & Mallinckrodt (estimates passed), Union & Brown (est. 12/1 9:41 PM); work orders Keokuk & S Spring, N Kingshighway & Cabanne; Potomac/Michigan dropped (moved to monitoring); Louisiana/Cherokee, Howard/19th, Partridge/McLaran also absent (already monitoring). stlwater.com ?p=9725 boil-advisory page undated, matches Aug 17 Chain of Rocks event; treated as stale. Lane 2: KFVS list unchanged since 11/25 8:43 AM; no new local news. Lane 3: WashU emergency page no alerts; Tao Tennis chilled-water closure unchanged (to 12/7). Lane 4: nothing datable to 11/27-28. Not checked: MSD, Kirkwood, MO DNR, MAW alerts index, Post-Dispatch, STLPR, municipal pages, BJC, Cortex, Delmar Loop, Forest Park Forever, MoDOT.",
-    "open_count": 363,
-    "run_at": "2026-11-29T01:45:00Z",
-    "top_incident": "Ring 1: MAW main breaks in Clayton (146283, 144021) and University City (146125/146193) still posted with no street (likely stale), impact possible (low); MAW Ladue 146750 still posted past its ~5:30 PM estimate; no boil order in St. Louis City or County."
+    "note": "8:45 PM CT 11/28 four-lane run: one new Ring 2 item, City Water hydrant repair at Prairie Ave & Dr. MLK Dr (logged 5:52 PM 11/28, no outage, impact none). Potomac & Michigan hydrant work order reappeared on the City outages page (8:30 PM refresh), returned to open. Other City outages/work orders unchanged (Southland & Finkmann, N Broadway & Mallinckrodt past estimates; Union & Brown est. 12/1 9:41 PM). MAW alert IDs 146791, 146795, 146800, 146805, 146810 blank; IDs in between not opened; MAW alerts index script-loaded, so St. Charles 146740 and Ladue 146750/146744 status unconfirmed. KFVS list unchanged since 11/25 8:43 AM. WashU emergency page no alerts; Tao Tennis chilled-water closure unchanged (to 12/7); Med Campus facilities outages none water-related. Undated Maryland Heights/Bridgeton/Earth City MAW boil advisory story set aside as old (Sunday start, lift story exists). Not checked: MSD, Kirkwood, MO DNR, KMOV, Post-Dispatch, STLPR, RFT, municipal pages, BJC, Cortex, Delmar Loop, Forest Park Forever, MoDOT.",
+    "open_count": 364,
+    "run_at": "2026-11-29T02:45:00Z",
+    "top_incident": "Ring 1: MAW main breaks in Clayton (146283, 144021) and University City (146125/146193) still posted with no street (likely stale), impact possible (low); City work order N Kingshighway & Cabanne unchanged; no boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -8709,18 +8709,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 7:45 PM CT 11/28 (Lane 1): Potomac & Michigan hydrant work order no longer listed among stlwater.com outages/work orders (page refreshed 7:30 PM 11/28); closure not explicitly confirmed, so moved to monitoring, not resolved. ~4-5 mi SE of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 PM CT 11/28 (Lane 1): Potomac & Michigan hydrant work order (logged 7:54 AM 11/27) is listed again on stlwater.com outages/work orders (page updated 8:30 PM 11/28) after being absent at 7:30 PM; returned to open. No outage listed. ~4-5 mi SE of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-27T14:40:00Z",
       "id": "stlwater-stlouiscity-potomac-michigan-hydrant-20261127",
-      "last_updated": "2026-11-29T01:45:00Z",
+      "last_updated": "2026-11-29T02:45:00Z",
       "location": "Potomac St & Michigan Ave, St. Louis City (south City)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "monitoring",
+      "status": "open",
       "title": "City Water fire hydrant repair work order, Potomac St & Michigan Ave (south City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -8740,6 +8740,24 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division main repair and service outage, Potomac St between January Ave and Sulphur Ave (south City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 8:45 PM CT 11/28 (Lane 1 only): City Water work order logged 5:52 PM 11/28 for a fire hydrant repair; no outage listed, no restoration estimate. ~3.5-4 mi NE of Medical Campus; not on a Ring 1 corridor; no WashU asset. Impact none. Resolve when dropped from the outages page. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-11-29T02:45:00Z",
+      "id": "stlwater-stlouiscity-prairie-mlk-hydrant-20261128",
+      "last_updated": "2026-11-29T02:45:00Z",
+      "location": "Prairie Ave & Dr. Martin Luther King Dr, St. Louis City (north City)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water fire hydrant repair work order, Prairie Ave & Dr. Martin Luther King Dr (north City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
