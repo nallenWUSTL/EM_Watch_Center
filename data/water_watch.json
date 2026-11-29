@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "5:40 PM CT 11/28 four-lane run: nothing new or changed. Lane 1: IDs 146772-146777 empty; next run start at 146772. Ladue 146750 still active (from 1:30 PM, ~4 hr est., no resolution posted); Ladue 146744 investigation unchanged; Olivette 146745 private-property repair; St. Charles 146740 precautionary boil advisory still active (~48 hr from 11:15 AM 11/28). City Water outages page still last updated 5:30 AM 11/28 (Union Blvd, Southland/Finkman, N Broadway/Mallinckrodt outages with passed estimates; N Kingshighway & Cabanne, Keokuk & S Spring, Potomac & Michigan work orders). City boil-advisory page: none current. Lane 2: KFVS list unchanged since 11/25 8:43 AM; MO DNR data no active St. Louis-area orders; no current St. Louis news. Lane 3: WashU emergency page no alerts; Tao Tennis chilled-water closure unchanged (to 12/7); Medical Campus Facilities notices non-water. Lane 4: nothing datable to 11/27-28. Unreachable/not checked: MAW alerts index render, MSD, Kirkwood, Post-Dispatch (paywall), BJC, Cortex, Delmar Loop, Forest Park Forever, MoDOT, Nextdoor; FOX 2 'multiple main breaks in STL County' video page would not load (date unverified).",
-    "open_count": 361,
-    "run_at": "2026-11-28T23:40:00Z",
-    "top_incident": "Ring 1: MAW main breaks in Clayton (146283, 144021) and University City (146125/146193) still posted unchanged with no street or update (likely stale postings), impact possible (low); City Water N Kingshighway & Cabanne repair still listed; no boil order in St. Louis City or County."
+    "note": "6:45 PM CT 11/28 four-lane run: nothing new in Rings 1-2. Lane 1: probed 146751-146762, 146765, 146768, 146771, 146773, 146775; 146762+ blank; not opened 146763, 146764, 146766, 146767, 146769, 146770, 146774, 146776-146800 (next run start at 146763). New Ring 3: IAW Pontiac 146760 main break w/ boil order, Mt Olive 146761 investigation. Ladue 146750 still Active past estimate; Ladue 146744 unchanged; St. Charles 146740 boil advisory still active (~48 hr from 11:15 AM 11/28). City Water outages page still last updated 5:30 AM 11/28 (Union/Brown est. 12/1 9:41 PM; Southland/Finkman and N Broadway/Mallinckrodt estimates passed); no City boil advisory; City news newest 8/25. Lane 2: KFVS list unchanged since 11/25 8:43 AM (New Madrid CWD #2 and Millstone WD already tracked). FOX 2 'multiple main breaks in STL County' video still undatable. Lane 3: WashU emergency page no alerts; Tao Tennis chilled-water closure unchanged (to 12/7); Medical Campus notices non-water; Forest Park Forever none. Lane 4: nothing datable to 11/27-28 (social platforms poorly indexed). Not checked: MAW alerts index render, MSD, Kirkwood, MO DNR, KMOV, Post-Dispatch, STLPR, BJC, Cortex, Delmar Loop, MoDOT.",
+    "open_count": 363,
+    "run_at": "2026-11-29T00:45:00Z",
+    "top_incident": "Ring 1: MAW main breaks in Clayton (146283, 144021) and University City (146125/146193) still posted unchanged with no street (likely stale postings), impact possible (low); MAW Ladue 146750 active past its ~5:30 PM estimate; no boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -23,6 +23,24 @@
       "status": "open",
       "title": "City of Anniston, MO precautionary boil order after fiber-optic crews struck two water mains",
       "utility": "City of Anniston, MO",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 6:45 PM CT 11/28 (Lane 1 only, ID probe): alert 146761, investigation of a possible service issue; no times, street or boil order. If Mt. Olive, IL: ~45 mi NE; separate system; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-11-29T00:45:00Z",
+      "id": "aw-mtolive-investigation-20261128",
+      "last_updated": "2026-11-29T00:45:00Z",
+      "location": "Mt Olive (state not printed; most likely Mt. Olive, IL, Macoupin County; street not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/146761"
+      ],
+      "status": "open",
+      "title": "American Water service investigation, Mt Olive (alert 146761)",
+      "utility": "Illinois American Water (probable)",
       "washu_impact": "none"
     },
     {
@@ -1180,6 +1198,24 @@
       ],
       "status": "resolved",
       "title": "Illinois American Water emergency repairs with boil order, Pontiac, IL (alert 145413)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 6:45 PM CT 11/28 (Lane 1 only, ID probe): IAW alert 146760, main break, ~8 hr repair estimate, boil order once service restored; start printed as 8:00 AM 11/29 (possibly a typo for 11/28). Separate from tracked planned 146347. ~190 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-11-29T00:45:00Z",
+      "id": "ilaw-pontiac-unlocated-20261128",
+      "last_updated": "2026-11-29T00:45:00Z",
+      "location": "Pontiac, IL (Livingston County; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/146760"
+      ],
+      "status": "open",
+      "title": "Illinois American Water main break with boil order on restoration, Pontiac, IL (alert 146760)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
     },
@@ -3830,11 +3866,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 2:45 PM CT 11/28 (Lane 1 only, ID probe): MAW alert 146750, main-break emergency repairs from 1:30 PM 11/28, ~4 hr estimate (~5:30 PM); discolored water, low pressure or no water possible; no street; no boil advisory. Likely follow-on to tracked investigation 146744. ~1-4 mi W of West and South Campus depending on location; no WashU asset identified; no Ring 1 corridor named. Impact none. No news or social corroboration (Lanes 2, 4). Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
+      "assessment": "Updated 6:45 PM CT 11/28 (Lane 1): MAW alert 146750 still Active; start 1:30 PM, ~4 hr estimate (~5:30 PM) now passed with no completion or last-updated text; no street; no boil advisory. Mid St. Louis County, ~1-2 mi W of Danforth/South Campus; no WashU asset identified; no Ring 1 corridor named. Impact none. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-28T20:45:00Z",
       "id": "maw-ladue-unlocated-20261128",
-      "last_updated": "2026-11-28T20:45:00Z",
+      "last_updated": "2026-11-29T00:45:00Z",
       "location": "Ladue, MO (mid St. Louis County; street not published by utility)",
       "ring": 2,
       "single_source": true,
