@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "4:45 PM CT 11/29 four-lane run. No new or changed incidents. AW ID probe sampled 146830, 146840, 146850, 146857, 146861, 146865, 146870: all blank (unsampled IDs 146828-146870 may hold content; next run probe from 146828). MAW 146820 Clayton unchanged; recheck after ~6 PM ETR. St. Charles boil advisory 146740 not rechecked (earliest lift ~midday 11/30). KFVS Heartland list still stamped 11/25 8:43 AM, no change. City Water news newest 8/25; outage/work-order pages not reached, so tracked City outages unconfirmed this run. WashU emergency page winter banner only; Facilities newest 11/20 (Tao Tennis chilled-water repair unchanged). Maryland Heights/Bridgeton MAW boil advisory stories found undated, lift on a Monday = earlier event, not current. Social lane: nothing dated in last 24 hr; Reddit blocked. Not reached: MSD, Kirkwood, MO DNR, MoDOT, BJC, Cortex, Med Campus facilities, claytonmo.gov/news, Yahoo 'Avoid the area' Clayton story (undated).",
+    "note": "5:40 PM CT 11/29 four-lane run. No new incidents. AW ID probe: feed ends ~146831 (146832-146850 blank; next run probe from 146832); 146821-146831 all PA/WV/IN plus Lincoln IL lift 146828 (moved ilaw-lincoln 11/28 to monitoring). St. Charles boil advisory 146740 still in effect (~48 hr from 11:15 AM 11/28). City Water outages page 5:30 PM: no boil advisories; Howard, Partridge and Louisiana no longer listed (first absence, left at monitoring); all City items outside Ring 1. Lane 2: Wildwood boil advisory lift confirmed by KMOV (already resolved); Manchester Sulphur Springs break was reported 9 PM 11/27, not 11/28; KFVS list still stamped 11/25; undated stlwater.com page (?p=9725) shows a Chain of Rocks power-outage City boil advisory listing Hi-Pointe/Clayton-Tamm/Franz Park, judged to be the Aug 2026 event (no news, no outages-page advisory) but unconfirmed. Lane 3: WashU emergency page no alert; Facilities newest 11/20; Med Facilities 11/30 Mid Campus Center elevator/generator work (not water). Lane 4: nothing dated. Not reached: MSD, Kirkwood, claytonmo.gov/news, Clayton Patch, BJC, Cortex, Forest Park Forever, MoDOT; MAW public alerts index failed for Lane 3.",
     "open_count": 365,
-    "run_at": "2026-11-29T22:45:00Z",
-    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr (~6 PM CT); re-verified still posted unchanged ~4:40 PM (no street, no end time, no boil advisory); impact possible for West/South Campus, 6200 Forsyth. No boil order in St. Louis City or County."
+    "run_at": "2026-11-29T23:40:00Z",
+    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr (~6 PM CT); re-verified still posted unchanged ~5:35 PM (no street, no completion text, no boil advisory); impact possible for West/South Campus, 6200 Forsyth. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -877,18 +877,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 12:40 PM CT 11/28 (Lane 1 only, ID probe): IAW alert 146731, boil order after a main break from ~9 AM 11/28. ~150 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "assessment": "Updated 5:40 PM CT 11/29 (Lane 1, ID probe): IAW alert 146828 posts a Lincoln boil order lift (no street). Two Lincoln events are open (146134 on 11/23, 146731 on 11/28), so the lift cannot be tied with certainty; most likely this newest event. Moved to monitoring, not resolved. ~150 mi NE; no WashU asset; impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-28T18:40:00Z",
       "id": "ilaw-lincoln-unlocated-20261128",
-      "last_updated": "2026-11-28T18:40:00Z",
+      "last_updated": "2026-11-29T23:40:00Z",
       "location": "Lincoln, IL (Logan County; streets not published)",
       "ring": 3,
       "single_source": true,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/146731"
+        "https://alertsdetail.awapps.com/alert/146731",
+        "https://alertsdetail.awapps.com/alert/146828"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Illinois American Water main break with boil order, Lincoln, IL (alert 146731)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
