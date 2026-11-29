@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "11:40 AM CT 11/29 four-lane run: nothing new or changed in St. Louis City/County. AW ID probe 146806-146818 all out of region (new: Champaign N Hickory St 146806/146810 added; Mt Prospect lift 146813 moved 146725 to monitoring; Gary IN, PA, NJ, KY items not tracked); 146819-146822 blank; next run probe from 146819. MAW alerts index rendered empty (JS), so Ring 1 MAW alerts not re-verified this run. stlwater outages still stamped 6:30 AM 11/29, same 4 outages and 6 work orders; City boil-advisory page none. KFVS Heartland list still stamped 11/25 (lists New Madrid Co. WD #2 and Pope Co. IL Millstone, not ingested). Eureka KSDK advisory still undated, no lift found; Tyson on well water. WashU emergency page no alerts; Med Campus facilities no water item (11/30 Mid Campus Center generator transfer, not water). Social lane: nothing surfaced. Not reached: MSD, Kirkwood, MO DNR, MoDOT, BJC, Cortex, Delmar Loop, Forest Park Forever, most municipal pages; MAW boil advisory page errored.",
+    "note": "12:40 PM CT 11/29 four-lane run. New: MAW 146820 Clayton main break (Ring 1, possible). Resolved: IAW Pekin 146298 via lift 146819. AW ID probe 146819-146826 (146821-146826 blank); next run probe from 146821. stlwater outages stamped 12:30 PM 11/29: same 4 outages and 6 work orders, N Kingshighway & Cabanne still listed, newest work order hydrant at Prairie & MLK (Ring 2, not tracked); no City boil advisory. MAW alerts index still JS-empty; Ring 1 staleness unverified. KFVS list still 11/25. Eureka KSDK advisory undated (48 hr from a Thursday 7:45 PM; if 11/26 it ended 11/28), no lift found; Tyson on well. Undated KSDK headline on a lifted Clayton/U City/Creve Coeur/Overland/Olivette emergency boil advisory could not be opened; no current evidence. WashU emergency page no alerts; Med Campus facilities no water items; Tao Tennis chilled-water repair unchanged. Social lane: nothing. Not reached: MSD, Kirkwood, MO DNR, MoDOT, Cortex, Forest Park Forever, most municipal pages.",
     "open_count": 364,
-    "run_at": "2026-11-29T17:40:00Z",
-    "top_incident": "Ring 1: MAW main breaks in Clayton (146283, 144021), University City (146125/146193, 144457, 144507), Ladue (146750, 146744 investigation) and Richmond Heights (143300) carried with no street or update (likely stale), impact possible (low); City work order N Kingshighway & Cabanne (~1.3 mi N of Medical Campus) still listed; no boil order in St. Louis City or County."
+    "run_at": "2026-11-29T18:40:00Z",
+    "top_incident": "NEW Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr (~6 PM CT), street not published, no boil advisory; impact possible for West/South Campus, 6200 Forsyth. Older Clayton/U City/Ladue/Richmond Heights MAW items carried (likely stale). No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -1026,18 +1026,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 10:40 AM CT 11/24 (Lane 1 only, ID probe): IAW alert 146298, boil order in Pekin; details not reported. ~150 mi NNE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
-      "confidence": "Low",
+      "assessment": "Resolved 12:40 PM CT 11/29 (Lane 1, ID probe): IAW alert 146819 posts a Pekin boil order lift (no dates); 146298 is the only open tracked Pekin event, so treated as its lift. ~150 mi NNE; no WashU asset; impact none. Owner: Emergency Management (closed).",
+      "confidence": "Medium",
       "first_seen": "2026-11-24T16:40:00Z",
       "id": "ilaw-pekin-unlocated-20261124",
-      "last_updated": "2026-11-24T16:40:00Z",
+      "last_updated": "2026-11-29T18:40:00Z",
       "location": "Pekin, IL (Tazewell County; streets not published)",
       "ring": 3,
       "single_source": true,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/146298"
+        "https://alertsdetail.awapps.com/alert/146298",
+        "https://alertsdetail.awapps.com/alert/146819"
       ],
-      "status": "open",
+      "status": "resolved",
       "title": "Illinois American Water boil order, Pekin, IL (alert 146298)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
@@ -2292,6 +2293,29 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Clayton — emergency repairs (alert 146283)",
+      "utility": "Missouri American Water",
+      "washu_impact": "possible"
+    },
+    {
+      "affected_assets": [
+        "West Campus",
+        "South Campus",
+        "6200 Forsyth construction site",
+        "Danforth Campus (Clayton portion)"
+      ],
+      "assessment": "New 12:40 PM CT 11/29 (Lane 1 ID probe; page re-opened by supervisor): urgent main-break repairs from 12:00 PM 11/29, ~6 hr estimate (~6 PM CT); discolored water, low pressure or no water possible; no street; no boil advisory. Clayton holds West Campus, South Campus, 6200 Forsyth and the Clayton side of Danforth, so a Ring 1 MAW pressure-zone overlap is possible but unplaced. Likely consequences if it is a WashU-served main: low pressure/discolored water at West/South Campus, fire-suppression supply check, possible Forsyth/Clayton Rd lane closure. No news or social corroboration (Lanes 2-4). Action: Facilities to ask MAW for the break location and check West/South Campus and 6200 Forsyth water pressure; Emergency Management monitor until the alert drops.",
+      "confidence": "Medium",
+      "first_seen": "2026-11-29T18:40:00Z",
+      "id": "maw-clayton-unlocated-20261129",
+      "last_updated": "2026-11-29T18:40:00Z",
+      "location": "Clayton, MO (St. Louis County; street not published by utility)",
+      "ring": 1,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/146820"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Clayton — emergency repairs (alert 146820)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
     },
