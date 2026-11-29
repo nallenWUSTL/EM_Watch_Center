@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "12:40 PM CT 11/29 four-lane run. New: MAW 146820 Clayton main break (Ring 1, possible). Resolved: IAW Pekin 146298 via lift 146819. AW ID probe 146819-146826 (146821-146826 blank); next run probe from 146821. stlwater outages stamped 12:30 PM 11/29: same 4 outages and 6 work orders, N Kingshighway & Cabanne still listed, newest work order hydrant at Prairie & MLK (Ring 2, not tracked); no City boil advisory. MAW alerts index still JS-empty; Ring 1 staleness unverified. KFVS list still 11/25. Eureka KSDK advisory undated (48 hr from a Thursday 7:45 PM; if 11/26 it ended 11/28), no lift found; Tyson on well. Undated KSDK headline on a lifted Clayton/U City/Creve Coeur/Overland/Olivette emergency boil advisory could not be opened; no current evidence. WashU emergency page no alerts; Med Campus facilities no water items; Tao Tennis chilled-water repair unchanged. Social lane: nothing. Not reached: MSD, Kirkwood, MO DNR, MoDOT, Cortex, Forest Park Forever, most municipal pages.",
-    "open_count": 364,
-    "run_at": "2026-11-29T18:40:00Z",
-    "top_incident": "NEW Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr (~6 PM CT), street not published, no boil advisory; impact possible for West/South Campus, 6200 Forsyth. Older Clayton/U City/Ladue/Richmond Heights MAW items carried (likely stale). No boil order in St. Louis City or County."
+    "note": "1:50 PM CT 11/29 four-lane run. No new or changed incidents. AW ID probe: 146821-146824 now populated but out of region (Bethel Park PA x2, New Castle, West Charleston WV); 146825-146831, 146833, 146836, 146840 blank; next run probe from 146825. stlwater outages page stamped 6:30 AM 11/29: 4 outages (Union & W Florissant, Southland & Finkman, N Broadway & Mallinckrodt, Union & Brown, ETR 12/1) and 6 work orders incl. N Kingshighway & Cabanne and Prairie & MLK hydrant; no City boil advisory. MAW alerts index still JS-empty. KFVS list still 11/25 (New Madrid CWD2, Millstone Route 146 already tracked). KSDK 'lifted' boil story names North County towns, not Clayton/U City; undated, judged old. Eureka KSDK advisory undated, expired if current; Tyson on well. WashU emergency page winter banner only; Med Campus facilities newest 11/19, no water; U City news no water; Tao Tennis chilled-water repair unchanged. Social lane: nothing. Not reached: MSD, Kirkwood, MO DNR, MoDOT, BJC, Cortex, Forest Park Forever; Clayton city site stale/error.",
+    "open_count": 365,
+    "run_at": "2026-11-29T19:50:00Z",
+    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr (~6 PM CT), re-verified unchanged 1:40 PM; street not published, no boil advisory; impact possible for West/South Campus, 6200 Forsyth. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
