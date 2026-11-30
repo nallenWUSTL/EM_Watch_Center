@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "11:45 AM CT 11/30 four-lane run. New: MAW Ladue main break 146910 (from 11:45 AM, ~6 hr ETR, no street; Ring 2, ~1-3 mi W of West/South Campus; impact none pending street); City Water hydrant work order S Grand & Russell (Ring 2, none); IAW Dunlap IL boil order 146915 (Ring 3). MAW ID probe 146911-146917 otherwise out of state; 146918+ empty, start next probe there. Updates: Clayton 146820 unchanged. stlwater.com: 4 outages, 6 work orders, all Ring 2, no city boil advisory. Maryland Heights/Bridgeton/Earth City MAW boil advisory stories still undated (one says lifted 8 AM Monday); not ingested. Not reached: MSD, Kirkwood, MO DNR boil list (JS), KFVS list, Nextdoor, BJC/Cortex/Forest Park primary pages.",
-    "open_count": 379,
-    "run_at": "2026-11-30T17:45:00Z",
-    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr ETR; still posted ~11:35 AM CT 11/30, ~17.5 hr past ETR (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth. No boil order in St. Louis City or County."
+    "note": "12:40 PM CT 11/30 four-lane run. New: MAW St. Louis County 146924 (from 12:45 PM, ~4 hr ETR, no municipality; Ring 2, impact none pending location); IAW Bolingbrook 146921 boil order (Ring 3); MAW Wildwood precautionary boil advisory 11/26, lifted 11/27 (new and resolved). Updates: Clayton 146820 still posted, ~18.5 hr past ETR. Ladue 146910 unchanged. MAW ID probe 146918-146924 live; 146925-146929 empty, start next probe at 146925. Maryland Heights/Bridgeton/Earth City boil advisory stories still undated; not ingested. KFVS list (stamped 11/25) shows New Madrid County Water Dist. #2 boil advisory (Ring 3), not ingested pending a check against tracked rows. MAW alerts index did not render. Not reached: MSD, Kirkwood, MO DNR boil list, Patch Clayton, MoDOT/city closure feeds, Post-Dispatch, STLPR.",
+    "open_count": 381,
+    "run_at": "2026-11-30T18:40:00Z",
+    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr ETR; still posted ~12:35 PM CT 11/30, ~18.5 hr past ETR (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -492,6 +492,24 @@
       ],
       "status": "open",
       "title": "Illinois American Water boil order, Bolingbrook, IL (alert 146302)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 12:40 PM CT 11/30 (Lane 1 only, ID probe): alert 146921, emergency repairs with boil order from 1:30 PM 11/30, ~8 hr estimate. ~280 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-11-30T18:40:00Z",
+      "id": "ilaw-bolingbrook-unlocated-20261130",
+      "last_updated": "2026-11-30T18:40:00Z",
+      "location": "Bolingbrook, IL (Will County, Chicago area; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/146921"
+      ],
+      "status": "open",
+      "title": "Illinois American Water emergency repairs with boil order, Bolingbrook, IL (alert 146921)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
     },
@@ -2342,11 +2360,11 @@
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton portion)"
       ],
-      "assessment": "Updated 11:40 AM CT 11/30 (Lanes 1 and 3 re-opened alert ~11:35 AM): MAW 146820 still posted as emergency main break repairs, not marked complete, ~23.5 hr after its 12:00 PM 11/29 start and ~17.5 hr past the ~6 hr ETR; Customers Notified, end time and Last Updated blank; no street; no boil advisory. Still no dated news, municipal or WashU corroboration (Lanes 2-4; claytonmo.gov and WashU Alert show nothing). Clayton PD Nextdoor 'Water Main Break UPDATE' post and a Yahoo 'Avoid the area' Clayton story remain unreadable/undated, so not attributed. Likely stale posting or extended repair. Ring 1 by municipality; impact possible (low) for West Campus, South Campus, 6200 Forsyth, Clayton-side Danforth. Recommend Facilities confirm location and status with MAW (1-866-430-0820) or Clayton Public Works. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 12:40 PM CT 11/30 (Lanes 1 and 3 re-opened alert ~12:35 PM): MAW 146820 still posted as emergency main break repairs, not marked complete, ~24.5 hr after its 12:00 PM 11/29 start and ~18.5 hr past the ~6 hr ETR; no street, end time or Last Updated. No news or social location (Lanes 2, 4). No WashU Alert or Facilities notice (emergency.washu.edu last modified 11/24; facilities.wustl.edu shows only the Tao Tennis chilled-water repair). No boil advisory. Impact possible (low) for West/South Campus and 6200 Forsyth until a street is known; likely a stale posting. Action: Facilities to call MAW (1-866-430-0820) for the location and completion status. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-11-29T18:40:00Z",
       "id": "maw-clayton-unlocated-20261129",
-      "last_updated": "2026-11-30T17:40:00Z",
+      "last_updated": "2026-11-30T18:40:00Z",
       "location": "Clayton, MO (St. Louis County; street not published by utility)",
       "ring": 1,
       "single_source": true,
@@ -6634,6 +6652,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 12:40 PM CT 11/30 (Lane 1 only, ID probe): MAW alert 146924, emergency repairs from 12:45 PM 11/30, ~4 hr estimate (~4:45 PM); no municipality, street or boil advisory. Separate ID from tracked unlocated 146883. Location unknown, so Ring 1 cannot be ruled out; carried as Ring 2. Impact none pending location. Re-probe for a street next run; resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-11-30T18:40:00Z",
+      "id": "maw-stlouiscounty-unlocated-20261130b",
+      "last_updated": "2026-11-30T18:40:00Z",
+      "location": "St. Louis County, MO (municipality and street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/146924"
+      ],
+      "status": "open",
+      "title": "Missouri American Water emergency repairs, St. Louis County — municipality not published (alert 146924)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 9:50 PM CT 11/20 (Lane 1 only, ID probe): MAW alert 145929, investigation of a possible service issue; ~10 mi W of Danforth; no street; no boil advisory (MAW boil page none; MO DNR none in St. Louis City/County). No WashU asset identified; no Ring 1 corridor named. Impact none. No news or social corroboration (Lanes 2, 4). Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-11-21T03:50:00Z",
@@ -7294,6 +7330,24 @@
       ],
       "status": "monitoring",
       "title": "Missouri American Water service investigations, Wildwood — possible low/no pressure (alerts 146573, 146574, 146576, 146577, 146582)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New and resolved 12:40 PM CT 11/30 (Lane 2 only, KMOV/First Alert 4): power outage prompted a precautionary boil advisory issued 7:30 AM 11/26, lifted ~10 AM 11/27; not previously tracked. Nearest asset Tyson Research Center (well water, ~several mi); no WashU asset on MAW in the area. Impact none. Owner: Emergency Management (closed).",
+      "confidence": "Low",
+      "first_seen": "2026-11-30T18:40:00Z",
+      "id": "maw-wildwood-mo100-mo109-20261126",
+      "last_updated": "2026-11-30T18:40:00Z",
+      "location": "Near MO-100 and MO-109, Wildwood, MO (west St. Louis County; streets not named)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.firstalert4.com/2026/11/26/power-outage-prompts-boil-water-advisory-some-wildwood-residents/"
+      ],
+      "status": "resolved",
+      "title": "Missouri American Water precautionary boil advisory after power outage, near MO-100 / MO-109, Wildwood (lifted 11/27)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
