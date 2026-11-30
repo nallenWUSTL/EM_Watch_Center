@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "4:40 PM CT 11/30 four-lane run. New (all impact none, Ring 2): MAW 146949 Sunset Hills main break (3:45 PM, ~6 hr); MAW 146955 County main break, unlocated (posted start 6:30 PM, possible error); MAW 146952 Wellston planned cut and cap 12/2 8 AM-2 PM. Not ingested: MAW 146957 Peverly Farms hydrant flushing 12/1-12/2 (municipality not stated), 146954 Jefferson City main break (Ring 3). Unchanged: Clayton 146820, Ladue 146910, County 146924/146937, Town and Country 146943; City Water Parker and Partridge outages; Louisiana & Cherokee hydrant still off the outages list (monitoring). ID probe 146949-146975: empty 146958-146966, 146968, 146970, 146975; 146967, 146969, 146971-146974 not checked; start next probe at 146967. Lanes 2-4: nothing new; no news, social or institutional item locates 146820; KFVS list unchanged (modified 11/25); WashU Emergency no active alerts; Facilities only the Tao chilled-water notice. Not reached: claytonmo.gov/news, Yahoo FOX 2 Clayton story (date unverified, likely old), MSD, Kirkwood, MO DNR, MAW alerts list page (JS), X/Reddit/Facebook, BJC/Cortex/Loop/MoDOT.",
+    "note": "5:35 PM CT 11/30 four-lane run. Nothing new in St. Louis City or County. Updated: MAW 146820 Clayton unchanged (re-opened by Lanes 1, 3, 4); MAW 146955 County still unlocated, start shown 6:30 PM 11/30, ~5 hr 15 min. ID probe 146958-146971: 146958/146960 CA, 146959/146961 PA, 146962-146971 empty; start next probe at 146972. stlwater.com outages copy retrieved was stamped 8:30 AM 11/30 (stale vs. 3:30 PM copy seen earlier), so Parker and Partridge outages not closed; Union/Brown, Union/W Florissant, Keokuk/S Spring, Southland, Mallinckrodt already tracked. Lanes 2-4: no news, municipal, social or institutional item; KFVS list unchanged (modified 11/25); City boil advisory page none; WashU Emergency no alerts; Facilities only Tao chilled-water notice. Maryland Heights 3-ft main boil advisory stories (AOL/Yahoo) undated, likely old, not ingested. Not reached: MSD, MO DNR, BJC/Cortex/Loop/Forest Park/MoDOT sites, Nextdoor/Facebook (blocked), MAW alerts list (JS).",
     "open_count": 392,
-    "run_at": "2026-11-30T22:40:00Z",
-    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29; still posted ~4:35 PM CT 11/30, ~28.5 hr after start (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth; likely stale. No boil order in St. Louis City or County."
+    "run_at": "2026-11-30T23:45:00Z",
+    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29; still posted ~5:35 PM CT 11/30, ~29.5 hr after start (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth; likely stale. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -2414,11 +2414,11 @@
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton portion)"
       ],
-      "assessment": "Updated 3:40 PM CT 11/30 (Lanes 1 and 3 re-opened alert): MAW 146820 still posted unchanged, ~27.5 hr after its 12:00 PM 11/29 start (~21.5 hr past the ~6 hr ETR); no street, end time or Last Updated; no boil advisory. No news or social location (Lanes 2, 4); no WashU Alert or Facilities water notice (Lane 3). Impact possible (low) for West/South Campus and 6200 Forsyth until a street is known; likely a stale posting. Action: Facilities to call MAW (1-866-430-0820) for location and completion status. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 5:45 PM CT 11/30 (Lanes 1, 3 and 4 opened the alert page): MAW 146820 still posted unchanged, ~29.5 hr after its 12:00 PM 11/29 start (~23.5 hr past the ~6 hr ETR); no street, end time or Last Updated; no boil advisory. No news, municipal, social or institutional item locates it (Lanes 2-4); no WashU Emergency or Facilities water notice. Impact possible (low) for West/South Campus, 6200 Forsyth and the Clayton portion of Danforth until a street is known; likely a stale posting. Recommend Facilities confirm location with MAW (1-866-430-0820) or Clayton Public Works. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-11-29T18:40:00Z",
       "id": "maw-clayton-unlocated-20261129",
-      "last_updated": "2026-11-30T21:40:00Z",
+      "last_updated": "2026-11-30T23:45:00Z",
       "location": "Clayton, MO (St. Louis County; street not published by utility)",
       "ring": 1,
       "single_source": true,
@@ -6760,11 +6760,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 4:40 PM CT 11/30 (Lane 1 only, ID probe): MAW alert 146955, main-break emergency repairs, ~5 hr 15 min estimate; posted start 6:30 PM 11/30 is later than the time it was read (possible posting error or scheduled start); no municipality, street or boil advisory. Separate ID from tracked County alerts 146883, 146924, 146937. Location unknown, so Ring 1 cannot be ruled out; carried as Ring 2. Impact none pending location. Owner: Emergency Management (track only).",
+      "assessment": "Updated 5:45 PM CT 11/30 (Lane 1 re-opened alert): MAW 146955 still lists only Saint Louis County, no municipality or street; start now shown as 6:30 PM 11/30 with ~5 hr 15 min estimate (~11:45 PM); no boil advisory. Location unknown, so Ring 1 cannot be ruled out; carried as Ring 2. Impact none on current information. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-11-30T22:40:00Z",
       "id": "maw-stlouiscounty-unlocated-20261130d",
-      "last_updated": "2026-11-30T22:40:00Z",
+      "last_updated": "2026-11-30T23:45:00Z",
       "location": "St. Louis County, MO (municipality and street not published by utility)",
       "ring": 2,
       "single_source": true,
