@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "2:45 AM CT 11/30 four-lane run. No new incidents in any lane. Lane 1: MAW 146838-146841, 146843, 146846, 146850 blank; 146837 is Indiana (Hobart). Clayton 146820 still posted unchanged; St. Charles 146740 boil advisory still active (window ends ~11:15 AM 11/30). City Water outages page (2:30 AM 11/30): same four outages; N Kingshighway & Cabanne work order still listed; nothing on Ring 1 corridors. City Water news newest 8/25. Lane 2: KFVS Heartland list still stamped 11/25 (New Madrid CWD #2 already tracked). Lane 3: WashU Emergency no active alerts; Facilities only Tao Tennis chilled-water item; Med Facilities MCC elevator work today (not water). Lane 4: no social posts datable to 11/29-30. Not reached: MSD, Kirkwood, MO DNR, MAW boil page (load error), BJC, Cortex, Forest Park Forever.",
-    "open_count": 367,
-    "run_at": "2026-11-30T08:45:00Z",
-    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr ETR; still posted ~2:45 AM 11/30, ~8.75 hr past ETR (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth. No boil order in St. Louis City or County."
+    "note": "3:45 AM CT 11/30 four-lane run. No new St. Louis-area incidents. Lane 1: MAW 146851-146856, 146860, 146861, 146863, 146865, 146867, 146869 blank; 146870 California; City Water outages page (3:30 AM 11/30) unchanged (Kingshighway & Cabanne work order still listed; nothing on Ring 1 corridors). Lane 2: KFVS list still stamped 11/25; added Millstone Water District (Pope County IL) boil order, Ring 3. Lane 3: WashU Emergency no alerts; Facilities Tao Tennis chilled-water item unchanged. Lane 4: nothing datable to 11/29-30; stlwater.com/?p=9725 'Boil Advisory Currently In Effect' page is the stale 8/17/26 Chain of Rocks advisory, lifted 7:15 AM 8/18 per City news (supervisor verified). Not reached: MAW boil page, MO DNR boil orders (errors), Reddit, claytonmo.gov, stltoday, BJC, Cortex, MoDOT feeds.",
+    "open_count": 368,
+    "run_at": "2026-11-30T09:45:00Z",
+    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr ETR; still posted ~3:35 AM 11/30, ~9.75 hr past ETR (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -2323,11 +2323,11 @@
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton portion)"
       ],
-      "assessment": "Updated 2:45 AM CT 11/30 (Lane 1 re-opened alert): MAW 146820 still posted as emergency repairs in progress, ~14.75 hr after its 12:00 PM 11/29 start and ~8.75 hr past the ~6 hr ETR; no streets, Last Updated or end time; no boil advisory. No news, social, WashU Emergency or Facilities corroboration (Lanes 2-4). Ring 1 by municipality (West Campus, South Campus, 6200 Forsyth, Clayton-side Danforth). Impact possible (low). Action: Facilities watch for pressure/discoloration complaints at West Campus and 6200 Forsyth Monday morning; EM call MAW (1-866-430-0820) or check its advisory map for the street. Resolve when dropped from MAW alerts or completion posted. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 3:45 AM CT 11/30 (Lane 1 re-opened alert): MAW 146820 still posted as emergency repairs, not marked complete, ~15.75 hr after its 12:00 PM 11/29 start and ~9.75 hr past the ~6 hr ETR; no streets, Last Updated or end time; no boil advisory. No news, social, WashU Emergency or Facilities corroboration (Lanes 2-4). Ring 1 by municipality (West Campus, South Campus, 6200 Forsyth, Clayton-side Danforth). Impact possible (low). Action: Facilities to confirm no pressure or discoloration complaints at Clayton-side buildings at start of business; resolve when dropped from MAW alerts. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-11-29T18:40:00Z",
       "id": "maw-clayton-unlocated-20261129",
-      "last_updated": "2026-11-30T08:45:00Z",
+      "last_updated": "2026-11-30T09:45:00Z",
       "location": "Clayton, MO (St. Louis County; street not published by utility)",
       "ring": 1,
       "single_source": true,
@@ -7311,6 +7311,24 @@
       "status": "resolved",
       "title": "Millstone Water District boil order, 3290 Mt. Shelter Rd south to Murrie Ln incl. Carr Rd (Pope County, IL)",
       "utility": "Millstone Water District, IL",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New to tracking 3:45 AM CT 11/30 (Lane 2 only, KFVS Heartland list stamped 8:43 AM 11/25): boil order issued 11/25, still listed as active. ~150 mi SE; separate system; no WashU asset. Impact none. Resolve when lift reported. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-11-30T09:45:00Z",
+      "id": "millstone-popecounty-rt146-20261125",
+      "last_updated": "2026-11-30T09:45:00Z",
+      "location": "From the Dixon Springs pump station along IL Route 146 to Homberg Rd, Pope County, IL",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://www.kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
+      ],
+      "status": "open",
+      "title": "Millstone Water District boil order, Dixon Springs pump station along Route 146 to Homberg Rd",
+      "utility": "Millstone Water District (IL)",
       "washu_impact": "none"
     },
     {
