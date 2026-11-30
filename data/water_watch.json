@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "3:40 PM CT 11/30 four-lane run. New (all impact none): City Water Parker Ave Sublette-Brannon outage (since 2:53 PM, ETR 10:53 PM); MAW 146943 Town and Country main break (2:45 PM, ~6 hr); MAW 146939 County planned work 12/2 (no municipality); MAW 146942 Berkeley planned 12/1; MAW 146946 Cedar Hill lagoon outfall long-term work. Updates: Clayton 146820, Ladue 146910, County 146924/146937 all still posted unchanged, no streets; Partridge outage unchanged. MAW ID probe 146939-146955: 146940 Jefferson City, 146941 Lexington KY, 146944/146948 Pittsburgh, 146945 Blakely, 146947 Clinton IA; 146949-146955 empty; start next probe at 146949. KFVS list unchanged (modified 11/25); it also lists New Madrid County Water Dist. 2 (since 11/19) and Millstone Water District, Pope Co. IL (since 11/25), Ring 3, not ingested this run. Maryland Heights/Bridgeton/Earth City boil advisory stories still undated (likely March 2026); not ingested. WashU Emergency: no active posts; Med Campus Facilities notices non-water. Not reached: MSD, Kirkwood, MO DNR, MAW alerts list page (fetch error), X/Reddit/Facebook, BJC/Cortex/Loop/MoDOT, municipal pages.",
-    "open_count": 389,
-    "run_at": "2026-11-30T21:40:00Z",
-    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29; still posted ~3:35 PM CT 11/30, ~27.5 hr after start (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth; likely stale. No boil order in St. Louis City or County."
+    "note": "4:40 PM CT 11/30 four-lane run. New (all impact none, Ring 2): MAW 146949 Sunset Hills main break (3:45 PM, ~6 hr); MAW 146955 County main break, unlocated (posted start 6:30 PM, possible error); MAW 146952 Wellston planned cut and cap 12/2 8 AM-2 PM. Not ingested: MAW 146957 Peverly Farms hydrant flushing 12/1-12/2 (municipality not stated), 146954 Jefferson City main break (Ring 3). Unchanged: Clayton 146820, Ladue 146910, County 146924/146937, Town and Country 146943; City Water Parker and Partridge outages; Louisiana & Cherokee hydrant still off the outages list (monitoring). ID probe 146949-146975: empty 146958-146966, 146968, 146970, 146975; 146967, 146969, 146971-146974 not checked; start next probe at 146967. Lanes 2-4: nothing new; no news, social or institutional item locates 146820; KFVS list unchanged (modified 11/25); WashU Emergency no active alerts; Facilities only the Tao chilled-water notice. Not reached: claytonmo.gov/news, Yahoo FOX 2 Clayton story (date unverified, likely old), MSD, Kirkwood, MO DNR, MAW alerts list page (JS), X/Reddit/Facebook, BJC/Cortex/Loop/MoDOT.",
+    "open_count": 392,
+    "run_at": "2026-11-30T22:40:00Z",
+    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29; still posted ~4:35 PM CT 11/30, ~28.5 hr after start (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth; likely stale. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -6760,6 +6760,42 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 4:40 PM CT 11/30 (Lane 1 only, ID probe): MAW alert 146955, main-break emergency repairs, ~5 hr 15 min estimate; posted start 6:30 PM 11/30 is later than the time it was read (possible posting error or scheduled start); no municipality, street or boil advisory. Separate ID from tracked County alerts 146883, 146924, 146937. Location unknown, so Ring 1 cannot be ruled out; carried as Ring 2. Impact none pending location. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-11-30T22:40:00Z",
+      "id": "maw-stlouiscounty-unlocated-20261130d",
+      "last_updated": "2026-11-30T22:40:00Z",
+      "location": "St. Louis County, MO (municipality and street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/146955"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, St. Louis County — emergency repairs (alert 146955)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 4:40 PM CT 11/30 (Lane 1 only, ID probe): MAW alert 146949, main-break emergency repairs from 3:45 PM 11/30, ~6 hr estimate (~9:45 PM); discolored water, low or no pressure possible; no street; no boil advisory. ~7-8 mi SSW of South Campus and Danforth; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-11-30T22:40:00Z",
+      "id": "maw-sunsethills-unlocated-20261130",
+      "last_updated": "2026-11-30T22:40:00Z",
+      "location": "Sunset Hills, MO (south St. Louis County; street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/146949"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Sunset Hills — emergency repairs (alert 146949)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 9:50 PM CT 11/20 (Lane 1 only, ID probe): MAW alert 145929, investigation of a possible service issue; ~10 mi W of Danforth; no street; no boil advisory (MAW boil page none; MO DNR none in St. Louis City/County). No WashU asset identified; no Ring 1 corridor named. Impact none. No news or social corroboration (Lanes 2, 4). Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-11-21T03:50:00Z",
@@ -7374,6 +7410,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water planned cut-and-cap work, Wellston, Nov 12 evening (alert 144633)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 4:40 PM CT 11/30 (Lane 1 only, ID probe): MAW alert 146952, planned cut and cap 12/2, 8 AM to ~2 PM, weather permitting; possible loss of service or low pressure; no street; no boil advisory. ~1.5-2 mi NE of North Campus and the Delmar Loop; WashU assets there are on City Water, different system; no Ring 1 corridor named. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-11-30T22:40:00Z",
+      "id": "maw-wellston-planned-20261202",
+      "last_updated": "2026-11-30T22:40:00Z",
+      "location": "Wellston, MO (north St. Louis County; street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/146952"
+      ],
+      "status": "open",
+      "title": "Missouri American Water planned cut and cap, Wellston, Wed Dec 2 (alert 146952)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
