@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "9:45 AM CT 11/30 four-lane run. New (Lane 1 ID probe, all Ring 2, no streets, no boil advisories): MAW main breaks Normandy 146885, St. John 146882, unnamed St. Louis County 146883, Webster Groves 146880, Florissant 146884, Green Park 146879; Ring 3 Joplin 146888/146900, Neosho 146895. Updates: St. Charles boil advisory lifted 5:15 AM (146874) resolved; Pontiac IL lift 146877 moved 146760 to monitoring; Clayton 146820 unchanged. stlwater.com (9:30 AM) 4 outages, 5 work orders, all Ring 2, no city boil advisory. Lanes 2-4 nothing new; WashU Emergency, Facilities, Med Facilities no water notices. Undated FOX 2 MAW boil advisory for Maryland Heights/Bridgeton/Earth City (reported lifted) not ingested; Clayton PD Nextdoor 'Water Main Break UPDATE' post unreadable. Not reached: MSD, Kirkwood, MO DNR list, BJC; MAW alerts index needs JavaScript.",
+    "note": "10:45 AM CT 11/30 four-lane run. No new incidents. MAW alert probe 146901-146909 all out of state (PA, IL, IN, IA, NJ, WV); none in Missouri. Updates: Clayton 146820 unchanged and still unlocated; WashU Facilities Tao Tennis chilled-water fire-lane/sidewalk closure window Nov 25-Dec 7. stlwater.com: 4 outages, 6 work orders (Keokuk & S Spring already tracked), all Ring 2, no city boil advisory. Heartland list (last modified 11/25) items already tracked. Maryland Heights/Bridgeton/Earth City MAW boil advisory stories still undated (one says lifted 8 AM Monday); not ingested. Not reached: MSD, Kirkwood, MO DNR boil list (JS), Nextdoor, BJC/Cortex/Loop primary pages.",
     "open_count": 376,
-    "run_at": "2026-11-30T15:45:00Z",
-    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr ETR; still posted ~9:35 AM CT 11/30, ~15.5 hr past ETR (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth. No boil order in St. Louis City or County."
+    "run_at": "2026-11-30T16:45:00Z",
+    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr ETR; still posted ~10:35 AM CT 11/30, ~16.5 hr past ETR (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -2324,11 +2324,11 @@
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton portion)"
       ],
-      "assessment": "Updated 9:45 AM CT 11/30 (Lanes 1 and 4 re-opened alert ~9:35 AM): MAW 146820 still posted as emergency main break repairs, not marked complete, ~21.5 hr after its 12:00 PM 11/29 start and ~15.5 hr past the ~6 hr ETR; Last Updated and end time blank; no street; no boil advisory. No news corroboration (Lane 2); WashU Emergency, Facilities and Medical Campus facilities show no water notice (Lane 3). A Clayton PD Nextdoor 'Water Main Break UPDATE' post surfaced in search but could not be opened or dated; Yahoo Clayton break story still fails to load (Lane 4). Likely stale posting or extended repair. Ring 1 by municipality; impact possible (low) for West Campus, South Campus, 6200 Forsyth, Clayton-side Danforth. Recommend Facilities confirm location and status with MAW (1-866-430-0820) or Clayton Public Works. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 10:45 AM CT 11/30 (Lanes 1 and 3 re-opened alert ~10:35 AM): MAW 146820 still posted as emergency main break repairs, not marked complete, ~22.5 hr after its 12:00 PM 11/29 start and ~16.5 hr past the ~6 hr ETR; end time and Last Updated blank; no street; no boil advisory. Still no news or municipal corroboration (Lane 2; claytonmo.gov shows no water alert). Clayton PD Nextdoor 'Water Main Break UPDATE' post still blocked to automated reading and undated; Lanes 2 and 4 warn it and older KSDK/FOX 2 Clayton stories (S Hanley Bonhomme-Forsyth; N Hanley Maryland-Forest Park Pkwy, both on an undated Monday) may be older events, so not attributed. Likely stale posting or extended repair. Ring 1 by municipality; impact possible (low) for West Campus, South Campus, 6200 Forsyth, Clayton-side Danforth. Recommend Facilities confirm location and status with MAW (1-866-430-0820) or Clayton Public Works. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-11-29T18:40:00Z",
       "id": "maw-clayton-unlocated-20261129",
-      "last_updated": "2026-11-30T15:45:00Z",
+      "last_updated": "2026-11-30T16:45:00Z",
       "location": "Clayton, MO (St. Louis County; street not published by utility)",
       "ring": 1,
       "single_source": true,
@@ -9566,17 +9566,16 @@
       "affected_assets": [
         "Danforth Campus"
       ],
-      "assessment": "Updated 12:45 AM CT 11/25 (Lane 3): Facilities notice dated 11/20 still posted unchanged; work begins today, Wed 11/25, through Mon 12/7, 7 AM-3 PM daily. Underground chilled-water leak repair; part of fire lane and sidewalk west of Tao Tennis Courts closed. Chilled water, not potable. Impact possible (low): reduced fire-apparatus access west of courts during work hours; snow from the Winter Storm Warning (Wed PM-Thu PM) may complicate the closure. Action: Facilities confirm alternate fire access with WUPD and responding fire departments and that the site is secured for snow. Owner: Facilities / WUPD.",
+      "assessment": "Updated 10:45 AM CT 11/30 (Lane 3): WashU Facilities notice (dated 11/20, now at facilities.wustl.edu) gives the fire lane and sidewalk closure west of the Tao Tennis Courts as Nov 25 - Dec 7 for chilled-water leak repair. Campus chilled water, not potable supply; main effect is fire-lane access and pedestrian detour on Danforth through Dec 7. Impact possible (low). Recommend EM/WUPD note fire-lane closure for emergency access routing until Dec 7. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-11-20T21:45:00Z",
       "id": "washufacilities-danforth-taotennis-chilledwater-20261120",
-      "last_updated": "2026-11-25T06:45:00Z",
+      "last_updated": "2026-11-30T16:45:00Z",
       "location": "Fire lane and sidewalk just west of the Tao Tennis Courts, Danforth Campus (no street or cross street published)",
       "ring": 1,
       "single_source": true,
       "sources": [
-        "https://facilities.wustl.edu/11-25-12-7-tao-tennis-courts-fire-lane-and-sidewalk-closure-for-chilled-water-leak-repair/",
-        "https://facilities.wustl.edu/news/"
+        "https://facilities.wustl.edu/"
       ],
       "status": "open",
       "title": "WashU Facilities chilled-water leak repair, fire lane and sidewalk closure west of Tao Tennis Courts (Danforth), Nov 25-Dec 7",
