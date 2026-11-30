@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "4:45 AM CT 11/30 four-lane run. No new St. Louis-area incidents. Lane 1: MAW 146871 WV, 146872 Santa Rosa, 146873 NJ, 146874/146875/146878/146882 blank; MAW alerts index shows no entries; MO DNR boil orders none in St. Louis City/County; City Water outages page (4:30 AM 11/30) Ring 2 only (W Florissant & Union, Union & Brown ETR 12/1 9:41 PM, Southland & Finkman, N Broadway & Mallinckrodt); work orders Kingshighway & Cabanne (carried), hydrants Prairie & MLK, Potomac & Michigan, main Keokuk & S Spring (all Ring 2, not tracked individually). Lane 2: KFVS Heartland list still stamped 11/25; New Madrid CWD 2 already tracked. Lane 3: WashU Emergency no alerts; Facilities Tao Tennis chilled-water item unchanged; Med Facilities no water items; Metro no water-main reroutes near Ring 1. Lane 4: nothing datable to 11/29-30; no street for 146820. Not reached: MAW boil page (error), MSD, Kirkwood, BJC, Cortex, Forest Park Forever, MoDOT, municipal pages, X/Reddit/Nextdoor direct.",
-    "open_count": 368,
-    "run_at": "2026-11-30T10:45:00Z",
-    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr ETR; still posted ~4:40 AM CT 11/30, ~10.75 hr past ETR (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth. No boil order in St. Louis City or County."
+    "note": "5:45 AM CT 11/30 four-lane run. No new St. Louis-area incidents. Lane 1: MAW 146820 unchanged; AW IDs 146883/886/890/895 empty; MAW index and boil pages did not render; MO DNR none in St. Louis region; City Water outages (5:30 AM) Ring 2 only, unchanged (W Florissant & Union, Union & Brown ETR 12/1 9:41 PM, Southland & Finkman, N Broadway & Mallinckrodt); work orders Kingshighway & Cabanne, Keokuk & S Spring, hydrants Prairie & MLK, Potomac & Michigan (Ring 2, >24 hr). Lane 2: no Nov 29-30 local news; KFVS list still stamped 11/25, added Millstone WD (Pope Co IL, Ring 3). Undated stlwater.com/?p=9725 citywide boil advisory judged stale (July 2026 event, lifted 7/1). Lane 3: WashU Emergency no alerts; Tao Tennis chilled-water closure unchanged; Med Facilities elevator work only. Lane 4: no dated social posts. Not reached: MSD, Kirkwood, BJC, Cortex, Forest Park Forever, MoDOT, claytonmo.gov (error).",
+    "open_count": 369,
+    "run_at": "2026-11-30T11:45:00Z",
+    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr ETR; still posted ~5:40 AM CT 11/30, ~11.75 hr past ETR (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -2323,11 +2323,11 @@
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton portion)"
       ],
-      "assessment": "Updated 4:45 AM CT 11/30 (Lanes 1 and 4 re-opened alert): MAW 146820 still posted as emergency repairs, not marked complete, ~16.75 hr after its 12:00 PM 11/29 start and ~10.75 hr past the ~6 hr ETR; no streets, Last Updated or end time; no boil advisory. May be a stale posting. No news, social, WashU Emergency or Facilities corroboration (Lanes 2-4); no social post names a street. Ring 1 by municipality (West Campus, South Campus, 6200 Forsyth, Clayton-side Danforth). Impact possible (low). Action: Facilities to confirm no pressure or discoloration complaints at Clayton-side buildings at start of business; EM may check the MAW advisory map or call MAW for the street. Resolve when dropped from MAW alerts. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 5:45 AM CT 11/30 (Lanes 1 and 4 re-opened alert): MAW 146820 still posted as emergency repairs, not marked complete, ~17.75 hr after its 12:00 PM 11/29 start and ~11.75 hr past the ~6 hr ETR; no street, ETR, Last Updated or end time; no boil advisory. Likely stale posting or extended repair. No news, social, WashU Emergency or Facilities corroboration (Lanes 2-4); searches for a Clayton street returned only old/undated stories (Bonhomme, Central, Hanley), not adopted. Ring 1 by municipality (West Campus, South Campus, 6200 Forsyth, Clayton-side Danforth). Impact possible (low). Action: Facilities confirm no pressure or discoloration complaints at Clayton-side buildings at start of business; EM may call MAW (1-866-430-0820) or check its advisory map for the street. Resolve when dropped from MAW alerts. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-11-29T18:40:00Z",
       "id": "maw-clayton-unlocated-20261129",
-      "last_updated": "2026-11-30T10:45:00Z",
+      "last_updated": "2026-11-30T11:45:00Z",
       "location": "Clayton, MO (St. Louis County; street not published by utility)",
       "ring": 1,
       "single_source": true,
@@ -7382,6 +7382,24 @@
       ],
       "status": "open",
       "title": "Millstone Water District boil order, Dixon Springs pump station along Route 146 to Homberg Rd (Pope County, IL)",
+      "utility": "Millstone Water District (IL)",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 5:45 AM CT 11/30 (Lane 2 only, KFVS Heartland list stamped 11/25 8:43 AM): boil order dated Wed 11/25, no lift shown; not previously tracked. ~150+ mi SE; separate system; no WashU asset. Impact none. Resolve when lift reported. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-11-30T11:45:00Z",
+      "id": "millstonewd-popecounty-rt146-20261125",
+      "last_updated": "2026-11-30T11:45:00Z",
+      "location": "Customers from the Dixon Springs pump station along IL Route 146 to Homberg Rd, including side roads, Pope County, IL",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
+      ],
+      "status": "open",
+      "title": "Millstone Water District boil order, Dixon Springs pump station along Route 146 to Homberg Rd",
       "utility": "Millstone Water District (IL)",
       "washu_impact": "none"
     },
