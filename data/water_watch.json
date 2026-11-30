@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "11:40 PM CT 11/29 four-lane run. No new incidents in any lane. Updated: Clayton 146820 still Active (Lane 1). St. Charles boil advisory 146740 still posted (lift expected ~11:15 AM 11/30). City Water outages page (11:30 PM 11/29) unchanged: Union & Brown (ETR 12/1 9:41 PM), W Florissant & Union, Southland & Finkmann, N Broadway & Mallinckrodt still Active; work orders N Kingshighway & Cabanne, Keokuk & S Spring, Prairie & MLK, Potomac & Michigan unchanged. KFVS Heartland list still stamped 11/25. AW ID probe 146882-146910 blank via WebFetch. Lane 3: WashU Emergency no active alerts; Facilities only Tao Tennis chilled-water item. Lane 4: no social posts datable to 11/28-29. Not reached: MAW alerts index (JS), MSD, Kirkwood, MO DNR table, IAW, BJC, Cortex, MoDOT, municipal pages.",
+    "note": "12:45 AM CT 11/30 four-lane run. No new incidents in any lane. Updated: Clayton 146820 still in progress (Lane 1 re-opened); Excelsior Springs boil advisory corroborated by FOX 4 KC (Lane 2). St. Charles 146740 still posted (Estimated End blank; ~48 hr window ends ~11:15 AM 11/30). City Water outages page (12:30 AM 11/30) unchanged: Union & Brown–W Florissant (ETR 12/1 9:41 PM), Union & Geraldine/Bircher, Southland & Finkman, N Broadway & Mallinckrodt; work orders N Kingshighway & Cabanne, Keokuk & S Spring, Prairie & MLK, Potomac & Michigan unchanged. KFVS Heartland list still stamped 11/25 (also lists New Madrid Co. Water District #2 advisory from 11/19, Ring 3, not verified against tracker). Lane 3: WashU Emergency no active alerts; Facilities only Tao Tennis chilled-water item; WashU Medicine Facilities no water notices. Lane 4: no social posts datable to 11/28-30. AW ID probe 146830-146915 not readable (pages need a browser). Not reached: MAW alerts index/map, MSD, Kirkwood, MO DNR table, BJC, Cortex, MoDOT, municipal pages.",
     "open_count": 367,
-    "run_at": "2026-11-30T05:40:00Z",
-    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr ETR; still Active ~11:33 PM, ~5.5 hr past ETR (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth. No boil order in St. Louis City or County."
+    "run_at": "2026-11-30T06:45:00Z",
+    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr ETR; still in progress ~12:40 AM 11/30, ~6.75 hr past ETR (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -192,16 +192,17 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 10:40 PM CT 11/29 (Lane 2 only, KCTV5 11/29): plant lost power ~3:50 AM 11/29, pumping stopped, tower levels low, residents asked to conserve; boil advisory from restoration until further notice; Ameren restoring power; no ETR. ~250 mi W; separate system; no WashU asset. Impact none. Resolve when lift reported. Owner: Emergency Management (track only).",
-      "confidence": "Low",
+      "assessment": "Updated 12:45 AM CT 11/30 (Lane 2): FOX 4 KC (via Yahoo, 11/29) corroborates KCTV5: plant lost power just before 4 AM 11/29; boil advisory until further notice for the 1100-1200 blocks of St. Louis Ave and Excelsior Manor Trailer Park; tower levels low; no ETR for power or water. ~230+ mi W; separate system; no WashU asset. Impact none. Resolve when lift reported. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
       "first_seen": "2026-11-30T04:40:00Z",
       "id": "excelsiorsprings-excelsiorsprings-stlouisave-20261129",
-      "last_updated": "2026-11-30T04:40:00Z",
+      "last_updated": "2026-11-30T06:45:00Z",
       "location": "1100-1200 blocks of St. Louis Ave (as reported) and Excelsior Manor Trailer Park, Excelsior Springs, MO (Clay County, Kansas City area)",
       "ring": 3,
-      "single_source": true,
+      "single_source": false,
       "sources": [
-        "https://www.kctv5.com/2026/11/29/excelsior-springs-asks-residents-conserve-water-after-treatment-plant-power-outage/"
+        "https://www.kctv5.com/2026/11/29/excelsior-springs-asks-residents-conserve-water-after-treatment-plant-power-outage/",
+        "https://www.yahoo.com/news/articles/boil-water-advisory-issued-excelsior-165049942.html"
       ],
       "status": "open",
       "title": "Excelsior Springs, MO treatment plant power outage, conservation request and boil advisory on restoration",
@@ -2322,11 +2323,11 @@
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton portion)"
       ],
-      "assessment": "Updated 11:40 PM CT 11/29 (Lane 1 re-opened alert): MAW 146820 still Active ~11.5 hr after its 12:00 PM 11/29 start, ~5.5 hr past the ~6 hr ETR; Estimated End and Last Updated blank; no street, completion text or boil advisory. No news, social, WashU Emergency or Facilities corroboration (Lanes 2-4). Clayton borders Danforth, West Campus, South Campus and 6200 Forsyth (Ring 1). Impact possible (low). Action: Facilities watch for pressure/discoloration complaints at West Campus and 6200 Forsyth Monday morning; EM confirm street with MAW (1-866-430-0820) if still posted at the morning briefing. Resolve when dropped from MAW alerts or completion posted. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 12:45 AM CT 11/30 (Lane 1 re-opened alert): MAW 146820 still shows emergency repairs in progress ~12.75 hr after its 12:00 PM 11/29 start, ~6.75 hr past the ~6 hr ETR; Estimated End and Last Updated blank; no street, completion text or boil advisory. No news, social, WashU Emergency or Facilities corroboration (Lanes 2-4); Clayton searches returned only old Hanley/Bonhomme/Central items, not tied to this alert. Clayton borders Danforth, West Campus, South Campus and 6200 Forsyth (Ring 1). Impact possible (low). Action: Facilities watch for pressure/discoloration complaints at West Campus and 6200 Forsyth Monday morning; EM call MAW (1-866-430-0820) or check its advisory map for the street at the morning briefing. Resolve when dropped from MAW alerts or completion posted. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-11-29T18:40:00Z",
       "id": "maw-clayton-unlocated-20261129",
-      "last_updated": "2026-11-30T05:40:00Z",
+      "last_updated": "2026-11-30T06:45:00Z",
       "location": "Clayton, MO (St. Louis County; street not published by utility)",
       "ring": 1,
       "single_source": true,
