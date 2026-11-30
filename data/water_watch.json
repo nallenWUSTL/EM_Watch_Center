@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "2:45 PM CT 11/30 four-lane run. New: MAW 146937 St. Louis County main break from 2:30 PM, ~6 hr ETR, no municipality/street (Ring 2, impact none). Updates: none; Clayton 146820 still posted unchanged (Lanes 1, 3); City Partridge Ave outage unchanged (ETR 11:45 PM). stlwater.com rows: Partridge/Veronica-McLaran outage, S Grand/Russell, Prairie/MLK, Potomac/Michigan hydrants, Keokuk/S Spring and N Kingshighway/Cabanne main repairs (all already tracked). MAW ID probe: 146930-146938 live, all out of area except 146937 (146930/146935 Davenport IA, 146931 Cape Charles VA, 146932 Merrillville IN boil, 146933 Frackville PA boil, 146934/146938 Hanover Twp, 146936 Avoca PA); 146939-146943, 146945 empty; 146944, 146946+ not probed; start next probe at 146939. KFVS list unchanged since 11/25. Maryland Heights/Bridgeton/Earth City boil advisory stories still undated (likely stale, lifted); not ingested. WashU Emergency site: no active alerts; Med Campus Facilities notices are electrical only. Not reached: X, Reddit (blocked), MSD, Kirkwood, MO DNR boil report, Clayton news page, BJC/Cortex/Loop/MoDOT pages directly.",
-    "open_count": 384,
-    "run_at": "2026-11-30T20:45:00Z",
-    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr ETR; still posted ~2:40 PM CT 11/30, ~26 hr after start (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth; likely stale posting. No boil order in St. Louis City or County."
+    "note": "3:40 PM CT 11/30 four-lane run. New (all impact none): City Water Parker Ave Sublette-Brannon outage (since 2:53 PM, ETR 10:53 PM); MAW 146943 Town and Country main break (2:45 PM, ~6 hr); MAW 146939 County planned work 12/2 (no municipality); MAW 146942 Berkeley planned 12/1; MAW 146946 Cedar Hill lagoon outfall long-term work. Updates: Clayton 146820, Ladue 146910, County 146924/146937 all still posted unchanged, no streets; Partridge outage unchanged. MAW ID probe 146939-146955: 146940 Jefferson City, 146941 Lexington KY, 146944/146948 Pittsburgh, 146945 Blakely, 146947 Clinton IA; 146949-146955 empty; start next probe at 146949. KFVS list unchanged (modified 11/25); it also lists New Madrid County Water Dist. 2 (since 11/19) and Millstone Water District, Pope Co. IL (since 11/25), Ring 3, not ingested this run. Maryland Heights/Bridgeton/Earth City boil advisory stories still undated (likely March 2026); not ingested. WashU Emergency: no active posts; Med Campus Facilities notices non-water. Not reached: MSD, Kirkwood, MO DNR, MAW alerts list page (fetch error), X/Reddit/Facebook, BJC/Cortex/Loop/MoDOT, municipal pages.",
+    "open_count": 389,
+    "run_at": "2026-11-30T21:40:00Z",
+    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29; still posted ~3:35 PM CT 11/30, ~27.5 hr after start (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth; likely stale. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -1924,6 +1924,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 3:40 PM CT 11/30 (Lane 1 only, ID probe): MAW alert 146942, planned work 12/1, 8 AM-2 PM; no street; no boil advisory. ~6 mi N of North Campus; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-11-30T21:40:00Z",
+      "id": "maw-berkeley-planned-20261201",
+      "last_updated": "2026-11-30T21:40:00Z",
+      "location": "Berkeley, MO (north St. Louis County; streets not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/146942"
+      ],
+      "status": "open",
+      "title": "Missouri American Water planned improvements, Berkeley, Tue Dec 1 (alert 146942)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Updated 12:40 AM CT 11/12 (Lane 1): MAW alert 144809 title now 'Black Jack: Main Break'; body still describes investigation of a possible service issue with low or no pressure; no street, times or boil advisory. ~11 mi N of North Campus; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-11-12T05:45:00Z",
@@ -2160,6 +2178,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 3:40 PM CT 11/30 (Lane 1 only, ID probe): MAW alert 146946, planned work 11/2/2026 to ~4/30/2027 at the lagoon outfall (wastewater-side). Jefferson County, ~25+ mi SW; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-11-30T21:40:00Z",
+      "id": "maw-cedarhill-lagoonoutfall-20261102",
+      "last_updated": "2026-11-30T21:40:00Z",
+      "location": "Lagoon Outfall, Cedar Hill, MO (Jefferson County)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/146946"
+      ],
+      "status": "open",
+      "title": "Missouri American Water long-term planned work at Lagoon Outfall, Cedar Hill (alert 146946)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 11:40 AM CT 11/4 (Lane 1 only): MAW alert 143986, main-break emergency repairs, ~6 hr estimate; no street or start time; no boil advisory. ~14-16 mi W of Danforth (estimate); Tyson on well water; no WashU asset; no Ring 1 corridor. Impact none. No news or social corroboration (Lanes 2, 4). Monitor; resolve when dropped from MAW index. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-04T17:40:00Z",
@@ -2378,11 +2414,11 @@
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton portion)"
       ],
-      "assessment": "Updated 1:40 PM CT 11/30 (Lanes 1, 3 and 4 re-opened alert): MAW 146820 still posted as emergency main break repairs, not marked complete, ~25.5 hr after its 12:00 PM 11/29 start and ~19.5 hr past the ~6 hr ETR; no street, end time or Last Updated. No news or social location (Lanes 2, 4; undated KSDK Bonhomme/Hanley items not tied to this alert). No WashU Alert or Facilities notice. No boil advisory. Impact possible (low) for West/South Campus and 6200 Forsyth until a street is known; likely a stale posting. Action: Facilities to call MAW (1-866-430-0820) for location and completion status. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 3:40 PM CT 11/30 (Lanes 1 and 3 re-opened alert): MAW 146820 still posted unchanged, ~27.5 hr after its 12:00 PM 11/29 start (~21.5 hr past the ~6 hr ETR); no street, end time or Last Updated; no boil advisory. No news or social location (Lanes 2, 4); no WashU Alert or Facilities water notice (Lane 3). Impact possible (low) for West/South Campus and 6200 Forsyth until a street is known; likely a stale posting. Action: Facilities to call MAW (1-866-430-0820) for location and completion status. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-11-29T18:40:00Z",
       "id": "maw-clayton-unlocated-20261129",
-      "last_updated": "2026-11-30T19:40:00Z",
+      "last_updated": "2026-11-30T21:40:00Z",
       "location": "Clayton, MO (St. Louis County; street not published by utility)",
       "ring": 1,
       "single_source": true,
@@ -5881,6 +5917,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 3:40 PM CT 11/30 (Lane 1 only, ID probe): MAW alert 146939, planned system improvements 12/2, 8 AM-3 PM; no municipality, street or boil advisory. Location unknown, so Ring 1 cannot be ruled out; carried as Ring 2. Impact none pending location; escalate if it resolves to Clayton, University City or Richmond Heights. Re-probe for location before 12/2. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-11-30T21:40:00Z",
+      "id": "maw-stlouiscounty-planned-20261202",
+      "last_updated": "2026-11-30T21:40:00Z",
+      "location": "St. Louis County, MO (municipality and street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/146939"
+      ],
+      "status": "open",
+      "title": "Missouri American Water planned improvements, St. Louis County (municipality not published), Wed Dec 2 (alert 146939)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Cleared: at ~10:40 AM CT 10/21 alerts 142100 and 142108 no longer appear on the MAW active alerts index (Lane 1; detail pages still load unchanged, 6 hr estimates from 10/20 morning, no streets, no boil advisory). Treated as repair complete / alert expired per utility index. Municipality never published; no WashU impact observed.",
       "confidence": "Low",
       "first_seen": "2026-10-20T21:40:00Z",
@@ -6737,6 +6791,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Town & Country — emergency repairs (alert 143982)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 3:40 PM CT 11/30 (Lane 1 only, ID probe): MAW alert 146943, main-break emergency repairs from 2:45 PM 11/30, ~6 hr estimate (~8:45 PM); no street; no boil advisory. ~7-8 mi W of West Campus; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-11-30T21:40:00Z",
+      "id": "maw-townandcountry-unlocated-20261130",
+      "last_updated": "2026-11-30T21:40:00Z",
+      "location": "Town and Country, MO (west-central St. Louis County; street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/146943"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Town and Country — emergency repairs (alert 146943)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -9004,6 +9076,24 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division main repair, Oleatha Ave & Gustine Ave (south City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 3:40 PM CT 11/30 (Lane 1 only, stlwater.com outages page updated 3:30 PM): water off since 2:53 PM 11/30, estimated restoration 10:53 PM 11/30; no boil advisory. ~3 mi SE of South Campus/Danforth; not on a Ring 1 corridor; no WashU asset. Impact none. Resolve when dropped from the outage table. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-11-30T21:40:00Z",
+      "id": "stlwater-stlouiscity-parker-brannon-20261130",
+      "last_updated": "2026-11-30T21:40:00Z",
+      "location": "Parker Ave between Sublette Ave and Brannon Ave, St. Louis City (south City)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City of St. Louis Water Division service outage, Parker Ave between Sublette and Brannon (south City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
