@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "5:45 AM CT 11/30 four-lane run. No new St. Louis-area incidents. Lane 1: MAW 146820 unchanged; AW IDs 146883/886/890/895 empty; MAW index and boil pages did not render; MO DNR none in St. Louis region; City Water outages (5:30 AM) Ring 2 only, unchanged (W Florissant & Union, Union & Brown ETR 12/1 9:41 PM, Southland & Finkman, N Broadway & Mallinckrodt); work orders Kingshighway & Cabanne, Keokuk & S Spring, hydrants Prairie & MLK, Potomac & Michigan (Ring 2, >24 hr). Lane 2: no Nov 29-30 local news; KFVS list still stamped 11/25, added Millstone WD (Pope Co IL, Ring 3). Undated stlwater.com/?p=9725 citywide boil advisory judged stale (July 2026 event, lifted 7/1). Lane 3: WashU Emergency no alerts; Tao Tennis chilled-water closure unchanged; Med Facilities elevator work only. Lane 4: no dated social posts. Not reached: MSD, Kirkwood, BJC, Cortex, Forest Park Forever, MoDOT, claytonmo.gov (error).",
+    "note": "6:45 AM CT 11/30 four-lane run. No new St. Louis-area incidents. Lane 1: MAW 146820 unchanged; AW probes 146896/900/910/920/940 empty shells; MAW and IAW indexes did not render; stlwater.com outages page stale (last updated 6:30 AM 11/29), 4 outages and 6 work orders unchanged, all Ring 2; no city boil advisory. Lane 2: no Nov 29-30 local news; KFVS list still stamped 11/25, no changes (New Madrid CWD #2 already tracked); Wildwood boil order lifted 11/27 (outside window, not tracked). Lane 3: WashU Emergency no alerts; Facilities Tao Tennis chilled-water closure unchanged; Med Facilities elevator/electrical only; claytonmo.gov loaded, no water notices. Lane 4: no dated social posts. Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex, Forest Park Forever, MoDOT.",
     "open_count": 369,
-    "run_at": "2026-11-30T11:45:00Z",
-    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr ETR; still posted ~5:40 AM CT 11/30, ~11.75 hr past ETR (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth. No boil order in St. Louis City or County."
+    "run_at": "2026-11-30T12:45:00Z",
+    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr ETR; still posted ~6:45 AM CT 11/30, ~12.75 hr past ETR (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -2323,11 +2323,11 @@
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton portion)"
       ],
-      "assessment": "Updated 5:45 AM CT 11/30 (Lanes 1 and 4 re-opened alert): MAW 146820 still posted as emergency repairs, not marked complete, ~17.75 hr after its 12:00 PM 11/29 start and ~11.75 hr past the ~6 hr ETR; no street, ETR, Last Updated or end time; no boil advisory. Likely stale posting or extended repair. No news, social, WashU Emergency or Facilities corroboration (Lanes 2-4); searches for a Clayton street returned only old/undated stories (Bonhomme, Central, Hanley), not adopted. Ring 1 by municipality (West Campus, South Campus, 6200 Forsyth, Clayton-side Danforth). Impact possible (low). Action: Facilities confirm no pressure or discoloration complaints at Clayton-side buildings at start of business; EM may call MAW (1-866-430-0820) or check its advisory map for the street. Resolve when dropped from MAW alerts. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 6:45 AM CT 11/30 (Lane 1 re-opened alert): MAW 146820 still posted as emergency repairs, not marked complete, ~18.75 hr after its 12:00 PM 11/29 start and ~12.75 hr past the ~6 hr ETR; Estimated End and Last Updated blank; no street; no boil advisory. claytonmo.gov loaded this run with no street closures or water notices (Lane 3); no news or social corroboration (Lanes 2, 4); WashU Emergency and Facilities show no water notice. Likely stale posting or extended repair. Ring 1 by municipality; impact possible (low) for West Campus, South Campus, 6200 Forsyth. Recommend Facilities confirm location with MAW (1-866-430-0820) or Clayton Public Works. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-11-29T18:40:00Z",
       "id": "maw-clayton-unlocated-20261129",
-      "last_updated": "2026-11-30T11:45:00Z",
+      "last_updated": "2026-11-30T12:45:00Z",
       "location": "Clayton, MO (St. Louis County; street not published by utility)",
       "ring": 1,
       "single_source": true,
