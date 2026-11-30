@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "1:40 PM CT 11/30 four-lane run. New: City Water outage Partridge Ave between Veronica and McLaran (north City, water off 11:45 AM, ETR 11:45 PM; Ring 2, impact none); IAW Bolingbrook 146929 valve failure with boil order (Ring 3). Updates: Clayton 146820 still posted. Ladue 146910, St. Louis County 146924 and today's Florissant/Normandy/St. John/Webster Groves/Green Park/County 146883 alerts still posted, unchanged. MAW ID probe: 146925-146929 live (146925 Huntington, 146926 Center Twp PA, 146927 St. Joseph MO planned 12/1, 146928 Davenport IA planned 12/3 — not ingested, out of area); 146930-146933, 146935 empty; start next probe at 146930. Maryland Heights/Bridgeton/Earth City boil advisory stories judged stale (~March 2026, lifted); not ingested. KFVS list unchanged since 11/25; Millstone and New Madrid items already tracked. Unconfirmed undated leads not ingested: KSDK Ferguson Haplin Dr, FOX 2 '3 breaks across St. Louis County', KSDK Lindell 30-inch break (likely historical). MO DNR data.mo.gov: no St. Louis-area boil orders. Not reached: MSD, Kirkwood, Clayton news page, BJC/Cortex/Loop/MoDOT pages directly, MAW alerts index (no entries rendered).",
-    "open_count": 383,
-    "run_at": "2026-11-30T19:40:00Z",
-    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr ETR; still posted ~1:40 PM CT 11/30, ~19.5 hr past ETR (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth. No boil order in St. Louis City or County."
+    "note": "2:45 PM CT 11/30 four-lane run. New: MAW 146937 St. Louis County main break from 2:30 PM, ~6 hr ETR, no municipality/street (Ring 2, impact none). Updates: none; Clayton 146820 still posted unchanged (Lanes 1, 3); City Partridge Ave outage unchanged (ETR 11:45 PM). stlwater.com rows: Partridge/Veronica-McLaran outage, S Grand/Russell, Prairie/MLK, Potomac/Michigan hydrants, Keokuk/S Spring and N Kingshighway/Cabanne main repairs (all already tracked). MAW ID probe: 146930-146938 live, all out of area except 146937 (146930/146935 Davenport IA, 146931 Cape Charles VA, 146932 Merrillville IN boil, 146933 Frackville PA boil, 146934/146938 Hanover Twp, 146936 Avoca PA); 146939-146943, 146945 empty; 146944, 146946+ not probed; start next probe at 146939. KFVS list unchanged since 11/25. Maryland Heights/Bridgeton/Earth City boil advisory stories still undated (likely stale, lifted); not ingested. WashU Emergency site: no active alerts; Med Campus Facilities notices are electrical only. Not reached: X, Reddit (blocked), MSD, Kirkwood, MO DNR boil report, Clayton news page, BJC/Cortex/Loop/MoDOT pages directly.",
+    "open_count": 384,
+    "run_at": "2026-11-30T20:45:00Z",
+    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr ETR; still posted ~2:40 PM CT 11/30, ~26 hr after start (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth; likely stale posting. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -6683,6 +6683,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water emergency repairs, St. Louis County — municipality not published (alert 146924)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 2:45 PM CT 11/30 (Lane 1 only, ID probe): MAW alert 146937, main-break emergency repairs from 2:30 PM 11/30, ~6 hr estimate (~8:30 PM); no municipality, street or boil advisory. Separate ID from tracked County alerts 146883 and 146924. Ring 2 by default; no WashU asset identified. Impact none pending a location; escalate if a Ring 1 municipality or corridor is published. No news or social corroboration (Lanes 2, 4). Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-11-30T20:45:00Z",
+      "id": "maw-stlouiscounty-unlocated-20261130c",
+      "last_updated": "2026-11-30T20:45:00Z",
+      "location": "St. Louis County, MO (municipality and street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/146937"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, St. Louis County — emergency repairs (alert 146937)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
