@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "3:45 AM CT 11/30 four-lane run. No new St. Louis-area incidents. Lane 1: MAW 146851-146856, 146860, 146861, 146863, 146865, 146867, 146869 blank; 146870 California; City Water outages page (3:30 AM 11/30) unchanged (Kingshighway & Cabanne work order still listed; nothing on Ring 1 corridors). Lane 2: KFVS list still stamped 11/25; added Millstone Water District (Pope County IL) boil order, Ring 3. Lane 3: WashU Emergency no alerts; Facilities Tao Tennis chilled-water item unchanged. Lane 4: nothing datable to 11/29-30; stlwater.com/?p=9725 'Boil Advisory Currently In Effect' page is the stale 8/17/26 Chain of Rocks advisory, lifted 7:15 AM 8/18 per City news (supervisor verified). Not reached: MAW boil page, MO DNR boil orders (errors), Reddit, claytonmo.gov, stltoday, BJC, Cortex, MoDOT feeds.",
+    "note": "4:45 AM CT 11/30 four-lane run. No new St. Louis-area incidents. Lane 1: MAW 146871 WV, 146872 Santa Rosa, 146873 NJ, 146874/146875/146878/146882 blank; MAW alerts index shows no entries; MO DNR boil orders none in St. Louis City/County; City Water outages page (4:30 AM 11/30) Ring 2 only (W Florissant & Union, Union & Brown ETR 12/1 9:41 PM, Southland & Finkman, N Broadway & Mallinckrodt); work orders Kingshighway & Cabanne (carried), hydrants Prairie & MLK, Potomac & Michigan, main Keokuk & S Spring (all Ring 2, not tracked individually). Lane 2: KFVS Heartland list still stamped 11/25; New Madrid CWD 2 already tracked. Lane 3: WashU Emergency no alerts; Facilities Tao Tennis chilled-water item unchanged; Med Facilities no water items; Metro no water-main reroutes near Ring 1. Lane 4: nothing datable to 11/29-30; no street for 146820. Not reached: MAW boil page (error), MSD, Kirkwood, BJC, Cortex, Forest Park Forever, MoDOT, municipal pages, X/Reddit/Nextdoor direct.",
     "open_count": 368,
-    "run_at": "2026-11-30T09:45:00Z",
-    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr ETR; still posted ~3:35 AM 11/30, ~9.75 hr past ETR (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth. No boil order in St. Louis City or County."
+    "run_at": "2026-11-30T10:45:00Z",
+    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr ETR; still posted ~4:40 AM CT 11/30, ~10.75 hr past ETR (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -2323,11 +2323,11 @@
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton portion)"
       ],
-      "assessment": "Updated 3:45 AM CT 11/30 (Lane 1 re-opened alert): MAW 146820 still posted as emergency repairs, not marked complete, ~15.75 hr after its 12:00 PM 11/29 start and ~9.75 hr past the ~6 hr ETR; no streets, Last Updated or end time; no boil advisory. No news, social, WashU Emergency or Facilities corroboration (Lanes 2-4). Ring 1 by municipality (West Campus, South Campus, 6200 Forsyth, Clayton-side Danforth). Impact possible (low). Action: Facilities to confirm no pressure or discoloration complaints at Clayton-side buildings at start of business; resolve when dropped from MAW alerts. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 4:45 AM CT 11/30 (Lanes 1 and 4 re-opened alert): MAW 146820 still posted as emergency repairs, not marked complete, ~16.75 hr after its 12:00 PM 11/29 start and ~10.75 hr past the ~6 hr ETR; no streets, Last Updated or end time; no boil advisory. May be a stale posting. No news, social, WashU Emergency or Facilities corroboration (Lanes 2-4); no social post names a street. Ring 1 by municipality (West Campus, South Campus, 6200 Forsyth, Clayton-side Danforth). Impact possible (low). Action: Facilities to confirm no pressure or discoloration complaints at Clayton-side buildings at start of business; EM may check the MAW advisory map or call MAW for the street. Resolve when dropped from MAW alerts. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-11-29T18:40:00Z",
       "id": "maw-clayton-unlocated-20261129",
-      "last_updated": "2026-11-30T09:45:00Z",
+      "last_updated": "2026-11-30T10:45:00Z",
       "location": "Clayton, MO (St. Louis County; street not published by utility)",
       "ring": 1,
       "single_source": true,
