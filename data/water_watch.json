@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "5:40 PM CT 11/29 four-lane run. No new incidents. AW ID probe: feed ends ~146831 (146832-146850 blank; next run probe from 146832); 146821-146831 all PA/WV/IN plus Lincoln IL lift 146828 (moved ilaw-lincoln 11/28 to monitoring). St. Charles boil advisory 146740 still in effect (~48 hr from 11:15 AM 11/28). City Water outages page 5:30 PM: no boil advisories; Howard, Partridge and Louisiana no longer listed (first absence, left at monitoring); all City items outside Ring 1. Lane 2: Wildwood boil advisory lift confirmed by KMOV (already resolved); Manchester Sulphur Springs break was reported 9 PM 11/27, not 11/28; KFVS list still stamped 11/25; undated stlwater.com page (?p=9725) shows a Chain of Rocks power-outage City boil advisory listing Hi-Pointe/Clayton-Tamm/Franz Park, judged to be the Aug 2026 event (no news, no outages-page advisory) but unconfirmed. Lane 3: WashU emergency page no alert; Facilities newest 11/20; Med Facilities 11/30 Mid Campus Center elevator/generator work (not water). Lane 4: nothing dated. Not reached: MSD, Kirkwood, claytonmo.gov/news, Clayton Patch, BJC, Cortex, Forest Park Forever, MoDOT; MAW public alerts index failed for Lane 3.",
+    "note": "6:40 PM CT 11/29 four-lane run. No new incidents. AW ID probe: highest live ID 146832 (Peters Twp PA); 146830-146832 all IN/PA; 146833-146836, 146840, 146845 blank; next run probe from 146833. St. Charles boil advisory 146740 still in effect (~48 hr from 11:15 AM 11/28). City Water outages page stamped 6:30 AM 11/29: no new work orders; all City items Ring 2 and already tracked. Lane 2: KFVS list still stamped 11/25; New Madrid CWD 2 and Millstone items already tracked; nothing dated 11/29 in local news. stlwater.com ?p=9725 undated boil-advisory page still judged to be the Aug 2026 event. Lane 3: WashU Emergency no alert; Facilities only the Tao Tennis chilled-water repair; Clayton city site no notice. Lane 4: nothing dated; X/Facebook not surfaced, Nextdoor blocked. Not reached: MAW public alerts index (script-loaded), MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT, fox2now/KSDK pages.",
     "open_count": 365,
-    "run_at": "2026-11-29T23:40:00Z",
-    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr (~6 PM CT); re-verified still posted unchanged ~5:35 PM (no street, no completion text, no boil advisory); impact possible for West/South Campus, 6200 Forsyth. No boil order in St. Louis City or County."
+    "run_at": "2026-11-30T00:40:00Z",
+    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr ETR; still posted ~6:35 PM, past ETR (no street, no completion text, no boil advisory); impact possible for West/South Campus, 6200 Forsyth. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -2304,11 +2304,11 @@
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton portion)"
       ],
-      "assessment": "New 12:40 PM CT 11/29 (Lane 1 ID probe; page re-opened by supervisor): urgent main-break repairs from 12:00 PM 11/29, ~6 hr estimate (~6 PM CT); discolored water, low pressure or no water possible; no street; no boil advisory. Clayton holds West Campus, South Campus, 6200 Forsyth and the Clayton side of Danforth, so a Ring 1 MAW pressure-zone overlap is possible but unplaced. Likely consequences if it is a WashU-served main: low pressure/discolored water at West/South Campus, fire-suppression supply check, possible Forsyth/Clayton Rd lane closure. No news or social corroboration (Lanes 2-4). Action: Facilities to ask MAW for the break location and check West/South Campus and 6200 Forsyth water pressure; Emergency Management monitor until the alert drops.",
+      "assessment": "Updated 6:40 PM CT 11/29 (Lane 1 re-opened alert): MAW 146820 still posted as active ~6.5 hr after its 12:00 PM 11/29 start, past the ~6 hr ETR; no Last Updated, completion text or street; no boil advisory. No WashU Emergency, Facilities or Clayton city notice (Lane 3); no news or social post names a street (Lanes 2, 4). Impact possible (low) for West Campus, South Campus, 6200 Forsyth and Clayton-side Danforth pending location. Action: Facilities ask MAW for the break location and confirm normal pressure at West/South Campus and 6200 Forsyth Monday morning; Emergency Management monitor until the alert drops. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-11-29T18:40:00Z",
       "id": "maw-clayton-unlocated-20261129",
-      "last_updated": "2026-11-29T18:40:00Z",
+      "last_updated": "2026-11-30T00:40:00Z",
       "location": "Clayton, MO (St. Louis County; street not published by utility)",
       "ring": 1,
       "single_source": true,
