@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "10:45 AM CT 11/30 four-lane run. No new incidents. MAW alert probe 146901-146909 all out of state (PA, IL, IN, IA, NJ, WV); none in Missouri. Updates: Clayton 146820 unchanged and still unlocated; WashU Facilities Tao Tennis chilled-water fire-lane/sidewalk closure window Nov 25-Dec 7. stlwater.com: 4 outages, 6 work orders (Keokuk & S Spring already tracked), all Ring 2, no city boil advisory. Heartland list (last modified 11/25) items already tracked. Maryland Heights/Bridgeton/Earth City MAW boil advisory stories still undated (one says lifted 8 AM Monday); not ingested. Not reached: MSD, Kirkwood, MO DNR boil list (JS), Nextdoor, BJC/Cortex/Loop primary pages.",
-    "open_count": 376,
-    "run_at": "2026-11-30T16:45:00Z",
-    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr ETR; still posted ~10:35 AM CT 11/30, ~16.5 hr past ETR (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth. No boil order in St. Louis City or County."
+    "note": "11:45 AM CT 11/30 four-lane run. New: MAW Ladue main break 146910 (from 11:45 AM, ~6 hr ETR, no street; Ring 2, ~1-3 mi W of West/South Campus; impact none pending street); City Water hydrant work order S Grand & Russell (Ring 2, none); IAW Dunlap IL boil order 146915 (Ring 3). MAW ID probe 146911-146917 otherwise out of state; 146918+ empty, start next probe there. Updates: Clayton 146820 unchanged. stlwater.com: 4 outages, 6 work orders, all Ring 2, no city boil advisory. Maryland Heights/Bridgeton/Earth City MAW boil advisory stories still undated (one says lifted 8 AM Monday); not ingested. Not reached: MSD, Kirkwood, MO DNR boil list (JS), KFVS list, Nextdoor, BJC/Cortex/Forest Park primary pages.",
+    "open_count": 379,
+    "run_at": "2026-11-30T17:45:00Z",
+    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29, ~6 hr ETR; still posted ~11:35 AM CT 11/30, ~17.5 hr past ETR (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -679,6 +679,24 @@
       ],
       "status": "monitoring",
       "title": "Illinois American Water urgent main break with boil order on restoration, Dunlap, IL (alert 145487)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 11:40 AM CT 11/30 (Lane 1 only, ID probe): alert 146915, main break with boil order from 11:15 AM 11/30. ~160 mi NNE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-11-30T17:40:00Z",
+      "id": "ilaw-dunlap-unlocated-20261130",
+      "last_updated": "2026-11-30T17:40:00Z",
+      "location": "Dunlap, IL (Peoria County; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/146915"
+      ],
+      "status": "open",
+      "title": "Illinois American Water main break with boil order, Dunlap, IL (alert 146915)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
     },
@@ -2324,11 +2342,11 @@
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton portion)"
       ],
-      "assessment": "Updated 10:45 AM CT 11/30 (Lanes 1 and 3 re-opened alert ~10:35 AM): MAW 146820 still posted as emergency main break repairs, not marked complete, ~22.5 hr after its 12:00 PM 11/29 start and ~16.5 hr past the ~6 hr ETR; end time and Last Updated blank; no street; no boil advisory. Still no news or municipal corroboration (Lane 2; claytonmo.gov shows no water alert). Clayton PD Nextdoor 'Water Main Break UPDATE' post still blocked to automated reading and undated; Lanes 2 and 4 warn it and older KSDK/FOX 2 Clayton stories (S Hanley Bonhomme-Forsyth; N Hanley Maryland-Forest Park Pkwy, both on an undated Monday) may be older events, so not attributed. Likely stale posting or extended repair. Ring 1 by municipality; impact possible (low) for West Campus, South Campus, 6200 Forsyth, Clayton-side Danforth. Recommend Facilities confirm location and status with MAW (1-866-430-0820) or Clayton Public Works. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 11:40 AM CT 11/30 (Lanes 1 and 3 re-opened alert ~11:35 AM): MAW 146820 still posted as emergency main break repairs, not marked complete, ~23.5 hr after its 12:00 PM 11/29 start and ~17.5 hr past the ~6 hr ETR; Customers Notified, end time and Last Updated blank; no street; no boil advisory. Still no dated news, municipal or WashU corroboration (Lanes 2-4; claytonmo.gov and WashU Alert show nothing). Clayton PD Nextdoor 'Water Main Break UPDATE' post and a Yahoo 'Avoid the area' Clayton story remain unreadable/undated, so not attributed. Likely stale posting or extended repair. Ring 1 by municipality; impact possible (low) for West Campus, South Campus, 6200 Forsyth, Clayton-side Danforth. Recommend Facilities confirm location and status with MAW (1-866-430-0820) or Clayton Public Works. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-11-29T18:40:00Z",
       "id": "maw-clayton-unlocated-20261129",
-      "last_updated": "2026-11-30T16:45:00Z",
+      "last_updated": "2026-11-30T17:40:00Z",
       "location": "Clayton, MO (St. Louis County; street not published by utility)",
       "ring": 1,
       "single_source": true,
@@ -3999,6 +4017,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Ladue — emergency repairs (alert 146750)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 11:40 AM CT 11/30 (Lane 1 only, ID probe): MAW alert 146910, main-break emergency repairs from 11:45 AM 11/30, ~6 hr estimate (~5:45 PM); no street; no boil advisory. Separate from tracked Ladue 146750 (11/28). Ladue borders Clayton and Richmond Heights, ~1-3 mi W of West Campus, South Campus and 6200 Forsyth; no WashU asset identified; no Ring 1 corridor named. Impact none pending street. Escalate to possible if a street near the Clayton line (Clayton Rd, Brentwood Blvd, Hanley, Wydown) is published. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-11-30T17:40:00Z",
+      "id": "maw-ladue-unlocated-20261130",
+      "last_updated": "2026-11-30T17:40:00Z",
+      "location": "Ladue, MO (mid St. Louis County; street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/146910"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Ladue — emergency repairs (alert 146910)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -9160,6 +9196,24 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division service outage, Rosalie St & Pope Ave (Rosalie between Polk and Flores, north City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 11:40 AM CT 11/30 (Lane 1 only): City Water work order opened 10:09 AM 11/30 for hydrant repair; no outage or boil advisory. ~4 mi SE of Medical Campus; not on a Ring 1 corridor; no WashU asset. Impact none. Resolve when dropped from the outages page. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-11-30T17:40:00Z",
+      "id": "stlwater-stlouiscity-sgrand-russell-hydrant-20261130",
+      "last_updated": "2026-11-30T17:40:00Z",
+      "location": "S Grand Ave & Russell Ave, St. Louis City (south City)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water fire hydrant repair work order, S Grand Ave & Russell Ave (south City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
