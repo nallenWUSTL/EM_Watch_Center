@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "12:45 AM CT 12/1 four-lane run. Updates: Parker Ave outage re-listed on City table (reopened to monitoring); Union Blvd outages dropped from table early (moved to monitoring). Keokuk & S Spring, Potomac & Michigan, Kingshighway & Cabanne, Prairie & MLK, S Grand & Russell work orders still listed. MAW 146820 and 146966 still posted; MAW 146972 is Scranton PA; other probed IDs to 147000 blank (146985 now blank); MAW index loaded empty. City boil-advisory page none. KFVS list unchanged since 11/25. WashU Emergency no active alerts; Facilities Tao Tennis chilled-water closure unchanged through 12/7; U City alerts no water items. No dated news or social items. Not reached: MSD, Kirkwood, MO DNR, Clayton news (failed to load), BJC/Cortex/Loop/Forest Park/MoDOT.",
+    "note": "1:45 AM CT 12/1 four-lane run. No new incidents. Lane 1: stlwater.com outage table served a stale snapshot (stamped 8:30 AM 11/30), so City outage/work-order changes were not applied; reported Southland/Finkmann, N Broadway/Mallinckrodt and Union/Geraldine outages are already tracked. MAW 146820 and 146966 unchanged; probed IDs 146973-146990 blank or non-Missouri (146970 Comfort, 146972 Scranton PA). City Water news and boil-advisory pages: none active (newest news 8/25). KFVS Heartland list still stamped 11/25; Pope County Millstone and New Madrid PWSD 2 items already tracked. WashU Emergency no active alerts; Med Campus Facilities posts have no water items; U City news no water items. Lane 4 social: nothing in 24 h; stale items ruled out (Jan 2026 regional breaks, Lindell 30-inch main 2025, undated stlwater boil advisory page matching Aug 2026). Not reached: MSD, Kirkwood, MO DNR, Danforth Facilities page, BJC/Cortex/Loop/Forest Park/MoDOT.",
     "open_count": 398,
-    "run_at": "2026-12-01T06:45:00Z",
-    "top_incident": "No new Ring 1 incident. Carried: MAW Clayton 146820 main break still posted (no street, likely stale; impact possible, low) and City Water main-repair work order N Kingshighway & Cabanne (Medical Campus north approach; impact possible, low). No boil order in St. Louis City or County."
+    "run_at": "2026-12-01T07:45:00Z",
+    "top_incident": "No new Ring 1 incident. Carried: MAW Clayton 146820 main break still posted (started 11/29 noon, no end time; likely stale; impact possible, low) and City Water main-repair work order N Kingshighway & Cabanne (Medical Campus north approach; impact possible, low). No boil order in St. Louis City or County."
   },
   "incidents": [
     {
