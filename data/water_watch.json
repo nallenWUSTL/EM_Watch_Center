@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "11:40 AM CT 12/1 four-lane run. New: IAW Glen Ellyn 147089 (Ring 3, none). Updates: Meramec St and Union Blvd/W Florissant City outages dropped from stlwater.com outages page (kept monitoring, restoration not stated); Tao Tennis chilled-water notice runs 11/25-12/7; MLK Dr outage still ETR 4:25 PM; Parker Ave still listed ~13 hr past ETR; Clayton 146820 still posted. Bismarck MO lift still unconfirmed. MAW newest live ID ~147089; IDs 147080-147084 not opened. Old undated stlwater.com ?p=9725 page still says an August advisory is in effect (lifted 8/18 per City notice; stale). Not reached: MO DNR dataset, MSD, Kirkwood, MoDOT, BJC, Cortex/Loop/Forest Park, amwater.com alerts list (empty/error), Reddit/X. Counts: 364 open + 46 monitoring.",
-    "open_count": 410,
-    "run_at": "2026-12-01T17:40:00Z",
-    "top_incident": "No new Ring 1 incident. Carried: MAW Clayton 146820 main break (from 11/29, still posted 11:35 AM 12/1, no street; impact possible, low), City Water main-repair N Kingshighway & Cabanne (still listed; impact possible, low), WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7. No boil order in St. Louis City or County."
+    "note": "12:45 PM CT 12/1 four-lane run. New: MAW U City investigation 147082 (Ring 1, possible); MAW Frontenac main break 147081 (Ring 2, none, ETR ~4:15 PM); City Water linked outages MLK/Vandeventer, Prairie, Cass, Aldine (Ring 2, none, ETR to 3:09 AM 12/2). Unchanged: MLK Penrose-Annie Malone (ETR 4:25 PM), Parker Ave (still listed ~14 hr past ETR), Kingshighway & Cabanne, Clayton 146820, Tao Tennis notice. Highest live awapps ID 147094; 147059-147079 not opened; no IAW Metro East alerts. Bismarck MO lift still unconfirmed; Anniston, Dunklin PWSD 3 still in effect. Not reached: MO DNR list, MAW boil page, MSD, Kirkwood, MoDOT, Cortex/Loop/Forest Park, KSDK/FOX 2 article pages, X/Facebook/Nextdoor/Reddit.",
+    "open_count": 413,
+    "run_at": "2026-12-01T18:45:00Z",
+    "top_incident": "New Ring 1 (possible, low confidence): MAW University City service investigation 147082, no street, low/no pressure possible. Carried: MAW Clayton 146820 main break (since 11/29, still posted), City Water N Kingshighway & Cabanne main repair, WashU Tao Tennis chilled-water repair through 12/7. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -3638,6 +3638,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 12:45 PM CT 12/1 (Lane 1 only, ID probe): alert 147081, main-break repairs from 10:15 AM 12/1, ~6 hr estimate (~4:15 PM); no street; no boil advisory. ~5-6 mi W of Danforth and West Campus; different area from Ring 1 corridors; no WashU asset. Impact none. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-01T18:45:00Z",
+      "id": "maw-frontenac-unlocated-20261201",
+      "last_updated": "2026-12-01T18:45:00Z",
+      "location": "Frontenac, MO (mid St. Louis County; street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147081"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Frontenac — emergency repairs (alert 147081)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 10:40 AM CT 11/26 (Lanes 1 and 4, ID probe): alert 146591, investigation of a possible service issue, low or no pressure possible; no streets, times or boil order. If Glendale, MO: ~5-6 mi SW of South Campus and Danforth; no WashU asset; no Ring 1 corridor. Impact none. Confirm state; resolve when dropped. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-11-26T16:40:00Z",
@@ -7142,6 +7160,28 @@
     },
     {
       "affected_assets": [
+        "Danforth Campus (U City side)",
+        "North Campus",
+        "Delmar Loop properties"
+      ],
+      "assessment": "New 12:45 PM CT 12/1 (Lane 1 ID probe; page re-opened by supervisor): alert 147082, investigation of a possible service issue in the University City area; low or no pressure possible; start, end and last-updated blank; no street; no boil notice. U City borders Danforth (north edge), North Campus and Delmar Loop properties, so a Ring 1 asset could be in the affected zone, but location is unconfirmed. Separate from tracked U City breaks 146125/146193. No news or social corroboration (Lanes 2-4). Consequences if near campus: low pressure to Loop housing/North Campus, fire-suppression pressure. Action: Facilities check MAW Customer Advisory Map and building pressure at North Campus and Loop properties; Emergency Management monitor. Resolve when dropped.",
+      "confidence": "Low",
+      "first_seen": "2026-12-01T18:45:00Z",
+      "id": "maw-universitycity-investigation-20261201",
+      "last_updated": "2026-12-01T18:45:00Z",
+      "location": "University City, MO (St. Louis County; street not published by utility)",
+      "ring": 1,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147082"
+      ],
+      "status": "open",
+      "title": "Missouri American Water service investigation, University City — possible low/no pressure (alert 147082)",
+      "utility": "Missouri American Water",
+      "washu_impact": "possible"
+    },
+    {
+      "affected_assets": [
         "Danforth Campus (University City edge)",
         "North Campus",
         "Delmar Loop properties"
@@ -9156,6 +9196,24 @@
       ],
       "status": "open",
       "title": "City of St. Louis Water Division service outage, Dr. Martin Luther King Dr between Penrose St and Annie Malone Dr (north City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 12:45 PM CT 12/1 (Lane 1, stlwater.com/outages page stamped 12:30 PM): four outages starting ~11:09-11:15 AM 12/1, likely one shutdown near the tracked Prairie & MLK hydrant job; ETRs 11:13-11:15 PM 12/1 (Cass, Prairie) and 3:09 AM 12/2 (MLK); Aldine no times. No boil advisory. ~1.8-2 mi ENE of Medical Campus; not on a Ring 1 corridor or Medical Campus feed as far as known. Impact none. Lane 3 saw an older (10:30 AM) page version without these. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-01T18:45:00Z",
+      "id": "stlwater-stlouiscity-mlk-vandeventer-prairie-20261201",
+      "last_updated": "2026-12-01T18:45:00Z",
+      "location": "MLK Dr between N Vandeventer Ave and Prairie Ave; Prairie Ave between MLK and Aldine; Cass Ave between N Spring and Prairie; Aldine Ave between Spring and Prairie; St. Louis City (Vandeventer / JeffVanderLou area)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City of St. Louis Water Division linked outages, MLK Dr (N Vandeventer–Prairie), Prairie Ave, Cass Ave and Aldine Ave (north City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
