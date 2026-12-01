@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "4:40 PM CT 12/1 four-lane run. New (Ring 2, impact none): MAW Hillsdale main break 147125 (4 PM, ~6 hr), MAW Maryland Heights 147123 and Ellisville 147124 (dates on alerts garbled). 147126 Noblesville IN out of region; 147127-147132 empty, start next probe at 147127. City shutoffs MLK/Penrose and Parker/Brannon still listed (already tracked). stlwater.com ?p=9725 undated boil-advisory page matches the Aug 17 Chain of Rocks event: stale. KFVS list unchanged (Dunklin PWSD3, New Madrid CWD2, Anniston, Millstone active); Bismarck and Cape Girardeau lifts still unconfirmed. WashU Alert none; Facilities newest 11/20; Med Campus newest 11/23. Not reached: Reddit, X, Facebook (blocked); MSD, MO DNR, BJC/Cortex/Loop/MoDOT pages not opened directly.",
-    "open_count": 418,
-    "run_at": "2026-12-01T22:40:00Z",
-    "top_incident": "No new Ring 1 incident; no boil order in St. Louis City or County. Resolved: City Water N Kingshighway & Cabanne main repair (completed per stlwater.com). Carried: MAW University City investigation 147082 (Ring 1, possible, no street, unchanged), MAW Clayton 146820 main break (since 11/29, still posted, likely stale), WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7."
+    "note": "5:45 PM CT 12/1 four-lane run. New (Ring 2, impact none): MAW Wellston planned work 147128 (Thu 12/3 8 AM-2 PM). 147127 Fulton CA, 147129 Aberdeen, 147130 North Charleston out of region; 147131-147137 and 147140 empty, start next probe at 147131 (147138-147139 unchecked). stlwater.com outages page as fetched showed a 10:30 AM stamp (older than the 1:30 PM version seen last run, so likely cached): MLK/Penrose and Parker/Brannon still listed past ETR; Meramec/S Compton and MLK/Vandeventer not listed; statuses left unchanged pending a fresh page. KFVS list (modified 16:10 UTC) no longer shows Bismarck; lift unconfirmed, left open. WashU Alert none; Facilities newest 11/20 (facilities.washu.edu now redirects to facilities.wustl.edu); Med Campus newest 11/23; U City news flash no water items. No new local news or social reports. Not reached: Reddit (blocked), X, Facebook, Nextdoor; MO DNR boil report did not load; MSD, Kirkwood, BJC, Cortex, Loop, MoDOT not checked.",
+    "open_count": 419,
+    "run_at": "2026-12-01T23:45:00Z",
+    "top_incident": "No new Ring 1 incident; no boil order in St. Louis City or County. Carried: MAW University City investigation 147082 (Ring 1, possible, no street, still posted), MAW Clayton 146820 main break (since 11/29, still posted, likely stale), WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7."
   },
   "incidents": [
     {
@@ -7888,6 +7888,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water planned cut and cap, Wellston, Wed Dec 2 (alert 146952)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 5:45 PM CT 12/1 (Lane 1 only, ID probe): planned improvements Thu 12/3, 8:00 AM to ~2:00 PM, weather permitting; discolored water, low pressure or no water possible; no boil order. Separate ID from tracked 146952 (12/2 cut and cap). ~1.5-2 mi N of North Campus; separate MAW mains; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-01T23:45:00Z",
+      "id": "maw-wellston-planned-20261203",
+      "last_updated": "2026-12-01T23:45:00Z",
+      "location": "Wellston, MO (north St. Louis County; streets not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147128"
+      ],
+      "status": "open",
+      "title": "Missouri American Water planned water system improvements, Wellston, Thu Dec 3 (alert 147128)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
