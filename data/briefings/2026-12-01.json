@@ -1,0 +1,203 @@
+{
+  "bluf": "Posture Normal; no reporting threshold crossed in 24 h. The one action today is respiratory illness: flu (H1N1) is above baseline and rising in Region 7 as students return to congregate housing before finals (Dec 10-16). This week: Thu night rain into the Fri commute, Glade opening weekend stacked with Blues games, BYOD ransomware pattern at peer university-hospital systems, and a Dec 11 federal funding deadline.",
+  "briefing_url": "https://claude.ai/artifact/MiaAszxAw2zvprYiBmGaiX",
+  "date": "2026-12-01",
+  "dissents": [
+    {
+      "note": "Elevated to Sev 4 / Low over Cyber lane's cross-cue placement; finals run-up is a phishing window.",
+      "title": "BYOD ransomware underrated",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Merged with Events and Weather; tree-canopy check added to Facilities action.",
+      "title": "Glade crowds, wet roads, weakened canopy",
+      "verdict": "adopted in part"
+    },
+    {
+      "note": "Weather lane concurs: SPC risk stays south, severe <10%.",
+      "title": "Thursday severe-storm threat overrated",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Stand-alone item dropped; hoax-call tabletop and Brown anniversary kept. Copycat weight unresolved.",
+      "title": "Peer-campus shootings overrated",
+      "verdict": "carried as dissent"
+    },
+    {
+      "note": "<1% today; pre-approve disconnect message, confirm WashU Alert and EOC call tree work without SSO.",
+      "title": "LPHC: credential attack on shared SSO",
+      "verdict": "carried"
+    }
+  ],
+  "lanes_quiet": [
+    1,
+    4,
+    5,
+    6
+  ],
+  "lookahead": [
+    {
+      "date": "2026-12-01",
+      "dow": "Tue",
+      "loads": [
+        "Glade 4-10 PM",
+        "Garden Glow",
+        "MO pre-filing opens"
+      ],
+      "stacked": false,
+      "wx": "Sunny, mid-50s"
+    },
+    {
+      "date": "2026-12-02",
+      "dow": "Wed",
+      "loads": [
+        "Blues vs PIT 7 PM",
+        "WashU WBB vs Blackburn 7 PM",
+        "Muny announcement noon"
+      ],
+      "stacked": true,
+      "wx": "Partly sunny, low 60s"
+    },
+    {
+      "date": "2026-12-03",
+      "dow": "Thu",
+      "loads": [
+        "WashU Medicine concert noon",
+        "AI panel 4 PM",
+        "Sam Barber at Chaifetz 7 PM",
+        "Facilities pre-rain checks"
+      ],
+      "stacked": true,
+      "wx": "Showers overnight, 0.50-0.75 in"
+    },
+    {
+      "date": "2026-12-04",
+      "dow": "Fri",
+      "loads": [
+        "Wet AM commute",
+        "Glade Welcome Weekend opens 1 PM",
+        "SLAM Festive Friday",
+        "Planetarium Star Party",
+        "Blues vs CHI 7 PM"
+      ],
+      "stacked": true,
+      "wx": "AM showers then partly sunny, mid-60s"
+    },
+    {
+      "date": "2026-12-05",
+      "dow": "Sat",
+      "loads": [
+        "Glade 9 AM-11 PM",
+        "Holiday-light traffic",
+        "MBB at Webster (away)"
+      ],
+      "stacked": true,
+      "wx": "Cloudy, upper 50s; rain after midnight"
+    },
+    {
+      "date": "2026-12-06",
+      "dow": "Sun",
+      "loads": [
+        "Glade 9 AM-10 PM",
+        "Blues vs NSH 4 PM"
+      ],
+      "stacked": true,
+      "wx": "AM rain 80%, mid-50s"
+    },
+    {
+      "date": "2026-12-07",
+      "dow": "Mon",
+      "loads": [
+        "Last day of classes",
+        "Zoo Wild Lights sensory night"
+      ],
+      "stacked": true,
+      "wx": "Partly sunny, mid-40s"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "watch",
+      "summary": "No NWS products. Rain Thu night-Fri AM 0.50-0.75 in (25% chance >1 in) hits Fri commute; severe <10%. Second round Sat night-Sun. Rivers low, fire weather low, no quakes."
+    },
+    {
+      "name": "Life-safety threats",
+      "pir": 2,
+      "status": "watch",
+      "summary": "Nothing in last 24 h. Pattern: early-Nov short-term-rental party shootings north of Forest Park and Nov 12 armed robbery of WashU staffer (McPherson). Rehearse hoax-call response before finals."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "active",
+      "summary": "Flu rising (H1N1) post-Thanksgiving; Gateway Regional (Granite City) license decision this week could shift Metro East load to BJC; measles 26 MO cases, no active exposures."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "watch",
+      "summary": "No threshold crossed. BYOD ransomware hit UNM Health, MSU, Vanderbilt since late Oct (Sev 4, Low). KEV and F5 BIG-IP patch backlog. MetroLink Blue Line turns back at Forest Park-DeBaliviere through Dec 23."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "watch",
+      "summary": "No event >5,000 in Ring 1. Glade Welcome Weekend Dec 4-6 stacks with Blues (Wed/Fri/Sun). Classes end Dec 7; finals Dec 10-16."
+    },
+    {
+      "name": "Policy, legal and funding",
+      "pir": 6,
+      "status": "watch",
+      "summary": "Federal funding lapses after Dec 11 absent new CR. Brown shooting anniversary Dec 13 with open ED Clery review. FY26 NSGP/SHSP NOFOs posted by MO OHS. MO pre-filing opens today; no campus-safety bills yet."
+    }
+  ],
+  "posture": "Normal",
+  "published_at": "2026-12-01T11:59:37Z",
+  "run_note": "All 7 lanes reported; charter read (rev 10); two Sev-4 items re-verified at source. Several live feeds unreachable (api.weather.gov, Ameren/Spire maps, MoDOT, REN-ISAC).",
+  "title": "WashU EM Daily Intelligence Briefing, December 1, 2026",
+  "today_items": [
+    {
+      "action": "Habif: heighten ILI surveillance, stock vaccine/antivirals. Communications: returning-student flu message. EM: request daily ED census from WashU EM/BJC through finals.",
+      "confidence": "Medium",
+      "likelihood": "High",
+      "owner": "Student Affairs (Habif), Communications, EM",
+      "pir": 3,
+      "rank": 1,
+      "severity": 3,
+      "source": "https://www.cdc.gov/fluview/surveillance/2026-week-46.html",
+      "title": "Post-Thanksgiving flu rise",
+      "ttd": "Today"
+    },
+    {
+      "action": "Ask WUPD whether the open report involves a threat to a person, event or the finals period; close or escalate.",
+      "confidence": "Low",
+      "likelihood": "Low",
+      "owner": "WUPD, EM",
+      "pir": 2,
+      "rank": 2,
+      "severity": 2,
+      "source": "https://police.wustl.edu/clery-reports-log/crime-log",
+      "title": "Pending WUPD 'concerning communications' report (Nov 18)",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "Post-Thanksgiving flu rise: Habif ILI surveillance and antivirals, returning-student flu message, daily ED census from BJC through finals.",
+  "unreachable": [
+    "api.weather.gov (proxy 403)",
+    "forecast.weather.gov / SPC / USGS summary pages (stale cache)",
+    "AirNow",
+    "Ameren and Spire outage maps",
+    "Missouri American Water",
+    "MoDOT current work zones",
+    "CISA advisories list",
+    "REN-ISAC",
+    "Clayton PD and University City PD releases",
+    "KSDK/FOX2 articles",
+    "St. Louis County (MO) health dept",
+    "City and MO flu dashboards (no current data)",
+    "washubears composite calendar",
+    "usnews.com, thehill.com"
+  ]
+}
