@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "7:45 PM CT 11/30 four-lane run. Nothing new. MAW 146820 Clayton, 146910 Ladue, 146955 County re-opened, unchanged. ID probe 146978, 146979, 146981-146985 empty; start next probe at 146980/146986. stlwater.com outages copy again stamped 8:30 AM 11/30 (stale); Parker, Partridge/Veronica, S Grand/Russell absent but not closed because that copy predates them. KFVS list unchanged (modified 11/25). Bridgeton/Maryland Heights/Earth City MAW boil advisory stories still undated, not ingested. WashU Emergency no active alerts; Danforth and Med Campus Facilities no water notices; Tao Tennis chilled-water repair unchanged through 12/7. No social posts dated 11/29-30. Not reached: MSD, MO DNR, Kirkwood, MAW boil page, BJC/Cortex/Loop/Forest Park/MoDOT, KMOV/Post-Dispatch/STLPR.",
+    "note": "8:45 PM CT 11/30 four-lane run. Nothing new. stlwater.com outages refreshed 8:30 PM 11/30: Parker Ave still out (ETR 10:53 PM); Partridge/Veronica dropped (moved to monitoring); hydrants S Grand/Russell, Prairie/MLK, Potomac/Michigan and N Kingshighway/Cabanne, Keokuk/S Spring work orders still listed; City Current Advisories empty. MAW 146820 Clayton unchanged. ID probe 146970, 146977, 146980, 146986, 146990, 146995, 147000 empty via WebFetch; 146987-146989, 146991-146994, 146996-146999 not effectively checked (curl empty). KFVS list unchanged since 11/25. Bridgeton/Maryland Heights/Earth City MAW boil advisory reposts still undated (one says lifted 8 AM Monday); not ingested. WashU Emergency no active alerts; Danforth/Med Campus Facilities no water notices; Tao Tennis chilled-water repair unchanged through 12/7. No social posts dated 11/29-30. Not reached: MSD, MO DNR, Kirkwood, MAW boil page, BJC/Cortex/Loop/Forest Park/MoDOT, KSDK/KMOV/Post-Dispatch/STLPR, municipal pages.",
     "open_count": 392,
-    "run_at": "2026-12-01T01:45:00Z",
-    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29; still posted ~7:45 PM CT 11/30, ~31.5 hr after start (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth; likely stale. No boil order in St. Louis City or County."
+    "run_at": "2026-12-01T02:45:00Z",
+    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29; still posted ~8:45 PM CT 11/30, ~33 hr after start (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth; likely stale. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -2414,11 +2414,11 @@
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton portion)"
       ],
-      "assessment": "Updated 7:45 PM CT 11/30 (Lanes 1 and 3 re-opened the alert page): MAW 146820 still posted unchanged, ~31.5 hr after its 12:00 PM 11/29 start (~6 hr estimate); no street, end time or Last Updated; no boil advisory. No news, municipal, social or institutional item locates it (Lanes 2-4); WashU Emergency no active alerts; Danforth and Med Campus Facilities no water notices. Likely stale, not closed by MAW. Impact possible (low) for West/South Campus and 6200 Forsyth if near central Clayton. Action: Facilities confirm no pressure or discoloration at West Campus/6200 Forsyth; resolve when dropped from MAW alerts. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 8:45 PM CT 11/30 (Lane 1 re-opened the alert page): MAW 146820 still posted unchanged, ~33 hr after its 12:00 PM 11/29 start (~6 hr estimate); no street, end time or Last Updated; no boil advisory. No news, municipal, social or institutional item locates it (Lanes 2-4); WashU Emergency no active alerts; Danforth and Med Campus Facilities no water notices. Likely stale, not closed by MAW. Impact possible (low) for West/South Campus and 6200 Forsyth if near central Clayton. Action: Facilities confirm no pressure or discoloration at West Campus/6200 Forsyth; resolve when dropped from MAW alerts. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-11-29T18:40:00Z",
       "id": "maw-clayton-unlocated-20261129",
-      "last_updated": "2026-12-01T01:45:00Z",
+      "last_updated": "2026-12-01T02:45:00Z",
       "location": "Clayton, MO (St. Louis County; street not published by utility)",
       "ring": 1,
       "single_source": true,
@@ -9135,11 +9135,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 3:40 PM CT 11/30 (Lane 1 only, stlwater.com outages page updated 3:30 PM): water off since 2:53 PM 11/30, estimated restoration 10:53 PM 11/30; no boil advisory. ~3 mi SE of South Campus/Danforth; not on a Ring 1 corridor; no WashU asset. Impact none. Resolve when dropped from the outage table. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 PM CT 11/30 (Lane 1): still listed on the stlwater.com outage table refreshed 8:30 PM 11/30; off since 2:53 PM, estimated restoration 10:53 PM 11/30; City Current Advisories empty (no boil advisory). ~3 mi SE of South Campus/Danforth; not on a Ring 1 corridor; no WashU asset. Impact none. Resolve when dropped from the outage table. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-30T21:40:00Z",
       "id": "stlwater-stlouiscity-parker-brannon-20261130",
-      "last_updated": "2026-11-30T21:40:00Z",
+      "last_updated": "2026-12-01T02:45:00Z",
       "location": "Parker Ave between Sublette Ave and Brannon Ave, St. Louis City (south City)",
       "ring": 2,
       "single_source": true,
@@ -9171,18 +9171,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 1:40 PM CT 11/30 (Lane 1 only, stlwater.com outages page updated 1:30 PM): water off since 11:45 AM 11/30, estimated restoration 11:45 PM 11/30, crews restoring. Same block as the earlier Partridge & McLaran main repair (tracked separately, monitoring). Far north City, several miles from Medical Campus and North Campus; not on a Ring 1 corridor; no WashU asset. No boil advisory. Impact none. Resolve when dropped from the outage table. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 PM CT 11/30 (Lane 1): no longer listed on the stlwater.com outage table refreshed 8:30 PM 11/30; probably restored, but no completion text, so moved to monitoring, not resolved. Far north City; no WashU asset; no boil advisory. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-30T19:40:00Z",
       "id": "stlwater-stlouiscity-partridge-veronica-20261130",
-      "last_updated": "2026-11-30T19:40:00Z",
+      "last_updated": "2026-12-01T02:45:00Z",
       "location": "Partridge Ave between Veronica Ave and McLaran Ave, St. Louis City (Walnut Park area, far north City)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City of St. Louis Water Division service outage, Partridge Ave between Veronica and McLaran (north City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
