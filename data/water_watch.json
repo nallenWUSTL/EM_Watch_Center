@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "10:40 PM CT 11/30 four-lane run: nothing new or changed in Rings 1-2. MAW alert detail pages (146973+) returned empty JS shells and the MAW alerts index loaded empty, so new MAW IDs are unchecked this run, not confirmed absent. stlwater.com outage table showed a cached 8:30 AM 11/30 version; Parker Ave restoration (ETR 10:53 PM) not confirmed; undated home-page headline on a main break near River Des Peres not ingested (unverified, no street/time). City Current Advisories / boil page: none. WashU Emergency no active alerts; Danforth Facilities Tao Tennis chilled-water repair unchanged through 12/7; Wallace Dr work window (11/12-13) long past, no follow-up notice; Med Campus Facilities no water notices. KFVS Heartland list still last updated 11/25 (New Madrid Co. Water Dist. #2 and Millstone Water District noted, not ingested). Bridgeton/Maryland Heights/Earth City MAW boil advisory reposts (one says lifted 8 AM Monday) still undated; not ingested. No social posts dated 11/30-12/1. Not reached: MAW alert details, MSD, MO DNR, BJC/Cortex/Loop/Forest Park/MoDOT/Clayton pages.",
-    "open_count": 396,
-    "run_at": "2026-12-01T04:40:00Z",
-    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29; no street, no completion text, no boil advisory; impact possible (low) for West/South Campus, 6200 Forsyth; likely stale. No boil order in St. Louis City or County."
+    "note": "11:45 PM CT 11/30 four-lane run. New: City Water Kingshighway/Cabanne work order (Ring 1 edge) and Union Blvd Brown-W Florissant outage (Ring 2, ETR 9:41 PM 12/1). Resolved: Parker Ave outage (dropped from City table). Partridge Ave also gone from table (already monitoring). MAW 146820 Clayton and 146966 Town and Country still live; MAW IDs 146970-146972 out of area; 146973-146976/146980/146985 blank; MAW Missouri index loaded empty. stlwater homepage River Des Peres break headline still undated, not ingested. KFVS list unchanged since 11/25; MO DNR dataset nothing after 10/28. WashU Emergency no active alerts; Tao Tennis chilled-water repair unchanged through 12/7; Med Campus Facilities no water notices. No dated social posts. Not reached: MSD, Kirkwood, BJC/Cortex/Loop/Forest Park/MoDOT/Clayton pages.",
+    "open_count": 397,
+    "run_at": "2026-12-01T05:45:00Z",
+    "top_incident": "New (first seen) Ring 1: City Water main-repair work order at N Kingshighway & Cabanne, opened 11/24, no outage or boil advisory; impact possible (low), Medical Campus north approach. Carried: MAW Clayton 146820 still posted, likely stale. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -8716,6 +8716,26 @@
       "washu_impact": "none"
     },
     {
+      "affected_assets": [
+        "Medical Campus (north approach via Kingshighway)"
+      ],
+      "assessment": "New 11:45 PM CT 11/30 (Lane 1 only): stlwater.com work-order table lists a main repair at N Kingshighway & Cabanne opened 2:13 PM 11/24; no outage row, no restoration time, no boil advisory. First seen this run though days old. On the Kingshighway Ring 1 corridor north of the Medical Campus; City Water Division serves the Med Campus, but no evidence of pressure loss there. Impact possible (low): lane restrictions on a north approach to the Medical Campus; potable-water effect unlikely. Action: Medical Campus Ops note for routing; Facilities report any low pressure or discoloration on the Med Campus. Resolve when dropped from the work-order table. Owner: Medical Campus Ops / Emergency Management.",
+      "confidence": "Low",
+      "first_seen": "2026-12-01T05:45:00Z",
+      "id": "stlwater-stlouiscity-kingshighway-cabanne-20261124",
+      "last_updated": "2026-12-01T05:45:00Z",
+      "location": "N Kingshighway Blvd & Cabanne Ave, St. Louis City (just north of Delmar; ~1.2-1.5 mi N of Medical Campus)",
+      "ring": 1,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages/"
+      ],
+      "status": "open",
+      "title": "City Water main-repair work order, N Kingshighway Blvd & Cabanne Ave (north of Delmar)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "possible"
+    },
+    {
       "affected_assets": [],
       "assessment": "Resolved 4:35 AM CT 11/20 (Lane 1): no longer listed on the City Water outage/repair table stamped 4:30 AM 11/20, which now shows only 7 rows; treated as restored per utility page (restoration not explicitly stated). No City boil advisory posted. Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
@@ -9208,18 +9228,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 8:45 PM CT 11/30 (Lane 1): still listed on the stlwater.com outage table refreshed 8:30 PM 11/30; off since 2:53 PM, estimated restoration 10:53 PM 11/30; City Current Advisories empty (no boil advisory). ~3 mi SE of South Campus/Danforth; not on a Ring 1 corridor; no WashU asset. Impact none. Resolve when dropped from the outage table. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 11:45 PM CT 11/30 (Lane 1): Parker Ave no longer appears in the stlwater.com outage or work-order tables after its 10:53 PM ETR, meeting this record's resolve criterion; City has not posted a separate restoration notice. No boil advisory. No WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-11-30T21:40:00Z",
       "id": "stlwater-stlouiscity-parker-brannon-20261130",
-      "last_updated": "2026-12-01T02:45:00Z",
+      "last_updated": "2026-12-01T05:45:00Z",
       "location": "Parker Ave between Sublette Ave and Brannon Ave, St. Louis City (south City)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages.php",
+        "https://www.stlwater.com/outages/"
       ],
-      "status": "open",
+      "status": "resolved",
       "title": "City of St. Louis Water Division service outage, Parker Ave between Sublette and Brannon (south City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -9752,6 +9773,24 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division service outage, Union Blvd between Bircher Blvd and Brown Ave (north City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 11:45 PM CT 11/30 (Lane 1 only): stlwater.com outage table lists water off since 1:41 PM 11/23, estimated restoration 9:41 PM 12/1; a second Union Blvd row (Geraldine-Bircher) shows no times. No boil advisory on City pages. ~4-5 mi NE of Danforth/North Campus; not on a Ring 1 corridor; no WashU asset. Impact none. Resolve when dropped from the outage table. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-01T05:45:00Z",
+      "id": "stlwater-stlouiscity-union-brown-wflorissant-20261123",
+      "last_updated": "2026-12-01T05:45:00Z",
+      "location": "Union Blvd between Brown Ave and W Florissant Ave, St. Louis City (north City); companion outage row on Union between Geraldine and Bircher (no times)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages/"
+      ],
+      "status": "open",
+      "title": "City of St. Louis Water Division service outage, Union Blvd between Brown Ave and W Florissant Ave (north City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
