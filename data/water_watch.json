@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "2:40 PM CT 12/1 four-lane run. New: IAW Andalusia, IL planned work with boil order 12/2 (147105/147110, Ring 3, none). MAW IDs 147096-147113 probed; none in Missouri (147114+ empty). City Water outages page showed a 10:30 AM stamp with only MLK Penrose (ETR 4:25 PM) and Parker Ave (past ETR); MLK Vandeventer-Prairie, Prairie, Cass and Aldine rows missing, but the stamp predates the 1:30 PM page seen last run, so treated as a stale or cached page and left unchanged; re-check next run. KSDK Hampton Ave lead closed: it was the 3/15/2026 south City advisory, lifted 3/16 (Lanes 2, 4). Bismarck MO boil order lift still unconfirmed. Wildwood/Ellisville advisories already resolved. WashU Alert no active alerts; Facilities newest post 11/20; Clayton and U City sites have no water notice. Not reached: MAW alerts index and boil page (site error), MO DNR (did not load), MSD, Kirkwood, BJC, Cortex/Loop/Forest Park, MoDOT, Reddit/X/Facebook (blocked).",
-    "open_count": 415,
-    "run_at": "2026-12-01T20:40:00Z",
-    "top_incident": "No new Ring 1 incident. Carried: MAW University City investigation 147082 (Ring 1, possible, low confidence, no street), MAW Clayton 146820 main break (since 11/29), City Water N Kingshighway & Cabanne main repair, WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7. No boil order in St. Louis City or County."
+    "note": "3:45 PM CT 12/1 four-lane run. New (Ring 3, impact none): MAW Joplin planned work 12/2 (147116), MAW Jefferson City hydrant replacement 12/2 (147122), IAW Pontiac planned valve replacement with boil order 12/2 (147117). Resolved: IAW Pekin 146963 (lift 147119). Out-of-region IDs 147114-147122 accounted for; 147123+ empty, start next probe at 147123. KFVS list: New Madrid CWD2, Millstone, Dunklin PWSD3, Anniston still listed; Cape Girardeau absent (already monitoring); Bismarck lift still unconfirmed. Jan 2026 Yahoo/FOX 2 story (U City Linden/Pershing) is stale; not 147082. WashU Alert no active alerts; Facilities newest 11/20; Med Campus facilities outages newest 11/23, nothing water. Not reached: City Water outages.php/wateroos.php (failed twice; Kingshighway/Cabanne and other City items unconfirmed), MAW alerts index (empty render) and boil page, MO DNR, MSD, BJC/Cortex/Loop/Forest Park/MoDOT sites, Reddit/X/Facebook (blocked).",
+    "open_count": 417,
+    "run_at": "2026-12-01T21:45:00Z",
+    "top_incident": "No new Ring 1 incident. Carried: MAW University City investigation 147082 (Ring 1, possible, low confidence, no street; still posted unchanged), MAW Clayton 146820 main break (since 11/29, still posted, likely stale), City Water N Kingshighway & Cabanne main repair, WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -1230,18 +1230,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 9:45 PM CT 11/30 (Lane 1 only, ID probe): alert 146963, main break from 5:45 PM 11/30, boil order once service is restored. ~150 mi NNE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 3:45 PM CT 12/1 (Lane 1, ID probe): IAW alert 147119 posts a Pekin boil order lift (samples met standards; no date). 146963 is the only open tracked Pekin event, so treated as its lift. ~150 mi NNE; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-12-01T03:45:00Z",
       "id": "ilaw-pekin-unlocated-20261130",
-      "last_updated": "2026-12-01T03:45:00Z",
+      "last_updated": "2026-12-01T21:45:00Z",
       "location": "Pekin, IL (Tazewell County; streets not published)",
       "ring": 3,
       "single_source": true,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/146963"
+        "https://alertsdetail.awapps.com/alert/146963",
+        "https://alertsdetail.awapps.com/alert/147119"
       ],
-      "status": "open",
+      "status": "resolved",
       "title": "Illinois American Water main break with boil order on restoration, Pekin, IL (alert 146963)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
@@ -1403,6 +1404,24 @@
       ],
       "status": "open",
       "title": "Illinois American Water planned work with boil order, Pontiac, IL, Wed Nov 25 (alert 146347)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 3:45 PM CT 12/1 (Lane 1 only, ID probe): planned valve replacement 12/2, 10 AM to ~4 PM; boil order once service returns until lifted. ~190 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-01T21:45:00Z",
+      "id": "ilaw-pontiac-plannedvalve-20261202",
+      "last_updated": "2026-12-01T21:45:00Z",
+      "location": "Pontiac, IL (Livingston County; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147117"
+      ],
+      "status": "open",
+      "title": "Illinois American Water planned valve replacement with boil order on restoration, Pontiac, IL, Wed Dec 2 (alert 147117)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
     },
@@ -3857,6 +3876,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 3:45 PM CT 12/1 (Lane 1 only, ID probe): planned hydrant replacement 12/2, 8 AM to ~3 PM; no boil order. ~125 mi W; separate system; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-01T21:45:00Z",
+      "id": "maw-jeffersoncity-plannedhydrant-20261202",
+      "last_updated": "2026-12-01T21:45:00Z",
+      "location": "Jefferson City, MO (Cole County; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147122"
+      ],
+      "status": "open",
+      "title": "Missouri American Water planned fire hydrant replacement, Jefferson City, MO, Wed Dec 2 (alert 147122)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 3:40 PM CT 11/16 (Lane 1 only, ID probe): planned hydrant replacements Tue 11/17, Wed 11/18 and Thu 11/19, about 8 AM-3 PM each day, weather permitting; no streets; no boil advisory. Planned, not a failure. ~120 mi W; separate system; no WashU asset. Impact none. Resolve after 11/19 if dropped. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-16T21:40:00Z",
@@ -3999,6 +4036,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water planned water system improvements, Joplin, Nov 13 (alert 144903)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 3:45 PM CT 12/1 (Lane 1 only, ID probe): planned work 12/2 ~9 AM-3 PM, weather permitting; low pressure, no water or discoloration possible; no boil order. 250+ mi SW; separate system; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-01T21:45:00Z",
+      "id": "maw-joplin-planned-20261202",
+      "last_updated": "2026-12-01T21:45:00Z",
+      "location": "Joplin, MO (Jasper County; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147116"
+      ],
+      "status": "open",
+      "title": "Missouri American Water planned water system improvements, Joplin, MO, Wed Dec 2 (alert 147116)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
