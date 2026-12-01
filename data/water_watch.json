@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:40 AM CT 12/1 four-lane run. Nothing new in any lane. MAW ID probe: 146972 is Scranton PA (out of region); 146973-146976, 146978, 146980, 146990, 147000 empty. stlwater.com/outages fetched copy stamped 8:30 AM 11/30 (likely cached; prior run saw 7:30 AM 12/1): Parker Ave not listed, not treated as resolved; Kingshighway & Cabanne still listed; other City items North/South City only. City Water news newest 8/25. WashU Emergency no active alerts; Facilities Tao Tennis chilled-water closure unchanged through 12/7; Med Campus Facilities no water items. KFVS list stamped 11/25, unchanged. Lane 2 could not find a 2026 Bismarck story (found a Jan 2025 one); tracked record cites a firstalert4 11/30 URL, not re-opened, left unchanged. Not reached: MO DNR (server error), MSD, Kirkwood, MAW boil page, BJC/Cortex/Loop/Forest Park/MoDOT, Reddit (blocked), X/Nextdoor/Facebook. Counts: 355 open + 45 monitoring.",
+    "note": "9:40 AM CT 12/1 four-lane run. Nothing new in any lane. stlwater.com/outages stamped 9:30 AM 12/1: Parker Ave still out past ETR (only outage row); Kingshighway & Cabanne, Keokuk & S Spring main repairs and S Grand/Russell, Prairie/MLK, Potomac/Michigan hydrant work orders still listed; Meramec and Union Blvd rows still gone. MAW ID probe: 147001-147030 blank; 146973-146995 blank; 146970 WV, 146972 PA (out of region); next run probe ~146973-147010. MAW 146942 Berkeley planned work today 8 AM-2 PM. Bismarck MO boil order lift not yet reported (KMOV, FOX 2 via Yahoo). KFVS list still stamped 11/25. WashU Emergency site now redirects to emergency.washu.edu, no active alerts; Facilities Tao Tennis chilled-water closure unchanged through 12/7; Med Campus Facilities no water items. Not reached: MO DNR (page did not load), MSD, Kirkwood, MoDOT, Forest Park/Loop/Cortex pages, Reddit (blocked), X/Facebook/Nextdoor. Counts: 355 open + 45 monitoring.",
     "open_count": 400,
-    "run_at": "2026-12-01T14:40:00Z",
-    "top_incident": "No new Ring 1 incident. Carried: MAW Clayton 146820 main break (from 11/29, re-verified still posted 8:35 AM 12/1, no street, ~2 days past ETR; impact possible, low) and City Water main-repair work order N Kingshighway & Cabanne (still listed; impact possible, low). No boil order in St. Louis City or County."
+    "run_at": "2026-12-01T15:40:00Z",
+    "top_incident": "No new Ring 1 incident. Carried: MAW Clayton 146820 main break (from 11/29, re-verified still posted 9:35 AM 12/1, no street, ~39 hr past ETR; impact possible, low) and City Water main-repair work order N Kingshighway & Cabanne (still listed 9:30 AM 12/1; impact possible, low). No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -2469,11 +2469,11 @@
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton portion)"
       ],
-      "assessment": "Updated 9:45 PM CT 11/30 (Lane 1 re-opened the alert page): MAW 146820 still posted unchanged, ~34 hr after its 12:00 PM 11/29 start (~6 hr estimate); no street, end time or Last Updated; no boil advisory. No news, municipal, social or institutional item locates it (Lanes 2-4); WashU Emergency no active alerts; Danforth and Med Campus Facilities no water notices. Likely stale, not closed by MAW. Impact possible (low) for West/South Campus and 6200 Forsyth if near central Clayton. Action: Facilities confirm no pressure or discoloration at West Campus/6200 Forsyth; resolve when dropped from MAW alerts. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 9:40 AM CT 12/1 (Lane 1 re-opened the alert page): MAW 146820 still posted unchanged, ~45 hr after its 12:00 PM 11/29 start (~6 hr estimate); no street, end time or Last Updated; no boil advisory. No news, municipal, social or institutional item locates it (Lanes 2-4); WashU Emergency (now emergency.washu.edu) no active alerts; Danforth and Med Campus Facilities no domestic-water notices. Likely stale, not closed by MAW. Impact possible (low) for West/South Campus and 6200 Forsyth if near central Clayton. Action: Facilities confirm no pressure or discoloration at West Campus/6200 Forsyth; resolve when dropped from MAW alerts. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-11-29T18:40:00Z",
       "id": "maw-clayton-unlocated-20261129",
-      "last_updated": "2026-12-01T03:45:00Z",
+      "last_updated": "2026-12-01T15:40:00Z",
       "location": "Clayton, MO (St. Louis County; street not published by utility)",
       "ring": 1,
       "single_source": true,
@@ -9264,11 +9264,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 6:40 AM CT 12/1 (Lanes 1 and 3, stlwater.com outage table stamped 6:30 AM 12/1): Parker Ave (Sublette-Brannon) is now the only current City outage, still listed out of service since 2:53 PM 11/30; 10:53 PM 11/30 ETR passed ~8 hr ago, no new estimate; no boil advisory. South City, ~2.5-4 mi from Danforth/South Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 9:40 AM CT 12/1 (Lanes 1 and 3, stlwater.com outage table stamped 9:30 AM 12/1): Parker Ave (Sublette-Brannon) still the only current City outage, out of service since 2:53 PM 11/30; 10:53 PM 11/30 ETR passed ~11 hr ago, crews still working, no new estimate; no boil advisory. South City, ~2.5-4 mi from Danforth/South Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-30T21:40:00Z",
       "id": "stlwater-stlouiscity-parker-brannon-20261130",
-      "last_updated": "2026-12-01T12:40:00Z",
+      "last_updated": "2026-12-01T15:40:00Z",
       "location": "Parker Ave between Sublette Ave and Brannon Ave, St. Louis City (south City)",
       "ring": 2,
       "single_source": false,
