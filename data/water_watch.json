@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "1:40 PM CT 12/1 four-lane run. New: MAW 147095 St. Louis County main break, municipality not published (Ring 2, none, ETR ~6:45 PM). Updated: City Water Prairie/Cass entries split with ETRs ~11:15 PM; MLK Vandeventer-Prairie still 3:09 AM 12/2; Parker Ave ~15 hr past ETR; Meramec St dropped from outages page (monitoring). Unchanged: 147082, 147081 Frontenac, 146820 Clayton, Kingshighway & Cabanne, MLK Penrose (ETR 4:25 PM). KFVS Ring 3 items (New Madrid CWD 2, Millstone) already tracked; KFVS copy fetched showed a stale Nov 25 timestamp, so the Du Quoin lift stands. Highest local awapps ID 147095; 147060-147080 and 147103+ not opened. Unverified lead: KSDK headline on a south City Hampton main break boil advisory, undated, article would not load, treated as old. Not reached: MAW boil page, MO DNR, MSD, Kirkwood, wateroos.php, Danforth Facilities notices, WashU Alert, BJC, Cortex/Loop/Forest Park, MoDOT, KMOV, STLPR, RFT, Post-Dispatch (paywall), Reddit (blocked), X/Facebook/Nextdoor.",
-    "open_count": 414,
-    "run_at": "2026-12-01T19:40:00Z",
-    "top_incident": "No new Ring 1 incident. Carried: MAW University City investigation 147082 (Ring 1, possible, low confidence, no street), MAW Clayton 146820 main break (since 11/29), City Water N Kingshighway & Cabanne main repair, WashU Tao Tennis chilled-water repair through 12/7. No boil order in St. Louis City or County."
+    "note": "2:40 PM CT 12/1 four-lane run. New: IAW Andalusia, IL planned work with boil order 12/2 (147105/147110, Ring 3, none). MAW IDs 147096-147113 probed; none in Missouri (147114+ empty). City Water outages page showed a 10:30 AM stamp with only MLK Penrose (ETR 4:25 PM) and Parker Ave (past ETR); MLK Vandeventer-Prairie, Prairie, Cass and Aldine rows missing, but the stamp predates the 1:30 PM page seen last run, so treated as a stale or cached page and left unchanged; re-check next run. KSDK Hampton Ave lead closed: it was the 3/15/2026 south City advisory, lifted 3/16 (Lanes 2, 4). Bismarck MO boil order lift still unconfirmed. Wildwood/Ellisville advisories already resolved. WashU Alert no active alerts; Facilities newest post 11/20; Clayton and U City sites have no water notice. Not reached: MAW alerts index and boil page (site error), MO DNR (did not load), MSD, Kirkwood, BJC, Cortex/Loop/Forest Park, MoDOT, Reddit/X/Facebook (blocked).",
+    "open_count": 415,
+    "run_at": "2026-12-01T20:40:00Z",
+    "top_incident": "No new Ring 1 incident. Carried: MAW University City investigation 147082 (Ring 1, possible, low confidence, no street), MAW Clayton 146820 main break (since 11/29), City Water N Kingshighway & Cabanne main repair, WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -340,6 +340,25 @@
       ],
       "status": "resolved",
       "title": "Illinois American Water main break with boil order on restoration, Alton, IL (alert 145001)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 2:40 PM CT 12/1 (Lane 1 only, ID probe): planned valve and hydrant work 12/2, 7 AM to ~5 PM, followed by a boil order. ~200 mi N; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-01T20:40:00Z",
+      "id": "ilaw-andalusia-planned-20261202",
+      "last_updated": "2026-12-01T20:40:00Z",
+      "location": "Andalusia, IL (Rock Island County, Quad Cities; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147105",
+        "https://alertsdetail.awapps.com/alert/147110"
+      ],
+      "status": "open",
+      "title": "Illinois American Water planned valve and hydrant work with boil order on restoration, Andalusia, IL, Wed Dec 2 (alerts 147105, 147110)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
     },
