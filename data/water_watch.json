@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "12:45 PM CT 12/1 four-lane run. New: MAW U City investigation 147082 (Ring 1, possible); MAW Frontenac main break 147081 (Ring 2, none, ETR ~4:15 PM); City Water linked outages MLK/Vandeventer, Prairie, Cass, Aldine (Ring 2, none, ETR to 3:09 AM 12/2). Unchanged: MLK Penrose-Annie Malone (ETR 4:25 PM), Parker Ave (still listed ~14 hr past ETR), Kingshighway & Cabanne, Clayton 146820, Tao Tennis notice. Highest live awapps ID 147094; 147059-147079 not opened; no IAW Metro East alerts. Bismarck MO lift still unconfirmed; Anniston, Dunklin PWSD 3 still in effect. Not reached: MO DNR list, MAW boil page, MSD, Kirkwood, MoDOT, Cortex/Loop/Forest Park, KSDK/FOX 2 article pages, X/Facebook/Nextdoor/Reddit.",
-    "open_count": 413,
-    "run_at": "2026-12-01T18:45:00Z",
-    "top_incident": "New Ring 1 (possible, low confidence): MAW University City service investigation 147082, no street, low/no pressure possible. Carried: MAW Clayton 146820 main break (since 11/29, still posted), City Water N Kingshighway & Cabanne main repair, WashU Tao Tennis chilled-water repair through 12/7. No boil order in St. Louis City or County."
+    "note": "1:40 PM CT 12/1 four-lane run. New: MAW 147095 St. Louis County main break, municipality not published (Ring 2, none, ETR ~6:45 PM). Updated: City Water Prairie/Cass entries split with ETRs ~11:15 PM; MLK Vandeventer-Prairie still 3:09 AM 12/2; Parker Ave ~15 hr past ETR; Meramec St dropped from outages page (monitoring). Unchanged: 147082, 147081 Frontenac, 146820 Clayton, Kingshighway & Cabanne, MLK Penrose (ETR 4:25 PM). KFVS Ring 3 items (New Madrid CWD 2, Millstone) already tracked; KFVS copy fetched showed a stale Nov 25 timestamp, so the Du Quoin lift stands. Highest local awapps ID 147095; 147060-147080 and 147103+ not opened. Unverified lead: KSDK headline on a south City Hampton main break boil advisory, undated, article would not load, treated as old. Not reached: MAW boil page, MO DNR, MSD, Kirkwood, wateroos.php, Danforth Facilities notices, WashU Alert, BJC, Cortex/Loop/Forest Park, MoDOT, KMOV, STLPR, RFT, Post-Dispatch (paywall), Reddit (blocked), X/Facebook/Nextdoor.",
+    "open_count": 414,
+    "run_at": "2026-12-01T19:40:00Z",
+    "top_incident": "No new Ring 1 incident. Carried: MAW University City investigation 147082 (Ring 1, possible, low confidence, no street), MAW Clayton 146820 main break (since 11/29), City Water N Kingshighway & Cabanne main repair, WashU Tao Tennis chilled-water repair through 12/7. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -7016,6 +7016,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 1:40 PM CT 12/1 (Lane 1 only, ID probe): alert 147095, main break with emergency repairs from 12:45 PM 12/1, ~6 hr estimate (~6:45 PM); possible discolored water, low pressure or no water; no boil advisory. No municipality given, so nearest WashU asset can't be set; carried as Ring 2. Not reported by news or social lanes. Impact none unless MAW's map places it in Clayton or University City. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-01T19:40:00Z",
+      "id": "maw-stlouiscounty-unlocated-20261201b",
+      "last_updated": "2026-12-01T19:40:00Z",
+      "location": "St. Louis County, MO (municipality and street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147095"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, St. Louis County, municipality not published (alert 147095)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 4:40 PM CT 11/30 (Lane 1 only, ID probe): MAW alert 146949, main-break emergency repairs from 3:45 PM 11/30, ~6 hr estimate (~9:45 PM); discolored water, low or no pressure possible; no street; no boil advisory. ~7-8 mi SSW of South Campus and Danforth; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-30T22:40:00Z",
@@ -9147,11 +9165,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 11:40 AM CT 12/1 (Lanes 1 and 3): no longer listed on the City Water outages page (page time 10:30 AM 12/1); likely restored but not stated, so kept in monitoring. South City, Ring 2; no WashU asset; impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 1:40 PM CT 12/1 (Lane 1): Meramec St (Compton to Grand) no longer appears on the stlwater outages page (updated 1:30 PM). Likely restored, but the City has not confirmed it, so it stays in monitoring. South City, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-01T08:40:00Z",
       "id": "stlwater-stlouiscity-meramec-scompton-20261201",
-      "last_updated": "2026-12-01T17:40:00Z",
+      "last_updated": "2026-12-01T19:40:00Z",
       "location": "Meramec St between S Compton Ave and S Grand Blvd, St. Louis City (Dutchtown / Mount Pleasant, south City)",
       "ring": 2,
       "single_source": false,
@@ -9201,11 +9219,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 12:45 PM CT 12/1 (Lane 1, stlwater.com/outages page stamped 12:30 PM): four outages starting ~11:09-11:15 AM 12/1, likely one shutdown near the tracked Prairie & MLK hydrant job; ETRs 11:13-11:15 PM 12/1 (Cass, Prairie) and 3:09 AM 12/2 (MLK); Aldine no times. No boil advisory. ~1.8-2 mi ENE of Medical Campus; not on a Ring 1 corridor or Medical Campus feed as far as known. Impact none. Lane 3 saw an older (10:30 AM) page version without these. Owner: Emergency Management (track only).",
+      "assessment": "Updated 1:40 PM CT 12/1 (Lane 1, stlwater outages page updated 1:30 PM): Prairie Ave (MLK to Aldine) and Cass Ave (Spring to Prairie) now listed separately, starting 11:15 and 11:13 AM with ETRs of 11:15 and 11:13 PM tonight. MLK (Vandeventer to Prairie) still shows 3:09 AM 12/2; Aldine (Spring to Prairie) has no times. North City, Ring 2, ~3+ mi NE of Medical Campus, separate mains. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-01T18:45:00Z",
       "id": "stlwater-stlouiscity-mlk-vandeventer-prairie-20261201",
-      "last_updated": "2026-12-01T18:45:00Z",
+      "last_updated": "2026-12-01T19:40:00Z",
       "location": "MLK Dr between N Vandeventer Ave and Prairie Ave; Prairie Ave between MLK and Aldine; Cass Ave between N Spring and Prairie; Aldine Ave between Spring and Prairie; St. Louis City (Vandeventer / JeffVanderLou area)",
       "ring": 2,
       "single_source": true,
@@ -9523,11 +9541,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 10:40 AM CT 12/1 (Lanes 1 and 3, stlwater.com outage table stamped 10:30 AM 12/1): Parker Ave (Sublette-Brannon) still listed out of service since 2:53 PM 11/30, crews working; 10:53 PM 11/30 ETR passed ~12 hr ago, no new estimate; no boil advisory. South City, ~2.5-4 mi from Danforth/South Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 1:40 PM CT 12/1 (Lane 1): Parker Ave (Sublette to Brannon) still listed on the stlwater outages page (updated 1:30 PM), now ~15 hr past its 10:53 PM 11/30 ETR. South City, Ring 2, ~3 mi S of Danforth; not on a Ring 1 corridor. Impact none. Resolve when dropped from the outages page. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-30T21:40:00Z",
       "id": "stlwater-stlouiscity-parker-brannon-20261130",
-      "last_updated": "2026-12-01T16:40:00Z",
+      "last_updated": "2026-12-01T19:40:00Z",
       "location": "Parker Ave between Sublette Ave and Brannon Ave, St. Louis City (south City)",
       "ring": 2,
       "single_source": false,
