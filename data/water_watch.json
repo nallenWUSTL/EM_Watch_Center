@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "10:40 AM CT 12/1 four-lane run. New: City Water outage MLK Dr (Penrose-Annie Malone), north City, from 10:25 AM, ETR 4:25 PM (Ring 2, none); MAW 12/1 morning main breaks 147050/147051 (County, unlocated), 147055 Ballwin, 147052 Manchester, 147054 Town & Country, 147057 Bellefontaine Neighbors, 147058 Florissant (all Ring 2, none); Ring 3: MAW Joplin 147059/147062, IAW Lincoln 147053, Bolingbrook 147046. Updates: Du Quoin E Park St lifted 12/1 (resolved); IAW Dunlap lift 147060 (146915 to monitoring); Parker Ave still out past ETR; Clayton 146820 still posted. Bismarck MO lift still not reported. KFVS list now stamped 12/1. MAW probe: newest IDs end between 147080 and 147085; gaps 147036-147044 partly and 147066-147079 partly unprobed; amwater.com alerts list returned empty. Not reached: MO DNR (no data), MSD, Kirkwood, MoDOT, Med Campus Facilities, BJC, Cortex/Loop/Forest Park pages, Reddit and X (blocked), Facebook, claytonmo.gov (error). Counts: 363 open + 46 monitoring.",
-    "open_count": 409,
-    "run_at": "2026-12-01T16:40:00Z",
-    "top_incident": "No new Ring 1 incident. Carried: MAW Clayton 146820 main break (from 11/29, re-verified still posted 10:35 AM 12/1, no street; impact possible, low) and City Water main-repair work order N Kingshighway & Cabanne (still listed 10:30 AM 12/1; impact possible, low). No boil order in St. Louis City or County."
+    "note": "11:40 AM CT 12/1 four-lane run. New: IAW Glen Ellyn 147089 (Ring 3, none). Updates: Meramec St and Union Blvd/W Florissant City outages dropped from stlwater.com outages page (kept monitoring, restoration not stated); Tao Tennis chilled-water notice runs 11/25-12/7; MLK Dr outage still ETR 4:25 PM; Parker Ave still listed ~13 hr past ETR; Clayton 146820 still posted. Bismarck MO lift still unconfirmed. MAW newest live ID ~147089; IDs 147080-147084 not opened. Old undated stlwater.com ?p=9725 page still says an August advisory is in effect (lifted 8/18 per City notice; stale). Not reached: MO DNR dataset, MSD, Kirkwood, MoDOT, BJC, Cortex/Loop/Forest Park, amwater.com alerts list (empty/error), Reddit/X. Counts: 364 open + 46 monitoring.",
+    "open_count": 410,
+    "run_at": "2026-12-01T17:40:00Z",
+    "top_incident": "No new Ring 1 incident. Carried: MAW Clayton 146820 main break (from 11/29, still posted 11:35 AM 12/1, no street; impact possible, low), City Water main-repair N Kingshighway & Cabanne (still listed; impact possible, low), WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -791,6 +791,24 @@
       ],
       "status": "resolved",
       "title": "Illinois American Water planned valve replacement with boil order on restoration, East St. Louis, IL (alert 144868)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 11:40 AM CT 12/1 (Lane 1 only, ID probe): main break from 11:00 AM 12/1, ~4 hr repair estimate, boil order once service is restored. ~280 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-01T17:40:00Z",
+      "id": "ilaw-glenellyn-unlocated-20261201",
+      "last_updated": "2026-12-01T17:40:00Z",
+      "location": "Glen Ellyn, IL (DuPage County, Chicago area; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147089"
+      ],
+      "status": "open",
+      "title": "Illinois American Water main break with boil order on restoration, Glen Ellyn, IL (alert 147089)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
     },
@@ -9089,16 +9107,16 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 6:40 AM CT 12/1 (Lanes 1 and 3): no longer on the stlwater.com outage table stamped 6:30 AM 12/1, ahead of its 9:17 AM ETR. Likely restored but no restoration notice, so moved to monitoring, not resolved. No boil advisory. South City, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:40 AM CT 12/1 (Lanes 1 and 3): no longer listed on the City Water outages page (page time 10:30 AM 12/1); likely restored but not stated, so kept in monitoring. South City, Ring 2; no WashU asset; impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-01T08:40:00Z",
       "id": "stlwater-stlouiscity-meramec-scompton-20261201",
-      "last_updated": "2026-12-01T12:40:00Z",
+      "last_updated": "2026-12-01T17:40:00Z",
       "location": "Meramec St between S Compton Ave and S Grand Blvd, St. Louis City (Dutchtown / Mount Pleasant, south City)",
       "ring": 2,
       "single_source": false,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages/"
       ],
       "status": "monitoring",
       "title": "City of St. Louis Water Division service outage, Meramec St between S Compton Ave and S Grand Blvd (south City)",
@@ -9997,11 +10015,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 12:45 AM CT 12/1 (Lane 1): both Union Blvd rows (Brown-W Florissant and Geraldine-Bircher) no longer on the stlwater.com outage table refreshed 12:30 AM 12/1, ahead of the 9:41 PM 12/1 ETR. Likely restored, but the City table has dropped and re-listed rows (Parker Ave), so moved to monitoring, not resolved. No boil advisory. No WashU asset; impact none. Resolve after a second run without the rows. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:40 AM CT 12/1 (Lanes 1 and 3): Union Blvd / W Florissant outages no longer listed on the City Water outages page (page time 10:30 AM 12/1); likely restored but not stated, so kept in monitoring. North City, Ring 2; no WashU asset; impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-01T05:45:00Z",
       "id": "stlwater-stlouiscity-union-brown-wflorissant-20261123",
-      "last_updated": "2026-12-01T06:45:00Z",
+      "last_updated": "2026-12-01T17:40:00Z",
       "location": "Union Blvd between Brown Ave and W Florissant Ave, St. Louis City (north City); companion outage row on Union between Geraldine and Bircher (no times)",
       "ring": 2,
       "single_source": true,
@@ -10053,16 +10071,16 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 2:40 AM CT 12/1 (Lane 1): Union Blvd (Brown-W Florissant) not on the stlwater.com outage table at 12:30 AM or 2:30 AM 12/1, ahead of its 9:41 PM 12/1 ETR. Likely restored but not confirmed; moved to monitoring. North City; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:40 AM CT 12/1 (Lanes 1 and 3): no longer listed on the City Water outages page (page time 10:30 AM 12/1); likely restored but not stated, so kept in monitoring. North City, Ring 2; no WashU asset; impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-24T00:45:00Z",
       "id": "stlwater-stlouiscity-unionblvd-wflorissant-20261123",
-      "last_updated": "2026-12-01T08:40:00Z",
+      "last_updated": "2026-12-01T17:40:00Z",
       "location": "Union Blvd between Brown Ave and West Florissant Ave, St. Louis City (north City)",
       "ring": 2,
       "single_source": false,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages/"
       ],
       "status": "monitoring",
       "title": "City Water outage, Union Blvd between Brown Ave and West Florissant Ave",
@@ -10089,16 +10107,16 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 2:40 AM CT 12/1 (Lane 1): Union Blvd (Geraldine-Bircher) not on the stlwater.com outage table at 12:30 AM or 2:30 AM 12/1. Likely restored but not confirmed; moved to monitoring. North City; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:40 AM CT 12/1 (Lanes 1 and 3): Union Blvd / W Florissant outages no longer listed on the City Water outages page (page time 10:30 AM 12/1); likely restored but not stated, so kept in monitoring. North City, Ring 2; no WashU asset; impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-24T21:45:00Z",
       "id": "stlwater-stlouiscity-wflorissant-union-geraldine-20261124",
-      "last_updated": "2026-12-01T08:40:00Z",
+      "last_updated": "2026-12-01T17:40:00Z",
       "location": "Union Blvd between Geraldine Ave and Bircher Blvd, near W Florissant Ave, St. Louis City (north City)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages/"
       ],
       "status": "monitoring",
       "title": "City Water outage, Union Blvd between Geraldine Ave and Bircher Blvd (W Florissant & Union)",
@@ -10203,11 +10221,11 @@
       "affected_assets": [
         "Danforth Campus"
       ],
-      "assessment": "Updated 10:45 AM CT 11/30 (Lane 3): WashU Facilities notice (dated 11/20, now at facilities.wustl.edu) gives the fire lane and sidewalk closure west of the Tao Tennis Courts as Nov 25 - Dec 7 for chilled-water leak repair. Campus chilled water, not potable supply; main effect is fire-lane access and pedestrian detour on Danforth through Dec 7. Impact possible (low). Recommend EM/WUPD note fire-lane closure for emergency access routing until Dec 7. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 11:40 AM CT 12/1 (Lane 3): WashU Facilities notice now gives 11/25-12/7 for the chilled-water leak repair with fire lane and sidewalk closure west of the Tao Tennis Courts. Chilled water, not potable; fire-lane closure is the EM-relevant effect (apparatus access). Impact possible, low. Action: confirm alternate fire access with Facilities and WUPD through 12/7. Owner: Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-11-20T21:45:00Z",
       "id": "washufacilities-danforth-taotennis-chilledwater-20261120",
-      "last_updated": "2026-11-30T16:45:00Z",
+      "last_updated": "2026-12-01T17:40:00Z",
       "location": "Fire lane and sidewalk just west of the Tao Tennis Courts, Danforth Campus (no street or cross street published)",
       "ring": 1,
       "single_source": true,
