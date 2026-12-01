@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:45 PM CT 11/30 four-lane run. Nothing new. stlwater.com outages refreshed 8:30 PM 11/30: Parker Ave still out (ETR 10:53 PM); Partridge/Veronica dropped (moved to monitoring); hydrants S Grand/Russell, Prairie/MLK, Potomac/Michigan and N Kingshighway/Cabanne, Keokuk/S Spring work orders still listed; City Current Advisories empty. MAW 146820 Clayton unchanged. ID probe 146970, 146977, 146980, 146986, 146990, 146995, 147000 empty via WebFetch; 146987-146989, 146991-146994, 146996-146999 not effectively checked (curl empty). KFVS list unchanged since 11/25. Bridgeton/Maryland Heights/Earth City MAW boil advisory reposts still undated (one says lifted 8 AM Monday); not ingested. WashU Emergency no active alerts; Danforth/Med Campus Facilities no water notices; Tao Tennis chilled-water repair unchanged through 12/7. No social posts dated 11/29-30. Not reached: MSD, MO DNR, Kirkwood, MAW boil page, BJC/Cortex/Loop/Forest Park/MoDOT, KSDK/KMOV/Post-Dispatch/STLPR, municipal pages.",
-    "open_count": 392,
-    "run_at": "2026-12-01T02:45:00Z",
-    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29; still posted ~8:45 PM CT 11/30, ~33 hr after start (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth; likely stale. No boil order in St. Louis City or County."
+    "note": "9:45 PM CT 11/30 four-lane run. New: MAW Town and Country investigation 146966 (Ring 2, none); MAW 'Peverly Farms' hydrant flushing 146957 12/1-12/2 (location unconfirmed); IAW Pekin 146963 and Mt. Prospect 146971/146969 boil orders (Ring 3). MAW 146820 Clayton unchanged; 146955 County start 6:30 PM, ~11:45 PM finish. stlwater.com refreshed 9:30 PM: Parker Ave still out (ETR 10:53 PM), hydrant orders unchanged, Current Advisories empty. ID probe: live alerts to ~146972; 146973-146977, 146980, 146985, 146987-146999, 147001-147005, 147010, 147015, 147020 empty. KFVS list last updated 11/25 (New Madrid Co. Water Dist. #2 and Millstone Water District items noted, not ingested). Bridgeton/Maryland Heights/Earth City MAW boil advisory reposts still undated; not ingested. KSDK Ferguson/Haplin Dr break story unreadable and undated; not ingested. WashU Emergency no active alerts; Facilities: Tao Tennis chilled-water repair unchanged through 12/7. No social posts dated 11/29-30. Not reached: MAW alerts index and boil page (errors), MO DNR, MSD, Kirkwood, BJC/Cortex/Loop/Forest Park/MoDOT pages.",
+    "open_count": 396,
+    "run_at": "2026-12-01T03:45:00Z",
+    "top_incident": "Carried Ring 1: MAW main break, Clayton (alert 146820), emergency repairs from 12:00 PM 11/29; still posted ~9:45 PM CT 11/30, ~34 hr after start (no street, no completion text, no boil advisory); impact possible (low) for West/South Campus, 6200 Forsyth; likely stale. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -1062,6 +1062,25 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 9:45 PM CT 11/30 (Lane 1 only, ID probe): alert 146971, emergency repair with boil order from 8:45 PM 11/30; separate leak investigation 146969. ~280 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-01T03:45:00Z",
+      "id": "ilaw-mtprospect-unlocated-20261130",
+      "last_updated": "2026-12-01T03:45:00Z",
+      "location": "Mt. Prospect, IL (Cook County, Chicago area; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/146971",
+        "https://alertsdetail.awapps.com/alert/146969"
+      ],
+      "status": "open",
+      "title": "Illinois American Water emergency repair with boil order, Mt. Prospect, IL (alerts 146971, 146969)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Resolved 10:10 AM CT 11/13 (Lane 1): IAW alert 145008 posts the Pekin boil order lift; 144869 is the only tracked Pekin event, so treated as its lift. ~150 mi NNE; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Low",
       "first_seen": "2026-11-12T17:50:00Z",
@@ -1114,6 +1133,24 @@
       ],
       "status": "resolved",
       "title": "Illinois American Water boil order, Pekin, IL (alert 146298)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 9:45 PM CT 11/30 (Lane 1 only, ID probe): alert 146963, main break from 5:45 PM 11/30, boil order once service is restored. ~150 mi NNE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-01T03:45:00Z",
+      "id": "ilaw-pekin-unlocated-20261130",
+      "last_updated": "2026-12-01T03:45:00Z",
+      "location": "Pekin, IL (Tazewell County; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/146963"
+      ],
+      "status": "open",
+      "title": "Illinois American Water main break with boil order on restoration, Pekin, IL (alert 146963)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
     },
@@ -2414,11 +2451,11 @@
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton portion)"
       ],
-      "assessment": "Updated 8:45 PM CT 11/30 (Lane 1 re-opened the alert page): MAW 146820 still posted unchanged, ~33 hr after its 12:00 PM 11/29 start (~6 hr estimate); no street, end time or Last Updated; no boil advisory. No news, municipal, social or institutional item locates it (Lanes 2-4); WashU Emergency no active alerts; Danforth and Med Campus Facilities no water notices. Likely stale, not closed by MAW. Impact possible (low) for West/South Campus and 6200 Forsyth if near central Clayton. Action: Facilities confirm no pressure or discoloration at West Campus/6200 Forsyth; resolve when dropped from MAW alerts. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 9:45 PM CT 11/30 (Lane 1 re-opened the alert page): MAW 146820 still posted unchanged, ~34 hr after its 12:00 PM 11/29 start (~6 hr estimate); no street, end time or Last Updated; no boil advisory. No news, municipal, social or institutional item locates it (Lanes 2-4); WashU Emergency no active alerts; Danforth and Med Campus Facilities no water notices. Likely stale, not closed by MAW. Impact possible (low) for West/South Campus and 6200 Forsyth if near central Clayton. Action: Facilities confirm no pressure or discoloration at West Campus/6200 Forsyth; resolve when dropped from MAW alerts. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-11-29T18:40:00Z",
       "id": "maw-clayton-unlocated-20261129",
-      "last_updated": "2026-12-01T02:45:00Z",
+      "last_updated": "2026-12-01T03:45:00Z",
       "location": "Clayton, MO (St. Louis County; street not published by utility)",
       "ring": 1,
       "single_source": true,
@@ -6814,6 +6851,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 9:45 PM CT 11/30 (Lane 1 only, ID probe): MAW alert 146966, investigation of a possible service issue, low or no pressure possible; no street, start or end time; no boil advisory. Separate ID from tracked 146943 (main break, 2:45 PM 11/30), possibly related. ~7-8 mi W of West Campus; no WashU asset; no Ring 1 corridor. Impact none. No news or social corroboration (Lanes 2, 4). Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-01T03:45:00Z",
+      "id": "maw-townandcountry-investigation-20261130",
+      "last_updated": "2026-12-01T03:45:00Z",
+      "location": "Town and Country, MO (west-central St. Louis County; street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/146966"
+      ],
+      "status": "open",
+      "title": "Missouri American Water service investigation, Town and Country — possible low/no pressure (alert 146966)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 11:40 AM CT 11/4 (Lane 1 only): MAW alert 143982, main-break repairs began 10:30 AM CT 11/4, ~6 hr estimate (~4:30 PM); no street; no boil advisory. ~9-11 mi W of West Campus and Danforth (estimate); different pressure zone; no WashU asset; no Ring 1 corridor. Impact none. No news or social corroboration (Lanes 2, 4). Monitor; resolve when dropped from MAW index. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-04T17:40:00Z",
@@ -7081,6 +7136,24 @@
       "title": "Missouri American Water main break, University City — emergency repairs (alert 146193)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 9:45 PM CT 11/30 (Lane 1 only, ID probe): MAW alert 146957, routine hydrant flushing 8 AM 12/1 to 3 PM 12/2, crews 7 AM-5 PM; no municipality or street. Location not confirmed; carried as Ring 2 by default. Routine flushing may cause brief discoloration only. No WashU asset identified. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-01T03:45:00Z",
+      "id": "maw-unlocated-peverlyfarms-flushing-20261201",
+      "last_updated": "2026-12-01T03:45:00Z",
+      "location": "Peverly Farms (municipality not published; location unconfirmed)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/146957"
+      ],
+      "status": "open",
+      "title": "Missouri American Water planned hydrant flushing, 'Peverly Farms', Dec 1-2 (alert 146957)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
     },
     {
       "affected_assets": [],
