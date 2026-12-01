@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "3:45 PM CT 12/1 four-lane run. New (Ring 3, impact none): MAW Joplin planned work 12/2 (147116), MAW Jefferson City hydrant replacement 12/2 (147122), IAW Pontiac planned valve replacement with boil order 12/2 (147117). Resolved: IAW Pekin 146963 (lift 147119). Out-of-region IDs 147114-147122 accounted for; 147123+ empty, start next probe at 147123. KFVS list: New Madrid CWD2, Millstone, Dunklin PWSD3, Anniston still listed; Cape Girardeau absent (already monitoring); Bismarck lift still unconfirmed. Jan 2026 Yahoo/FOX 2 story (U City Linden/Pershing) is stale; not 147082. WashU Alert no active alerts; Facilities newest 11/20; Med Campus facilities outages newest 11/23, nothing water. Not reached: City Water outages.php/wateroos.php (failed twice; Kingshighway/Cabanne and other City items unconfirmed), MAW alerts index (empty render) and boil page, MO DNR, MSD, BJC/Cortex/Loop/Forest Park/MoDOT sites, Reddit/X/Facebook (blocked).",
-    "open_count": 417,
-    "run_at": "2026-12-01T21:45:00Z",
-    "top_incident": "No new Ring 1 incident. Carried: MAW University City investigation 147082 (Ring 1, possible, low confidence, no street; still posted unchanged), MAW Clayton 146820 main break (since 11/29, still posted, likely stale), City Water N Kingshighway & Cabanne main repair, WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7. No boil order in St. Louis City or County."
+    "note": "4:40 PM CT 12/1 four-lane run. New (Ring 2, impact none): MAW Hillsdale main break 147125 (4 PM, ~6 hr), MAW Maryland Heights 147123 and Ellisville 147124 (dates on alerts garbled). 147126 Noblesville IN out of region; 147127-147132 empty, start next probe at 147127. City shutoffs MLK/Penrose and Parker/Brannon still listed (already tracked). stlwater.com ?p=9725 undated boil-advisory page matches the Aug 17 Chain of Rocks event: stale. KFVS list unchanged (Dunklin PWSD3, New Madrid CWD2, Anniston, Millstone active); Bismarck and Cape Girardeau lifts still unconfirmed. WashU Alert none; Facilities newest 11/20; Med Campus newest 11/23. Not reached: Reddit, X, Facebook (blocked); MSD, MO DNR, BJC/Cortex/Loop/MoDOT pages not opened directly.",
+    "open_count": 418,
+    "run_at": "2026-12-01T22:40:00Z",
+    "top_incident": "No new Ring 1 incident; no boil order in St. Louis City or County. Resolved: City Water N Kingshighway & Cabanne main repair (completed per stlwater.com). Carried: MAW University City investigation 147082 (Ring 1, possible, no street, unchanged), MAW Clayton 146820 main break (since 11/29, still posted, likely stale), WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7."
   },
   "incidents": [
     {
@@ -2853,6 +2853,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 4:40 PM CT 12/1 (Lane 1 only, ID probe): main-break repair; alert text gives 'November 1st 4:00 pm' to 10:00 pm, likely 12/1 (not confirmed); no boil order. ~15 mi W of Danforth; Tyson on well water; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-01T22:40:00Z",
+      "id": "maw-ellisville-unlocated-20261201",
+      "last_updated": "2026-12-01T22:40:00Z",
+      "location": "Ellisville, MO (west St. Louis County; street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147124"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break repair, Ellisville (alert 147124)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 12:35 AM CT 11/10 (Lane 1 only, found by ID probe): MAW alert 144360, main-break repair began 9:20 PM 11/7, ~4 hr estimate, still posted with no completion text; no boil advisory (MO DNR none in St. Louis City/County). ~15 mi W of Danforth (estimate); Tyson on well water; no WashU asset; no Ring 1 corridor. Impact none. No news or social corroboration (Lanes 2, 4). Monitor; resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-10T06:35:00Z",
@@ -3799,6 +3817,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Hazelwood — emergency repairs (alert 146462)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 4:40 PM CT 12/1 (Lane 1 only, ID probe): main-break repairs from 4:00 PM 12/1, ~6 hr estimate (~10 PM); possible discoloration, low pressure or no water; no boil order. ~3 mi NNE of North Campus / Danforth; MAW County system, not a Ring 1 corridor; no WashU asset in Hillsdale. Impact none. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-01T22:40:00Z",
+      "id": "maw-hillsdale-unlocated-20261201",
+      "last_updated": "2026-12-01T22:40:00Z",
+      "location": "Hillsdale, MO (north-central St. Louis County near Normandy; street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147125"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Hillsdale — emergency repairs (alert 147125)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -4767,6 +4803,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water emergency repairs, Maryland Heights — discolored water / low pressure (alerts 146079, 146081)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 4:40 PM CT 12/1 (Lane 1 only, ID probe): emergency repairs; alert text gives 'November 1st 4:00 pm' to 10:00 pm, likely a template error for 12/1 (not confirmed); no boil order. ~10+ mi NW of Danforth; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-01T22:40:00Z",
+      "id": "maw-marylandheights-unlocated-20261201",
+      "last_updated": "2026-12-01T22:40:00Z",
+      "location": "Maryland Heights, MO (St. Louis County; street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147123"
+      ],
+      "status": "open",
+      "title": "Missouri American Water emergency repairs, Maryland Heights (alert 147123)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -9052,21 +9106,21 @@
       "affected_assets": [
         "Medical Campus (north approach via Kingshighway)"
       ],
-      "assessment": "New 11:45 PM CT 11/30 (Lane 1 only): stlwater.com work-order table lists a main repair at N Kingshighway & Cabanne opened 2:13 PM 11/24; no outage row, no restoration time, no boil advisory. First seen this run though days old. On the Kingshighway Ring 1 corridor north of the Medical Campus; City Water Division serves the Med Campus, but no evidence of pressure loss there. Impact possible (low): lane restrictions on a north approach to the Medical Campus; potable-water effect unlikely. Action: Medical Campus Ops note for routing; Facilities report any low pressure or discoloration on the Med Campus. Resolve when dropped from the work-order table. Owner: Medical Campus Ops / Emergency Management.",
+      "assessment": "Resolved 4:40 PM CT 12/1 (Lane 3): stlwater.com outages page now lists the N Kingshighway & Cabanne main repair (opened 11/24) under completed recent repairs, no longer active. No service outage or boil advisory was ever posted. Medical Campus north approach no longer affected. Impact none going forward. Owner: Emergency Management (closed).",
       "confidence": "Low",
       "first_seen": "2026-12-01T05:45:00Z",
       "id": "stlwater-stlouiscity-kingshighway-cabanne-20261124",
-      "last_updated": "2026-12-01T05:45:00Z",
+      "last_updated": "2026-12-01T22:40:00Z",
       "location": "N Kingshighway Blvd & Cabanne Ave, St. Louis City (just north of Delmar; ~1.2-1.5 mi N of Medical Campus)",
       "ring": 1,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages/"
       ],
-      "status": "open",
+      "status": "resolved",
       "title": "City Water main-repair work order, N Kingshighway Blvd & Cabanne Ave (north of Delmar)",
       "utility": "City of St. Louis Water Division",
-      "washu_impact": "possible"
+      "washu_impact": "none"
     },
     {
       "affected_assets": [],
@@ -9447,21 +9501,22 @@
       "affected_assets": [
         "Medical Campus (northern access via Kingshighway)"
       ],
-      "assessment": "Updated 12:45 AM CT 11/25 (Lanes 1 and 3, stlwater.com outages page updated 12:30 AM): still listed only as a main-repair work order from 2:13 PM 11/24; not in the current service-outage table. ~1.5 mi N of the Medical Campus on the Kingshighway corridor. Impact possible (low): lane impacts on the Kingshighway route to the Medical Campus; no service outage posted. Resolve when dropped from work orders. Owner: Medical Campus Ops / Emergency Management.",
+      "assessment": "Resolved 4:40 PM CT 12/1 (Lane 3): stlwater.com outages page lists this main repair (opened 11/24) as completed; duplicate of stlwater-stlouiscity-kingshighway-cabanne-20261124. Impact none going forward. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-11-24T20:45:00Z",
       "id": "stlwater-stlouiscity-nkingshighway-cabanne-20261124",
-      "last_updated": "2026-11-25T06:45:00Z",
+      "last_updated": "2026-12-01T22:40:00Z",
       "location": "N Kingshighway Blvd & Cabanne Ave, St. Louis City (~1.3 mi N of Medical Campus, north of Delmar)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages.php",
+        "https://www.stlwater.com/outages/"
       ],
-      "status": "open",
+      "status": "resolved",
       "title": "City Water main-repair work order, N Kingshighway Blvd & Cabanne Ave",
       "utility": "City of St. Louis Water Division",
-      "washu_impact": "possible"
+      "washu_impact": "none"
     },
     {
       "affected_assets": [],
