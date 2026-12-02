@@ -1,0 +1,194 @@
+{
+  "bluf": "Posture Normal. No NWS product covers St. Louis, no confirmed Ring 1 violence or threat naming WashU, and no outage at a WashU asset. Light rain is due from about 3 PM Thu into Fri morning, falling on a tree canopy still damaged by the Nov 25–26 snow. A heavier soaking (up to 1–1.5 in) follows Sat night to Mon, and West Campus basement archives are the exposed asset. End of term is the week's main load: classes end Dec 7 and finals start Dec 10. Federal funding lapses at 11 PM Dec 11 without a new stopgap.",
+  "briefing_url": "https://claude.ai/artifact/YKxYDTB523zevTzaeZ3t1V",
+  "date": "2026-12-02",
+  "dissents": [
+    {
+      "note": "Overrules the Weather lane's Sev 1/Monitor. Held at Sev 2 because there are no wind or severe products.",
+      "title": "Red Team underrate: storm-damaged trees and Thursday rain",
+      "verdict": "Adopted, modified"
+    },
+    {
+      "note": "Added at Sev 3/Low/This week. Red Team's Sev 4 rejected: no WashU-specific indicator. Vanderbilt facts verified.",
+      "title": "Red Team underrate: peer ransomware before finals",
+      "verdict": "Adopted, modified"
+    },
+    {
+      "note": "Undated stories excluded. Agrees with the Public Safety lane.",
+      "title": "Red Team overrate: Loop and CWE violent-crime hits",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Health lane relies on CDC national data and local data is silent. Kept at Sev 3/Medium with Low local confidence.",
+      "title": "Red Team overrate: Medical Campus flu surge",
+      "verdict": "Carried as dissent"
+    },
+    {
+      "note": "Ameren had >125k customers out Nov 26 (verified). No triggers met today. Low-cost step: confirm Medical Campus generator fuel and load tests before Sunday.",
+      "title": "Scenario: storm-driven Ring 1 power loss before finals",
+      "verdict": "Carried as scenario"
+    }
+  ],
+  "lanes_quiet": [
+    2
+  ],
+  "lookahead": [
+    {
+      "date": "2026-12-02",
+      "dow": "Wed",
+      "loads": "Blues home ~7 PM; women's basketball at Field House 7 PM",
+      "stacked": true,
+      "wx": "Dry, mild, low-mid 60s"
+    },
+    {
+      "date": "2026-12-03",
+      "dow": "Thu",
+      "loads": "Clark-Fox Forum 4 PM; AI talk; Dirt Nationals day 1; HFS patch deadline",
+      "stacked": true,
+      "wx": "Rain from ~3 PM; isolated storm 3–6 PM"
+    },
+    {
+      "date": "2026-12-04",
+      "dow": "Fri",
+      "loads": "Glade event 1–11 PM; SLAM Festive Friday; Planetarium Star Party; Wild Lights; Blues ~7 PM; Dirt Nationals (heaviest)",
+      "stacked": true,
+      "wx": "Showers early, then drying"
+    },
+    {
+      "date": "2026-12-05",
+      "dow": "Sat",
+      "loads": "Glade event 9 AM–11 PM; Dirt Nationals finale; finish pre-rain checks",
+      "stacked": true,
+      "wx": "Mostly dry, rain late"
+    },
+    {
+      "date": "2026-12-06",
+      "dow": "Sun",
+      "loads": "Glade event; Blues ~4 PM; UNLV anniversary",
+      "stacked": true,
+      "wx": "Widespread rain, possible storms, front late"
+    },
+    {
+      "date": "2026-12-07",
+      "dow": "Mon",
+      "loads": "Last day of classes; Wild Lights sensory night",
+      "stacked": false,
+      "wx": "Early rain, then dry and cooler"
+    },
+    {
+      "date": "2026-12-08",
+      "dow": "Tue",
+      "loads": "Reading days begin; Blues ~7 PM; women's basketball 7 PM; shutdown playbook target",
+      "stacked": true,
+      "wx": "Dry, cool"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "watch",
+      "summary": "No NWS products and no SPC risk. Rain Thu PM to Fri AM. Soaking rain Sat night to Mon, up to 1–1.5 in at the high end. Check West Campus basement and 6200 Forsyth drainage before Saturday. Rivers low, no earthquakes, no AQI alert."
+    },
+    {
+      "name": "Life-safety threats",
+      "pir": 2,
+      "status": "quiet",
+      "summary": "Nothing at threshold. Peer hoax and lockdown pattern into finals (Quinnipiac, Danville CC) plus December anniversaries. Refresh WUPD on recognizing swatting calls."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "watch",
+      "summary": "Early, above-normal national flu season (H1N1); local data silent. Vaccine, antiviral and stay-home messaging before finals. Measles background risk; Columbia ER exposure unconfirmed. No diversion."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "watch",
+      "summary": "Higher-ed ransomware (Vanderbilt BYOD, Rhysida affiliate) ahead of finals: check backups and VPN MFA. Spok paging gap Dec 1 resolved. Blue Line cut back to Forest Park–DeBaliviere through Dec 23. No utility outages."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "watch",
+      "summary": "No Ring 1 event over 5,000. Classes end Dec 7, reading days Dec 8–9, finals Dec 10–16. Forest Park Glade event Dec 4–6 (organizer and size unknown). Fri Dec 4 is the heaviest stack."
+    },
+    {
+      "name": "Policy, legal, funding",
+      "pir": 6,
+      "status": "watch",
+      "summary": "Federal funding lapses 11 PM Dec 11: refresh the shutdown playbook by Dec 8. Missouri pre-filing open (watch HB 91). HMGP forms comment period to Dec 30. State Department advisories not checked."
+    }
+  ],
+  "posture": "Normal",
+  "published_at": "2026-12-02T12:00:40Z",
+  "run_note": "Charter read OK (rev 10). Run 05:53–~06:00 CT. All seven lanes reported. No item met a charter reporting threshold. Sev 4 Red Team items re-verified by the supervisor.",
+  "title": "WashU EM Daily Intelligence Briefing, December 2, 2026",
+  "today_items": [
+    {
+      "action": "Limb sweep over walkways, parking and transit stops before 3 PM Thu. Tyson crews avoid working under damaged trees Thu evening.",
+      "confidence": "Medium",
+      "likelihood": "Medium",
+      "owner": "Facilities; EHS",
+      "pir": 1,
+      "rank": 1,
+      "severity": 2,
+      "source": "https://www.firstalert4.com/2026/12/01/tree-service-owner-says-winter-weather-caused-widespread-damage-st-louis-area/",
+      "title": "Thursday rain on storm-damaged tree canopy",
+      "ttd": "Today"
+    },
+    {
+      "action": "Confirm the speaker, attendance and whether an event security plan exists.",
+      "confidence": "Medium",
+      "likelihood": "Medium",
+      "owner": "WUPD; Communications",
+      "pir": 5,
+      "rank": 2,
+      "severity": 2,
+      "source": "https://happenings.washu.edu",
+      "title": "Clark-Fox Forum talk, Thu Dec 3, 4–5 PM (single-source)",
+      "ttd": "Today"
+    },
+    {
+      "action": "Sweep for HFS and TYPO3 installs, including lab and departmental servers, and patch or isolate them.",
+      "confidence": "High",
+      "likelihood": "Low–Medium",
+      "owner": "Information Security (notify EM)",
+      "pir": 4,
+      "rank": 3,
+      "severity": 2,
+      "source": "https://securityaffairs.com/204439/security/u-s-cisa-adds-rejetto-http-file-server-and-typo3-cms-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+      "title": "CISA KEV adds Rejetto HFS (federal deadline Dec 3) and TYPO3",
+      "ttd": "Today"
+    },
+    {
+      "action": "Dining and campus markets check stock and pull lots CS26245L7, CS26246L7 and CS26247L7.",
+      "confidence": "Medium",
+      "likelihood": "Low",
+      "owner": "Student Affairs (Dining); EHS",
+      "pir": 3,
+      "rank": 4,
+      "severity": 2,
+      "source": "https://www.wdsu.com/article/kind-oats-honey-granola-recall-peanuts/74570804",
+      "title": "KIND Oats & Honey granola recall, undeclared peanut (single-source)",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "Sweep for hanging limbs over Danforth and Medical Campus walkways, parking and transit stops before Thursday's 3 PM rain, and keep Tyson crews out from under damaged trees.",
+  "unreachable": [
+    "api.weather.gov alerts (blocked)",
+    "forecast.weather.gov, SPC Day 1/3, WPC (stale cache)",
+    "AirNow",
+    "KSDK and FOX 2 crime pages",
+    "Post-Dispatch (paywall)",
+    "St. Louis County PD",
+    "CISA news page",
+    "St. Louis County flu report",
+    "CDC NWSS wastewater",
+    "travel.state.gov",
+    "FEMA press page",
+    "federalregister.gov",
+    "ABC17"
+  ]
+}
