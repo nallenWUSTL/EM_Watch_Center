@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:45 PM CT 12/1 four-lane run. stlwater.com outages page (updated 8:30 PM 12/1): no active main outages or boil advisories; same four work orders (S Grand/Russell, Prairie/MLK, Potomac/Michigan hydrants; Keokuk/S Spring main). ID probe: 147141, 147143-147149, 147152, 147155, 147165, 147170, 147180, 147200 empty; 147132 Camden NJ out of region; resume probe at 147136. 146820, 147082, 147135 still posted unchanged. Bismarck MO dropped from KFVS list, moved to monitoring. Undated MAW Bridgeton/Maryland Heights/Earth City boil advisory article (likely March 2026) not added. WashU emergency site no alert; Facilities and Med Campus Facilities no water items; U City news only leaf collection; City Water news newest 8/25. Not reached: Reddit (blocked), X, Facebook, Nextdoor, MAW alerts index (JS), MO DNR boil table, MSD, Kirkwood, MoDOT.",
-    "open_count": 417,
-    "run_at": "2026-12-02T02:45:00Z",
-    "top_incident": "No new Ring 1 incident; no boil order in St. Louis City or County. Carried: MAW Clayton main break 146820 (still posted ~57 hr after start, likely stale) and University City investigation 147082 (unchanged), WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7."
+    "note": "9:45 PM CT 12/1 four-lane run. stlwater.com wateroos (9:30 PM 12/1): no active main outages; MLK/Penrose and Parker/Brannon already resolved; four work orders (S Grand/Russell, Prairie/MLK, Potomac/Michigan hydrants; Keokuk/S Spring main) still listed. MAW 146820, 146283, 144021, 146125, 146193, 147082, 143300 still posted unchanged. New: MAW Ellisville 147135 (Ring 2, impact none). 147136 is a Peoria IL leak investigation (Peoria tracked). ID probe sparse: 147137-147140, 147142, 147150-147157 (sampled), 147160-147163, 147167, 147172, 147175, 147185, 147190, 147210, 147230, 147250 empty; resume full probe at 147137. MO DNR newest 11/5; MAW boil page none. KFVS list (16:10 UTC 12/1): no new items (New Madrid PWSD 2, Millstone already tracked). Metro Route 15 water-main reroute near IL-161/Lebanon, Ring 3, not added. WashU emergency site no alert; Facilities and Med Campus Facilities no new water items. Not reached: Reddit, X, Facebook, Nextdoor, MSD, Kirkwood, MoDOT, Clayton/Ladue/Brentwood municipal pages, Post-Dispatch (paywall).",
+    "open_count": 418,
+    "run_at": "2026-12-02T03:45:00Z",
+    "top_incident": "No new Ring 1 incident; no boil order in St. Louis City or County. Carried: MAW Clayton main break 146820 and University City investigation 147082 still posted unchanged (likely stale); WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7."
   },
   "incidents": [
     {
@@ -2867,6 +2867,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break repair, Ellisville (alert 147124)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 9:45 PM CT 12/1 (Lane 1 only, ID probe): alert 147135, main-break repair in Ellisville; no year, street, update time or boil order on the page. Separate ID from tracked 147124 (possibly the same event). ~15 mi W of Danforth; Tyson on well water; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-02T03:45:00Z",
+      "id": "maw-ellisville-unlocated-20261201b",
+      "last_updated": "2026-12-02T03:45:00Z",
+      "location": "Ellisville, MO (west St. Louis County; street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147135"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break repair, Ellisville (alert 147135)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
