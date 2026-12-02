@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "7:35 PM CT 12/1 four-lane run. stlwater.com outages page fresh (7:30 PM 12/1): no active water main outages; resolved MLK/Penrose, Parker/Brannon, MLK/Vandeventer-Prairie group. Work orders still listed: hydrants S Grand/Russell, Prairie/MLK, Potomac/Michigan; main repair Keokuk/S Spring (already tracked). ID probe: 147133 Bolingbrook lift (Bolingbrook events not tied, left unchanged), 147134 Huntington WV out of region, 147135 Ellisville (already tracked); 147136-147140, 147142, 147145, 147150, 147160 empty; resume probe at 147136. Stale headlines dated and dropped: Big Bend main replacement (2013), Overland boil order (2019), U City Linden/Pershing breaks (Jan 2026). Unverified undated KSDK boil-lift story (Clayton/Creve Coeur/U City/Overland/Olivette) likely archive. WashU Alert none; Facilities only Tao Tennis notice; U City news no water items; City Water news newest 8/25. Not reached: Reddit (blocked), X, Facebook, Nextdoor, MO DNR boil report, MSD, BJC, Cortex, Loop, MoDOT.",
+    "note": "8:45 PM CT 12/1 four-lane run. stlwater.com outages page (updated 8:30 PM 12/1): no active main outages or boil advisories; same four work orders (S Grand/Russell, Prairie/MLK, Potomac/Michigan hydrants; Keokuk/S Spring main). ID probe: 147141, 147143-147149, 147152, 147155, 147165, 147170, 147180, 147200 empty; 147132 Camden NJ out of region; resume probe at 147136. 146820, 147082, 147135 still posted unchanged. Bismarck MO dropped from KFVS list, moved to monitoring. Undated MAW Bridgeton/Maryland Heights/Earth City boil advisory article (likely March 2026) not added. WashU emergency site no alert; Facilities and Med Campus Facilities no water items; U City news only leaf collection; City Water news newest 8/25. Not reached: Reddit (blocked), X, Facebook, Nextdoor, MAW alerts index (JS), MO DNR boil table, MSD, Kirkwood, MoDOT.",
     "open_count": 417,
-    "run_at": "2026-12-02T01:45:00Z",
-    "top_incident": "No new Ring 1 incident; no boil order in St. Louis City or County. Carried: MAW University City investigation 147082 and Clayton main break 146820 (both still posted unchanged; 146820 ~2.5 days past its 6-hr estimate, likely stale), WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7."
+    "run_at": "2026-12-02T02:45:00Z",
+    "top_incident": "No new Ring 1 incident; no boil order in St. Louis City or County. Carried: MAW Clayton main break 146820 (still posted ~57 hr after start, likely stale) and University City investigation 147082 (unchanged), WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7."
   },
   "incidents": [
     {
@@ -45,18 +45,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 2:40 AM CT 12/1 (Lane 2 only, KMOV 11/30 2:54 PM): boil order in effect Mon 11/30 after a main break; officials expected to lift it Monday evening, lift not confirmed. ~60+ mi SW of Tyson; separate system; no WashU asset. Impact none. Resolve when lift reported. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 PM CT 12/1 (Lane 2): Bismarck no longer appears on the KFVS Heartland boil list (modified 16:10 UTC 12/1), consistent with the expected Monday-evening lift; lift not confirmed by the city or MO DNR, so moved to monitoring, not resolved. ~60+ mi SW of Tyson; separate system; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-12-01T08:40:00Z",
       "id": "bismarck-bismarckmo-merlest-20261130",
-      "last_updated": "2026-12-01T08:40:00Z",
+      "last_updated": "2026-12-02T02:45:00Z",
       "location": "Eastern Bismarck from Merle St, Sloan St and Loughboro Rd, Bismarck, MO (St. Francois County)",
       "ring": 3,
       "single_source": true,
       "sources": [
-        "https://www.firstalert4.com/2026/11/30/boil-order-place-eastern-part-bismarck-mo/"
+        "https://www.firstalert4.com/2026/11/30/boil-order-place-eastern-part-bismarck-mo/",
+        "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City of Bismarck, MO boil order after water main break, eastern Bismarck (Merle St, Sloan St, Loughboro Rd)",
       "utility": "City of Bismarck, MO (per mayor; utility not named)",
       "washu_impact": "none"
