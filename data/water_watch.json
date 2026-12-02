@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "3:45 PM CT 12/2 four-lane run: MAW/IAW ID probe 147304-147313 all outside St. Louis region (top live ID 147313; next probe 147314). Corrected IDs: 147277 is Bella Villa main break; Creve Coeur is investigation 147270 only; 147276 is Mt Laurel NJ. stlwater.com/outages no active outages (11:30 AM stamp). KFVS list modified 21:12 UTC, Missouri none, Du Quoin IL only. emergency.washu.edu no alerts; Facilities Tao Tennis notice unchanged. stlwater.com/?p=9725 'boil advisory' page is the stale Aug 17-18 advisory, not active. Social lane: no Dec signal, Reddit blocked. Not reached: MSD, Kirkwood, MO DNR, BJC/Cortex/Forest Park, KMOV/Post-Dispatch/STLPR, KSDK (errors).",
-    "open_count": 420,
-    "run_at": "2026-12-02T21:45:00Z",
-    "top_incident": "No new incidents. Carried Ring 1: MAW University City planned improvements Tue 12/8, 9 AM-3 PM (alert 147283), streets not published, impact possible; U City investigation 147082 still posted; MAW Clayton 146820/146283 (no streets, likely stale); Tao Tennis chilled-water fire-lane closure through 12/7. No boil order in St. Louis City or County."
+    "note": "4:45 PM CT 12/2 four-lane run: ID probe 147314-147327 (147314 Iowa, 147315 NJ, 147316 Maryland Heights, 147317 Florissant; 147318-147327 empty/placeholder; next probe 147328). All tracked Ring 1 MAW alerts re-opened, unchanged. stlwater.com/outages no active outages (11:30 AM stamp). KFVS list unchanged (21:12 UTC; Missouri none, Du Quoin IL only). Ste. Genevieve advisory found already lifted 12/1. emergency.washu.edu no alerts; Facilities Tao Tennis notice unchanged; Wallace Dr item appears finished but not confirmed. Social: no Dec signal; Reddit blocked; MAW alerts index returns no entries when fetched. Not reached: MSD, Kirkwood, MO DNR, BJC/Cortex/Forest Park/MoDOT, FOX 2/KSDK (stale index).",
+    "open_count": 422,
+    "run_at": "2026-12-02T22:45:00Z",
+    "top_incident": "No new Ring 1 incidents. New Ring 2: MAW Maryland Heights main break 147316 and Florissant main break 147317 (both from 4 PM 12/2, ~6 hr, no streets, impact none). Carried Ring 1: MAW University City planned improvements Tue 12/8, 9 AM-3 PM (147283), streets not published, impact possible; U City/Clayton/Richmond Heights alerts still posted (likely stale); Tao Tennis chilled-water fire-lane closure through 12/7. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -3787,6 +3787,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 4:45 PM CT 12/2 (Lane 1 only, ID probe): main-break emergency repairs from 4:00 PM 12/2, ~6 hr estimate (~10 PM); no street; no boil advisory. Separate from tracked 147251 (8 AM 12/2). ~10-12 mi N of North Campus/Danforth; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-02T22:45:00Z",
+      "id": "maw-florissant-unlocated-20261202b",
+      "last_updated": "2026-12-02T22:45:00Z",
+      "location": "Florissant, MO (north St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147317"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Florissant — emergency repairs (alert 147317)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 3:45 PM CT 11/26 (Lane 1 only, ID probe): MAW alert 146602, investigation of a possible service issue, low or no pressure possible; no street, times or boil advisory. ~35+ mi from Tyson (own well supply), farther from the campuses; separate system; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-11-26T21:45:00Z",
@@ -4968,6 +4986,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water emergency repairs, Maryland Heights (alert 147123)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 4:45 PM CT 12/2 (Lane 1 only, ID probe): main-break emergency repairs from 4:00 PM 12/2, ~6 hr estimate (~10 PM); low/no pressure or discoloration possible; no street; no boil advisory. ~10-12 mi WNW of Danforth/West Campus; no WashU asset; no Ring 1 corridor. Impact none. No news or social corroboration (Lanes 2-4). Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-02T22:45:00Z",
+      "id": "maw-marylandheights-unlocated-20261202",
+      "last_updated": "2026-12-02T22:45:00Z",
+      "location": "Maryland Heights, MO (west-central St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147316"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Maryland Heights — emergency repairs (alert 147316)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -8735,6 +8771,24 @@
       "status": "monitoring",
       "title": "City of Sedalia water shutoff for emergency hydrant and valve replacement, W Main St 1200-1500 blocks",
       "utility": "City of Sedalia",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New and resolved 4:45 PM CT 12/2 (Lane 2 only): Ste. Genevieve Herald/Sun Times News reports the storm-related citywide advisory lifted 2:00 PM 12/1 after testing; not previously tracked. ~55 mi S; separate system; no WashU asset. Impact none. Owner: Emergency Management (closed).",
+      "confidence": "Low",
+      "first_seen": "2026-12-02T22:45:00Z",
+      "id": "stegenevieve-stegenevieve-citywide-20261201",
+      "last_updated": "2026-12-02T22:45:00Z",
+      "location": "Citywide Ste. Genevieve, MO (Ste. Genevieve County; no streets named)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://suntimesnews.com/ste-gen-boil-water-order-lifted/"
+      ],
+      "status": "resolved",
+      "title": "City of Ste. Genevieve, MO citywide boil advisory after storm impacts (lifted Dec 1)",
+      "utility": "City of Ste. Genevieve, MO",
       "washu_impact": "none"
     },
     {
