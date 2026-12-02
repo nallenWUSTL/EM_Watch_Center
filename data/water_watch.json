@@ -1,9 +1,9 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "6:45 AM CT 12/2 four-lane run: nothing new in any lane; no incident records changed. Lane 1 re-opened MAW 146820 and 147082 (still posted, unchanged). ID probe: 147158-147162 and 147176-147180 all misses; next run resumes at 147181. stlwater.com/outages still the 10:30 AM 12/1 cached view (MLK/Penrose, Parker/Brannon active past ETR; Meramec, Union Blvd, Partridge/Veronica no longer listed but not confirmed resolved, left as recorded). City boil-advisory page none; ?p=9725 still the stale Aug 2026 page. MO DNR data.mo.gov feed: nothing since 10/26. emergency.washu.edu no active alerts; facilities.wustl.edu Tao Tennis notice unchanged. KFVS list (modified 16:10 UTC 12/1) unchanged; New Madrid, Millstone, Warsaw already tracked. Undated KSDK frozen-pipes story (Oakview Terrace, Maplewood) treated as old background, not recorded. Not reached: MAW alerts index list (JS), ILAW alerts page, claytonmo.gov news, MSD, BJC, Cortex, MoDOT. Social lane: nothing datable to 12/1-12/2.",
-    "open_count": 420,
-    "run_at": "2026-12-02T12:45:00Z",
+    "note": "7:45 AM CT 12/2 four-lane run: nothing new in any lane. stlwater.com/outages (updated 7:30 AM 12/2) now states no active water main outages and no boil advisories; 8 tracked City service-outage records resolved (Howard, Meramec, Partridge/Veronica, Riverview/Jordan, 4 Union Blvd/W Florissant). City hydrant/main work orders (S Grand/Russell, Prairie/MLK, Potomac/Michigan, Keokuk/S Spring) still listed, unchanged. MAW 146820 and 147082 re-opened, unchanged. ID probe 147181-147186 all misses; next run resumes at 147187. KFVS list unchanged (modified 16:10 UTC 12/1). MAW 12/1 cold-weather press release: expect more breaks in the next 24-72 hr. Unverified undated KSDK leads (south County break, I-44 spray, Clayton break) could not be opened; not recorded. Not reached: MO DNR boil page (server error), MAW alerts index (JS), ILAW, MSD, Kirkwood. emergency.washu.edu no active alerts.",
+    "open_count": 412,
+    "run_at": "2026-12-02T13:45:00Z",
     "top_incident": "No new Ring 1 incident; no boil order in St. Louis City or County. Carried unchanged: MAW Clayton main break 146820 (posted since 11/29, likely stale) and University City investigation 147082, both still posted; WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7."
   },
   "incidents": [
@@ -9043,18 +9043,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 11:45 AM CT 11/27 (Lane 1): no longer listed on the stlwater.com outage table (page stamped 11:30 AM 11/27), suggesting restoration; not confirmed by a notice, so kept in monitoring. Near north downtown; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 7:45 AM CT 12/2 (Lane 1): stlwater.com outages page (updated 7:30 AM 12/2) states no active water main outages; this outage is cleared. No WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-11-19T16:40:00Z",
       "id": "stlwater-stlouiscity-howard-19th-20261119",
-      "last_updated": "2026-11-27T17:45:00Z",
+      "last_updated": "2026-12-02T13:45:00Z",
       "location": "Howard St between N 19th St and N 20th St, St. Louis City (63106)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "monitoring",
+      "status": "resolved",
       "title": "City of St. Louis Water Division service outage, Howard St between 19th St and 20th St (near north downtown)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -9385,18 +9385,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 1:40 PM CT 12/1 (Lane 1): Meramec St (Compton to Grand) no longer appears on the stlwater outages page (updated 1:30 PM). Likely restored, but the City has not confirmed it, so it stays in monitoring. South City, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 7:45 AM CT 12/2 (Lane 1): stlwater.com outages page (updated 7:30 AM 12/2) states no active water main outages; Meramec St outage cleared. South City, Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-12-01T08:40:00Z",
       "id": "stlwater-stlouiscity-meramec-scompton-20261201",
-      "last_updated": "2026-12-01T19:40:00Z",
+      "last_updated": "2026-12-02T13:45:00Z",
       "location": "Meramec St between S Compton Ave and S Grand Blvd, St. Louis City (Dutchtown / Mount Pleasant, south City)",
       "ring": 2,
       "single_source": false,
       "sources": [
-        "https://www.stlwater.com/outages/"
+        "https://www.stlwater.com/outages.php"
       ],
-      "status": "monitoring",
+      "status": "resolved",
       "title": "City of St. Louis Water Division service outage, Meramec St between S Compton Ave and S Grand Blvd (south City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -9800,18 +9800,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 8:45 PM CT 11/30 (Lane 1): no longer listed on the stlwater.com outage table refreshed 8:30 PM 11/30; probably restored, but no completion text, so moved to monitoring, not resolved. Far north City; no WashU asset; no boil advisory. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 7:45 AM CT 12/2 (Lane 1): stlwater.com outages page (updated 7:30 AM 12/2) states no active water main outages; Partridge Ave outage cleared. Far north City; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-11-30T19:40:00Z",
       "id": "stlwater-stlouiscity-partridge-veronica-20261130",
-      "last_updated": "2026-12-01T02:45:00Z",
+      "last_updated": "2026-12-02T13:45:00Z",
       "location": "Partridge Ave between Veronica Ave and McLaran Ave, St. Louis City (Walnut Park area, far north City)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "monitoring",
+      "status": "resolved",
       "title": "City of St. Louis Water Division service outage, Partridge Ave between Veronica and McLaran (north City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -9985,18 +9985,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 5:45 PM CT 11/21 (Lane 1): outage no longer listed on the City outages page (stamped 4:30 PM 11/21); the restoration estimate of 1:19 AM 11/21 has passed and no boil order was posted. Restoration is not confirmed by the City, so this is moved to monitoring, not resolved. About 7-9 mi NE of North Campus; no WashU asset; impact none. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 7:45 AM CT 12/2 (Lane 1): stlwater.com outages page (updated 7:30 AM 12/2) states no active water main outages; Riverview Blvd outage cleared. No WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-11-20T21:45:00Z",
       "id": "stlwater-stlouiscity-riverview-jordan-20261120",
-      "last_updated": "2026-11-21T23:45:00Z",
+      "last_updated": "2026-12-02T13:45:00Z",
       "location": "Riverview Blvd between Jordan Ave and N Broadway, St. Louis City (far north City)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages"
+        "https://www.stlwater.com/outages.php"
       ],
-      "status": "monitoring",
+      "status": "resolved",
       "title": "City of St. Louis Water Division service outage, Riverview Blvd between Jordan Ave and Broadway (far north City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -10313,18 +10313,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 11:40 AM CT 12/1 (Lanes 1 and 3): Union Blvd / W Florissant outages no longer listed on the City Water outages page (page time 10:30 AM 12/1); likely restored but not stated, so kept in monitoring. North City, Ring 2; no WashU asset; impact none. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 7:45 AM CT 12/2 (Lane 1): stlwater.com outages page (updated 7:30 AM 12/2) states no active water main outages; Union Blvd / W Florissant outage cleared. North City, Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-12-01T05:45:00Z",
       "id": "stlwater-stlouiscity-union-brown-wflorissant-20261123",
-      "last_updated": "2026-12-01T17:40:00Z",
+      "last_updated": "2026-12-02T13:45:00Z",
       "location": "Union Blvd between Brown Ave and W Florissant Ave, St. Louis City (north City); companion outage row on Union between Geraldine and Bircher (no times)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages/"
+        "https://www.stlwater.com/outages.php"
       ],
-      "status": "monitoring",
+      "status": "resolved",
       "title": "City of St. Louis Water Division service outage, Union Blvd between Brown Ave and W Florissant Ave (north City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -10350,37 +10350,36 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 5:45 AM CT 11/25 (Lane 1, stlwater.com outages page stamped 5:30 AM 11/25): Union Blvd Brown to W Florissant outage still active; estimated restoration now listed as 12/1 9:41 PM. No boil advisory. North City, ~5-6 mi NE of the Medical Campus; no WashU asset; impact none. Resolve when dropped from the outage list. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 7:45 AM CT 12/2 (Lane 1): stlwater.com outages page (updated 7:30 AM 12/2) states no active water main outages; Union Blvd (Brown to I-70) outage cleared. North City, Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-11-17T18:40:00Z",
       "id": "stlwater-stlouiscity-unionblvd-brown-20261117",
-      "last_updated": "2026-11-25T11:45:00Z",
+      "last_updated": "2026-12-02T13:45:00Z",
       "location": "Union Blvd between Brown Ave and Hwy 70 (I-70), St. Louis City (north City)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages.php",
-        "https://www.stlwater.com/outages"
+        "https://www.stlwater.com/outages.php"
       ],
-      "status": "monitoring",
+      "status": "resolved",
       "title": "City of St. Louis Water service outage, Union Blvd between Brown Ave and I-70",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 11:40 AM CT 12/1 (Lanes 1 and 3): no longer listed on the City Water outages page (page time 10:30 AM 12/1); likely restored but not stated, so kept in monitoring. North City, Ring 2; no WashU asset; impact none. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 7:45 AM CT 12/2 (Lane 1): stlwater.com outages page (updated 7:30 AM 12/2) states no active water main outages; outage cleared. North City, Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-11-24T00:45:00Z",
       "id": "stlwater-stlouiscity-unionblvd-wflorissant-20261123",
-      "last_updated": "2026-12-01T17:40:00Z",
+      "last_updated": "2026-12-02T13:45:00Z",
       "location": "Union Blvd between Brown Ave and West Florissant Ave, St. Louis City (north City)",
       "ring": 2,
       "single_source": false,
       "sources": [
-        "https://www.stlwater.com/outages/"
+        "https://www.stlwater.com/outages.php"
       ],
-      "status": "monitoring",
+      "status": "resolved",
       "title": "City Water outage, Union Blvd between Brown Ave and West Florissant Ave",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -10405,18 +10404,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 11:40 AM CT 12/1 (Lanes 1 and 3): Union Blvd / W Florissant outages no longer listed on the City Water outages page (page time 10:30 AM 12/1); likely restored but not stated, so kept in monitoring. North City, Ring 2; no WashU asset; impact none. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 7:45 AM CT 12/2 (Lane 1): stlwater.com outages page (updated 7:30 AM 12/2) states no active water main outages; Union Blvd (Geraldine-Bircher) outage cleared. North City, Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-11-24T21:45:00Z",
       "id": "stlwater-stlouiscity-wflorissant-union-geraldine-20261124",
-      "last_updated": "2026-12-01T17:40:00Z",
+      "last_updated": "2026-12-02T13:45:00Z",
       "location": "Union Blvd between Geraldine Ave and Bircher Blvd, near W Florissant Ave, St. Louis City (north City)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages/"
+        "https://www.stlwater.com/outages.php"
       ],
-      "status": "monitoring",
+      "status": "resolved",
       "title": "City Water outage, Union Blvd between Geraldine Ave and Bircher Blvd (W Florissant & Union)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
