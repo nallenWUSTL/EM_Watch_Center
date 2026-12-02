@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "12:45 AM CT 12/2 four-lane run: no new or updated incidents. Lane 1 re-opened MAW 146820 and 147082 (both still posted, unchanged). ID probe was only spot checks (proxy blocks curl): 147149, 147155 and 147165 were empty, the highest populated ID is still 147136, and the next run resumes at 147150. Lanes 1 and 3 again read the cached stlwater.com outages view stamped 10:30 AM 12/1. It shows MLK/Penrose, Parker/Brannon and N Kingshighway/Cabanne, all three already resolved from the 7:30 PM 12/1 page, so none was reopened. Lane 2 got a KFVS Heartland list cached at 11/25 and the 11/30 KMOV Bismarck story, which adds nothing new; Bismarck stays in monitoring. emergency.washu.edu shows no water alert; Facilities Tao Tennis notice unchanged (11/25-12/7). City Water news has nothing newer than 8/25. Not reached: MO DNR boil report (did not load), MSD, Kirkwood, Post-Dispatch, STLPR, RFT, municipal pages, BJC, Med Campus Facilities, Cortex/Loop, MoDOT; social lane found nothing indexed overnight.",
+    "note": "1:45 AM CT 12/2 four-lane run: no new St. Louis-area incidents. Lane 1 re-opened MAW 146820 and 147082 (still posted, unchanged). The stlwater.com outages page, updated 1:30 AM 12/2, shows no active main outages. Its work-order list shows only tracked items (Keokuk/S Spring, Potomac/Michigan, Prairie/MLK, S Grand/Russell). Meramec, Partridge/Veronica and Union Blvd are no longer listed; they stay in monitoring. ID probe: 147137 is an IL Mt. Prospect boil order lift, so 146971 moved to monitoring. 147138-147143 were empty; next run resumes at 147138. Lane 3 read the cached 10:30 AM 12/1 outages view (MLK/Penrose, Parker/Brannon, N Kingshighway/Cabanne, all already resolved), so none was reopened. The KFVS list (modified 16:10 UTC 12/1) shows only the Du Quoin lift, already resolved; New Madrid CWD2 and Millstone are already tracked. stlwater.com/?p=9725 is a stale August boil-advisory page (lifted 8/18); do not escalate it. emergency.washu.edu and Facilities: no water alert. Not reached: MAW alerts index (dynamic), MO DNR, MSD, Kirkwood, FOX 2, KMOV, Post-Dispatch, STLPR, RFT, municipal pages. The social lane found nothing indexed.",
     "open_count": 419,
-    "run_at": "2026-12-02T06:45:00Z",
-    "top_incident": "No new Ring 1 incident; no boil order in St. Louis City or County. Carried unchanged: MAW Clayton main break 146820 (posted since 11/29, likely stale) and University City investigation 147082; WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7."
+    "run_at": "2026-12-02T07:45:00Z",
+    "top_incident": "No new Ring 1 incident; no boil order in St. Louis City or County. Carried unchanged: MAW Clayton main break 146820 (posted since 11/29, likely stale) and University City investigation 147082, both still posted; WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7."
   },
   "incidents": [
     {
@@ -1155,19 +1155,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 9:45 PM CT 11/30 (Lane 1 only, ID probe): alert 146971, emergency repair with boil order from 8:45 PM 11/30; separate leak investigation 146969. ~280 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "assessment": "Updated 1:45 AM CT 12/2 (Lane 1, ID probe): IAW alert 147137 posts a Mt. Prospect boil order lift (no street or times). Two Mt. Prospect events are open (146170 on 11/23, 146971 on 11/30), so the lift cannot be tied with certainty; most likely this newest event. Moved to monitoring, not resolved. ~280 mi NE; no WashU asset; impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-01T03:45:00Z",
       "id": "ilaw-mtprospect-unlocated-20261130",
-      "last_updated": "2026-12-01T03:45:00Z",
+      "last_updated": "2026-12-02T07:45:00Z",
       "location": "Mt. Prospect, IL (Cook County, Chicago area; streets not published)",
       "ring": 3,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/146971",
-        "https://alertsdetail.awapps.com/alert/146969"
+        "https://alertsdetail.awapps.com/alert/146969",
+        "https://alertsdetail.awapps.com/alert/147137"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Illinois American Water emergency repair with boil order, Mt. Prospect, IL (alerts 146971, 146969)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
