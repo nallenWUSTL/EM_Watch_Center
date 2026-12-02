@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "5:45 PM CT 12/1 four-lane run. New (Ring 2, impact none): MAW Wellston planned work 147128 (Thu 12/3 8 AM-2 PM). 147127 Fulton CA, 147129 Aberdeen, 147130 North Charleston out of region; 147131-147137 and 147140 empty, start next probe at 147131 (147138-147139 unchecked). stlwater.com outages page as fetched showed a 10:30 AM stamp (older than the 1:30 PM version seen last run, so likely cached): MLK/Penrose and Parker/Brannon still listed past ETR; Meramec/S Compton and MLK/Vandeventer not listed; statuses left unchanged pending a fresh page. KFVS list (modified 16:10 UTC) no longer shows Bismarck; lift unconfirmed, left open. WashU Alert none; Facilities newest 11/20 (facilities.washu.edu now redirects to facilities.wustl.edu); Med Campus newest 11/23; U City news flash no water items. No new local news or social reports. Not reached: Reddit (blocked), X, Facebook, Nextdoor; MO DNR boil report did not load; MSD, Kirkwood, BJC, Cortex, Loop, MoDOT not checked.",
-    "open_count": 419,
-    "run_at": "2026-12-01T23:45:00Z",
-    "top_incident": "No new Ring 1 incident; no boil order in St. Louis City or County. Carried: MAW University City investigation 147082 (Ring 1, possible, no street, still posted), MAW Clayton 146820 main break (since 11/29, still posted, likely stale), WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7."
+    "note": "6:45 PM CT 12/1 four-lane run. New: MAW Jefferson City investigation 147131 (Ring 3). ID probe: 147132 Camden NJ out of region; 147133-147135, 147138, 147139 empty; 147136, 147137, 147140+ unchecked; start next probe at 147133. 147128 Wellston (12/3) unchanged. stlwater.com outages page again stamped 10:30 AM 12/1 (likely cached): MLK/Penrose and Parker/Brannon listed past ETR; MLK/Vandeventer-Prairie, Prairie, Cass not listed; statuses left unchanged pending a fresh page. N Kingshighway/Cabanne main repair seen again, already tracked as resolved. KFVS list: New Madrid CWD#2 and Millstone WD already tracked; Bismarck still absent, lift unconfirmed. WashU Alert none; Facilities no new notices; U City civic alerts no water items. Undated headlines not tracked (fetch failed): Big Bend Blvd closed for repair (would be Ring 1 if current), Overland boil advisory, Magnolia/Grand and Pagedale breaks. Not reached: Reddit, X, Facebook, Nextdoor, KSDK/FOX2/stltoday articles, MO DNR boil report, MSD, Kirkwood, BJC, Cortex, Loop, MoDOT.",
+    "open_count": 420,
+    "run_at": "2026-12-02T00:45:00Z",
+    "top_incident": "No new Ring 1 incident; no boil order in St. Louis City or County. Carried: MAW University City investigation 147082 and Clayton main break 146820 (both re-opened, still posted unchanged; 146820 ~2 days past estimate, likely stale), WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7."
   },
   "incidents": [
     {
@@ -3889,6 +3889,24 @@
       ],
       "status": "open",
       "title": "American Water service investigation, Jefferson City — possible low/no pressure (alert 145784)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 6:45 PM CT 12/1 (Lane 1 only, ID probe): alert 147131, investigation of a possible service issue; no street, times or boil advisory reported. ~120 mi W; separate system; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-02T00:45:00Z",
+      "id": "maw-jeffersoncity-investigation-20261201",
+      "last_updated": "2026-12-02T00:45:00Z",
+      "location": "Jefferson City, MO (Cole County; street not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147131"
+      ],
+      "status": "open",
+      "title": "Missouri American Water service investigation, Jefferson City (alert 147131)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
