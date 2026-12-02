@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "4:45 PM CT 12/2 four-lane run: ID probe 147314-147327 (147314 Iowa, 147315 NJ, 147316 Maryland Heights, 147317 Florissant; 147318-147327 empty/placeholder; next probe 147328). All tracked Ring 1 MAW alerts re-opened, unchanged. stlwater.com/outages no active outages (11:30 AM stamp). KFVS list unchanged (21:12 UTC; Missouri none, Du Quoin IL only). Ste. Genevieve advisory found already lifted 12/1. emergency.washu.edu no alerts; Facilities Tao Tennis notice unchanged; Wallace Dr item appears finished but not confirmed. Social: no Dec signal; Reddit blocked; MAW alerts index returns no entries when fetched. Not reached: MSD, Kirkwood, MO DNR, BJC/Cortex/Forest Park/MoDOT, FOX 2/KSDK (stale index).",
-    "open_count": 422,
-    "run_at": "2026-12-02T22:45:00Z",
-    "top_incident": "No new Ring 1 incidents. New Ring 2: MAW Maryland Heights main break 147316 and Florissant main break 147317 (both from 4 PM 12/2, ~6 hr, no streets, impact none). Carried Ring 1: MAW University City planned improvements Tue 12/8, 9 AM-3 PM (147283), streets not published, impact possible; U City/Clayton/Richmond Heights alerts still posted (likely stale); Tao Tennis chilled-water fire-lane closure through 12/7. No boil order in St. Louis City or County."
+    "note": "5:40 PM CT 12/2 four-lane run: ID probe 147318-147330 (147318 Dingmans Ferry, 147319 Monterey, 147320 Warren — out of region; 147321 Frontenac; 147322-147330 empty; next probe 147322). All tracked Ring 1 MAW alerts re-opened, unchanged; 147316 Maryland Heights still posted. stlwater.com/outages (5:30 PM stamp): one active outage, Cabanne/Academy. KFVS list unchanged (21:12 UTC; Missouri none, Du Quoin IL only). stlwater boil-advisory page none. emergency.washu.edu no alerts; Facilities Tao Tennis notice unchanged; Med Campus facilities nothing water-related. Social: no signal; Reddit blocked. Not reached: MSD, Kirkwood, MO DNR direct, BJC/Cortex, MoDOT feeds, KSDK/FOX 2/Post-Dispatch (errors/paywall).",
+    "open_count": 425,
+    "run_at": "2026-12-02T23:40:00Z",
+    "top_incident": "No new Ring 1 incidents and no boil order in St. Louis City or County. New Ring 2: City Water Division outage on Cabanne Ave between Academy and N Kingshighway (out 2:35 PM, ETR 10:35 PM 12/2, impact none); hydrant repair Clara/St. Louis Ave; MAW Frontenac investigation 147321. Carried Ring 1: MAW University City planned improvements 12/8, 9 AM-3 PM (147283), streets not published, impact possible; older U City/Clayton/Richmond Heights alerts still posted unchanged (likely stale); Tao Tennis chilled-water fire-lane closure through 12/7."
   },
   "incidents": [
     {
@@ -3854,6 +3854,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Frontenac — emergency repairs (alert 147081)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 5:40 PM CT 12/2 (Lane 1 only, ID probe): alert 147321, Frontenac main-break investigation, low or no pressure possible; no street, start or end time; no boil notice. ~4-5 mi W of West Campus/Danforth; different MAW pressure area; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-02T23:40:00Z",
+      "id": "maw-frontenac-unlocated-20261202",
+      "last_updated": "2026-12-02T23:40:00Z",
+      "location": "Frontenac, MO (St. Louis County; street not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147321"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break / service investigation, Frontenac — possible low/no pressure (alert 147321)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -8943,6 +8961,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 5:40 PM CT 12/2 (Lane 1; page re-opened by supervisor, stamped 5:30 PM): the only active outage on stlwater.com; service out from 2:35 PM, estimated restoration 10:35 PM 12/2; crews working; no boil advisory. Block-level outage north of Delmar, ~1.3 mi N of the Medical Campus and ~1.5 mi NE of Danforth/North Campus; separate local mains, no WashU asset served. East end touches N Kingshighway, so brief lane impacts on the Medical Campus approach from the north are possible. Impact none. Resolve when removed from the outage list. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-02T23:40:00Z",
+      "id": "stlwater-stlouiscity-cabanne-academy-20261202",
+      "last_updated": "2026-12-02T23:40:00Z",
+      "location": "Cabanne Ave between Academy Ave and N Kingshighway Blvd, West End, St. Louis City",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outage, Cabanne Ave between Academy Ave and N Kingshighway",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Resolved 4:35 AM CT 11/20 (Lane 1): no longer listed on the City Water outage/repair table stamped 4:30 AM 11/20, which now shows only 7 rows; treated as restored per utility page (restoration not explicitly stated). No City boil advisory posted. Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-11-18T19:45:00Z",
@@ -8976,6 +9012,24 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division fire hydrant repair, Chouteau Ave & S 6th St (downtown)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 5:40 PM CT 12/2 (Lane 1; page re-opened by supervisor): hydrant repair work order opened 2:07 PM 12/2; no outage or boil advisory. North City, ~2+ mi NE of Danforth; no WashU asset. Impact none. Resolve when dropped from work-order list. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-02T23:40:00Z",
+      "id": "stlwater-stlouiscity-clara-stlouisave-hydrant-20261202",
+      "last_updated": "2026-12-02T23:40:00Z",
+      "location": "Clara Ave & St. Louis Ave, north St. Louis City",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division fire hydrant repair, Clara Ave & St. Louis Ave",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
