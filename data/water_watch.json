@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "2:45 PM CT 12/2 four-lane run: 8 new MAW alerts from ID probe 147250-147303 (U City planned 12/8; Creve Coeur main break 147277/147270 to ~8:15 PM; Wellston planned 12/7; Bella Villa, unnamed County and Florissant repairs; Chesterfield overnight 12/3; St. Charles 12/3), none with streets or boil advisories. stlwater.com/outages unchanged since 11:30 AM. KFVS list unchanged (18:39 UTC). emergency.washu.edu no active alerts; WashU Facilities and Medical Campus no new water items; U City newsflash nothing. Social lane effectively unavailable (poor indexing). Not reached: KSDK (blocked), Clayton news page, MSD, Kirkwood, MO DNR, BJC/Cortex/Forest Park pages.",
+    "note": "3:45 PM CT 12/2 four-lane run: MAW/IAW ID probe 147304-147313 all outside St. Louis region (top live ID 147313; next probe 147314). Corrected IDs: 147277 is Bella Villa main break; Creve Coeur is investigation 147270 only; 147276 is Mt Laurel NJ. stlwater.com/outages no active outages (11:30 AM stamp). KFVS list modified 21:12 UTC, Missouri none, Du Quoin IL only. emergency.washu.edu no alerts; Facilities Tao Tennis notice unchanged. stlwater.com/?p=9725 'boil advisory' page is the stale Aug 17-18 advisory, not active. Social lane: no Dec signal, Reddit blocked. Not reached: MSD, Kirkwood, MO DNR, BJC/Cortex/Forest Park, KMOV/Post-Dispatch/STLPR, KSDK (errors).",
     "open_count": 420,
-    "run_at": "2026-12-02T20:45:00Z",
-    "top_incident": "New Ring 1 planned outage: MAW University City planned improvements Tue 12/8, 9 AM-3 PM (alert 147283), streets not published, impact possible. Carried: MAW Clayton 146820/146283 and U City 147082/146125 (no streets, likely stale); Tao Tennis chilled-water fire-lane closure through 12/7. No boil order in St. Louis City or County."
+    "run_at": "2026-12-02T21:45:00Z",
+    "top_incident": "No new incidents. Carried Ring 1: MAW University City planned improvements Tue 12/8, 9 AM-3 PM (alert 147283), streets not published, impact possible; U City investigation 147082 still posted; MAW Clayton 146820/146283 (no streets, likely stale); Tao Tennis chilled-water fire-lane closure through 12/7. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -211,12 +211,12 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 1:45 PM CT 12/2 (Lane 2 only, KFVS Heartland list modified 18:39 UTC 12/2): boil order listed as issued Wed 12/2; no time or restoration estimate. Separate from tracked E Park St (resolved) and E Roosevelt orders. ~75-85 mi SE; separate system; no WashU asset. Impact none. Resolve when lift reported. Owner: Emergency Management (track only).",
+      "assessment": "Updated 3:45 PM CT 12/2 (Lane 2): KFVS Heartland list (modified 21:12 UTC 12/2) now also names S Greenwood Ave and says repairs are underway; still the only Illinois order; no lift. ~75-85 mi SE; separate system; no WashU asset. Impact none. Resolve when lift reported. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-12-02T19:45:00Z",
       "id": "duquoin-duquoin-nleonardst-20261202",
-      "last_updated": "2026-12-02T19:45:00Z",
-      "location": "Streets around N Leonard, Davisville, Olive and E Cole, plus Lonesome Dove/Cowboy Way and Pawnee subdivisions, Du Quoin, IL (Perry County)",
+      "last_updated": "2026-12-02T21:45:00Z",
+      "location": "Streets around N Leonard, Davisville, S Greenwood Ave, Olive and E Cole, plus Lonesome Dove/Cowboy Way and Pawnee subdivisions, Du Quoin, IL (Perry County)",
       "ring": 3,
       "single_source": true,
       "sources": [
@@ -2038,19 +2038,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 2:45 PM CT 12/2 (Lane 1 only, ID probe): repairs from 12:00 PM 12/2, ~6 hr estimate; no street; no boil advisory. ~10+ mi S of campus; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Corrected 3:45 PM CT 12/2 (Lane 1; page re-opened by supervisor): the Bella Villa main break is alert 147277 (repairs from 12:00 PM 12/2, ~6 hr estimate, ~6 PM; no street; no boil notice). Alert 147276 is Mt Laurel, NJ and is unrelated. ~10+ mi S of campus; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-02T20:45:00Z",
       "id": "maw-bellavilla-unlocated-20261202",
-      "last_updated": "2026-12-02T20:45:00Z",
+      "last_updated": "2026-12-02T21:45:00Z",
       "location": "Bella Villa, MO (south St. Louis County; streets not published)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/147276"
+        "https://alertsdetail.awapps.com/alert/147277"
       ],
       "status": "open",
-      "title": "Missouri American Water main break, Bella Villa — emergency repairs (alert 147276)",
+      "title": "Missouri American Water main break, Bella Villa — emergency repairs (alert 147277)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -2818,20 +2818,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 2:45 PM CT 12/2 (Lane 1 only, ID probe): MAW 147277, main break repairs from 12:15 PM 12/2, ~8 hr estimate (~8:15 PM); companion investigation 147270 (no date or street). No boil advisory. ~4-6 mi NW of West Campus/6200 Forsyth; no WashU asset; no Ring 1 corridor. Impact none. No news/social corroboration (Lanes 2-4). Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Corrected 3:45 PM CT 12/2 (Lane 1; pages re-opened by supervisor): alert 147277 is Bella Villa, not Creve Coeur, so the main-break attribution here was wrong. Creve Coeur has only investigation 147270: possible low or no pressure, start/end blank, no street, no boil notice. ~4-6 mi NW of West Campus/6200 Forsyth; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-02T20:45:00Z",
       "id": "maw-crevecoeur-unlocated-20261202",
-      "last_updated": "2026-12-02T20:45:00Z",
+      "last_updated": "2026-12-02T21:45:00Z",
       "location": "Creve Coeur, MO (St. Louis County; streets not published)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/147277",
         "https://alertsdetail.awapps.com/alert/147270"
       ],
       "status": "open",
-      "title": "Missouri American Water main break, Creve Coeur — emergency repairs (alerts 147277, 147270)",
+      "title": "Missouri American Water service investigation, Creve Coeur — possible low/no pressure (alert 147270)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
