@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "6:45 PM CT 12/1 four-lane run. New: MAW Jefferson City investigation 147131 (Ring 3). ID probe: 147132 Camden NJ out of region; 147133-147135, 147138, 147139 empty; 147136, 147137, 147140+ unchecked; start next probe at 147133. 147128 Wellston (12/3) unchanged. stlwater.com outages page again stamped 10:30 AM 12/1 (likely cached): MLK/Penrose and Parker/Brannon listed past ETR; MLK/Vandeventer-Prairie, Prairie, Cass not listed; statuses left unchanged pending a fresh page. N Kingshighway/Cabanne main repair seen again, already tracked as resolved. KFVS list: New Madrid CWD#2 and Millstone WD already tracked; Bismarck still absent, lift unconfirmed. WashU Alert none; Facilities no new notices; U City civic alerts no water items. Undated headlines not tracked (fetch failed): Big Bend Blvd closed for repair (would be Ring 1 if current), Overland boil advisory, Magnolia/Grand and Pagedale breaks. Not reached: Reddit, X, Facebook, Nextdoor, KSDK/FOX2/stltoday articles, MO DNR boil report, MSD, Kirkwood, BJC, Cortex, Loop, MoDOT.",
-    "open_count": 420,
-    "run_at": "2026-12-02T00:45:00Z",
-    "top_incident": "No new Ring 1 incident; no boil order in St. Louis City or County. Carried: MAW University City investigation 147082 and Clayton main break 146820 (both re-opened, still posted unchanged; 146820 ~2 days past estimate, likely stale), WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7."
+    "note": "7:35 PM CT 12/1 four-lane run. stlwater.com outages page fresh (7:30 PM 12/1): no active water main outages; resolved MLK/Penrose, Parker/Brannon, MLK/Vandeventer-Prairie group. Work orders still listed: hydrants S Grand/Russell, Prairie/MLK, Potomac/Michigan; main repair Keokuk/S Spring (already tracked). ID probe: 147133 Bolingbrook lift (Bolingbrook events not tied, left unchanged), 147134 Huntington WV out of region, 147135 Ellisville (already tracked); 147136-147140, 147142, 147145, 147150, 147160 empty; resume probe at 147136. Stale headlines dated and dropped: Big Bend main replacement (2013), Overland boil order (2019), U City Linden/Pershing breaks (Jan 2026). Unverified undated KSDK boil-lift story (Clayton/Creve Coeur/U City/Overland/Olivette) likely archive. WashU Alert none; Facilities only Tao Tennis notice; U City news no water items; City Water news newest 8/25. Not reached: Reddit (blocked), X, Facebook, Nextdoor, MO DNR boil report, MSD, BJC, Cortex, Loop, MoDOT.",
+    "open_count": 417,
+    "run_at": "2026-12-02T01:45:00Z",
+    "top_incident": "No new Ring 1 incident; no boil order in St. Louis City or County. Carried: MAW University City investigation 147082 and Clayton main break 146820 (both still posted unchanged; 146820 ~2.5 days past its 6-hr estimate, likely stale), WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7."
   },
   "incidents": [
     {
@@ -9365,36 +9365,37 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 10:40 AM CT 12/1 (Lanes 1 and 3, stlwater.com outage table stamped 10:30 AM 12/1): out of service since 10:25 AM 12/1, crews working, ETR 4:25 PM 12/1; no boil advisory. ~2.5-3.5 mi N of the Medical Campus (estimate); not on a Ring 1 corridor; no WashU asset. Impact none. Resolve when dropped from the outage table. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 7:45 PM CT 12/1 (Lane 1; page re-opened by supervisor): stlwater.com outages page, freshly stamped 7:30 PM 12/1, states no active water main outages; MLK Dr (Penrose to Annie Malone) no longer listed. North City, Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-12-01T16:40:00Z",
       "id": "stlwater-stlouiscity-mlk-penrose-20261201",
-      "last_updated": "2026-12-01T16:40:00Z",
+      "last_updated": "2026-12-02T01:45:00Z",
       "location": "Dr. Martin Luther King Dr between Penrose St and Annie Malone Dr, St. Louis City (north City)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages/"
+        "https://www.stlwater.com/outages/",
+        "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "resolved",
       "title": "City of St. Louis Water Division service outage, Dr. Martin Luther King Dr between Penrose St and Annie Malone Dr (north City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 1:40 PM CT 12/1 (Lane 1, stlwater outages page updated 1:30 PM): Prairie Ave (MLK to Aldine) and Cass Ave (Spring to Prairie) now listed separately, starting 11:15 and 11:13 AM with ETRs of 11:15 and 11:13 PM tonight. MLK (Vandeventer to Prairie) still shows 3:09 AM 12/2; Aldine (Spring to Prairie) has no times. North City, Ring 2, ~3+ mi NE of Medical Campus, separate mains. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 7:45 PM CT 12/1 (Lane 1; page re-opened by supervisor): stlwater.com outages page, stamped 7:30 PM 12/1, states no active water main outages; MLK (N Vandeventer to Prairie), Prairie, Cass and linked outages no longer listed. Hydrant repair at Prairie/MLK still a listed work order (tracked separately). North City, Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-12-01T18:45:00Z",
       "id": "stlwater-stlouiscity-mlk-vandeventer-prairie-20261201",
-      "last_updated": "2026-12-01T19:40:00Z",
+      "last_updated": "2026-12-02T01:45:00Z",
       "location": "MLK Dr between N Vandeventer Ave and Prairie Ave; Prairie Ave between MLK and Aldine; Cass Ave between N Spring and Prairie; Aldine Ave between Spring and Prairie; St. Louis City (Vandeventer / JeffVanderLou area)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "resolved",
       "title": "City of St. Louis Water Division linked outages, MLK Dr (N Vandeventer–Prairie), Prairie Ave, Cass Ave and Aldine Ave (north City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -9706,19 +9707,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 1:40 PM CT 12/1 (Lane 1): Parker Ave (Sublette to Brannon) still listed on the stlwater outages page (updated 1:30 PM), now ~15 hr past its 10:53 PM 11/30 ETR. South City, Ring 2, ~3 mi S of Danforth; not on a Ring 1 corridor. Impact none. Resolve when dropped from the outages page. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 7:45 PM CT 12/1 (Lane 1; page re-opened by supervisor): stlwater.com outages page, stamped 7:30 PM 12/1, states no active water main outages; Parker Ave (Sublette to Brannon) dropped. South City, Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-11-30T21:40:00Z",
       "id": "stlwater-stlouiscity-parker-brannon-20261130",
-      "last_updated": "2026-12-01T19:40:00Z",
+      "last_updated": "2026-12-02T01:45:00Z",
       "location": "Parker Ave between Sublette Ave and Brannon Ave, St. Louis City (south City)",
       "ring": 2,
       "single_source": false,
       "sources": [
-        "https://www.stlwater.com/outages.php",
-        "https://www.stlwater.com/outages/"
+        "https://www.stlwater.com/outages/",
+        "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "resolved",
       "title": "City of St. Louis Water Division service outage, Parker Ave between Sublette and Brannon (south City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
