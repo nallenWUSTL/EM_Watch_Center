@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "9:45 PM CT 12/1 four-lane run. stlwater.com wateroos (9:30 PM 12/1): no active main outages; MLK/Penrose and Parker/Brannon already resolved; four work orders (S Grand/Russell, Prairie/MLK, Potomac/Michigan hydrants; Keokuk/S Spring main) still listed. MAW 146820, 146283, 144021, 146125, 146193, 147082, 143300 still posted unchanged. New: MAW Ellisville 147135 (Ring 2, impact none). 147136 is a Peoria IL leak investigation (Peoria tracked). ID probe sparse: 147137-147140, 147142, 147150-147157 (sampled), 147160-147163, 147167, 147172, 147175, 147185, 147190, 147210, 147230, 147250 empty; resume full probe at 147137. MO DNR newest 11/5; MAW boil page none. KFVS list (16:10 UTC 12/1): no new items (New Madrid PWSD 2, Millstone already tracked). Metro Route 15 water-main reroute near IL-161/Lebanon, Ring 3, not added. WashU emergency site no alert; Facilities and Med Campus Facilities no new water items. Not reached: Reddit, X, Facebook, Nextdoor, MSD, Kirkwood, MoDOT, Clayton/Ladue/Brentwood municipal pages, Post-Dispatch (paywall).",
+    "note": "10:45 PM CT 12/1 four-lane run: nothing new, no updates. MAW Ellisville 147135 still in progress. ID probe 147137, 147145, 147165 empty; resume at 147137. stlwater.com wateroos page returned 2014 data this run (stale/cached), so the earlier 'no active City outages' reading is unreliable. City Water news newest 8/25. KFVS Heartland list unchanged (16:10 UTC 12/1). An undated stlwater.com boil-advisory page and an undated MAW Maryland Heights/Bridgeton boil advisory (issued and lifted) were judged stale, not added. emergency.washu.edu no alert; Med Campus Facilities no water items. Not reached: X, Reddit, Nextdoor, Facebook, MSD, Kirkwood, MO DNR, MoDOT, municipal pages, BJC, Cortex/Loop.",
     "open_count": 418,
-    "run_at": "2026-12-02T03:45:00Z",
-    "top_incident": "No new Ring 1 incident; no boil order in St. Louis City or County. Carried: MAW Clayton main break 146820 and University City investigation 147082 still posted unchanged (likely stale); WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7."
+    "run_at": "2026-12-02T04:45:00Z",
+    "top_incident": "No new Ring 1 incident; no boil order in St. Louis City or County. Carried: MAW Clayton main break 146820 and University City investigation 147082 still open (likely stale); WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7."
   },
   "incidents": [
     {
