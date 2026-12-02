@@ -1,9 +1,9 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:40 AM CT 12/2 four-lane run: nothing new in any lane. MAW 146820 and 147082 re-opened, unchanged. Sampled MAW alert IDs 147186-147188, 147190 and 147195: all returned the blank landing page, so no new IDs appear to have been issued. The other IDs were not probed one by one; the next run resumes at 147187. Three lanes were served a stale cached stlwater.com/outages copy stamped 10:30 AM 12/1. It showed MLK/Penrose, Parker/Brannon and N Kingshighway/Cabanne, but all three were already confirmed resolved, so nothing was changed. KFVS Heartland list unchanged (modified 16:10 UTC 12/1). The earlier KSDK leads were checked and are all stale: Clayton S Hanley (Dec 2022), Bonhomme private line (undated), Hawkins-Fuchs (likely Aug 2024), I-44 (June 2026 sinkhole). The MAW 12/1 cold-weather release names no outages. emergency.washu.edu: no active alerts. Facilities: Tao Tennis notice unchanged and no new water notices. Not reached: MO DNR boil page, MSD, Kirkwood, Reddit (blocked), MoDOT, Cortex, BJC.",
-    "open_count": 412,
-    "run_at": "2026-12-02T14:40:00Z",
+    "note": "9:45 AM CT 12/2 four-lane run: nothing new in Rings 1-2. Fresh stlwater.com/outages copy (stamped 9:30 AM 12/2, obtained with a cache-busting query string ?refresh=...) shows no active main outages; Mallinckrodt/N Broadway and Southland/Finkmann work orders dropped and were resolved; Keokuk/S Spring, Potomac/Michigan, Prairie/MLK, S Grand/Russell still listed. MAW 146820 and 147082 re-opened, unchanged. Alert IDs 147187-147215 probed: only 147200 issued (Huntington, outside region); next run resumes at 147216. KFVS Heartland list unchanged (16:10 UTC 12/1); New Madrid CWD #2, Millstone WD, Anniston and Dunklin PWSD 3 still listed (already tracked, unchanged). stlwater.com/?p=9725 boil advisory page is undated and appears to be the Aug 2026 Chain of Rocks event, not live. emergency.washu.edu: no active alerts; Facilities: Tao Tennis notice unchanged; Medical Campus facilities: no water items. Not reached: MO DNR boil page (server error), MSD, Kirkwood, FOX 2, MoDOT, MAW alerts index (renders empty to fetch).",
+    "open_count": 410,
+    "run_at": "2026-12-02T15:45:00Z",
     "top_incident": "No new Ring 1 incident; no boil order in St. Louis City or County. Carried unchanged: MAW Clayton main break 146820 (posted since 11/29, likely stale) and University City investigation 147082, both still posted; WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7."
   },
   "incidents": [
@@ -9308,19 +9308,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 2:40 AM CT 12/1 (Lane 1): N Broadway (Mallinckrodt-Destrehan) no longer on the stlwater.com outage table stamped 2:30 AM 12/1. Likely restored but not confirmed, so moved to monitoring, not resolved. North riverfront; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 9:45 AM CT 12/2 (Lane 3): fresh stlwater.com/outages copy stamped 9:30 AM 12/2 (fetched with a cache-busting query string) no longer lists the Mallinckrodt/N Broadway work order and shows no active main outages; treated as work order closed. Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-11-24T00:45:00Z",
       "id": "stlwater-stlouiscity-mallinckrodt-nbroadway-20261123",
-      "last_updated": "2026-12-01T08:40:00Z",
+      "last_updated": "2026-12-02T15:45:00Z",
       "location": "N Broadway between Mallinckrodt St and Destrehan St, St. Louis City (north riverfront)",
       "ring": 2,
       "single_source": false,
       "sources": [
-        "https://www.stlwater.com/outages.php",
-        "https://www.stlwater.com/wateroos.php"
+        "https://www.stlwater.com/outages",
+        "https://www.stlwater.com/outages?refresh=20261202"
       ],
-      "status": "monitoring",
+      "status": "resolved",
       "title": "City Water main-repair work order, Mallinckrodt St & N Broadway",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -10119,19 +10119,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 2:40 AM CT 12/1 (Lane 1): Southland Ave (Finkmann-Loughborough) no longer on the stlwater.com outage table stamped 2:30 AM 12/1 (a current snapshot). Likely restored, but the City table has dropped and re-listed rows before, so moved to monitoring, not resolved. South City; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 9:45 AM CT 12/2 (Lane 3): fresh stlwater.com/outages copy stamped 9:30 AM 12/2 (fetched with a cache-busting query string) no longer lists the Southland/Finkmann work order and shows no active main outages; treated as work order closed. Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-11-24T00:45:00Z",
       "id": "stlwater-stlouiscity-southland-finkmann-20261123",
-      "last_updated": "2026-12-01T08:40:00Z",
+      "last_updated": "2026-12-02T15:45:00Z",
       "location": "Southland Ave between Finkmann Ave and Loughborough Ave, St. Louis City (south City)",
       "ring": 2,
       "single_source": false,
       "sources": [
-        "https://www.stlwater.com/outages.php",
-        "https://www.stlwater.com/wateroos.php"
+        "https://www.stlwater.com/outages",
+        "https://www.stlwater.com/outages?refresh=20261202"
       ],
-      "status": "monitoring",
+      "status": "resolved",
       "title": "City Water main-repair work order, Southland Ave & Finkmann Ave",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
