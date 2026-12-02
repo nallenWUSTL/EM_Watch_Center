@@ -1,9 +1,9 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "12:45 PM CT 12/2 four-lane run: nothing new or changed in Rings 1-2. stlwater.com/outages (updated 12:30 PM 12/2): no active main outages; work-order list down to Keokuk/S Spring, Potomac/Michigan, Prairie/MLK, S Grand/Russell (six older tracked work orders aged off, completion not stated, left at monitoring). MAW ID probe sampled 147137-147205: only 147137 (IAW Mt Prospect lift, already recorded) and 147200 (Huntington investigation, out of region) had content; no new Clayton/U City/Richmond Heights/Brentwood/Ladue alerts; 146820, 146283, 147082, 146125 still posted. KFVS Heartland list unchanged (16:10 UTC 12/1). New Ring 3: Mountain View, MO town-wide boil advisory (KY3, impact none). emergency.washu.edu: no active alerts; facilities.wustl.edu: Tao Tennis notice unchanged; Medical Campus facilities: no water items. Stale items screened out: FOX 2/Yahoo Jan 28 2026 roundup, U City LOCAL on Delmar tap notice (Jan 22 2026), Patch Richmond Heights 2010. Not reached: MO DNR boil page, MSD, Kirkwood, MoDOT, BJC/Cortex/Forest Park pages, Clayton city news (failed to load); social platforms poorly indexed.",
-    "open_count": 411,
-    "run_at": "2026-12-02T18:45:00Z",
+    "note": "1:45 PM CT 12/2 four-lane run: nothing new or changed in Rings 1-2. stlwater.com/outages (updated 11:30 AM 12/2): no main outages or boil advisories; same four work orders (Keokuk/S Spring, Potomac/Michigan, Prairie/MLK, S Grand/Russell). MAW alert pages 146820, 146283, 144021, 147082, 146125, 146193, 145298, 143300 still load (expired alerts appear to remain readable; MAW list page not machine-readable). MAW ID probe 147195-147250: only out-of-region items (Huntington, Bethel Park, Bridgeport). MO DNR boil data: none in St. Louis region, newest 10/28. KFVS Heartland list modified 18:39 UTC 12/2: new Ring 3 Du Quoin IL boil order (N Leonard/Davisville area, impact none); Dunklin PWSD 3 and Anniston still active. emergency.washu.edu no active alerts; facilities.wustl.edu Tao Tennis notice unchanged; Medical Campus outages no water items; U City newsflash nothing. Not reached: City street-closures page (error), MSD/Kirkwood primary pages, MoDOT, BJC/Cortex/Forest Park pages, social platforms (poorly indexed).",
+    "open_count": 412,
+    "run_at": "2026-12-02T19:45:00Z",
     "top_incident": "No new Ring 1 incident; no boil order in St. Louis City or County. Carried unchanged: MAW Clayton main break 146820 (plus stale 146283) and University City investigation 147082 (plus stale 146125), no streets published; WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7."
   },
   "incidents": [
@@ -206,6 +206,24 @@
       ],
       "status": "monitoring",
       "title": "City of Du Quoin boil order, E Roosevelt and N Line St (water line repair)",
+      "utility": "City of Du Quoin, IL",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 1:45 PM CT 12/2 (Lane 2 only, KFVS Heartland list modified 18:39 UTC 12/2): boil order listed as issued Wed 12/2; no time or restoration estimate. Separate from tracked E Park St (resolved) and E Roosevelt orders. ~75-85 mi SE; separate system; no WashU asset. Impact none. Resolve when lift reported. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-02T19:45:00Z",
+      "id": "duquoin-duquoin-nleonardst-20261202",
+      "last_updated": "2026-12-02T19:45:00Z",
+      "location": "Streets around N Leonard, Davisville, Olive and E Cole, plus Lonesome Dove/Cowboy Way and Pawnee subdivisions, Du Quoin, IL (Perry County)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
+      ],
+      "status": "open",
+      "title": "City of Du Quoin, IL boil order, N Leonard / Davisville / Olive / E Cole area plus Lonesome Dove-Cowboy Way and Pawnee subdivisions",
       "utility": "City of Du Quoin, IL",
       "washu_impact": "none"
     },
