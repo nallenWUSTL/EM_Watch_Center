@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "11:45 AM CT 12/2 four-lane run: nothing new or changed in Rings 1-2. stlwater.com/outages (updated 11:30 AM 12/2): no active main outages, no boil advisories; Keokuk/S Spring, Potomac/Michigan, Prairie/MLK, S Grand/Russell still listed. MAW alerts index renders empty; ID probe 147140/147150 returned empty shells and scripted probe 147136-147175 got no connection, so new MAW alerts above ~147137 could not be confirmed or ruled out (coverage gap). KFVS Heartland list unchanged (16:10 UTC 12/1); Lane 2 noted New Madrid County Water District #2 (MO) boil advisory since 11/19 west of Hwy 61 and Pope County IL Millstone Water District since 11/25 (Ring 3, impact none; may already be tracked, not ingested this run). emergency.washu.edu: no active alerts; facilities.wustl.edu: Tao Tennis notice unchanged; Medical Campus facilities: no water items. Stale items screened out: Yahoo/FOX 2 Jan 28 2026 roundup (Linden/Pershing U City), KSDK Lindell 2020 break, undated MAW Maryland Heights/Bridgeton boil advisory articles, emergency.washu.edu 2015 Shriners notice. Not reached: MO DNR boil page, MSD, MoDOT, BJC/Cortex pages, social platforms (poorly indexed).",
-    "open_count": 410,
-    "run_at": "2026-12-02T17:45:00Z",
-    "top_incident": "No new Ring 1 incident; no boil order in St. Louis City or County. Carried unchanged: MAW Clayton main break 146820 and University City investigation 147082 (no streets published); WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7."
+    "note": "12:45 PM CT 12/2 four-lane run: nothing new or changed in Rings 1-2. stlwater.com/outages (updated 12:30 PM 12/2): no active main outages; work-order list down to Keokuk/S Spring, Potomac/Michigan, Prairie/MLK, S Grand/Russell (six older tracked work orders aged off, completion not stated, left at monitoring). MAW ID probe sampled 147137-147205: only 147137 (IAW Mt Prospect lift, already recorded) and 147200 (Huntington investigation, out of region) had content; no new Clayton/U City/Richmond Heights/Brentwood/Ladue alerts; 146820, 146283, 147082, 146125 still posted. KFVS Heartland list unchanged (16:10 UTC 12/1). New Ring 3: Mountain View, MO town-wide boil advisory (KY3, impact none). emergency.washu.edu: no active alerts; facilities.wustl.edu: Tao Tennis notice unchanged; Medical Campus facilities: no water items. Stale items screened out: FOX 2/Yahoo Jan 28 2026 roundup, U City LOCAL on Delmar tap notice (Jan 22 2026), Patch Richmond Heights 2010. Not reached: MO DNR boil page, MSD, Kirkwood, MoDOT, BJC/Cortex/Forest Park pages, Clayton city news (failed to load); social platforms poorly indexed.",
+    "open_count": 411,
+    "run_at": "2026-12-02T18:45:00Z",
+    "top_incident": "No new Ring 1 incident; no boil order in St. Louis City or County. Carried unchanged: MAW Clayton main break 146820 (plus stale 146283) and University City investigation 147082 (plus stale 146125), no streets published; WashU Tao Tennis chilled-water repair and fire-lane closure through 12/7."
   },
   "incidents": [
     {
@@ -8352,6 +8352,24 @@
       "status": "monitoring",
       "title": "City of Moberly main break and 48-hour boil advisory, 1200 block Buchanan St",
       "utility": "City of Moberly Public Utilities",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 12:45 PM CT 12/2 (Lane 2 only, KY3 published 7:19 AM CST 12/1): advisory expanded to the whole town on 12/1 after a major leak; in effect until MO DNR samples show water safe; no lift timeline. ~150+ mi SW of any WashU asset; separate system; no WashU asset. Impact none. Resolve when lift reported. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-02T18:45:00Z",
+      "id": "mountainview-mountainviewmo-citywide-20261201",
+      "last_updated": "2026-12-02T18:45:00Z",
+      "location": "Town-wide Mountain View, MO (Howell County, Ozarks); earlier advisory covered Missouri, Douglas, Mona and Kansas streets after a break near Missouri St on 11/30",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://www.ky3.com/2026/12/01/boil-advisory-effect-mountain-view-mo/"
+      ],
+      "status": "open",
+      "title": "City of Mountain View, MO town-wide boil advisory after water line break near Missouri St",
+      "utility": "City of Mountain View, MO",
       "washu_impact": "none"
     },
     {
