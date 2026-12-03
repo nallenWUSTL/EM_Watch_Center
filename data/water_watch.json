@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "7:45 PM CT 12/2 four-lane run: ID probe 147337, 147339, 147341-147346 empty (proxy blocks curl; next probe 147347 upward). MAW 147316 Maryland Heights unchanged (4 PM start, ~6 hr, no boil). stlwater.com/outages still stamped 11:30 AM 12/2; Clara & St. Louis Ave hydrant work order no longer listed (not marked resolved, page stale). KFVS list (21:12 UTC): Missouri none; Dunklin PWSD 3 and Anniston moved to monitoring; Du Quoin IL still active. Undated AOL/KMOX item on a MAW Bridgeton/Maryland Heights/Earth City boil advisory not ingested (no date; likely old). Old Jan 2026 FOX 2 main-break story ignored. emergency.washu.edu no alerts; Facilities Tao notice unchanged; Med Campus facilities no water items. Not reached: MAW alerts list (did not render), MO DNR table, MSD, Kirkwood, Reddit, X, BJC/Cortex/Loop, Forest Park Forever, MoDOT/City closure feeds.",
-    "open_count": 425,
-    "run_at": "2026-12-03T01:45:00Z",
-    "top_incident": "No new incidents and no boil order in St. Louis City or County. Carried Ring 1: MAW University City planned water main work 12/8, 9 AM-~3 PM (147283), streets not published, impact possible; MAW U City investigation 147082 and Clayton main break 146820 still carried (likely stale); Tao Tennis chilled-water fire-lane closure through 12/7. Ring 2: City Water Cabanne Ave outage (ETR 10:35 PM 12/2) not confirmed restored."
+    "note": "8:45 PM CT 12/2 four-lane run: stlwater.com/outages.php updated 8:30 PM: new Kingsland Ct main repair; Cabanne Ave outage unchanged; Keokuk & S Spring still open (tracked). Clara & St. Louis Ave hydrant: Lane 1 says still open, Lane 3 says not listed; left unchanged. MAW alerts unreadable this run (alert pages script-rendered, index empty, boil page error; IDs 147347/147350/147355 returned generic shells), so no MAW status could be confirmed. KFVS list unchanged (21:12 UTC). Undated Yahoo/AOL MAW Maryland Heights/Bridgeton/Earth City boil-advisory lift story not ingested (no date). emergency.washu.edu no alerts; Facilities Tao notice unchanged; Med Campus facilities no water items. Social lane found nothing dated. Not reached: MAW alerts, MO DNR, MSD, Kirkwood, BJC/Cortex/Loop, Forest Park Forever, MoDOT feeds, X/Reddit/Facebook live posts.",
+    "open_count": 426,
+    "run_at": "2026-12-03T02:45:00Z",
+    "top_incident": "One new item: City Water main repair at 3838 Kingsland Ct, South City (Ring 2, opened 8:19 PM 12/2, no outage or boil advisory; impact none). No boil order in St. Louis City or County. Carried Ring 1: MAW University City planned water main work 12/8, 9 AM-~3 PM (147283), streets still not published, impact possible; MAW U City investigation 147082 and Clayton main break 146820 still carried (likely stale); Tao Tennis chilled-water fire-lane closure through 12/7. Ring 2: City Water Cabanne Ave outage still listed at 8:30 PM, ETR 10:35 PM 12/2."
   },
   "incidents": [
     {
@@ -9504,6 +9504,24 @@
       ],
       "status": "resolved",
       "title": "City Water main-repair work order, N Kingshighway Blvd & Cabanne Ave (north of Delmar)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 8:45 PM CT 12/2 (Lanes 1 and 3, same source): stlwater.com work order opened 8:19 PM 12/2 for a main repair; no ETR, no outage area or boil advisory posted. South City, roughly 3-5 mi SE of the Medical Campus (analyst estimate); separate local main, not on a Ring 1 corridor; no WashU asset served. Impact none. Resolve when removed from the outage list. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-03T02:45:00Z",
+      "id": "stlwater-stlouiscity-kingslandct-20261202",
+      "last_updated": "2026-12-03T02:45:00Z",
+      "location": "3838 Kingsland Ct, St. Louis, MO 63116 (South City; cross street not listed)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division main repair, 3838 Kingsland Ct (South City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
