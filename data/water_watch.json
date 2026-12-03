@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "11:45 AM CT 12/3 four-lane run. New (Ring 2, impact none): MAW 147409 Ballwin main break (10 AM, ~8 hr), 147423 St. Louis County investigation (unlocated). Unchanged: 147388, 147386; all seven City Water outage rows still listed on outages.php stamped 11:30 AM (Cabanne ETR still lapsed); Tao Tennis notice unchanged. KFVS list still modified 21:12 UTC 12/2 (Missouri none). MAW IDs probed 147407-147426 and 147430; 147427-147429 and 147431+ not checked. Not reached: amwater alerts index (script-rendered), MAW boil page, MSD, Kirkwood, MO DNR boil list, BJC/Children's/Cortex/Loop pages (search only), MoDOT and Clayton closure feeds, Clayton PD Nextdoor post (blocked), X, Reddit, Facebook; FOX 2 'water main breaks leave STL neighborhood' story errored (date unknown).",
-    "open_count": 434,
-    "run_at": "2026-12-03T17:45:00Z",
-    "top_incident": "Carried Ring 1: MAW 147388 Clayton main break from 8 AM 12/3, ETR ~2-4 PM, still active, street unpublished, no boil advisory, impact possible (West/South Campus, 6200 Forsyth); may duplicate 147386. No boil order in St. Louis City or County. Also carried: MAW U City planned work 12/8 (147283), Tao Tennis chilled-water fire-lane closure through 12/7."
+    "note": "12:40 PM CT 12/3 four-lane run. New (impact none): MAW 147431 St. Louis County main break from 12:30 PM (unlocated, ~6 hr); 147429 St. Charles hydrant flushing. Clara/St. Louis Ave hydrant dropped from City outages (monitoring). Unchanged: 147388, 147409; City outages page stamped 12:30 PM (Wells-Goodfellow ETR ~10:15 PM, Gasconade ETR 4:20 PM, Cabanne ETR still lapsed). KFVS still modified 21:12 UTC 12/2. MAW IDs probed through 147435 (147432+ empty). Lead: Medical Campus Facilities 12/8-1/1 Archkey manhole activities notice (utility unknown, not opened). Not reached: MO DNR boil list (server error), MAW boil page, MSD, Kirkwood, X, Reddit, fox2now and KSDK article pages.",
+    "open_count": 435,
+    "run_at": "2026-12-03T18:40:00Z",
+    "top_incident": "Carried Ring 1: MAW 147388 Clayton main break from 8 AM 12/3, ETR ~2-4 PM, still posted, street unpublished, no boil advisory, impact possible (West/South Campus, 6200 Forsyth). No boil order in St. Louis City or County. Also carried: MAW U City planned work 12/8 (147283), Tao Tennis chilled-water fire-lane closure through 12/7."
   },
   "incidents": [
     {
@@ -5789,6 +5789,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 12:40 PM CT 12/3 (Lane 1 only, ID probe): routine hydrant flushing 8:00 AM-4:30 PM 12/3; reduced pressure or discoloration possible; no boil advisory. Outside St. Louis County; separate system; no WashU asset. Impact none. Resolve after window. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-03T18:40:00Z",
+      "id": "maw-stcharles-hydrantflushing-20261203",
+      "last_updated": "2026-12-03T18:40:00Z",
+      "location": "St. Charles, MO (St. Charles County; area not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147429"
+      ],
+      "status": "open",
+      "title": "Missouri American Water hydrant flushing, St. Charles, Thu Dec 3 (alert 147429)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 5:45 AM CT 11/27 (Lane 1 only, ID probe): MAW alert 146640 reports a main break in the area, with crews still finding the exact spot; no streets, start time, ETR or boil advisory. Possibly the same event as tracked 146612 (St. Charles County), not confirmed. 15+ mi from Danforth and North Campus; separate St. Charles system; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-11-27T11:45:00Z",
@@ -7531,6 +7549,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 12:40 PM CT 12/3 (Lane 1 only, ID probe): emergency main-break repairs from 12:30 PM 12/3, ~6 hr estimate (~6:30 PM); discolored water, low or no pressure possible; no town, street or boil advisory. Location unknown, so carried as Ring 2; no WashU asset identified. Impact none pending location; escalate if placed in Clayton, University City or Richmond Heights. No news, institutional or social corroboration (Lanes 2-4). Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-03T18:40:00Z",
+      "id": "maw-stlouiscounty-unlocated-20261203b",
+      "last_updated": "2026-12-03T18:40:00Z",
+      "location": "St. Louis County, MO (municipality and street not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147431"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, St. Louis County — emergency repairs (alert 147431)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 4:40 PM CT 11/30 (Lane 1 only, ID probe): MAW alert 146949, main-break emergency repairs from 3:45 PM 11/30, ~6 hr estimate (~9:45 PM); discolored water, low or no pressure possible; no street; no boil advisory. ~7-8 mi SSW of South Campus and Danforth; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-30T22:40:00Z",
@@ -9167,18 +9203,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 5:40 PM CT 12/2 (Lane 1; page re-opened by supervisor): hydrant repair work order opened 2:07 PM 12/2; no outage or boil advisory. North City, ~2+ mi NE of Danforth; no WashU asset. Impact none. Resolve when dropped from work-order list. Owner: Emergency Management (track only).",
+      "assessment": "Updated 12:40 PM CT 12/3 (Lane 1): Clara Ave & St. Louis Ave hydrant repair no longer shown on stlwater.com/outages.php (stamped 12:30 PM); likely complete but not confirmed, so moved to monitoring, not resolved. North City; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-02T23:40:00Z",
       "id": "stlwater-stlouiscity-clara-stlouisave-hydrant-20261202",
-      "last_updated": "2026-12-02T23:40:00Z",
+      "last_updated": "2026-12-03T18:40:00Z",
       "location": "Clara Ave & St. Louis Ave, north St. Louis City",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division fire hydrant repair, Clara Ave & St. Louis Ave",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
