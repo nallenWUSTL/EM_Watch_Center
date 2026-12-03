@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "11:45 PM CT 12/2 four-lane run: no new incidents. Updates: Frontenac MAW event now also alert 147323 (main break, 6-8 hr est., no boil advisory); Cabanne outage still on stlwater.com/outages.php at 11:30 PM stamp (start 2:35 PM, ETR passed). City repairs list unchanged (6 items, none Ring 1). KFVS boil list unchanged (modified 21:12 UTC 12/2; Missouri none; Du Quoin IL only). City Water news newest 8/25. emergency.washu.edu no alerts; Facilities only Tao notice. MAW ID probe 147318-147331: only 147323 in Missouri; 147329-147331 empty, next probe from 147329. Not reached: MAW alerts index (script-rendered), MAW boil page, MO DNR (dataset did not load), MSD, Kirkwood, BJC/Cortex/Loop, Forest Park Forever, MoDOT; social search surfaced nothing dated.",
+    "note": "12:45 AM CT 12/3 four-lane run: no new incidents. Update: Cabanne outage still listed on stlwater.com/outages.php (12:30 AM stamp), ETR passed, not revised. City work orders unchanged (Kingsland Ct main repair, 4 hydrant repairs, Keokuk & S Spring). MAW 147283, 147082, 146820, 147321/147323 still posted unchanged. KFVS boil list unchanged (21:12 UTC 12/2; Missouri none; Du Quoin IL only). City Water news newest 8/25. emergency.washu.edu no alerts; Facilities only Tao notice. MAW ID probe 147329-147336: 147332 is Dunbar (likely WV), rest empty; next probe from 147337. Not reached: MAW boil page, MO DNR, MSD, Kirkwood, BJC/Cortex/Loop, Forest Park Forever, MoDOT, Reddit (blocked); social search surfaced nothing dated Dec 2-3.",
     "open_count": 426,
-    "run_at": "2026-12-03T05:45:00Z",
-    "top_incident": "No new incidents. No boil order in St. Louis City or County. Carried Ring 1: MAW University City planned water main work 12/8, 9 AM-~3 PM (147283, unchanged), streets not published, impact possible; MAW U City investigation 147082 and Clayton main break 146820 still carried (likely stale); Tao Tennis chilled-water fire-lane closure through 12/7. Ring 2: City Water Cabanne Ave outage (Academy-N Kingshighway) still listed at 11:30 PM, shut off 2:35 PM, past its 10:35 PM ETR."
+    "run_at": "2026-12-03T06:45:00Z",
+    "top_incident": "No new incidents. No boil order in St. Louis City or County. Carried Ring 1: MAW University City planned main work 12/8, 9 AM-~3 PM (147283, unchanged), streets not published, impact possible; MAW U City investigation 147082 and Clayton main break 146820 still posted (likely stale); Tao Tennis chilled-water fire-lane closure through 12/7. Ring 2: City Water Cabanne Ave outage (Academy-N Kingshighway) still active at 12:30 AM, ~2 hr past its 10:35 PM ETR."
   },
   "incidents": [
     {
@@ -8962,11 +8962,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 11:45 PM CT 12/2 (Lanes 1 and 3 opened the page): stlwater.com/outages.php stamped 11:30 PM still lists the Cabanne Ave outage (Academy to N Kingshighway) as the only active outage; page shows shutoff at 2:35 PM 12/2; ETR 10:35 PM has passed and was not revised. No boil advisory. Block-level outage north of Delmar, ~1.3-1.5 mi N of the Medical Campus; separate local mains; no WashU asset. Brief lane impacts on the N Kingshighway approach to the Medical Campus possible. Impact none. Resolve when removed from the outage list. Owner: Emergency Management (track only).",
+      "assessment": "Updated 12:45 AM CT 12/3 (Lanes 1 and 3 opened the page): stlwater.com/outages.php stamped 12:30 AM 12/3 still lists the Cabanne Ave outage (Academy to N Kingshighway) as active; shutoff 2:35 PM 12/2; ETR 10:35 PM 12/2 now ~2 hr past and not revised. No boil advisory. Block-level outage north of Delmar, ~1.3-1.5 mi N of the Medical Campus; separate local mains; no WashU asset. Brief lane impacts on the N Kingshighway approach to the Medical Campus possible. Impact none. Resolve when removed from the outage list. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-02T23:40:00Z",
       "id": "stlwater-stlouiscity-cabanne-academy-20261202",
-      "last_updated": "2026-12-03T05:45:00Z",
+      "last_updated": "2026-12-03T06:45:00Z",
       "location": "Cabanne Ave between Academy Ave and N Kingshighway Blvd, West End, St. Louis City",
       "ring": 2,
       "single_source": true,
