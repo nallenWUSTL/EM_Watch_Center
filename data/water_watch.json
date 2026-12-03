@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "3:45 AM CT 12/3 four-lane run: no new incidents. Updates: Cabanne outage still listed (3:30 AM stamp), ETR passed, not revised. All six City work orders still listed (Kingsland Ct, Clara/St. Louis Ave, S Grand/Russell, Prairie/MLK, Potomac/Michigan, Keokuk/S Spring). KFVS boil list unchanged (21:12 UTC 12/2; Missouri none; Du Quoin IL only). emergency.washu.edu no alerts (winter weather ops banner only); Facilities only Tao notice; Med Campus facilities newest 11/23. City Water news newest 8/25; stlwater ?p=9725 boil post is the old Aug 17 advisory, not new. MAW unreadable: ID probe 147337-147420 empty, alerts index script-rendered; next probe from 147337. Not reached: MO DNR (data did not load), MSD, Kirkwood, BJC/Cortex/Loop, Forest Park Forever, MoDOT, Clayton/Eureka/Richmond Heights/Brentwood/Maplewood/Ladue pages, KMOV/FOX 2/Post-Dispatch; social search surfaced nothing dated Dec 2-3.",
-    "open_count": 424,
-    "run_at": "2026-12-03T09:45:00Z",
-    "top_incident": "No new incidents. No boil order in St. Louis City or County. Carried Ring 1: MAW University City planned main work 12/8, 9 AM-~3 PM (147283), streets not published, impact possible; MAW U City investigation 147082 and Clayton main break 146820 still carried (likely stale); Tao Tennis chilled-water fire-lane closure through 12/7. Ring 2: City Water Cabanne Ave outage (Academy-N Kingshighway) still listed at 3:30 AM, ~5 hr past its 10:35 PM ETR."
+    "note": "4:45 AM CT 12/3 four-lane run: one new incident (City Water Gasconade St outage, Ring 2, impact none). Cabanne still listed, ETR not revised. Lane 1 says all six City work orders still listed; Lane 3 reads Kingsland Ct and Keokuk/S Spring in a completed-repairs table; left open pending agreement. KFVS boil list unchanged (21:12 UTC 12/2). TapWaterData MO DNR mirror shows no new MO advisories 11/30-12/3; MO DNR page itself returned a server error. MAW probe: 147326-147336 and samples to 147460 found no Missouri alerts; next probe from 147337. emergency.washu.edu no alerts; Facilities and Med Campus facilities unchanged. Unverified: a University City Nextdoor post titled water main break at Olive and Eastover (undated, fetch blocked) — manual check suggested. Not reached: MSD, Kirkwood, BJC/Cortex/Loop, Forest Park Forever, MoDOT, individual municipal pages.",
+    "open_count": 425,
+    "run_at": "2026-12-03T10:45:00Z",
+    "top_incident": "No new Ring 1 incidents. No boil order in St. Louis City or County. Carried Ring 1: MAW University City planned main work 12/8, 9 AM-~3 PM (147283), streets not published, impact possible; MAW U City investigation 147082 and Clayton main break 146820 still posted unchanged (likely stale); Tao Tennis chilled-water fire-lane closure through 12/7. Ring 2: City Water Cabanne Ave outage still listed at 4:30 AM, ~6 hr past ETR; new Gasconade St (S Broadway-1st St) outage 4:20 AM-4:20 PM, impact none."
   },
   "incidents": [
     {
@@ -8962,11 +8962,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 3:45 AM CT 12/3 (Lanes 1 and 3 opened the page): stlwater.com/outages.php stamped 3:30 AM 12/3 still lists the Cabanne Ave outage (Academy to N Kingshighway) as the only current outage, crews working; shutoff 2:35 PM 12/2; ETR 10:35 PM 12/2 now ~5 hr past and not revised; no restoration notice. No boil advisory. Block-level outage on a separate local main ~1.5-2 mi N of the Medical Campus; no WashU asset served. Impact none. Resolve when dropped from the outages page. Owner: Emergency Management (track only).",
+      "assessment": "Updated 4:45 AM CT 12/3 (Lanes 1 and 3 opened the page): stlwater.com/outages.php stamped 4:30 AM 12/3 still lists the Cabanne Ave outage (Academy to N Kingshighway); shutoff 2:35 PM 12/2; ETR 10:35 PM 12/2 now ~6 hr past and not revised; no restoration notice; no boil advisory. Block-level outage on a separate local main ~1.5-2 mi N of the Medical Campus; no WashU asset served. Impact none. Resolve when dropped from the outages page. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-02T23:40:00Z",
       "id": "stlwater-stlouiscity-cabanne-academy-20261202",
-      "last_updated": "2026-12-03T09:45:00Z",
+      "last_updated": "2026-12-03T10:45:00Z",
       "location": "Cabanne Ave between Academy Ave and N Kingshighway Blvd, West End, St. Louis City",
       "ring": 2,
       "single_source": true,
@@ -9260,6 +9260,24 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division service outage, Gasconade St between S Broadway and 1st St (south City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 4:45 AM CT 12/3 (Lanes 1 and 3, same source): stlwater.com/outages.php stamped 4:30 AM lists main out of service from 4:20 AM 12/3, ETR 4:20 PM 12/3; no boil advisory. South riverfront, ~4-7 mi SE of the Medical Campus (analyst estimates); separate local main; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped from the outages page. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-03T10:45:00Z",
+      "id": "stlwater-stlouiscity-gasconade-sbroadway-20261203",
+      "last_updated": "2026-12-03T10:45:00Z",
+      "location": "Gasconade St between S Broadway and 1st St, St. Louis City (Marine Villa / Dutchtown area, south riverfront)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outage, Gasconade St between S Broadway and 1st St",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
