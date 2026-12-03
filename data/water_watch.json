@@ -1,9 +1,9 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "1:40 PM CT 12/3 four-lane run. New (impact none): MAW 147432 Webster Groves shutoff (~1 hr), MAW 147433 County investigation (unlocated), City Water Alabama Ave/Eiler St outage (ETR 6:31 PM). 147431 still posted. City outages page stamped 1:30 PM: Cabanne still pending past ETR; Gasconade ETR 4:20 PM; Wells-Goodfellow ETR ~10:15 PM. KFVS unchanged (21:12 UTC 12/2). Med Campus Archkey manhole notice 12/8-1/1 opened: utility unstated, traffic-only, not a water incident. MAW IDs probed through 147440 (147438+ empty). Not reached: MAW boil page, MO DNR, Nextdoor Clayton PD post, BJC, Cortex, MoDOT.",
-    "open_count": 438,
-    "run_at": "2026-12-03T19:40:00Z",
+    "note": "2:45 PM CT 12/3 four-lane run. New (impact none): MAW 147438 County main break (unlocated, ETR ~6:30 PM); Cahokia Heights IL water-quality report (STLPR; coliform/low chlorine, IEPA notices, no boil order). 147431, 147432 (past 1-hr ETR), 147433 still posted. City outages page stamped 2:30 PM: unchanged, 9 outages; Cabanne still past ETR; Gasconade ETR 4:20 PM; Alabama/Eiler 6:31 PM; Wells-Goodfellow ~10:15 PM. KFVS unchanged (21:12 UTC 12/2). WashU Alert none. MAW IDs probed through 147444 (147441/442/444 empty; 147443, 147445+ unverified). Not reached: MAW alerts map/list (script-loaded), MO DNR (server error), MSD, Kirkwood, BJC, Cortex, MoDOT, claytonmo.gov, Nextdoor.",
+    "open_count": 440,
+    "run_at": "2026-12-03T20:45:00Z",
     "top_incident": "Ring 1: MAW 147388 Clayton main break from 8 AM 12/3, ETR ~2-4 PM, still posted, street unpublished, no boil advisory, impact possible (West/South Campus, 6200 Forsyth). No boil order in St. Louis City or County. Also carried: MAW U City planned work 12/8 (147283), Tao Tennis chilled-water fire-lane closure through 12/7."
   },
   "incidents": [
@@ -603,6 +603,24 @@
       "status": "open",
       "title": "Illinois American Water valve failure repairs with boil order on restoration, Bolingbrook, IL (alert 146929)",
       "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 2:45 PM CT 12/3 (Lane 2 only): STLPR reports community sampling Feb-Sep found coliform at 7 of 22 sites and chlorine below the state minimum in most months; IEPA issued violation notices to both utilities, which contest them. Water-quality report, not an active outage; no boil order. Metro East, separate system; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-03T20:45:00Z",
+      "id": "ilaw-cahokiaheights-waterquality-20261203",
+      "last_updated": "2026-12-03T20:45:00Z",
+      "location": "Cahokia Heights, IL (St. Clair County, Metro East; no streets named)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://www.stlpr.org/health-science-environment/2026-12-03/bacterial-contamination-low-chlorine-found-cahokia-heights-tap-water-second-time"
+      ],
+      "status": "monitoring",
+      "title": "Cahokia Heights, IL tap-water quality findings: coliform at 7 of 22 sites and low chlorine; IEPA violation notices (no boil order)",
+      "utility": "Illinois American Water / City of Cahokia Heights",
       "washu_impact": "none"
     },
     {
@@ -2714,11 +2732,11 @@
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton edge)"
       ],
-      "assessment": "Updated 1:40 PM CT 12/3 (Lane 1 re-opened alert): MAW 147388 still posted, emergency main-break repair from 8:00 AM 12/3, ~6-8 hr estimate (~2-4 PM); street and Last Updated still blank; no boil advisory. No news, municipal, WashU or social source names the street (Lanes 2-4); an undated Clayton PD Nextdoor 'Water Main Break UPDATE' post could not be opened, and the KSDK S Hanley (Bonhomme-Forsyth) story is undated and not tied to today. Ring 1: West Campus, South Campus, 6200 Forsyth site and Danforth's Clayton edge are MAW-served. Impact possible (low). Action: Facilities watch for pressure/discoloration at West/South Campus and 6200 Forsyth this afternoon; EM may call MAW (1-866-430-0820) for the street. Owner: Facilities, Emergency Management.",
+      "assessment": "Updated 2:45 PM CT 12/3 (Lanes 1, 3, 4 re-opened alert): MAW 147388 still posted, repair from 8:00 AM 12/3, ~6-8 hr estimate (~2-4 PM); street, Last Updated and end time still blank; no boil advisory. No news, municipal, WashU or social source names the street; Clayton PD Nextdoor post, claytonmo.gov item 4239 and a Yahoo 'water main break in Clayton' story could not be opened or dated. KSDK S Hanley (Bonhomme-Forsyth) story describes a Monday start, so not tied to this event. Ring 1: West Campus, South Campus, 6200 Forsyth and Danforth's Clayton edge are MAW-served. Impact possible (low). Action: Facilities watch for pressure/discoloration at West/South Campus and 6200 Forsyth; EM may call MAW (1-866-430-0820) or check the MAW alerts map for the street; recheck after 4 PM. Owner: Facilities, Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-12-03T16:50:00Z",
       "id": "maw-clayton-unlocated-20261203",
-      "last_updated": "2026-12-03T19:40:00Z",
+      "last_updated": "2026-12-03T20:45:00Z",
       "location": "Clayton, MO (St. Louis County; street not published by utility; Clayton named in alert page labels)",
       "ring": 1,
       "single_source": true,
@@ -7580,6 +7598,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, St. Louis County — emergency repairs (alert 147431)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 2:45 PM CT 12/3 (Lane 1 only, ID probe): MAW 147438, main-break emergency repairs from 1:30 PM 12/3, ~5 hr estimate (ETR ~6:30 PM); no municipality, street or boil advisory. Location unknown, provisionally Ring 2; no WashU asset identified. Impact none (unlocated). Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-03T20:45:00Z",
+      "id": "maw-stlouiscounty-unlocated-20261203c",
+      "last_updated": "2026-12-03T20:45:00Z",
+      "location": "St. Louis County, MO (municipality and street not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147438"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, St. Louis County — emergency repairs (alert 147438)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
