@@ -1,26 +1,26 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "6:40 PM CT 12/2 four-lane run: ID probe 147322-147336, 147338, 147340 (147322 Oakhurst CA, out of region; rest empty; skipped 147337, 147339; next probe 147323 upward to ~147350). MAW 147283, 147082, 146820 re-opened, unchanged. stlwater.com/outages copy stamped 11:30 AM 12/2 (older than Cabanne outage, treated as stale; Cabanne left open). stlwater.com ?p=9725 undated boil-advisory post matches the 8/17 advisory lifted 8/18 — not live. KFVS list unchanged (21:12 UTC; Missouri none, Du Quoin IL only). emergency.washu.edu no alerts; Facilities Tao notice unchanged; Med Campus facilities outages none water-related. Social: nothing; X/FB/Nextdoor not indexed, Reddit not opened. Not reached: MSD, Kirkwood, MO DNR direct, IAW list, Forest Park Forever, MoDOT/City closure feeds, BJC/Cortex/Loop pages; two KSDK articles errored (undated, likely old).",
+    "note": "7:45 PM CT 12/2 four-lane run: ID probe 147337, 147339, 147341-147346 empty (proxy blocks curl; next probe 147347 upward). MAW 147316 Maryland Heights unchanged (4 PM start, ~6 hr, no boil). stlwater.com/outages still stamped 11:30 AM 12/2; Clara & St. Louis Ave hydrant work order no longer listed (not marked resolved, page stale). KFVS list (21:12 UTC): Missouri none; Dunklin PWSD 3 and Anniston moved to monitoring; Du Quoin IL still active. Undated AOL/KMOX item on a MAW Bridgeton/Maryland Heights/Earth City boil advisory not ingested (no date; likely old). Old Jan 2026 FOX 2 main-break story ignored. emergency.washu.edu no alerts; Facilities Tao notice unchanged; Med Campus facilities no water items. Not reached: MAW alerts list (did not render), MO DNR table, MSD, Kirkwood, Reddit, X, BJC/Cortex/Loop, Forest Park Forever, MoDOT/City closure feeds.",
     "open_count": 425,
-    "run_at": "2026-12-03T00:40:00Z",
-    "top_incident": "No new or changed incidents and no boil order in St. Louis City or County. Carried Ring 1: MAW University City planned water main retirement 12/8, 9 AM-~3 PM (147283), streets not published, impact possible; MAW U City investigation 147082 and Clayton main break 146820 still posted unchanged (likely stale); Tao Tennis chilled-water fire-lane closure through 12/7. Ring 2: City Water Cabanne Ave outage (Academy to N Kingshighway, ETR 10:35 PM 12/2) not confirmed restored."
+    "run_at": "2026-12-03T01:45:00Z",
+    "top_incident": "No new incidents and no boil order in St. Louis City or County. Carried Ring 1: MAW University City planned water main work 12/8, 9 AM-~3 PM (147283), streets not published, impact possible; MAW U City investigation 147082 and Clayton main break 146820 still carried (likely stale); Tao Tennis chilled-water fire-lane closure through 12/7. Ring 2: City Water Cabanne Ave outage (ETR 10:35 PM 12/2) not confirmed restored."
   },
   "incidents": [
     {
       "affected_assets": [],
-      "assessment": "New 3:40 PM CT 11/23 (Lane 2 only, KFVS Heartland list modified 21:25 UTC 11/23): precautionary boil order from 11/23 until further notice after fiber-optic installers struck two mains; repairs underway, no restoration estimate. ~150 mi S of any WashU asset; separate system; no WashU asset. Impact none. Resolve when lift reported. Owner: Emergency Management (track only).",
+      "assessment": "Updated 7:45 PM CT 12/2 (Lane 2): KFVS Heartland boil list (modified 21:12 UTC 12/2) now shows Missouri none to report and no longer names Anniston; lift not confirmed by the city or MO DNR, so moved to monitoring, not resolved. ~150 mi S; separate system; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-11-23T21:40:00Z",
       "id": "anniston-mississippicounty-unlocated-20261123",
-      "last_updated": "2026-11-23T21:40:00Z",
+      "last_updated": "2026-12-03T01:45:00Z",
       "location": "Anniston, MO (Mississippi County, Bootheel; streets not named)",
       "ring": 3,
       "single_source": true,
       "sources": [
         "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City of Anniston, MO precautionary boil order after fiber-optic crews struck two water mains",
       "utility": "City of Anniston, MO",
       "washu_impact": "none"
@@ -157,18 +157,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 2:45 PM CT 11/16 (Lane 2 only, KFVS Heartland list modified 1:31 PM CT 11/16): precautionary boil order issued Mon 11/16 for some customers; no restoration estimate. ~170+ mi S of Danforth; separate system; no WashU asset. Impact none. Resolve when lift reported. Owner: Emergency Management (track only).",
+      "assessment": "Updated 7:45 PM CT 12/2 (Lane 2): KFVS Heartland boil list (modified 21:12 UTC 12/2) now shows Missouri none to report and no longer names Dunklin County PWSD 3; lift not confirmed by the utility or MO DNR (DNR table did not load), so moved to monitoring, not resolved. ~170+ mi S; separate system; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-11-16T20:45:00Z",
       "id": "dunklinpwsd3-dunklincounty-cr418-20261116",
-      "last_updated": "2026-11-16T20:45:00Z",
+      "last_updated": "2026-12-03T01:45:00Z",
       "location": "Some customers from County Road 418 North to 153 and Highway M, Dunklin County, MO (Bootheel; town not named)",
       "ring": 3,
       "single_source": true,
       "sources": [
         "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Dunklin County PWSD 3 precautionary boil order, County Road 418 N to 153 and Highway M",
       "utility": "Dunklin County Public Water Supply District 3",
       "washu_impact": "none"
