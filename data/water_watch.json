@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "10:50 AM CT 12/3 four-lane run. New: MAW 147388 Clayton (Ring 1), 147387 Maryland Heights, 147391 St. Louis County investigation, 147406 St. Charles; City Water five-row outage at Page/Hamilton/Goodfellow/Minerva/Laurel (ETR ~10 PM); Mountain View MO town-wide boil advisory (Ring 3). Updated: 147386 and Cabanne (still listed ~12 hr past ETR). Non-MO MAW IDs skipped; new IDs end ~147415-147420. KFVS fetch returned a 12/1 cached copy (older than the 12/2 21:12 UTC view), so no KFVS-based changes applied. Lane 4 saw a stale stlwater /outages/ page (12/2 stamp); outages.php at 10:30 AM used instead. Not reached: amwater alerts index, MSD, Kirkwood, MO DNR boil list, BJC/Cortex/Loop, MoDOT and city closure feeds, Reddit, X, Nextdoor, Facebook.",
-    "open_count": 432,
-    "run_at": "2026-12-03T16:50:00Z",
-    "top_incident": "New Ring 1: MAW 147388 Clayton main break from 8 AM 12/3, ETR ~2-4 PM, street unpublished, no boil advisory, impact possible (West/South Campus, 6200 Forsyth); may duplicate 147386. No boil order in St. Louis City or County. Carried Ring 1: MAW U City planned work 12/8 (147283), Tao Tennis chilled-water fire-lane closure through 12/7."
+    "note": "11:45 AM CT 12/3 four-lane run. New (Ring 2, impact none): MAW 147409 Ballwin main break (10 AM, ~8 hr), 147423 St. Louis County investigation (unlocated). Unchanged: 147388, 147386; all seven City Water outage rows still listed on outages.php stamped 11:30 AM (Cabanne ETR still lapsed); Tao Tennis notice unchanged. KFVS list still modified 21:12 UTC 12/2 (Missouri none). MAW IDs probed 147407-147426 and 147430; 147427-147429 and 147431+ not checked. Not reached: amwater alerts index (script-rendered), MAW boil page, MSD, Kirkwood, MO DNR boil list, BJC/Children's/Cortex/Loop pages (search only), MoDOT and Clayton closure feeds, Clayton PD Nextdoor post (blocked), X, Reddit, Facebook; FOX 2 'water main breaks leave STL neighborhood' story errored (date unknown).",
+    "open_count": 434,
+    "run_at": "2026-12-03T17:45:00Z",
+    "top_incident": "Carried Ring 1: MAW 147388 Clayton main break from 8 AM 12/3, ETR ~2-4 PM, still active, street unpublished, no boil advisory, impact possible (West/South Campus, 6200 Forsyth); may duplicate 147386. No boil order in St. Louis City or County. Also carried: MAW U City planned work 12/8 (147283), Tao Tennis chilled-water fire-lane closure through 12/7."
   },
   "incidents": [
     {
@@ -2033,6 +2033,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Ballwin — emergency repairs (alert 147055)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 11:45 AM CT 12/3 (Lane 1 only, ID probe): emergency main-break repairs from 10:00 AM 12/3, ~8 hr estimate (~6 PM); no street; no boil advisory. ~12-14 mi W of Danforth; Tyson on well water; no WashU asset; no Ring 1 corridor. Impact none. No news or social corroboration (Lanes 2-4). Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-03T17:45:00Z",
+      "id": "maw-ballwin-unlocated-20261203",
+      "last_updated": "2026-12-03T17:45:00Z",
+      "location": "Ballwin, MO (west St. Louis County; street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147409"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Ballwin — emergency repairs (alert 147409)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -6538,6 +6556,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main-break investigation, St. Louis County — possible low/no pressure (alert 147391)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 11:45 AM CT 12/3 (Lane 1 only, ID probe): investigation of a possible main break; no municipality, street, start time or ETR; no boil advisory. Separate ID from tracked 147391. Location unknown so Ring 1 cannot be excluded, but no WashU, news or social signal of a campus-area outage (Lanes 2-4). Impact none pending location. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-03T17:45:00Z",
+      "id": "maw-stlouiscounty-investigation-20261203b",
+      "last_updated": "2026-12-03T17:45:00Z",
+      "location": "St. Louis County, MO (municipality and street not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147423"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main-break investigation, St. Louis County (alert 147423)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
