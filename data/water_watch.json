@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "9:45 PM CT 12/2 four-lane run: all four lanes NOTHING NEW. stlwater.com/outages.php (9:30 PM stamp) unchanged from 8:30 PM: Cabanne outage active, ETR 10:35 PM; Kingsland Ct, Clara & St. Louis Ave hydrant (confirmed still listed under repairs), S Grand & Russell, Prairie & MLK, Potomac & Michigan, Keokuk & S Spring listed. Eichelberger & Alaska, Lynch & S Broadway, Partridge & McLaran, Riverview & N Broadway no longer listed; not closed pending confirmation. stlwater.com/?p=9725 boil-advisory page is the stale August 2026 advisory (lifted 8/18), not active. KFVS list unchanged (21:12 UTC). Maryland Heights/Bridgeton/Earth City MAW advisory lift story still undated; already lifted, not ingested. Undated KSDK Brentwood Blvd (Darst-Antler) break story treated as archival. emergency.washu.edu no alerts; Facilities only Tao notice; Med Campus facilities no water items. Not reached: MAW alerts (script-rendered; 147347/147360/147375/147390 empty shells), MAW boil page, MO DNR (server errors), MSD, Kirkwood, BJC/Cortex/Loop, Forest Park Forever, MoDOT, live X/Reddit/Facebook.",
+    "note": "10:45 PM CT 12/2 four-lane run: all lanes NOTHING NEW. One update: Cabanne outage still on stlwater.com/outages.php (10:30 PM stamp, Lanes 1 and 3); Lane 4 saw a likely cached page with no outages, so not closed. City repairs list now 6 (Kingsland Ct, Clara & St. Louis Ave, S Grand & Russell, Prairie & MLK, Potomac & Michigan, Keokuk & S Spring); Eichelberger & Alaska, Lynch & S Broadway, Partridge & McLaran, Riverview & N Broadway confirmed off the list again but left in monitoring (no closure notice). stlwater.com/?p=9725 is the stale August advisory. Du Quoin IL boil order unchanged; KFVS Missouri none. Undated KSDK story on a 20-inch MAW break on S Hanley Rd (Bonhomme-Forsyth, Clayton) and undated Hazelwood Dunn Rd story treated as archival, not ingested. emergency.washu.edu no alerts; Facilities only Tao notice; Med Campus facilities no water items (newest 11/19). Not reached: MAW alerts index (script-rendered; probes 147390-147440 empty), MAW boil page, MO DNR, data.mo.gov (403), MSD, Kirkwood, BJC/Cortex/Loop, Forest Park Forever, MoDOT, Reddit, X, Facebook.",
     "open_count": 426,
-    "run_at": "2026-12-03T03:45:00Z",
-    "top_incident": "No new or changed incidents. No boil order in St. Louis City or County. Carried Ring 1: MAW University City planned water main work 12/8, 9 AM-~3 PM (147283), streets still not published, impact possible; MAW U City investigation 147082 and Clayton main break 146820 still carried (likely stale); Tao Tennis chilled-water fire-lane closure through 12/7. Ring 2: City Water Cabanne Ave outage (Academy-N Kingshighway) still active at 9:30 PM, ETR 10:35 PM 12/2."
+    "run_at": "2026-12-03T04:45:00Z",
+    "top_incident": "No new incidents. No boil order in St. Louis City or County. Carried Ring 1: MAW University City planned water main work 12/8, 9 AM-~3 PM (147283, unchanged), streets not published, impact possible; MAW U City investigation 147082 and Clayton main break 146820 still carried (likely stale); Tao Tennis chilled-water fire-lane closure through 12/7. Ring 2: City Water Cabanne Ave outage (Academy-N Kingshighway) still listed at 10:30 PM, past its 10:35 PM ETR."
   },
   "incidents": [
     {
@@ -8961,11 +8961,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 5:40 PM CT 12/2 (Lane 1; page re-opened by supervisor, stamped 5:30 PM): the only active outage on stlwater.com; service out from 2:35 PM, estimated restoration 10:35 PM 12/2; crews working; no boil advisory. Block-level outage north of Delmar, ~1.3 mi N of the Medical Campus and ~1.5 mi NE of Danforth/North Campus; separate local mains, no WashU asset served. East end touches N Kingshighway, so brief lane impacts on the Medical Campus approach from the north are possible. Impact none. Resolve when removed from the outage list. Owner: Emergency Management (track only).",
+      "assessment": "Updated 10:45 PM CT 12/2 (Lanes 1 and 3 opened the page): stlwater.com/outages.php stamped 10:30 PM still lists the Cabanne Ave outage (Academy to N Kingshighway) as active with ETR 10:35 PM 12/2, so it may run past the estimate. No boil advisory. Lane 4 saw a page version showing no active outages, but that is likely a cached copy; not used to close. Block-level outage north of Delmar, ~1.3 mi N of the Medical Campus; separate local mains; no WashU asset. Brief lane impacts on the N Kingshighway approach to the Medical Campus are possible. Impact none. Resolve when removed from the outage list. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-02T23:40:00Z",
       "id": "stlwater-stlouiscity-cabanne-academy-20261202",
-      "last_updated": "2026-12-02T23:40:00Z",
+      "last_updated": "2026-12-03T04:45:00Z",
       "location": "Cabanne Ave between Academy Ave and N Kingshighway Blvd, West End, St. Louis City",
       "ring": 2,
       "single_source": true,
