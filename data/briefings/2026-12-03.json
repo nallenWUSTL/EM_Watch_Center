@@ -1,0 +1,191 @@
+{
+  "bluf": "Posture Normal; no charter threshold met for weather, life safety, health or infrastructure. Today: rain from late afternoon overlaps the evening commute and falls on a canopy damaged by the Thanksgiving snow, while Ameren still clears residual outages. This week, the end of classes (Dec 7), rising H1N1 flu, the Dec 11 federal CR expiry and the Dec 13 Brown shooting anniversary converge on finals.",
+  "briefing_url": "https://claude.ai/artifact/1BykHpBEmHqLg3s22y5Ak5",
+  "date": "2026-12-03",
+  "dissents": [
+    {
+      "note": "Overrules Weather lane's Low/Monitor; raised to Medium/Today at Sev 2 (not 3; gusts only ~20 mph).",
+      "title": "Snow-weakened trees and strained grid meet tonight's rain (underrated)",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Converges with Health lane; kept at Sev 2, High likelihood.",
+      "title": "Early H1N1 flu collides with finals (underrated)",
+      "verdict": "Adopted in part"
+    },
+    {
+      "note": "Weak instability, no severe mention by NWS; SPC risk is far south.",
+      "title": "Severe storms tonight (overrated)",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Policy lane's Sev 3 kept at This week; no operational effect today.",
+      "title": "Dec 11 funding deadline (overrated)",
+      "verdict": "Carried as dissent"
+    },
+    {
+      "note": "Sev 4, Low likelihood, Low confidence; hedged by today's limb sweep and generator checks.",
+      "title": "Overnight CWE/Medical Campus outage during rain",
+      "verdict": "Carried as scenario"
+    }
+  ],
+  "lanes_quiet": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "lookahead": [
+    {
+      "date": "2026-12-03",
+      "dow": "Thu",
+      "loads": "Evening commute rain; Zoo private event and Wild Lights; Dirt Nationals; Garden Glow",
+      "stacked": false,
+      "wx": "Mid-60s; rain from late afternoon, 0.25-0.75 in"
+    },
+    {
+      "date": "2026-12-04",
+      "dow": "Fri",
+      "loads": "Steinberg weekend; Festive Friday SLAM; Zoo private event; swim vs SLU 5 PM; Route D lane closure; Blues 7 PM; Fox",
+      "stacked": true,
+      "wx": "Slight AM rain chance; upper 60s"
+    },
+    {
+      "date": "2026-12-05",
+      "dow": "Sat",
+      "loads": "Steinberg weekend; Zoo private event; Fox; Dirt Nationals finale; Garden Glow peak",
+      "stacked": true,
+      "wx": "Low 60s; rain after midnight, slight thunder"
+    },
+    {
+      "date": "2026-12-06",
+      "dow": "Sun",
+      "loads": "Steinberg weekend; Blues 4 PM; 1-1.5 in rain through Mon AM",
+      "stacked": true,
+      "wx": "Rain, about 60; cold front at night"
+    },
+    {
+      "date": "2026-12-07",
+      "dow": "Mon",
+      "loads": "Last day of classes; Wild Lights sensory night; Route D lane closure",
+      "stacked": false,
+      "wx": "Much colder, low 40s"
+    },
+    {
+      "date": "2026-12-08",
+      "dow": "Tue",
+      "loads": "Reading day; Blues 7 PM; Route D lane closure; FEMA PA webinar 12 PM",
+      "stacked": false,
+      "wx": "Partly cloudy, mid-40s"
+    },
+    {
+      "date": "2026-12-09",
+      "dow": "Wed",
+      "loads": "Reading day; Route D lane closure; MO PSC questions Ameren; recheck CR status before Dec 11",
+      "stacked": false,
+      "wx": "Dry and cool"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "watch",
+      "summary": "No NWS products. Rain tonight 0.25-0.75 in; weekend rain 1-1.5 in Sat night-Sun, cold front Sun night. No seismic activity. Tyson fire weather low."
+    },
+    {
+      "name": "Life safety and threat",
+      "pir": 2,
+      "status": "quiet",
+      "summary": "No Ring 1 violent incident, no threat naming WashU, no demonstrations. Brown anniversary Dec 13 during finals: copycat and hoax risk Dec 10-16."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "watch",
+      "summary": "H1N1-driven flu rising nationally into finals; MO still low. Measles: 26 MO cases, no active exposures. Ebola in DRC: no US cases, low risk. BJC diversion status unknown."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "watch",
+      "summary": "WashU IT all operational. Residual Ameren outages. Blue Line ends at Forest Park-DeBaliviere through Dec 23. CISA added KEV entries Nov 25; Turnitin breach. No emergency directive."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "watch",
+      "summary": "No Ring 1 event over 5,000. Forest Park stacks Fri-Sun (Steinberg reopening, SLAM, Zoo). Last day of classes Dec 7, finals Dec 10-16."
+    },
+    {
+      "name": "Policy, legal and funding",
+      "pir": 6,
+      "status": "watch",
+      "summary": "Federal CR expires Dec 11. No FEMA program change. MO prefiling shows no campus-carry bill so far. Guatemala L3, Haiti L4."
+    }
+  ],
+  "posture": "Normal",
+  "published_at": "2026-12-03T11:59:00Z",
+  "run_note": "Charter read OK (rev 10). All 7 lanes reported. Supervisor re-verified the one Sev-4 item (Ebola) at CDC. NWS AFD used was issued Dec 2 11:13 AM; the Dec 3 overnight update was not obtained. Run about 7 min.",
+  "title": "WashU EM Daily Intelligence Briefing, December 3, 2026",
+  "today_items": [
+    {
+      "action": "Limb sweep of walkways and parking before dusk; clear West Campus below-grade drains; weather note for evening outdoor events.",
+      "confidence": "Medium",
+      "likelihood": "Medium",
+      "owner": "Facilities, EM",
+      "pir": 1,
+      "rank": 1,
+      "severity": 2,
+      "source": "https://forecast.weather.gov/product.php?site=LSX&issuedby=LSX&product=AFD&format=CI&version=1&glossary=1",
+      "title": "Tonight's rain on a snow-damaged canopy",
+      "ttd": "Today"
+    },
+    {
+      "action": "Confirm no WashU building is on generator or has an open Ameren ticket; check generator fuel at Medical Campus and research buildings; check on off-campus students and staff.",
+      "confidence": "Medium",
+      "likelihood": "Occurring",
+      "owner": "Facilities, Student Affairs",
+      "pir": 4,
+      "rank": 2,
+      "severity": 2,
+      "source": "https://www.stlpr.org/health-science-environment/2026-11-28/ameren-chipping-away-at-resolving-snow-storm-related-power-outages",
+      "title": "Residual Ameren storm outages",
+      "ttd": "Today"
+    },
+    {
+      "action": "Check travel registry for winter-break travel to Guatemala or Haiti; verify the advisory on travel.state.gov.",
+      "confidence": "Low",
+      "likelihood": "Occurring",
+      "owner": "Global programs, Provost",
+      "pir": 6,
+      "rank": 3,
+      "severity": 2,
+      "source": "https://wisevoter.com/world/2026/12/02/state-department-travel-advisories-haiti-guatemala",
+      "title": "State Dept advisories: Haiti L4 extended, Guatemala L3 issued",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "Sweep Danforth walkways and parking for snow-damaged hanging limbs before tonight's rain (late afternoon onset, evening commute overlap); clear West Campus below-grade drains.",
+  "unreachable": [
+    "SPC current outlooks (stale cache)",
+    "NWS live alerts API",
+    "NWS river gauges",
+    "AirNow AQI",
+    "Missouri DNR",
+    "SLMPD, U City PD, County PD releases",
+    "Clayton PD weekly report",
+    "KSDK crime section",
+    "St. Louis County DPH",
+    "CDC NWSS wastewater map",
+    "IDPH",
+    "BJC diversion status",
+    "Ameren current outage count",
+    "REN-ISAC / Health-ISAC",
+    "Vendor status pages",
+    "MoDOT live map",
+    "washubears composite calendar",
+    "State Dept advisory listing (stale)"
+  ]
+}
