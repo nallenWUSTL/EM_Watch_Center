@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "12:45 AM CT 12/3 four-lane run: no new incidents. Update: Cabanne outage still listed on stlwater.com/outages.php (12:30 AM stamp), ETR passed, not revised. City work orders unchanged (Kingsland Ct main repair, 4 hydrant repairs, Keokuk & S Spring). MAW 147283, 147082, 146820, 147321/147323 still posted unchanged. KFVS boil list unchanged (21:12 UTC 12/2; Missouri none; Du Quoin IL only). City Water news newest 8/25. emergency.washu.edu no alerts; Facilities only Tao notice. MAW ID probe 147329-147336: 147332 is Dunbar (likely WV), rest empty; next probe from 147337. Not reached: MAW boil page, MO DNR, MSD, Kirkwood, BJC/Cortex/Loop, Forest Park Forever, MoDOT, Reddit (blocked); social search surfaced nothing dated Dec 2-3.",
-    "open_count": 426,
-    "run_at": "2026-12-03T06:45:00Z",
-    "top_incident": "No new incidents. No boil order in St. Louis City or County. Carried Ring 1: MAW University City planned main work 12/8, 9 AM-~3 PM (147283, unchanged), streets not published, impact possible; MAW U City investigation 147082 and Clayton main break 146820 still posted (likely stale); Tao Tennis chilled-water fire-lane closure through 12/7. Ring 2: City Water Cabanne Ave outage (Academy-N Kingshighway) still active at 12:30 AM, ~2 hr past its 10:35 PM ETR."
+    "note": "1:45 AM CT 12/3 four-lane run: no new incidents. Updates: Cabanne outage still listed (1:30 AM stamp), ETR passed, not revised. City hydrant repairs Louisiana/Cherokee and Angelica/N 11th dropped from the work-order list, resolved. Kingsland Ct, Keokuk & S Spring, Clara/St. Louis Ave, S Grand/Russell, Prairie/MLK, Potomac/Michigan still listed. MAW 147283, 147082, 146820 unchanged. KFVS boil list unchanged (21:12 UTC 12/2; Missouri none; Du Quoin IL only). emergency.washu.edu no alerts; Facilities only Tao notice; Med Campus facilities newest 11/23. MAW ID probe 147337-147343 and 147350 empty; next probe from 147337. Not reached: MAW index (empty render), MAW boil page, MO DNR (server error), MSD (blocked), BJC/Cortex/Loop, Forest Park Forever, MoDOT; Nextdoor/KSDK pages failed to load (undated). Social search surfaced nothing dated Dec 2-3.",
+    "open_count": 424,
+    "run_at": "2026-12-03T07:45:00Z",
+    "top_incident": "No new incidents. No boil order in St. Louis City or County. Carried Ring 1: MAW University City planned main work 12/8, 9 AM-~3 PM (147283, unchanged), streets not published, impact possible; MAW U City investigation 147082 and Clayton main break 146820 still posted (likely stale); Tao Tennis chilled-water fire-lane closure through 12/7. Ring 2: City Water Cabanne Ave outage (Academy-N Kingshighway) still active at 1:30 AM, ~3 hr past its 10:35 PM ETR."
   },
   "incidents": [
     {
@@ -8830,18 +8830,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 2:40 PM CT 11/21 (Lane 1): entry no longer on the City outages page (5 listed, down from 9; timestamp still 11/20 3:30 PM). Likely repaired but not confirmed; moved to monitoring. Near north riverfront, Ring 2; no WashU asset; impact none. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 1:45 AM CT 12/3 (Lanes 1 and 3): no longer on the stlwater.com/outages.php work-order list (stamped 1:30 AM 12/3; list dropped from 8 to 6 entries); treated as repair complete per utility list. Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-11-21T09:45:00Z",
       "id": "stlwater-stlouiscity-angelica-n11th-hydrant-20261120",
-      "last_updated": "2026-11-21T20:40:00Z",
+      "last_updated": "2026-12-03T07:45:00Z",
       "location": "Angelica St & N 11th St, St. Louis City (near north side, Hyde Park/riverfront area)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages"
       ],
-      "status": "monitoring",
+      "status": "resolved",
       "title": "City of St. Louis Water Division fire hydrant repair, Angelica St & N 11th St (near north riverfront)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -8962,11 +8962,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 12:45 AM CT 12/3 (Lanes 1 and 3 opened the page): stlwater.com/outages.php stamped 12:30 AM 12/3 still lists the Cabanne Ave outage (Academy to N Kingshighway) as active; shutoff 2:35 PM 12/2; ETR 10:35 PM 12/2 now ~2 hr past and not revised. No boil advisory. Block-level outage north of Delmar, ~1.3-1.5 mi N of the Medical Campus; separate local mains; no WashU asset. Brief lane impacts on the N Kingshighway approach to the Medical Campus possible. Impact none. Resolve when removed from the outage list. Owner: Emergency Management (track only).",
+      "assessment": "Updated 1:45 AM CT 12/3 (Lanes 1 and 3 opened the page): stlwater.com/outages.php stamped 1:30 AM 12/3 still lists the Cabanne Ave outage (Academy to N Kingshighway) as the only current outage; shutoff 2:35 PM 12/2; ETR 10:35 PM 12/2 now ~3 hr past and not revised. No boil advisory. Block-level outage north of Delmar, ~1.3-1.5 mi N of the Medical Campus; separate local mains; no WashU asset. Brief lane impacts on the N Kingshighway approach to the Medical Campus possible. Impact none. Resolve when removed from the outage list. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-02T23:40:00Z",
       "id": "stlwater-stlouiscity-cabanne-academy-20261202",
-      "last_updated": "2026-12-03T06:45:00Z",
+      "last_updated": "2026-12-03T07:45:00Z",
       "location": "Cabanne Ave between Academy Ave and N Kingshighway Blvd, West End, St. Louis City",
       "ring": 2,
       "single_source": true,
@@ -9584,18 +9584,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 1:45 PM CT 11/28 (Lane 1): no longer listed on the stlwater.com outages/work-order page (updated 1:30 PM 11/28); probably complete, but no completion notice, so moved to monitoring, not resolved. South City, Ring 2, ~4+ mi from Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 1:45 AM CT 12/3 (Lanes 1 and 3): no longer on the stlwater.com/outages.php work-order list (stamped 1:30 AM 12/3; list dropped from 8 to 6 entries); treated as repair complete per utility list. Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-11-22T00:40:00Z",
       "id": "stlwater-stlouiscity-louisiana-cherokee-hydrant-20261121",
-      "last_updated": "2026-11-28T19:45:00Z",
+      "last_updated": "2026-12-03T07:45:00Z",
       "location": "Louisiana Ave & Cherokee St, St. Louis City (Benton Park West / Gravois Park)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "monitoring",
+      "status": "resolved",
       "title": "City of St. Louis Water Division fire hydrant repair, Louisiana Ave & Cherokee St (south City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
