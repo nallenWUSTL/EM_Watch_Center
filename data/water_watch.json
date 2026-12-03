@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "2:45 PM CT 12/3 four-lane run. New (impact none): MAW 147438 County main break (unlocated, ETR ~6:30 PM); Cahokia Heights IL water-quality report (STLPR; coliform/low chlorine, IEPA notices, no boil order). 147431, 147432 (past 1-hr ETR), 147433 still posted. City outages page stamped 2:30 PM: unchanged, 9 outages; Cabanne still past ETR; Gasconade ETR 4:20 PM; Alabama/Eiler 6:31 PM; Wells-Goodfellow ~10:15 PM. KFVS unchanged (21:12 UTC 12/2). WashU Alert none. MAW IDs probed through 147444 (147441/442/444 empty; 147443, 147445+ unverified). Not reached: MAW alerts map/list (script-loaded), MO DNR (server error), MSD, Kirkwood, BJC, Cortex, MoDOT, claytonmo.gov, Nextdoor.",
-    "open_count": 440,
-    "run_at": "2026-12-03T20:45:00Z",
-    "top_incident": "Ring 1: MAW 147388 Clayton main break from 8 AM 12/3, ETR ~2-4 PM, still posted, street unpublished, no boil advisory, impact possible (West/South Campus, 6200 Forsyth). No boil order in St. Louis City or County. Also carried: MAW U City planned work 12/8 (147283), Tao Tennis chilled-water fire-lane closure through 12/7."
+    "note": "3:45 PM CT 12/3 four-lane run. New (impact none): City main repair Louisiana St & Walsh St (work order 2:26 PM, no outage row). Alabama/Eiler gone from City outages page (stamped 3:30 PM) -> monitoring. Cabanne still posted ~17 hr past ETR. Gasconade ETR 4:20 PM; Page/Goodfellow ETR ~10:15 PM. MAW 147388 and 147438 unchanged. MAW IDs probed 147439-147450: no new Missouri alerts (147439-442, 147446 other states; others empty); 147451+ not probed. KFVS unchanged (21:12 UTC 12/2): MO none, IL Du Quoin only. WashU Emergency: no water alert. Not reached: MAW alerts list (empty render), MO DNR, MSD, Kirkwood, BJC, Cortex, MoDOT, Post-Dispatch, Nextdoor/X (blocked).",
+    "open_count": 441,
+    "run_at": "2026-12-03T21:45:00Z",
+    "top_incident": "Ring 1: MAW 147388 Clayton main break from 8 AM 12/3, 6-8 hr window closing, still posted with no restoration notice, street unpublished, no boil advisory, impact possible (West/South Campus, 6200 Forsyth). No boil order in St. Louis City or County. Also carried: MAW U City planned work 12/8 (147283), Tao Tennis chilled-water fire-lane closure through 12/7."
   },
   "incidents": [
     {
@@ -2732,11 +2732,11 @@
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton edge)"
       ],
-      "assessment": "Updated 2:45 PM CT 12/3 (Lanes 1, 3, 4 re-opened alert): MAW 147388 still posted, repair from 8:00 AM 12/3, ~6-8 hr estimate (~2-4 PM); street, Last Updated and end time still blank; no boil advisory. No news, municipal, WashU or social source names the street; Clayton PD Nextdoor post, claytonmo.gov item 4239 and a Yahoo 'water main break in Clayton' story could not be opened or dated. KSDK S Hanley (Bonhomme-Forsyth) story describes a Monday start, so not tied to this event. Ring 1: West Campus, South Campus, 6200 Forsyth and Danforth's Clayton edge are MAW-served. Impact possible (low). Action: Facilities watch for pressure/discoloration at West/South Campus and 6200 Forsyth; EM may call MAW (1-866-430-0820) or check the MAW alerts map for the street; recheck after 4 PM. Owner: Facilities, Emergency Management.",
+      "assessment": "Updated 3:45 PM CT 12/3 (Lanes 1 and 3 re-opened alert): MAW 147388 still posted, repairs ~6-8 hr from 8:00 AM (window ~2-4 PM now closing); discolored or cloudy water possible; street, Last Updated and end time still blank; no boil advisory. No news, municipal, WashU Alert or social source names the street (Lane 4 saw an unverified FOX 2/Yahoo 'water main break reported in Clayton' headline whose page would not load, date unknown). Impact possible for West Campus, South Campus and 6200 Forsyth pending location. Action: Facilities to confirm with MAW whether any Clayton-side WashU service is on the affected main; EM monitor for restoration. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-12-03T16:50:00Z",
       "id": "maw-clayton-unlocated-20261203",
-      "last_updated": "2026-12-03T20:45:00Z",
+      "last_updated": "2026-12-03T21:45:00Z",
       "location": "Clayton, MO (St. Louis County; street not published by utility; Clayton named in alert page labels)",
       "ring": 1,
       "single_source": true,
@@ -9087,18 +9087,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 1:40 PM CT 12/3 (Lanes 1 and 3, stlwater.com/outages.php stamped 1:30 PM): two linked outage rows, shutoff 12:31 PM 12/3, ETR 6:31 PM 12/3; no boil advisory. South City, ~6-8 mi SE of the Medical Campus; separate local main; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped from the outage table. Owner: Emergency Management (track only).",
+      "assessment": "Updated 3:45 PM CT 12/3 (Lane 1): Alabama Ave/Eiler St outage rows no longer shown on stlwater.com/outages.php (stamped 3:30 PM), ahead of the 6:31 PM ETR; likely restored but not confirmed, so moved to monitoring, not resolved. South City; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-03T19:40:00Z",
       "id": "stlwater-stlouiscity-alabama-eiler-20261203",
-      "last_updated": "2026-12-03T19:40:00Z",
+      "last_updated": "2026-12-03T21:45:00Z",
       "location": "Alabama Ave between Walsh St and Eiler St, and Eiler St between Virginia Ave and Alabama Ave, south St. Louis City (Dutchtown/Mount Pleasant area)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division service outages, Alabama Ave (Walsh–Eiler) and Eiler St (Virginia–Alabama)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -9237,11 +9237,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 10:50 AM CT 12/3 (Lanes 1 and 3): stlwater.com/outages.php stamped 10:30 AM 12/3 still lists the Cabanne Ave outage (Academy to N Kingshighway); shutoff 2:35 PM 12/2; ETR 10:35 PM 12/2 now ~12 hr past, not revised; no boil advisory. ~1.5 mi N of the Medical Campus; not on a Ring 1 segment; no WashU asset. Impact none. Resolve when dropped from the outage table. Owner: Emergency Management (track only).",
+      "assessment": "Updated 3:45 PM CT 12/3 (Lanes 1 and 3): stlwater.com/outages.php stamped 3:30 PM still lists the Cabanne Ave outage (Academy to N Kingshighway); shutoff 2:35 PM 12/2; ETR 10:35 PM 12/2 now ~17 hr past, not revised; no boil advisory. Page shows nothing in the Central West End, Skinker-DeBaliviere, Forest Park or on Kingshighway south of Cabanne. ~1.5-2 mi N of the Medical Campus; separate local main; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-02T23:40:00Z",
       "id": "stlwater-stlouiscity-cabanne-academy-20261202",
-      "last_updated": "2026-12-03T16:50:00Z",
+      "last_updated": "2026-12-03T21:45:00Z",
       "location": "Cabanne Ave between Academy Ave and N Kingshighway Blvd, West End, St. Louis City",
       "ring": 2,
       "single_source": true,
@@ -9890,6 +9890,24 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division fire hydrant repair, Louisiana Ave & Cherokee St (south City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 3:45 PM CT 12/3 (Lanes 1 and 3, stlwater.com/outages.php stamped 3:30 PM): main-repair work order opened 2:26 PM 12/3 in the Recent Maintenance/Repair table; no service outage row, no ETR, no boil advisory. ~5-6 mi SE of the Medical Campus; separate local main; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-03T21:45:00Z",
+      "id": "stlwater-stlouiscity-louisiana-walsh-20261203",
+      "last_updated": "2026-12-03T21:45:00Z",
+      "location": "Louisiana St & Walsh St, St. Louis City (south City, Dutchtown area)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division main repair, Louisiana St & Walsh St",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
