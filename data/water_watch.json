@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:45 AM CT 12/3 four-lane run: nothing new, no tracked incident changed. stlwater.com (8:30 AM) lists only Cabanne and Gasconade outages; work orders unchanged. MAW probe (sampled): 147333/340/350/360 empty; 147365, 147370, 147372, 147375, 147380 are out-of-state (VA, PA, IN); 147361-79 not fully checked; no Missouri alert found; MAW alerts index script-loaded, unreadable. KFVS boil list fetch showed a 12/1 10:10 AM CST stamp, older than the 21:12 UTC 12/2 copy seen earlier; treated as cached, no changes applied. City Water news newest 8/25/2026; U City newsflash newest 11/30 (leaf collection); emergency.washu.edu no alerts; Facilities news newest 11/20. Old items dismissed: Yahoo/FOX 2 1/28/2026 roundup, KSDK Lindell/Union (2019), stlwater ?p=9725 (Aug 2026), Ray County PWSD (2024). Not reached: MSD, Kirkwood, MO DNR, BJC/Cortex/Loop, Forest Park Forever, MoDOT, Clayton news (site error), several municipal pages; live X/Nextdoor/Reddit/Facebook not directly opened.",
-    "open_count": 425,
-    "run_at": "2026-12-03T14:45:00Z",
-    "top_incident": "No new Ring 1 incidents. No boil order in St. Louis City or County. Carried Ring 1: MAW University City planned main work 12/8, 9 AM-~3 PM (147283), streets not published, impact possible; MAW U City investigation 147082 and Clayton main break 146820 still tracked (likely stale; not re-verified); Tao Tennis chilled-water fire-lane closure through 12/7 (unchanged). Ring 2: City Water Cabanne Ave outage still listed at 8:30 AM, ~10 hr past ETR, no revision; Gasconade St outage ETR 4:20 PM 12/3, impact none."
+    "note": "9:40 AM CT 12/3 four-lane run: one new item (MAW 147386, St. Louis County, unlocated). Out-of-region MAW alerts skipped: 147393 St. Joseph, 147383 Warrensburg; IN/PA/WV IDs ignored; issued IDs end ~147400-405. stlwater.com/outages fetch showed a 11:30 AM 12/2 stamp with no active outages, older than the 8:30 AM 12/3 view listing Cabanne and Gasconade; treated as cached, no changes applied. KFVS boil list unchanged (mod 21:12 UTC 12/2; only Du Quoin IL). City Water news newest 8/25/2026; U City newest 11/30 (leaves); emergency.washu.edu no alerts; Facilities only Tao Tennis notice; Med Campus Facilities no water notices. Old items dismissed: Yahoo/FOX 2 1/28/2026 roundup, undated MAW Bridgeton/Maryland Heights boil story. Not reached: MAW alerts index and map (script-loaded), MSD, Kirkwood, MO DNR boil list (did not load), city street-closures page (error), BJC/Cortex/Loop, MoDOT, several municipal pages, KSDK south County MAW story (error, date unknown); live X/Nextdoor/Facebook not readable.",
+    "open_count": 426,
+    "run_at": "2026-12-03T15:40:00Z",
+    "top_incident": "No new Ring 1 incidents. No boil order in St. Louis City or County. New Ring 2: MAW 147386, St. Louis County main break from 8 AM 12/3, ETR ~2-4 PM, location unpublished, no boil advisory, impact none. Carried Ring 1: MAW University City planned main work 12/8, 9 AM-~3 PM (147283), impact possible; MAW U City investigation 147082 and Clayton main break 146820 still tracked (likely stale); Tao Tennis chilled-water fire-lane closure through 12/7 (unchanged, Facilities)."
   },
   "incidents": [
     {
@@ -7395,6 +7395,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, St. Louis County (municipality not published) — emergency repairs (alert 147252)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 9:40 AM CT 12/3 (Lane 1; page re-opened by supervisor): emergency main-break repair from 8:00 AM 12/3, ~6-8 hr estimate (~2-4 PM); low/no pressure or discolored water possible; no boil advisory. Location unpublished, so Ring 1 cannot be fully excluded, but no news, social or WashU notice corroborates a Ring 1 break. Impact none on current evidence. Recommended: EM check MAW outage map or 1-866-430-0820 if Clayton/U City/Richmond Heights customers report pressure loss. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-03T15:40:00Z",
+      "id": "maw-stlouiscounty-unlocated-20261203",
+      "last_updated": "2026-12-03T15:40:00Z",
+      "location": "St. Louis County, MO (municipality and street not published; alert points to MAW map, which did not render)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147386"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, St. Louis County — emergency repairs (alert 147386)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
