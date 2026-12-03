@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "5:45 AM CT 12/3 four-lane run: nothing new. stlwater.com (5:30 AM) still lists Cabanne and Gasconade outages; Kingsland Ct and Keokuk/S Spring appear only in the undated 'Recent' projects table (not a completed list), kept open. MAW probe: newest issued ID ~147328 (147329-147340, 147360, 147380 empty); 147316/147317/147321/147323 already tracked; next probe from 147329. KFVS boil list unchanged (21:12 UTC 12/2; MO none, IL Du Quoin only). MO DNR report data did not load. Olive and Eastover (U City) Nextdoor post still uncorroborated by U City alerts, news or MAW; treat as unverified. emergency.washu.edu no alerts; Facilities and Med Campus facilities unchanged. Not reached: Kirkwood, BJC/Cortex/Loop, Forest Park Forever, MoDOT, Clayton news, several municipal pages.",
+    "note": "6:45 AM CT 12/3 four-lane run: nothing new. stlwater.com (6:30 AM) unchanged: Cabanne and Gasconade outages, six main/hydrant work orders incl. Kingsland Ct. MAW probe: newest issued ID 147332 (Dunbar investigation, state not printed, likely out of area, not tracked); 147329-147331, 147333, 147334, 147336, 147340 empty; 147335, 147337-147339 not checked; next probe from 147333. MAW alerts index returned no entries, so tracked MAW alerts not re-verified. KFVS boil list unchanged (21:12 UTC 12/2; MO none, IL Du Quoin only). Olive and Eastover (U City): a University City agency post on Nextdoor with that title exists but is undated and unfetchable; U City CivicAlerts has no water notice; possibly the June 2026 event; still unverified. KSDK Macklind and Sutherland main break story undated (says Tuesday), not tracked pending a date. emergency.washu.edu no alerts; Facilities and Med Campus facilities unchanged. Not reached: MSD, Kirkwood, MO DNR, BJC/Cortex/Loop, Forest Park Forever, MoDOT, several municipal pages.",
     "open_count": 425,
-    "run_at": "2026-12-03T11:45:00Z",
-    "top_incident": "No new Ring 1 incidents. No boil order in St. Louis City or County. Carried Ring 1: MAW University City planned main work 12/8, 9 AM-~3 PM (147283), streets not published, impact possible; MAW U City investigation 147082 and Clayton main break 146820 still posted unchanged (likely stale); Tao Tennis chilled-water fire-lane closure through 12/7. Ring 2: City Water Cabanne Ave outage still listed at 5:30 AM, ~7 hr past ETR; Gasconade St (S Broadway-1st St) outage 4:20 AM-4:20 PM, impact none."
+    "run_at": "2026-12-03T12:45:00Z",
+    "top_incident": "No new Ring 1 incidents. No boil order in St. Louis City or County. Carried Ring 1: MAW University City planned main work 12/8, 9 AM-~3 PM (147283), streets not published, impact possible; MAW U City investigation 147082 and Clayton main break 146820 still posted (likely stale); Tao Tennis chilled-water fire-lane closure through 12/7. Ring 2: City Water Cabanne Ave outage still listed at 6:30 AM, ~8 hr past ETR; Gasconade St outage ETR 4:20 PM 12/3, impact none."
   },
   "incidents": [
     {
@@ -8962,11 +8962,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 5:45 AM CT 12/3 (Lanes 1 and 3 opened the page): stlwater.com/outages.php stamped 5:30 AM 12/3 still lists the Cabanne Ave outage (Academy to N Kingshighway); shutoff 2:35 PM 12/2; ETR 10:35 PM 12/2 now ~7 hr past and not revised; no restoration notice; no boil advisory; no news or social coverage (Lanes 2, 4). Block-level outage on a separate local main ~1.5-2 mi N of the Medical Campus; no WashU asset served. Impact none. Resolve when dropped from the outages page. Owner: Emergency Management (track only).",
+      "assessment": "Updated 6:45 AM CT 12/3 (Lanes 1 and 3 opened the page): stlwater.com/outages.php stamped 6:30 AM 12/3 still lists the Cabanne Ave outage (Academy to N Kingshighway); shutoff 2:35 PM 12/2; ETR 10:35 PM 12/2 now ~8 hr past, not revised; no restoration notice; no boil advisory (stlwater boil page none). Lane 4 saw a cached outages page stamped 11:30 AM 12/2 with no outages, which predates this outage, so disregarded. West End, ~1.5-2 mi N of the Medical Campus; separate local main; impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-02T23:40:00Z",
       "id": "stlwater-stlouiscity-cabanne-academy-20261202",
-      "last_updated": "2026-12-03T11:45:00Z",
+      "last_updated": "2026-12-03T12:45:00Z",
       "location": "Cabanne Ave between Academy Ave and N Kingshighway Blvd, West End, St. Louis City",
       "ring": 2,
       "single_source": true,
