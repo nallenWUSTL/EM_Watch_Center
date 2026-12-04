@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "12:45 AM CT 12/4 four-lane run. New: MAW 147464 Fenton Gravois Rd main break from 11 PM 12/3 (Ring 2, impact none). MAW ID probe 147464-147490 plus spot IDs; 147463 out of state; gaps 147491-147560 partly unprobed. stlwater.com/outages still stamped 2:30 PM 12/3 (feed may be stuck); all listed City outages already tracked. KFVS list unchanged (Du Quoin still listed). WashU Alert no active alerts; Facilities chilled-water notices unchanged; new non-water Bayer Lab steam outage 12/8-12/9 noted. Undated stlwater.com 'Boil Advisory Currently In Effect' post is the lifted Aug 2026 advisory, ignored. Not reached: MO DNR (server error), MSD, Kirkwood, BJC/Cortex/Loop/MoDOT direct; social posts poorly indexed.",
-    "open_count": 449,
-    "run_at": "2026-12-04T06:45:00Z",
-    "top_incident": "Ring 1 carried: MAW 147388 Clayton main break from 8 AM 12/3, still posted with no street or restoration notice, impact possible. WashU Facilities chilled-water outage (Seigle, Simon, DUC, Village, SGH) through 5 PM 12/4, cooling only. No boil order in St. Louis City or County."
+    "note": "1:45 AM CT 12/4 four-lane run. New: MAW 147465 Amherst Ave, U City (Ring 1, possible). MAW ID probe 147463-147510 sampled; newest live ID ~147465. stlwater.com/outages still stamped 2:30 PM 12/3 (feed stuck); Fillmore, Leona, Louisiana/Walsh and Kingsland Ct no longer listed but not confirmed restored, so left unchanged. WashU Facilities chilled-water outage (Seigle, Simon, DUC, Village, SGH) ends 5 PM 12/4; Tao Tennis fire-lane closure through 12/7. KFVS list unchanged since 12/2. WashU Alert no active alerts. Not reached: MO DNR (list did not load), MAW boil page, MSD, Kirkwood, Clayton/Richmond Heights municipal pages direct; social posts poorly indexed.",
+    "open_count": 450,
+    "run_at": "2026-12-04T07:45:00Z",
+    "top_incident": "New Ring 1: MAW 147465 main break repair on Amherst Ave, University City, from 12 AM 12/4 (~6-8 hr), a few blocks north of Delmar; impact possible (Loop properties, North Campus). Carried: MAW 147388 Clayton break still posted with no street. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -2752,11 +2752,11 @@
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton edge)"
       ],
-      "assessment": "Updated 12:45 AM CT 12/4 (Lanes 1 and 4 re-opened alert): MAW 147388 still posted ~16.5 hr after its 8:00 AM 12/3 start, well past the 6-8 hr window; page labels it St. Louis County with no street, end time or Last Updated; no boil advisory. Possibly stale rather than active (not confirmed). Lanes 2, 3, 4 found no news, social, Clayton city or WashU Alert coverage; WashU Alert shows no active alerts. Clayton hosts West Campus, South Campus and 6200 Forsyth (Ring 1). Impact possible, low. Action: Facilities to check MAW outage map / call MAW for street and status; confirm normal pressure at West Campus, South Campus and 6200 Forsyth. Owner: Facilities with Emergency Management.",
+      "assessment": "Updated 1:45 AM CT 12/4 (Lanes 1 and 4 re-opened alert): MAW 147388 still posted ~17.5 hr after its 8:00 AM 12/3 start, far past the 6-8 hr window; no street, end time, Last Updated or boil notice. Likely stale, not confirmed closed. No news, social, Clayton city, Facilities or WashU Alert coverage (Lanes 2-4); WashU Alert shows no active alerts. Clayton hosts West Campus, South Campus and 6200 Forsyth (Ring 1). Impact possible, low. Action: Facilities check the MAW outage map or call MAW (1-866-430-0820) for street and status; confirm normal pressure at West Campus, South Campus and 6200 Forsyth. Owner: Facilities with Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-12-03T16:50:00Z",
       "id": "maw-clayton-unlocated-20261203",
-      "last_updated": "2026-12-04T06:45:00Z",
+      "last_updated": "2026-12-04T07:45:00Z",
       "location": "Clayton, MO (St. Louis County; street not published by utility; Clayton named in alert page labels)",
       "ring": 1,
       "single_source": true,
@@ -7836,6 +7836,28 @@
       "title": "Missouri American Water service investigation, Union, MO — possible low/no pressure (alert 146103)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
+    },
+    {
+      "affected_assets": [
+        "Delmar Loop properties",
+        "North Campus",
+        "Danforth Campus (U City edge)"
+      ],
+      "assessment": "New 1:45 AM CT 12/4 (Lane 1 ID probe; page re-opened by supervisor): MAW alert 147465, main break repair on Amherst Ave from 12:00 AM 12/4, ~6-8 hr estimate (~6-8 AM); discolored/cloudy water, low or no pressure possible; no boil notice. Amherst parallels Delmar a few blocks north, so it is within ~0.5-1 mi of Delmar Loop properties and North Campus; Danforth main campus is ~1 mi south and largely on other mains. Block not published, so pressure-zone overlap with any WashU building is unconfirmed. No news, social or WashU Alert coverage (Lanes 2-4). May relate to U City investigation 147082 (not confirmed). Consequences if near a WashU property: low pressure or discoloration at Loop housing/North Campus, brief fire-suppression pressure concern. Action: Facilities check for pressure/discoloration complaints at Loop properties and North Campus after 7 AM; flush if discolored; ask MAW for the block if service problems are reported. Resolve when dropped from MAW alerts. Owner: Facilities / Emergency Management.",
+      "confidence": "Medium",
+      "first_seen": "2026-12-04T07:45:00Z",
+      "id": "maw-universitycity-amherstave-20261204",
+      "last_updated": "2026-12-04T07:45:00Z",
+      "location": "Amherst Ave, University City, MO (block and cross street not published; Amherst runs ~6900-8000 blocks, a few blocks north of Delmar Blvd)",
+      "ring": 1,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147465"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break repair, Amherst Ave, University City (alert 147465)",
+      "utility": "Missouri American Water",
+      "washu_impact": "possible"
     },
     {
       "affected_assets": [
