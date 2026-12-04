@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "10:45 PM CT 12/3 four-lane run. New: City Water Fillmore St (Leona–Ray) outage, ETR 9:50 AM 12/4, Ring 2. Leona ETR pushed to 6:25/9:55 AM 12/4. Louisiana/Walsh and Clara hydrant dropped from stlwater outages page (moved to monitoring); Gasconade and Cabanne still listed past ETR. City Current Advisories empty. MAW 147388 unchanged; ID probe to 147510 found no new MO/IL alerts (newest live ~147462). WashU Facilities: new Bayer Lab steam interruption 8 PM 12/8 - 2 PM 12/9 (autoclaves; not water); chilled-water notice unchanged. WashU Alert: no active alerts. KFVS list: MO none; Du Quoin IL unchanged. Not reached: MO DNR (error), Kirkwood, MAW alerts list (script), Clayton news (error), BJC/Cortex direct; social posts not indexed.",
+    "note": "11:45 PM CT 12/3 four-lane run. Nothing new in St. Louis City/County. MAW ID probe 147449-147480: newest live 147463, all out of state except Villa Grove IL Cherry Lane break (new, Ring 3) and Andalusia IL boil lift (resolved). stlwater.com/outages fetch looked stale (stamped 2:30 PM 12/3, lacked Fillmore/Leona), so no City status changes made. WashU Alert no active alerts; Facilities notices unchanged (new non-water fire alarm test 12/7). KFVS list unchanged (Du Quoin still listed). Not reached: MO DNR (dataset did not load), MSD, Kirkwood, Clayton news (site error), BJC/Cortex direct; social posts not indexed.",
     "open_count": 448,
-    "run_at": "2026-12-04T04:45:00Z",
-    "top_incident": "Ring 1 carried: MAW 147388 Clayton main break from 8 AM 12/3, still posted ~14.5 hr in with no street or restoration notice, impact possible. WashU Facilities chilled-water outage (Seigle, Simon, DUC, Village, SGH) through 5 PM 12/4, cooling only. No boil order in St. Louis City or County."
+    "run_at": "2026-12-04T05:45:00Z",
+    "top_incident": "Ring 1 carried: MAW 147388 Clayton main break from 8 AM 12/3, still no street or restoration notice, impact possible. WashU Facilities chilled-water outage (Seigle, Simon, DUC, Village, SGH) through 5 PM 12/4, cooling only. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -364,19 +364,21 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 2:40 PM CT 12/1 (Lane 1 only, ID probe): planned valve and hydrant work 12/2, 7 AM to ~5 PM, followed by a boil order. ~200 mi N; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 11:45 PM CT 12/3 (Lane 1, ID probe): IAW alerts 147452/147454 post the Andalusia boil order lift; this is the only tracked Andalusia event, so treated as its lift. ~200 mi N; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-12-01T20:40:00Z",
       "id": "ilaw-andalusia-planned-20261202",
-      "last_updated": "2026-12-01T20:40:00Z",
+      "last_updated": "2026-12-04T05:45:00Z",
       "location": "Andalusia, IL (Rock Island County, Quad Cities; streets not published)",
       "ring": 3,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/147105",
-        "https://alertsdetail.awapps.com/alert/147110"
+        "https://alertsdetail.awapps.com/alert/147110",
+        "https://alertsdetail.awapps.com/alert/147452",
+        "https://alertsdetail.awapps.com/alert/147454"
       ],
-      "status": "open",
+      "status": "resolved",
       "title": "Illinois American Water planned valve and hydrant work with boil order on restoration, Andalusia, IL, Wed Dec 2 (alerts 147105, 147110)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
@@ -1645,6 +1647,24 @@
       ],
       "status": "open",
       "title": "Illinois American Water main break with boil order, W Beardsley Ave, Urbana, IL (alert 145412)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 11:45 PM CT 12/3 (Lane 1 only, ID probe): main break on Cherry Lane from 7 PM 12/3; boil order once service is restored. ~170 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-04T05:45:00Z",
+      "id": "ilaw-villagrove-cherrylane-20261203",
+      "last_updated": "2026-12-04T05:45:00Z",
+      "location": "Cherry Lane, Villa Grove, IL (Douglas County; cross street not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147453"
+      ],
+      "status": "open",
+      "title": "Illinois American Water main break with boil order on restoration, Cherry Lane, Villa Grove, IL (alert 147453)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
     },
