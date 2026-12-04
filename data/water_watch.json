@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "6:40 AM CT 12/4 four-lane run: nothing new, no status changes. MAW IDs 147466-147475, 147477, 147480, 147485 blank. stlwater.com/outages stamped 6:30 AM 12/4: Leona St (6:25 AM ETR, now passed), second Leona entry, Fillmore, Gasconade, Cabanne still listed; repair list still shows S Grand & Russell, Louisiana & Walsh and Kingsland Ct (tracker has them in monitoring) plus older hydrant work orders at Prairie & MLK and Potomac & Michigan (Ring 2, >24 hr). WashU Alert no active alerts; Danforth chilled-water outage unchanged, end 5 PM 12/4; Tao Tennis fire-lane closure through 12/7; Medical Campus Facilities no water items (AHU shutdowns 12/5 only). KFVS list unchanged (Du Quoin IL only). Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex/Loop/Forest Park, MoDOT; social posts not indexed for last 24 hr.",
-    "open_count": 450,
-    "run_at": "2026-12-04T12:40:00Z",
-    "top_incident": "Carried Ring 1: MAW 147465 main break repair on Amherst Ave, University City, from 12 AM 12/4 (~6-8 hr), still posted at ~6:40 AM CT with no update (Lanes 1 and 4); impact possible (Loop properties, North Campus). MAW 147388 Clayton break still posted ~22.5 hr past start, likely stale. No boil order in St. Louis City or County."
+    "note": "7:55 AM CT 12/4 four-lane run: new Ring 2 MAW Fenton alerts 147497 (Dierbergs Crossing, ~8 hr repair) and 147534 (investigation). Mountain View MO boil advisory already tracked, no change. MAW ID probe reached ~147537 (out-of-state); start next at 147538. stlwater.com/outages fetched copy stamped 2:30 PM 12/3 (older than 6:30 AM snapshot), so no City outage status changes made. WashU Alert no active alerts; Tao Tennis closure still listed; Medical Campus Facilities no water items. KFVS list unchanged (Du Quoin IL only; Missouri none). stlwater.com/?p=9725 undated 'boil advisory in effect' banner matches the 8/17 advisory lifted 8/18; not active. Not reached: MAW index, MSD, Kirkwood, MO DNR, BJC, Cortex/Loop/Forest Park, MoDOT; social posts not indexed for last 24 hr.",
+    "open_count": 452,
+    "run_at": "2026-12-04T13:55:00Z",
+    "top_incident": "Carried Ring 1: MAW 147465 Amherst Ave, University City main break (from 12 AM 12/4, ~6-8 hr) still posted ~7:55 AM CT, now past estimate; impact possible (Loop properties, North Campus). MAW 147388 Clayton break still posted ~24 hr after start, likely stale. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -2752,11 +2752,11 @@
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton edge)"
       ],
-      "assessment": "Updated 1:45 AM CT 12/4 (Lanes 1 and 4 re-opened alert): MAW 147388 still posted ~17.5 hr after its 8:00 AM 12/3 start, far past the 6-8 hr window; no street, end time, Last Updated or boil notice. Likely stale, not confirmed closed. No news, social, Clayton city, Facilities or WashU Alert coverage (Lanes 2-4); WashU Alert shows no active alerts. Clayton hosts West Campus, South Campus and 6200 Forsyth (Ring 1). Impact possible, low. Action: Facilities check the MAW outage map or call MAW (1-866-430-0820) for street and status; confirm normal pressure at West Campus, South Campus and 6200 Forsyth. Owner: Facilities with Emergency Management.",
+      "assessment": "Updated 7:55 AM CT 12/4 (Lanes 1, 3, 4 re-opened alert): MAW 147388 still posted ~24 hr after its 8 AM 12/3 start against a 6-8 hr estimate; no street, end time, Last Updated or boil notice. Likely stale, not confirmed closed. No news, Clayton, Facilities or WashU Alert coverage. Clayton hosts West Campus, South Campus and 6200 Forsyth (Ring 1). Impact possible, low. Action: Facilities confirm normal pressure at West Campus, South Campus and 6200 Forsyth; call MAW (1-866-430-0820) for street and status. Owner: Facilities with Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-12-03T16:50:00Z",
       "id": "maw-clayton-unlocated-20261203",
-      "last_updated": "2026-12-04T07:45:00Z",
+      "last_updated": "2026-12-04T13:55:00Z",
       "location": "Clayton, MO (St. Louis County; street not published by utility; Clayton named in alert page labels)",
       "ring": 1,
       "single_source": true,
@@ -3153,6 +3153,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 7:55 AM CT 12/4 (Lane 1 only, ID probe): main break repair dated 12/4, ~8 hr estimate; low/no pressure or discolored water possible; no boil notice. ~10 mi from Tyson (on its own well); different pressure zone; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-04T13:55:00Z",
+      "id": "maw-fenton-dierbergscrossing-20261204",
+      "last_updated": "2026-12-04T13:55:00Z",
+      "location": "Dierbergs Crossing area, Fenton, MO (St. Louis County; street not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147497"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break repair, Dierbergs Crossing area, Fenton (alert 147497)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 12:45 AM CT 12/4 (Lane 1 only, ID probe): MAW alert 147464, main break on Gravois Rd from 11:00 PM 12/3, ~6-8 hr estimate (~5-7 AM 12/4); discolored water, low or no pressure possible; no boil advisory. ~8-10 mi from Tyson (well water) and ~15 mi from Danforth; separate pressure zone; no Ring 1 corridor; no WashU asset. Impact none. No news or social corroboration (Lanes 2, 4). Resolve when dropped. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-04T06:45:00Z",
@@ -3184,6 +3202,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water service investigation, Fenton — possible service issue (alert 146513)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 7:55 AM CT 12/4 (Lane 1 only, ID probe): investigation, no times or street, no boil notice; may relate to 147497 or tracked Gravois Rd 147464 (not confirmed). No WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-04T13:55:00Z",
+      "id": "maw-fenton-investigation-20261204",
+      "last_updated": "2026-12-04T13:55:00Z",
+      "location": "Fenton, MO (St. Louis County; street not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147534"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main-break investigation, Fenton — possible low/no pressure (alert 147534)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -7843,11 +7879,11 @@
         "North Campus",
         "Danforth Campus (U City edge)"
       ],
-      "assessment": "New 1:45 AM CT 12/4 (Lane 1 ID probe; page re-opened by supervisor): MAW alert 147465, main break repair on Amherst Ave from 12:00 AM 12/4, ~6-8 hr estimate (~6-8 AM); discolored/cloudy water, low or no pressure possible; no boil notice. Amherst parallels Delmar a few blocks north, so it is within ~0.5-1 mi of Delmar Loop properties and North Campus; Danforth main campus is ~1 mi south and largely on other mains. Block not published, so pressure-zone overlap with any WashU building is unconfirmed. No news, social or WashU Alert coverage (Lanes 2-4). May relate to U City investigation 147082 (not confirmed). Consequences if near a WashU property: low pressure or discoloration at Loop housing/North Campus, brief fire-suppression pressure concern. Action: Facilities check for pressure/discoloration complaints at Loop properties and North Campus after 7 AM; flush if discolored; ask MAW for the block if service problems are reported. Resolve when dropped from MAW alerts. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 7:55 AM CT 12/4 (Lanes 1, 3, 4 re-opened alert): MAW 147465 still posted, repair underway, now at or past its 6-8 hr estimate (12 AM start); no end time, Last Updated or boil notice; no news, social, U City or WashU Alert coverage. Amherst runs a few blocks north of Delmar, ~0.5-1 mi from Delmar Loop properties and North Campus; block not published. Impact possible, low. Action: Facilities check for pressure/discoloration complaints at Loop housing and North Campus this morning; flush if discolored; call MAW (1-866-430-0820) for block and status if problems reported. Resolve when dropped from MAW alerts. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-12-04T07:45:00Z",
       "id": "maw-universitycity-amherstave-20261204",
-      "last_updated": "2026-12-04T07:45:00Z",
+      "last_updated": "2026-12-04T13:55:00Z",
       "location": "Amherst Ave, University City, MO (block and cross street not published; Amherst runs ~6900-8000 blocks, a few blocks north of Delmar Blvd)",
       "ring": 1,
       "single_source": true,
