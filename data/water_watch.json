@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "7:45 PM CT 12/3 four-lane run. New: Danforth chilled-water outage (Facilities, through 12/4 5 PM); City Water Leona St (Bowen-Dover) outage 6:25-10:25 PM. Louisiana/Walsh main repair reappeared on wateroos (7:30 PM stamp), reopened. wateroos 7:30 PM no longer lists Alabama/Eiler or Page/Goodfellow (already monitoring); Cabanne and Gasconade still listed, both past ETR. outages page still stamped 2:30 PM. MAW 147388, 147283, 147082 unchanged. ID probe 147457-147459 not Missouri (WV, PA, unknown); 147460-147480 sampled blank. MO DNR and KFVS: no Missouri orders. WashU Emergency and Med Facilities: nothing water-related. Not reached: Reddit, Nextdoor, X, Facebook, fox2now, claytonmo.gov, Post-Dispatch, MSD, Kirkwood. Unverified leads: FOX 2 headline on Page Blvd closure (likely the tracked cluster); U City water-tap construction notice at LOCAL on Delmar (not found on page).",
-    "open_count": 446,
-    "run_at": "2026-12-04T01:45:00Z",
-    "top_incident": "Ring 1 (new): WashU Facilities chilled-water outage at Seigle, Simon, DUC, Lopata House, Village East/House, Frats 6-7, SGH 2 and 4 through 5 PM 12/4; cooling only, not potable. Ring 1 carried: MAW 147388 Clayton main break from 8 AM 12/3, still posted with no street and no restoration notice, impact possible. No boil order in St. Louis City or County."
+    "note": "8:50 PM CT 12/3 four-lane run. No new incidents. Clara & St. Louis Ave hydrant work order reappeared on stlwater.com/outages.php (8:30 PM), reopened. Still listed past ETR: Cabanne (~22 hr), Gasconade; Leona listed, ETR 10:25 PM. Alabama/Eiler and Page/Goodfellow absent (already monitoring). MAW 147388, 147447, 147438, 147431, 147409, 147387, 147282, 147283, 147082 unchanged; 147448 county investigation already tracked. ID probe 147449-147470 not Missouri. MO DNR dataset, Kirkwood, MSD, WashU Alert, WashU Medicine facilities: nothing water-related. Non-water: Bayer Lab planned steam outage 8 PM 12/8-2 PM 12/9 (autoclaves). Not reached: Reddit, Nextdoor, X, Facebook, BJC, Cortex, MoDOT feed; dnr.mo.gov boil page errored. Lane 4 read a stale 2:30 PM outage page; superseded by Lanes 1 and 3. FOX 2 Page Blvd and U City LOCAL/Delmar leads still unconfirmed.",
+    "open_count": 447,
+    "run_at": "2026-12-04T02:50:00Z",
+    "top_incident": "Ring 1 carried: MAW 147388 Clayton main break from 8 AM 12/3, still posted ~12.5 hr in with no street or restoration notice, impact possible. WashU Facilities chilled-water outage (Seigle, Simon, DUC, Village, SGH) through 5 PM 12/4, cooling only. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -2732,11 +2732,11 @@
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton edge)"
       ],
-      "assessment": "Updated 6:40 PM CT 12/3 (Lane 1 re-opened alert): MAW 147388 still posted ~10.5 hr after 8:00 AM start, well past the 6-8 hr window; street, Last Updated and end time still blank; no boil advisory. Lanes 2, 3, 4 found no street or news coverage; Clayton city news page unreachable; WashU Emergency and Facilities pages show nothing water-related. Impact possible for West Campus, South Campus and 6200 Forsyth pending location. Action: Facilities to call MAW for the street and confirm no Clayton-side WashU service or fire line is affected. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 8:50 PM CT 12/3 (Lane 1 re-opened alert): MAW 147388 still posted ~12.5 hr after 8:00 AM start, past the 6-8 hr window; street, Last Updated and end time still blank; no boil advisory. Lanes 2, 3, 4 found no street, news, social, WashU Alert or Facilities coverage. Clayton hosts West Campus, 6200 Forsyth and part of Danforth, so impact stays possible until located. Action: Facilities confirm no pressure or discoloration at West Campus/Forsyth buildings. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-12-03T16:50:00Z",
       "id": "maw-clayton-unlocated-20261203",
-      "last_updated": "2026-12-04T00:40:00Z",
+      "last_updated": "2026-12-04T02:50:00Z",
       "location": "Clayton, MO (St. Louis County; street not published by utility; Clayton named in alert page labels)",
       "ring": 1,
       "single_source": true,
@@ -9291,11 +9291,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 4:45 PM CT 12/3 (Lanes 1 and 3): stlwater.com/outages.php stamped 4:30 PM still lists the Cabanne Ave outage (Academy to N Kingshighway); shutoff 2:35 PM 12/2; ETR 10:35 PM 12/2 now ~18 hr past, not revised; no boil advisory. Nothing listed in CWE, Skinker-DeBaliviere, Forest Park or on Euclid/Delmar/Skinker. ~1-2 mi N of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:50 PM CT 12/3 (Lanes 1 and 3, stlwater.com/outages.php stamped 8:30 PM): Cabanne Ave outage (Academy to N Kingshighway) still listed; shutoff 2:35 PM 12/2; ETR 10:35 PM 12/2 now ~22 hr past and not revised; page says crews working; no boil advisory. ~1 mi N of the Medical Campus/Cortex; no WashU asset on this segment. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-02T23:40:00Z",
       "id": "stlwater-stlouiscity-cabanne-academy-20261202",
-      "last_updated": "2026-12-03T22:45:00Z",
+      "last_updated": "2026-12-04T02:50:00Z",
       "location": "Cabanne Ave between Academy Ave and N Kingshighway Blvd, West End, St. Louis City",
       "ring": 2,
       "single_source": true,
@@ -9347,18 +9347,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 12:40 PM CT 12/3 (Lane 1): Clara Ave & St. Louis Ave hydrant repair no longer shown on stlwater.com/outages.php (stamped 12:30 PM); likely complete but not confirmed, so moved to monitoring, not resolved. North City; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:50 PM CT 12/3 (Lane 1): Clara Ave & St. Louis Ave hydrant repair work order (opened 2:07 PM 12/2) listed again on stlwater.com/outages.php stamped 8:30 PM; returned to open. Hydrant job, not a service outage; no boil advisory. North City, ~2-3 mi NE of North Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-02T23:40:00Z",
       "id": "stlwater-stlouiscity-clara-stlouisave-hydrant-20261202",
-      "last_updated": "2026-12-03T18:40:00Z",
+      "last_updated": "2026-12-04T02:50:00Z",
       "location": "Clara Ave & St. Louis Ave, north St. Louis City",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "monitoring",
+      "status": "open",
       "title": "City Water Division fire hydrant repair, Clara Ave & St. Louis Ave",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -9594,11 +9594,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 4:45 PM CT 12/3 (Lanes 1 and 3, stlwater.com/outages.php stamped 4:30 PM): Gasconade St (S Broadway to 1st St) outage still listed; out since 4:20 AM; 4:20 PM ETR has passed, not revised; no boil advisory. South riverfront, ~4 mi from Medical Campus; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:50 PM CT 12/3 (Lanes 1 and 3, stlwater.com/outages.php stamped 8:30 PM): Gasconade St (S Broadway to 1st St) outage still listed; out since 4:20 AM; 4:20 PM ETR passed, not revised; no boil advisory. South riverfront, ~4 mi from Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-03T10:45:00Z",
       "id": "stlwater-stlouiscity-gasconade-sbroadway-20261203",
-      "last_updated": "2026-12-03T22:45:00Z",
+      "last_updated": "2026-12-04T02:50:00Z",
       "location": "Gasconade St between S Broadway and 1st St, St. Louis City (Marine Villa / Dutchtown area, south riverfront)",
       "ring": 2,
       "single_source": true,
