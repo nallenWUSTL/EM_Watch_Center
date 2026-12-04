@@ -1,0 +1,212 @@
+{
+  "bluf": "Normal posture; no threshold crossed. Weekend rain (0.75-1.5 in., Sat ~11 PM to Sun ~3 PM) falls on trees weakened by the Thanksgiving snowstorm, so Grounds should sweep for hanging limbs before Saturday evening. Redwire extortion group claims research/survey data from URMC and UChicago Medicine with a leak deadline near 9:55 PM CT tonight; Information Security should check for a shared vendor. Classes end Dec 7, finals Dec 10-16 overlap the Dec 13 Brown shooting anniversary, and federal funding lapses 11:59 PM ET Dec 11 without a bill.",
+  "briefing_url": "https://claude.ai/artifact/PpRo3UwY5aih3hEaXgCUnc",
+  "date": "2026-12-04",
+  "dissents": [
+    {
+      "note": "Overrules Weather lane Sev 2; now Sev 3, decision 1.",
+      "title": "Underrated: storm-weakened trees",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Overrules Public Safety Sev 3 with Sev 5; likelihood Low, no specific threat.",
+      "title": "Underrated: Brown anniversary in finals",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Nuisance ponding only; Sev 1, Monitor.",
+      "title": "Overrated: Thursday night rain",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Likelihood lowered to Low; severity kept at 3 until a bill passes.",
+      "title": "Overrated: Dec 11 shutdown deadline",
+      "verdict": "partly adopted"
+    },
+    {
+      "note": "Sev 5, Low, Low confidence; hedge by confirming no internet-exposed BAS PLCs and working manual overrides.",
+      "title": "LPHC: building-automation PLC tampering during grid stress",
+      "verdict": "carried"
+    }
+  ],
+  "lanes_quiet": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "lookahead": [
+    {
+      "date": "2026-12-04",
+      "dow": "Fri",
+      "loads": [
+        "Glade opening night",
+        "Zoo Wild Lights",
+        "Blues 7 PM",
+        "Dome racing",
+        "Redwire leak deadline ~9:55 PM"
+      ],
+      "stacked": true,
+      "wx": "Mid-upper 60s / upper 40s, mostly dry"
+    },
+    {
+      "date": "2026-12-05",
+      "dow": "Sat",
+      "loads": [
+        "Glade, music 5 PM",
+        "Wild Lights",
+        "Dome racing final day"
+      ],
+      "stacked": true,
+      "wx": "About 60 / upper 40s; rain and storms near 11 PM"
+    },
+    {
+      "date": "2026-12-06",
+      "dow": "Sun",
+      "loads": [
+        "Glade final day",
+        "Blues 4 PM",
+        "Limb-fall and outage window"
+      ],
+      "stacked": true,
+      "wx": "About 60 falling; 0.75-1.5 in. rain, heaviest morning; front evening"
+    },
+    {
+      "date": "2026-12-07",
+      "dow": "Mon",
+      "loads": [
+        "Last day of classes",
+        "442s concert, 560 Music Center",
+        "Wild Lights sensory night"
+      ],
+      "stacked": true,
+      "wx": "Low 40s / about 30"
+    },
+    {
+      "date": "2026-12-08",
+      "dow": "Tue",
+      "loads": [
+        "Reading day",
+        "Women's basketball 7 PM",
+        "Blues 7 PM",
+        "FEMA PA webinar noon"
+      ],
+      "stacked": true,
+      "wx": "Mid 40s / about 30; light freeze possible"
+    },
+    {
+      "date": "2026-12-09",
+      "dow": "Wed",
+      "loads": [
+        "Reading day"
+      ],
+      "stacked": false,
+      "wx": "40s / near freezing (low confidence)"
+    },
+    {
+      "date": "2026-12-10",
+      "dow": "Thu",
+      "loads": [
+        "Finals begin",
+        "Wild Lights",
+        "Pageant show; Chanukah at Kiener Plaza"
+      ],
+      "stacked": true,
+      "wx": "40s / near freezing (low confidence)"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "watch",
+      "summary": "No NWS product found for the city or county. Weekend soaking rain on storm-weakened trees; cold turn from Mon Dec 7. No quakes, river low, AQI moderate."
+    },
+    {
+      "name": "Life safety",
+      "pir": 2,
+      "status": "watch",
+      "summary": "No Ring 1 violent incident in last 72 h in reachable sources. Brown shooting anniversary (Dec 13) falls in finals: Sev 5, Likelihood Low, this week."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "watch",
+      "summary": "Flu season starting nationally (A(H1N1)); county expects holiday spike during finals. No advisory, outbreak or diversion."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "active",
+      "summary": "Redwire claims against peer AMCs with tonight's deadline; CISA KEV GeoServer/Drupal flaws; MetroLink Blue Line cut back through Dec 23. No outage at a WashU asset."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "watch",
+      "summary": "Glade Welcome Weekend Dec 4-6; last day of classes Dec 7, reading days Dec 8-9, finals Dec 10-16. No Ring 1 event confirmed over 5,000."
+    },
+    {
+      "name": "Policy, legal and funding",
+      "pir": 6,
+      "status": "watch",
+      "summary": "Federal CR expires 11:59 PM ET Dec 11; indirect-cost protections ride on it. HMGP forms notice; Missouri pre-filing shows no campus-carry bill in part scanned."
+    }
+  ],
+  "posture": "Normal",
+  "published_at": "2026-12-04T11:59:05Z",
+  "run_note": "All seven lanes reported; charter read (rev 10). Current NWS LSX products, SPC outlooks and several local PD/news pages were stale or unreachable; check weather.gov/lsx directly. Run 5:52-6:10 AM CT.",
+  "title": "WashU EM Daily Intelligence Briefing, December 4, 2026",
+  "today_items": [
+    {
+      "action": "Grounds sweep for hanging limbs before Sat evening; check West Campus drains and sump pumps; secure 6200 Forsyth; confirm generator fuel.",
+      "confidence": "Medium",
+      "likelihood": "Medium",
+      "owner": "Facilities / Grounds, EM",
+      "pir": 1,
+      "rank": 1,
+      "severity": 3,
+      "source": "https://forecast.weather.gov/product.php?site=LSX&issuedby=LSX&product=AFD&format=CI&version=1&glossary=1",
+      "title": "Weekend rain on storm-damaged trees",
+      "ttd": "Today"
+    },
+    {
+      "action": "CISO checks REN-ISAC/Health-ISAC for indicators and shared research/survey vendor; review research data platform access logs; watch tonight's leak deadline.",
+      "confidence": "Low-Medium",
+      "likelihood": "Medium",
+      "owner": "WashU Information Security, research IT",
+      "pir": 4,
+      "rank": 2,
+      "severity": 3,
+      "source": "https://breachnews.com/breaches/redwire-urmc-uchicago-medicine-liberty-mutual-data-leak-claim/",
+      "title": "Redwire extortion claims against peer academic medical centers",
+      "ttd": "Today"
+    },
+    {
+      "action": "Advise WUPD and Medical Campus Protective Services of evening traffic and parking load on eastern Forest Park, Fri-Sun.",
+      "confidence": "Medium",
+      "likelihood": "High",
+      "owner": "WUPD, Medical Campus Security",
+      "pir": 5,
+      "rank": 3,
+      "severity": 2,
+      "source": "https://source.washu.edu/2026/12/forest-park-to-debut-22-acre-glade/",
+      "title": "Forest Park Glade Welcome Weekend (stacked with Wild Lights, Blues)",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "Sweep Danforth, Forest Park edges and Tyson for storm-weakened hanging limbs before Saturday evening's rain (0.75-1.5 in. Sat night-Sun); check West Campus below-grade drains.",
+  "unreachable": [
+    "Current NWS LSX products (newest Dec 2), api.weather.gov",
+    "SPC Day 1-3 outlooks, WPC",
+    "Clayton, University City, County PD releases",
+    "WUPD crime log (ends Nov 23), Medical Campus log (ends Nov 17)",
+    "KSDK and Fox 2 pages",
+    "Ameren live outage counts",
+    "REN-ISAC, Health-ISAC",
+    "CISA news index",
+    "travel.state.gov country pages",
+    "DHSS flu and wastewater dashboards",
+    "CDC HAN index"
+  ]
+}
