@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "12:45 PM CT 12/4 four-lane run: no new incidents near WashU. New: MAW 147580 St. Louis County main break from 12:15 PM, ~6 hr, location unpublished (Ring 2, impact none pending location). Updates: City Kingsland Ct outage restamped (start 11:29 AM, ETR 11:29 PM); Potomac/Michigan hydrant dropped from City page - monitoring. City outages Dover, Leona (x2), Fillmore past ETRs; Gasconade and Cabanne stale. City advisories empty; KFVS list (16:39 UTC) none for MO/IL. MAW ID probe 147579-147590: only 147580 in region; start next at 147591. WashU Alert none; Danforth chilled-water outage ends 5 PM today; Tao Tennis fire lane closure to 12/7. Not reached: MAW alert list (JS), MO DNR (error), MSD, Kirkwood, Clayton news (error), Reddit (blocked), X/Facebook/Nextdoor, BJC/MoDOT pages. Unverified lead: KSDK cold-snap main breaks story, date unknown (fetch failed).",
-    "open_count": 464,
-    "run_at": "2026-12-04T18:45:00Z",
-    "top_incident": "Ring 1: MAW 147465 Amherst Ave, University City main break (from 12 AM 12/4) still posted ~12:35 PM CT, well past its 6-8 hr estimate; impact possible (Loop properties, North Campus). MAW 147388 Clayton still posted ~28 hr after start (likely stale). Planned U City work Mon 12/7 (147566) and Tue 12/8 (147283). No boil order in St. Louis City or County."
+    "note": "1:40 PM CT 12/4 four-lane run. New: MAW 147577 Richmond Heights planned work 12/8 (Ring 1, possible). Updates: City outages Dover Pl, Leona St, Fillmore St dropped from stlwater.com/outages - moved to monitoring; MAW 147580 St. Louis County break (from 12:15 PM, ~6 hr) still has no location; Amherst and Clayton breaks still posted. Not recorded: MAW 147581 Jaxson Estates hydrant flushing (routine, unplaced). MAW ID probe: newest live 147586 (147582-147586 out of state); 147587+ empty - start next at 147587. City advisories none; KFVS list none for MO. KSDK cold-snap lead confirmed old (January). Unverified: undated KSDK 'possible main break in south St. Louis County' (fetch failed) - may be 147580. Not reached: MO DNR (data.mo.gov), MSD, MAW alert list (JS), Reddit (blocked), X/Facebook/Nextdoor, BJC/Cortex/MoDOT, Post-Dispatch (paywall). WashU Alert none.",
+    "open_count": 465,
+    "run_at": "2026-12-04T19:40:00Z",
+    "top_incident": "Ring 1: MAW 147465 Amherst Ave, University City main break (from 12 AM 12/4) still posted ~1:30 PM CT, well past its 6-8 hr estimate; impact possible (Loop properties, North Campus). New: MAW 147577 Richmond Heights planned work Tue 12/8, 8 AM-3 PM, streets unpublished (impact possible, South/West Campus). MAW 147388 Clayton still posted ~29 hr after start (likely stale). U City planned work Mon 12/7 (147566) and Tue 12/8 (147283). No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -5772,6 +5772,27 @@
         "South Campus",
         "West Campus"
       ],
+      "assessment": "New 1:40 PM CT 12/4 (Lane 3 only, alert page opened): planned work Tue 12/8, ~8 AM to 3 PM, weather permitting; discolored water, low pressure or no water possible; no boil advisory. Richmond Heights adjoins Clayton and the Clayton Rd corridor near South and West Campus; streets unknown, so overlap with any WashU-served main is unconfirmed. Same day as U City planned work 147283. Impact possible. Action: Facilities to call MAW (1-866-430-0820) for affected streets before 12/8 and confirm no South/West Campus service is in the work area. Owner: Facilities / Emergency Management.",
+      "confidence": "Medium",
+      "first_seen": "2026-12-04T19:40:00Z",
+      "id": "maw-richmondheights-planned-20261208",
+      "last_updated": "2026-12-04T19:40:00Z",
+      "location": "Richmond Heights, MO (St. Louis County; streets not published)",
+      "ring": 1,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147577"
+      ],
+      "status": "open",
+      "title": "Missouri American Water planned water system improvements, Richmond Heights, Tue Dec 8 (alert 147577)",
+      "utility": "Missouri American Water",
+      "washu_impact": "possible"
+    },
+    {
+      "affected_assets": [
+        "South Campus",
+        "West Campus"
+      ],
       "assessment": "Updated 9:32 PM CT 10/30 (Lanes 1, 2, 4): MAW alert 143300 still active (main break began 10/29 4:45 PM CT, ~6 hr estimate, now ~22 hr overdue); no street, update time or boil advisory; discolored water, low or no pressure possible. Source correction: the Hoodline 'water shooting over trees' story matches a 10/27 Cleveland Water break on Pleasant Trail, Richmond Heights, OHIO (Cleveland19, FOX 8); removed as evidence. Richmond Heights PD Nextdoor post likely old (low post ID), unverified. No WashU Alert or Facilities notice (Lane 3). South Campus (6501 Clayton Rd) on or near the Richmond Heights line, West Campus ~1-2 mi (estimate); pressure zone unknown. Impact possible (low). Action: Facilities confirm no pressure or discoloration complaints at South Campus and West Campus; flush if discolored. EM monitor; resolve when dropped from MAW index or completion posted. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-10-30T23:40:00Z",
@@ -8044,11 +8065,11 @@
         "North Campus",
         "Danforth Campus (U City edge)"
       ],
-      "assessment": "Updated 10:45 AM CT 12/4 (Lanes 1 and 3 re-opened alert): MAW 147465 still posted as active emergency repairs, ~10.5 hr after its 12 AM start and past the 6-8 hr estimate; End and Last Updated blank; no boil notice. No news, social, U City or WashU Alert coverage (Lanes 2, 4). Amherst runs a few blocks north of Delmar; possible low pressure or discolored water at Loop properties / North Campus edge if on the same main. Impact possible. Action: Facilities to confirm normal pressure and water quality at Loop and North Campus buildings; EM to call MAW (1-866-430-0820) for status since it is still posted at midday. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 1:40 PM CT 12/4 (Lanes 1 and 3 re-opened alert): MAW 147465 still posted as active emergency repairs ~13.5 hr after its 12 AM start, well past the 6-8 hr estimate; no end time, Last Updated or boil notice. No news, social, U City or WashU Alert coverage (Lanes 2, 4). Amherst runs a few blocks north of Delmar; possible low pressure or discolored water at Loop properties / North Campus edge if on the same main. Impact possible. Action: Facilities to confirm normal pressure and water quality at Loop and North Campus buildings; EM to call MAW (1-866-430-0820) for status. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-12-04T07:45:00Z",
       "id": "maw-universitycity-amherstave-20261204",
-      "last_updated": "2026-12-04T16:45:00Z",
+      "last_updated": "2026-12-04T19:40:00Z",
       "location": "Amherst Ave, University City, MO (block and cross street not published; Amherst runs ~6900-8000 blocks, a few blocks north of Delmar Blvd)",
       "ring": 1,
       "single_source": true,
@@ -9742,18 +9763,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 8:45 AM CT 12/4 (Lane 1 only, stlwater.com/outages.php stamped 8:30 AM): out since 2:00 AM 12/4, ETR 12:00 PM 12/4; adjoins the tracked Leona/Bowen and Fillmore outages, likely the same work area. No City boil advisory. ~8+ mi from Danforth and Medical Campus; no WashU asset. Impact none. Resolve when restored. Owner: Emergency Management (track only).",
+      "assessment": "Updated 1:40 PM CT 12/4 (Lane 1): Dover Pl no longer listed on stlwater.com/outages (page last updated 2:30 PM 12/3 per Lane 1 reading); probably restored but not confirmed by the City, so moved to monitoring, not resolved. South City; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-04T14:45:00Z",
       "id": "stlwater-stlouiscity-dover-leona-coronado-20261204",
-      "last_updated": "2026-12-04T14:45:00Z",
+      "last_updated": "2026-12-04T19:40:00Z",
       "location": "Dover Pl between Leona St and Coronado, south St. Louis City (Carondelet/Dutchtown area)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages.php",
+        "https://www.stlwater.com/outages"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division water service outage, Dover Pl between Leona St and Coronado",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -9875,18 +9897,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 8:45 AM CT 12/4 (Lane 1, stlwater.com/outages.php stamped 8:30 AM): still listed; ETR revised to 11:50 AM 12/4. Same south City work area as Leona/Bowen and Dover Pl. No boil advisory; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 1:40 PM CT 12/4 (Lane 1): Fillmore St (Leona-Ray) no longer listed on stlwater.com/outages; probably restored but not confirmed by the City, so moved to monitoring, not resolved. South City; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-04T04:45:00Z",
       "id": "stlwater-stlouiscity-fillmore-leona-ray-20261203",
-      "last_updated": "2026-12-04T14:45:00Z",
+      "last_updated": "2026-12-04T19:40:00Z",
       "location": "Fillmore St between Leona and Ray, south St. Louis City (Carondelet/Dutchtown area)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages.php",
+        "https://www.stlwater.com/outages"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division water service outage, Fillmore St between Leona St and Ray Ave",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -10268,18 +10291,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 8:45 AM CT 12/4 (Lane 1, stlwater.com/outages.php stamped 8:30 AM): both Leona St (Bowen-Dover) rows still listed, ETRs revised to 11:55 AM and 12:25 PM 12/4; adjacent new Dover Pl outage. South City (Carondelet), Ring 2, ~7+ mi from any WashU asset. No boil advisory. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 1:40 PM CT 12/4 (Lane 1): Leona St (Bowen-Dover) no longer listed on stlwater.com/outages; probably restored but not confirmed by the City, so moved to monitoring, not resolved. South City, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-04T01:45:00Z",
       "id": "stlwater-stlouiscity-leona-bowen-20261203",
-      "last_updated": "2026-12-04T14:45:00Z",
+      "last_updated": "2026-12-04T19:40:00Z",
       "location": "Leona St between Bowen St and Dover, south St. Louis City (Carondelet area)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages.php",
+        "https://www.stlwater.com/outages"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division service outage, Leona St (Bowen St to Dover)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
