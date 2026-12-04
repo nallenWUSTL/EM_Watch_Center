@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "4:45 PM CT 12/4 four-lane run. New: MAW 147601 Chesterfield and 147602 Bridgeton main breaks (4:30 PM, ~6 hr ETR; Ring 2, impact none). Updates: City Kingsland Ct dropped from outages table (work order remains) -> monitoring; Clara & St. Louis Ave and S Grand & Russell hydrant orders listed again -> reopened. Still posted: MAW 147465, 147596, 147388, 147580, 147591; City Cabanne and Gasconade (past ETR), Louisiana & Walsh, River Des Peres & Poinciana, W Norwood & Greer, N 13th & Pine, Prairie & MLK. WashU chilled-water outage (Seigle/Simon/DUC etc.) window ends 5 PM 12/4, no completion notice yet; Tao Tennis closure through 12/7. MAW ID probe: newest live 147602; 147603-147607 empty - start next at 147603. KFVS list unchanged (16:39 UTC). Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex/Loop, MoDOT, Forest Park. Social: nothing current.",
-    "open_count": 473,
-    "run_at": "2026-12-04T22:45:00Z",
-    "top_incident": "Ring 1: MAW 147465 Amherst Ave University City break still posted ~16.5 hr (no end time) and MAW 147596 University City investigation still posted; MAW 147388 Clayton still posted ~32.5 hr. Impact possible (North Campus, Loop, Danforth UCity side), unchanged. No boil order in St. Louis City or County."
+    "note": "5:35 PM CT 12/4 four-lane run. New: MAW 147603 Florissant main break (4:30 PM, ~6 hr; Ring 2, impact none); IAW 147604 Mt. Prospect IL boil order (Ring 3, none). Updates: WashU chilled-water outage window ended 5 PM, no completion notice -> monitoring; Amherst 147465 and Clayton 147388 re-checked, unchanged. City Water page (5:30 PM): no new entries; Cabanne and Gasconade still listed past ETR; Dover/Leona/Fillmore/N 20th no longer listed. Facilities: new non-water Bayer Lab steam outage 12/8-12/9. City Code Blue cold alert from 12/7 may raise main-break risk. MAW ID probe: newest live 147604; 147605-147608 empty - start next at 147605. KFVS list unchanged. Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT, Forest Park; KSDK/FOX2 pages blocked or stale. Social: nothing current.",
+    "open_count": 475,
+    "run_at": "2026-12-04T23:35:00Z",
+    "top_incident": "Ring 1: MAW 147465 Amherst Ave University City break still posted ~17.5 hr (no end time) and MAW 147596 University City investigation still posted; MAW 147388 Clayton still posted ~33.5 hr. Impact possible (North Campus, Loop, Danforth UCity side), unchanged. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -1226,6 +1226,24 @@
       ],
       "status": "monitoring",
       "title": "Illinois American Water emergency repair with boil order, Mt. Prospect, IL (alerts 146971, 146969)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 5:35 PM CT 12/4 (Lane 1 only, ID probe): emergency repairs with boil order. ~280 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-04T23:35:00Z",
+      "id": "ilaw-mtprospect-unlocated-20261204",
+      "last_updated": "2026-12-04T23:35:00Z",
+      "location": "Mt. Prospect, IL (Cook County, Chicago area; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147604"
+      ],
+      "status": "open",
+      "title": "Illinois American Water emergency repairs with boil order, Mt. Prospect, IL (alert 147604)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
     },
@@ -2824,11 +2842,11 @@
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton edge)"
       ],
-      "assessment": "Updated 10:45 AM CT 12/4 (Lane 1 re-opened alert): MAW 147388 still posted unchanged, ~27 hr after its 8 AM 12/3 start (6-8 hr estimate); no street, end time, Last Updated or boil notice. Almost certainly stale but not confirmed closed. No news, Clayton, Facilities or WashU Alert signal. Impact possible (West/South Campus, 6200 Forsyth if near). Owner: Emergency Management (track).",
+      "assessment": "Updated 5:35 PM CT 12/4 (Lane 1 re-opened alert): MAW 147388 still posted unchanged ~33.5 hr after its 8 AM 12/3 start (6-8 hr estimate); no street, end time or boil notice. Almost certainly stale but not confirmed closed. No news, Clayton, Facilities or WashU Alert signal. Impact possible (West/South Campus, 6200 Forsyth if near). Owner: Emergency Management (track).",
       "confidence": "Medium",
       "first_seen": "2026-12-03T16:50:00Z",
       "id": "maw-clayton-unlocated-20261203",
-      "last_updated": "2026-12-04T16:45:00Z",
+      "last_updated": "2026-12-04T23:35:00Z",
       "location": "Clayton, MO (St. Louis County; street not published by utility; Clayton named in alert page labels)",
       "ring": 1,
       "single_source": true,
@@ -4043,6 +4061,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Florissant — emergency repairs (alert 147317)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 5:35 PM CT 12/4 (Lane 1 only, ID probe): main break from 4:30 PM 12/4, ~6 hr repair plus temporary water adjustments; end time blank; no boil advisory. ~8-10 mi N of North Campus/Danforth; different MAW pressure zone; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-04T23:35:00Z",
+      "id": "maw-florissant-unlocated-20261204",
+      "last_updated": "2026-12-04T23:35:00Z",
+      "location": "Florissant, MO (north St. Louis County; street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147603"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Florissant — emergency repairs (alert 147603)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -8119,11 +8155,11 @@
         "North Campus",
         "Danforth Campus (U City edge)"
       ],
-      "assessment": "Updated 1:40 PM CT 12/4 (Lanes 1 and 3 re-opened alert): MAW 147465 still posted as active emergency repairs ~13.5 hr after its 12 AM start, well past the 6-8 hr estimate; no end time, Last Updated or boil notice. No news, social, U City or WashU Alert coverage (Lanes 2, 4). Amherst runs a few blocks north of Delmar; possible low pressure or discolored water at Loop properties / North Campus edge if on the same main. Impact possible. Action: Facilities to confirm normal pressure and water quality at Loop and North Campus buildings; EM to call MAW (1-866-430-0820) for status. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 5:35 PM CT 12/4 (Lane 1 re-opened alert): MAW 147465 still posted unchanged ~17.5 hr after its 12 AM start (6-8 hr estimate); no end time, Last Updated or boil notice; likely stale but not confirmed closed. No news, social, U City or WashU Alert coverage (Lanes 2-4). Amherst is a few blocks north of Delmar; possible low pressure or discolored water at Loop properties / North Campus edge if on the same main. Impact possible. Action: Facilities confirm normal pressure and water quality at Loop and North Campus buildings; EM call MAW (1-866-430-0820) for status. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-12-04T07:45:00Z",
       "id": "maw-universitycity-amherstave-20261204",
-      "last_updated": "2026-12-04T19:40:00Z",
+      "last_updated": "2026-12-04T23:35:00Z",
       "location": "Amherst Ave, University City, MO (block and cross street not published; Amherst runs ~6900-8000 blocks, a few blocks north of Delmar Blvd)",
       "ring": 1,
       "single_source": true,
@@ -11721,18 +11757,18 @@
       "affected_assets": [
         "Danforth Campus"
       ],
-      "assessment": "New 7:45 PM CT 12/3 (Lane 3 only): Facilities notice posted 12/3 gives a chilled-water outage from 5 AM 12/2 to 5 PM 12/4 for the listed buildings. Chilled water, not potable; no domestic water or fire-suppression impact stated. Effect is loss of building and process cooling, including residence halls and DUC dining spaces; low consequence in December unless labs, IT or server rooms depend on it. May relate to the Tao Tennis chilled-water leak repair (not stated). Impact confirmed (minor). Action: confirm with Facilities that no lab, IT or food-service equipment in these buildings relies on chilled water, and that service returns by 5 PM 12/4. Owner: Facilities.",
+      "assessment": "Updated 5:35 PM CT 12/4 (Lane 3): scheduled window (5 AM 12/2 to 5 PM 12/4) has passed; original Facilities notice still posted unchanged, with no completion or extension notice. Probably ended on schedule but not confirmed, so moved to monitoring, not resolved. Chilled water only, not potable. Impact confirmed (minor). Action: Facilities to confirm chilled water restored at Seigle, Simon, DUC, Lopata House, Village East/House, Frats 6-7, SGH 2/4. Owner: Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-12-04T01:45:00Z",
       "id": "washufacilities-danforth-chilledwater-multibldg-20261202",
-      "last_updated": "2026-12-04T01:45:00Z",
+      "last_updated": "2026-12-04T23:35:00Z",
       "location": "Seigle Hall, Simon Hall, Danforth University Center, Lopata House, Village East, Village House, Fraternity houses 6 and 7, Small Group Housing 2 and 4, Danforth Campus",
       "ring": 1,
       "single_source": true,
       "sources": [
         "https://facilities.wustl.edu/news/"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "WashU Facilities chilled-water outage, multiple Danforth buildings (Seigle, Simon, DUC, Lopata House, Village East/House, Frats 6-7, SGH 2 and 4), Dec 2 5 AM - Dec 4 5 PM",
       "utility": "WashU Facilities (campus chilled-water system)",
       "washu_impact": "confirmed"
