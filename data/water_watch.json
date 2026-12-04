@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "3:45 PM CT 12/4 four-lane run. New: MAW 147596 University City investigation (Ring 1, possible); City main repair River Des Peres & Poinciana (2:35 PM); City hydrant N 13th & Pine (10:41 AM). Update: N 20th & Madison dropped from City pages -> monitoring. Still posted: MAW 147465, 147388, 147580 (~6:15 PM ETR), 147591 Fenton (~8 PM ETR); City Kingsland Ct (ETR 11:29 PM), Gasconade and Cabanne (past ETR), W Norwood, Louisiana & Walsh. Untracked older City hydrant WO Prairie & MLK (11/28) seen. WashU chilled-water outage (Seigle/Simon/DUC etc.) ends 5 PM 12/4 - no completion notice yet; Tao Tennis closure through 12/7. MAW ID probe: newest live 147598 (PA); 147599-147602 empty - start next at 147599. KFVS list unchanged (16:39 UTC) none MO/IL/KY. KSDK undated Lansdowne & Chippewa break not confirmed current (dropped). Code Blue Level 2 from 12/7. Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex/Loop, MoDOT, Clayton alerts. Social: nothing current.",
-    "open_count": 471,
-    "run_at": "2026-12-04T21:45:00Z",
-    "top_incident": "Ring 1: new MAW 147596 University City main-break investigation (no street/times; possible low/no pressure), alongside MAW 147465 Amherst Ave UCity break still posted ~16 hr with no end time; impact possible (North Campus, Loop, Danforth UCity side). MAW 147388 Clayton still posted ~31.5 hr. No boil order in St. Louis City or County."
+    "note": "4:45 PM CT 12/4 four-lane run. New: MAW 147601 Chesterfield and 147602 Bridgeton main breaks (4:30 PM, ~6 hr ETR; Ring 2, impact none). Updates: City Kingsland Ct dropped from outages table (work order remains) -> monitoring; Clara & St. Louis Ave and S Grand & Russell hydrant orders listed again -> reopened. Still posted: MAW 147465, 147596, 147388, 147580, 147591; City Cabanne and Gasconade (past ETR), Louisiana & Walsh, River Des Peres & Poinciana, W Norwood & Greer, N 13th & Pine, Prairie & MLK. WashU chilled-water outage (Seigle/Simon/DUC etc.) window ends 5 PM 12/4, no completion notice yet; Tao Tennis closure through 12/7. MAW ID probe: newest live 147602; 147603-147607 empty - start next at 147603. KFVS list unchanged (16:39 UTC). Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex/Loop, MoDOT, Forest Park. Social: nothing current.",
+    "open_count": 473,
+    "run_at": "2026-12-04T22:45:00Z",
+    "top_incident": "Ring 1: MAW 147465 Amherst Ave University City break still posted ~16.5 hr (no end time) and MAW 147596 University City investigation still posted; MAW 147388 Clayton still posted ~32.5 hr. Impact possible (North Campus, Loop, Danforth UCity side), unchanged. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -2492,6 +2492,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 4:45 PM CT 12/4 (Lane 1 only, ID probe): main break, repairs from 4:30 PM (date not printed; ID sequence implies 12/4), ~6 hr estimate; no street; no boil advisory. ~10 mi NW of Danforth; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-04T22:45:00Z",
+      "id": "maw-bridgeton-unlocated-20261204",
+      "last_updated": "2026-12-04T22:45:00Z",
+      "location": "Bridgeton, MO (north St. Louis County; street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147602"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Bridgeton — emergency repairs (alert 147602)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 12:35 AM CT 11/10 (Lane 1 only, found by ID probe): MAW alert 144345, emergency main-break repairs began 2:30 PM 11/7, still posted. ~280 mi WNW of St. Louis; separate system; no WashU asset. Impact none. Monitor; resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-10T06:35:00Z",
@@ -2614,6 +2632,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Chesterfield — emergency repairs (alert 146482)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 4:45 PM CT 12/4 (Lane 1 only, ID probe): main break, repairs from 4:30 PM 12/4, ~6 hr estimate (~10:30 PM); no street; no boil advisory. West County, ~15+ mi W of Danforth; Tyson on its own well; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-04T22:45:00Z",
+      "id": "maw-chesterfield-unlocated-20261204",
+      "last_updated": "2026-12-04T22:45:00Z",
+      "location": "Chesterfield, MO (west St. Louis County; street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147601"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Chesterfield — emergency repairs (alert 147601)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -9709,18 +9745,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 10:45 PM CT 12/3 (Lane 1): Clara & St. Louis Ave hydrant item no longer listed on stlwater.com/outages.php (stamped 10:30 PM); repair not explicitly confirmed, so moved to monitoring, not resolved. No WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 4:45 PM CT 12/4 (Lanes 1 and 4, stlwater.com/outages.php stamped 4:30 PM): Clara & St. Louis Ave hydrant repair (opened 2:07 PM 12/2) listed again; reopened from monitoring. No outage or boil advisory. North City, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-02T23:40:00Z",
       "id": "stlwater-stlouiscity-clara-stlouisave-hydrant-20261202",
-      "last_updated": "2026-12-04T04:45:00Z",
+      "last_updated": "2026-12-04T22:45:00Z",
       "location": "Clara Ave & St. Louis Ave, north St. Louis City",
       "ring": 2,
-      "single_source": true,
+      "single_source": false,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "monitoring",
+      "status": "open",
       "title": "City Water Division fire hydrant repair, Clara Ave & St. Louis Ave",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -10257,18 +10293,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 12:45 PM CT 12/4 (Lane 1): stlwater.com outages page (stamped 12:30 PM) now lists the Kingsland Ct (Giles-Spring) outage with start 11:29 AM 12/4 and ETR 11:29 PM 12/4; may be a re-post or a new break at the 3838 Kingsland Ct repair site. No boil advisory. South City, ~4-5 mi SE of the Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 4:45 PM CT 12/4 (Lanes 1 and 4, stlwater.com/outages.php stamped 4:30 PM): Kingsland Ct (Giles-Spring) no longer in the outages table; 3838 Kingsland Ct remains only as a main-repair work order. Service probably restored, not confirmed, so moved to monitoring. South City; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-03T02:45:00Z",
       "id": "stlwater-stlouiscity-kingslandct-20261202",
-      "last_updated": "2026-12-04T18:45:00Z",
+      "last_updated": "2026-12-04T22:45:00Z",
       "location": "Kingsland Ct between Giles and Spring; main repair at 3838 Kingsland Ct, St. Louis, MO 63116 (South City)",
       "ring": 2,
-      "single_source": true,
+      "single_source": false,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division main repair, 3838 Kingsland Ct (South City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -11252,18 +11288,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 5:45 AM CT 12/4 (Lane 1): S Grand & Russell hydrant work order no longer listed on stlwater.com/outages.php (stamped 5:30 AM 12/4); repair not explicitly confirmed, so moved to monitoring, not resolved. No outage or boil advisory; ~4 mi SE of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 4:45 PM CT 12/4 (Lanes 1 and 4, stlwater.com/outages.php stamped 4:30 PM): S Grand & Russell hydrant repair (opened 10:09 AM 11/30) listed again; reopened from monitoring. No outage or boil advisory; ~3-4 mi SE of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-30T17:40:00Z",
       "id": "stlwater-stlouiscity-sgrand-russell-hydrant-20261130",
-      "last_updated": "2026-12-04T11:45:00Z",
+      "last_updated": "2026-12-04T22:45:00Z",
       "location": "S Grand Ave & Russell Ave, St. Louis City (south City)",
       "ring": 2,
-      "single_source": true,
+      "single_source": false,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "monitoring",
+      "status": "open",
       "title": "City Water fire hydrant repair work order, S Grand Ave & Russell Ave (south City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
