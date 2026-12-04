@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "4:40 AM CT 12/4 four-lane run: nothing new. MAW IDs 147466, 147469, 147471-147474, 147476-147480, 147482, 147485 blank; newest live ID still 147465. MAW 147464 Gravois Rd Fenton still posted. stlwater.com/outages stamped 4:30 AM 12/4: Cabanne Ave (Academy-Kingshighway) still listed, ETR long passed; Leona St (two entries), Fillmore St, Gasconade St unchanged; Alabama/Eiler and Page/Goodfellow still absent. KFVS list unchanged since 12/2 (Du Quoin IL only). WashU Alert no active alerts; Facilities chilled-water outage (Danforth) still set to end 5 PM 12/4; Tao Tennis fire-lane closure through 12/7; Medical Campus Facilities no water notices. Not reached: MSD, Kirkwood, MO DNR table, MoDOT, Cortex/Loop/Forest Park feeds, Clayton news page; social posts not indexed for the last 24 hr.",
+    "note": "5:45 AM CT 12/4 four-lane run: nothing new. MAW IDs 147466-147470, 147472, 147475 blank; newest live ID still 147465. stlwater.com/outages stamped 5:30 AM 12/4: S Grand & Russell hydrant entry dropped (moved to monitoring); Cabanne Ave, Leona St (two entries), Fillmore St, Gasconade St still listed. KFVS list unchanged since 12/2 (Du Quoin IL only). WashU Alert no active alerts; Tao Tennis fire-lane closure through 12/7; Danforth chilled-water outage notice not found on Facilities news list (end still 5 PM 12/4, unconfirmed); Medical Campus Facilities no water notices; U City and City Public Utilities news nothing new. Not reached: MSD, Kirkwood, MO DNR table, BJC, Cortex/Loop/Forest Park, MoDOT; social posts not indexed for last 24 hr.",
     "open_count": 450,
-    "run_at": "2026-12-04T10:50:00Z",
-    "top_incident": "Carried Ring 1: MAW 147465 main break repair on Amherst Ave, University City, from 12 AM 12/4 (~6-8 hr), re-verified still posted at 4:45 AM CT (Lanes 1 and 4); impact possible (Loop properties, North Campus). MAW 147388 Clayton break still posted ~21 hr past start, likely stale. No boil order in St. Louis City or County."
+    "run_at": "2026-12-04T11:45:00Z",
+    "top_incident": "Carried Ring 1: MAW 147465 main break repair on Amherst Ave, University City, from 12 AM 12/4 (~6-8 hr), re-verified still posted at ~5:40 AM CT (Lanes 1 and 4); impact possible (Loop properties, North Campus). MAW 147388 Clayton break still posted ~21.5 hr past start, likely stale. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -10874,18 +10874,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 11:40 AM CT 11/30 (Lane 1 only): City Water work order opened 10:09 AM 11/30 for hydrant repair; no outage or boil advisory. ~4 mi SE of Medical Campus; not on a Ring 1 corridor; no WashU asset. Impact none. Resolve when dropped from the outages page. Owner: Emergency Management (track only).",
+      "assessment": "Updated 5:45 AM CT 12/4 (Lane 1): S Grand & Russell hydrant work order no longer listed on stlwater.com/outages.php (stamped 5:30 AM 12/4); repair not explicitly confirmed, so moved to monitoring, not resolved. No outage or boil advisory; ~4 mi SE of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-30T17:40:00Z",
       "id": "stlwater-stlouiscity-sgrand-russell-hydrant-20261130",
-      "last_updated": "2026-11-30T17:40:00Z",
+      "last_updated": "2026-12-04T11:45:00Z",
       "location": "S Grand Ave & Russell Ave, St. Louis City (south City)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water fire hydrant repair work order, S Grand Ave & Russell Ave (south City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
