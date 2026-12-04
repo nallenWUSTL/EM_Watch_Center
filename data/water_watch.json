@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "11:45 AM CT 12/4 four-lane run: no new incidents near WashU. Updates: City Water Kingsland Ct (Giles-Spring) outage relisted on stlwater.com (11:30 AM stamp) - reopened, Ring 2; Du Quoin IL dropped from KFVS list (16:39 UTC) - monitoring. City outages Dover (ETR 12 PM), Fillmore (11:50 AM), Leona (11:55 AM/12:25 PM) still posted; Gasconade and Cabanne past ETRs. MAW ID probe: 147569-147574 out of region; 147575-147579, 147581 empty; 147580 and 147582+ not opened - start next at 147580. WashU Alert none; Danforth chilled-water outage ends 5 PM today; FYI non-water: Bayer Lab HP steam outage 8 PM 12/8-2 PM 12/9. Not reached: MAW boil page (error), MAW alert list, MO DNR, MSD, Kirkwood, Reddit/X (blocked), Post-Dispatch (paywall), BJC/Cortex/Forest Park/MoDOT pages.",
-    "open_count": 463,
-    "run_at": "2026-12-04T17:45:00Z",
-    "top_incident": "Ring 1: MAW 147465 Amherst Ave, University City main break (from 12 AM 12/4) still posted ~11:35 AM CT, ~3.5 hr past its 6-8 hr estimate; impact possible (Loop properties, North Campus). MAW 147388 Clayton still posted >27 hr after start (possibly stale). Planned U City work Mon 12/7 (147566) and Tue 12/8 (147283). No boil order in St. Louis City or County."
+    "note": "12:45 PM CT 12/4 four-lane run: no new incidents near WashU. New: MAW 147580 St. Louis County main break from 12:15 PM, ~6 hr, location unpublished (Ring 2, impact none pending location). Updates: City Kingsland Ct outage restamped (start 11:29 AM, ETR 11:29 PM); Potomac/Michigan hydrant dropped from City page - monitoring. City outages Dover, Leona (x2), Fillmore past ETRs; Gasconade and Cabanne stale. City advisories empty; KFVS list (16:39 UTC) none for MO/IL. MAW ID probe 147579-147590: only 147580 in region; start next at 147591. WashU Alert none; Danforth chilled-water outage ends 5 PM today; Tao Tennis fire lane closure to 12/7. Not reached: MAW alert list (JS), MO DNR (error), MSD, Kirkwood, Clayton news (error), Reddit (blocked), X/Facebook/Nextdoor, BJC/MoDOT pages. Unverified lead: KSDK cold-snap main breaks story, date unknown (fetch failed).",
+    "open_count": 464,
+    "run_at": "2026-12-04T18:45:00Z",
+    "top_incident": "Ring 1: MAW 147465 Amherst Ave, University City main break (from 12 AM 12/4) still posted ~12:35 PM CT, well past its 6-8 hr estimate; impact possible (Loop properties, North Campus). MAW 147388 Clayton still posted ~28 hr after start (likely stale). Planned U City work Mon 12/7 (147566) and Tue 12/8 (147283). No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -7878,6 +7878,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 12:45 PM CT 12/4 (Lane 1 only, ID probe): MAW alert 147580, emergency main-break repair from 12:15 PM 12/4, ~6 hr estimate (~6:15 PM); no street, municipality or boil advisory. No news, social or WashU Alert corroboration (Lanes 2-4). Location unknown, so cannot be tied to a WashU asset; impact none pending location. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-04T18:45:00Z",
+      "id": "maw-stlouiscounty-unlocated-20261204",
+      "last_updated": "2026-12-04T18:45:00Z",
+      "location": "St. Louis County, MO (street and municipality not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147580"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, St. Louis County — emergency repairs (alert 147580)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 4:40 PM CT 11/30 (Lane 1 only, ID probe): MAW alert 146949, main-break emergency repairs from 3:45 PM 11/30, ~6 hr estimate (~9:45 PM); discolored water, low or no pressure possible; no street; no boil advisory. ~7-8 mi SSW of South Campus and Danforth; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-30T22:40:00Z",
@@ -10176,11 +10194,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 11:45 AM CT 12/4 (Lane 1): stlwater.com outages page (stamped 11:30 AM) again lists a service outage on Kingsland Ct between Giles and Spring, no start time or ETR; work order for the 3838 Kingsland Ct main repair (opened 12/2 8:19 PM) likely the same job. Reopened. No boil advisory. South City, ~4-5 mi SE of the Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 12:45 PM CT 12/4 (Lane 1): stlwater.com outages page (stamped 12:30 PM) now lists the Kingsland Ct (Giles-Spring) outage with start 11:29 AM 12/4 and ETR 11:29 PM 12/4; may be a re-post or a new break at the 3838 Kingsland Ct repair site. No boil advisory. South City, ~4-5 mi SE of the Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-03T02:45:00Z",
       "id": "stlwater-stlouiscity-kingslandct-20261202",
-      "last_updated": "2026-12-04T17:45:00Z",
+      "last_updated": "2026-12-04T18:45:00Z",
       "location": "Kingsland Ct between Giles and Spring; main repair at 3838 Kingsland Ct, St. Louis, MO 63116 (South City)",
       "ring": 2,
       "single_source": true,
@@ -10906,18 +10924,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 8:45 PM CT 11/28 (Lane 1): Potomac & Michigan hydrant work order (logged 7:54 AM 11/27) is listed again on stlwater.com outages/work orders (page updated 8:30 PM 11/28) after being absent at 7:30 PM; returned to open. No outage listed. ~4-5 mi SE of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 12:45 PM CT 12/4 (Lane 1): Potomac & Michigan hydrant work order no longer appears on stlwater.com outages/work orders (page stamped 12:30 PM); completion not confirmed, so moved to monitoring, not resolved. ~4-5 mi SE of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-27T14:40:00Z",
       "id": "stlwater-stlouiscity-potomac-michigan-hydrant-20261127",
-      "last_updated": "2026-11-29T02:45:00Z",
+      "last_updated": "2026-12-04T18:45:00Z",
       "location": "Potomac St & Michigan Ave, St. Louis City (south City)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water fire hydrant repair work order, Potomac St & Michigan Ave (south City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
