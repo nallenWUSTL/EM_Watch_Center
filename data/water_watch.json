@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "9:50 PM CT 12/3 four-lane run. No new incidents. stlwater.com/outages.php (updated 9:30 PM): Cabanne (~23 hr past ETR), Gasconade (past ETR), Leona (ETR 10:25 PM), Louisiana/Walsh, Kingsland Ct still listed; Clara & St. Louis Ave hydrant status unknown (hydrant list not in fetched text), left open. MAW 147388 still posted. MAW probe 147471/473/476/480/485 empty. KFVS Heartland list unchanged (MO none; IL Du Quoin only). WashU Alert: winter-weather banner only; WashU Medicine facilities nothing new. U City LOCAL on Delmar water tap notice and FOX 2 Page Blvd lead still unconfirmed. Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT, WashU Facilities page, Eureka/Richmond Heights/Brentwood/Maplewood/Ladue pages; no social posts indexed for the window.",
-    "open_count": 447,
-    "run_at": "2026-12-04T03:50:00Z",
-    "top_incident": "Ring 1 carried: MAW 147388 Clayton main break from 8 AM 12/3, still posted ~13.5 hr in with no street or restoration notice, impact possible. WashU Facilities chilled-water outage (Seigle, Simon, DUC, Village, SGH) through 5 PM 12/4, cooling only. No boil order in St. Louis City or County."
+    "note": "10:45 PM CT 12/3 four-lane run. New: City Water Fillmore St (Leona–Ray) outage, ETR 9:50 AM 12/4, Ring 2. Leona ETR pushed to 6:25/9:55 AM 12/4. Louisiana/Walsh and Clara hydrant dropped from stlwater outages page (moved to monitoring); Gasconade and Cabanne still listed past ETR. City Current Advisories empty. MAW 147388 unchanged; ID probe to 147510 found no new MO/IL alerts (newest live ~147462). WashU Facilities: new Bayer Lab steam interruption 8 PM 12/8 - 2 PM 12/9 (autoclaves; not water); chilled-water notice unchanged. WashU Alert: no active alerts. KFVS list: MO none; Du Quoin IL unchanged. Not reached: MO DNR (error), Kirkwood, MAW alerts list (script), Clayton news (error), BJC/Cortex direct; social posts not indexed.",
+    "open_count": 448,
+    "run_at": "2026-12-04T04:45:00Z",
+    "top_incident": "Ring 1 carried: MAW 147388 Clayton main break from 8 AM 12/3, still posted ~14.5 hr in with no street or restoration notice, impact possible. WashU Facilities chilled-water outage (Seigle, Simon, DUC, Village, SGH) through 5 PM 12/4, cooling only. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -9347,18 +9347,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 8:50 PM CT 12/3 (Lane 1): Clara Ave & St. Louis Ave hydrant repair work order (opened 2:07 PM 12/2) listed again on stlwater.com/outages.php stamped 8:30 PM; returned to open. Hydrant job, not a service outage; no boil advisory. North City, ~2-3 mi NE of North Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 10:45 PM CT 12/3 (Lane 1): Clara & St. Louis Ave hydrant item no longer listed on stlwater.com/outages.php (stamped 10:30 PM); repair not explicitly confirmed, so moved to monitoring, not resolved. No WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-02T23:40:00Z",
       "id": "stlwater-stlouiscity-clara-stlouisave-hydrant-20261202",
-      "last_updated": "2026-12-04T02:50:00Z",
+      "last_updated": "2026-12-04T04:45:00Z",
       "location": "Clara Ave & St. Louis Ave, north St. Louis City",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division fire hydrant repair, Clara Ave & St. Louis Ave",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -9551,6 +9551,24 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division main repair and service outage, Eichelberger St between January Ave and Wherry Ave (south City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 10:45 PM CT 12/3 (Lane 1 only, stlwater.com/outages.php stamped 10:30 PM): out of service since 9:50 PM 12/3, ETR 9:50 AM 12/4; type not given; no City boil advisory. Adjacent to the tracked Leona St outage, likely the same work area. ~6 mi SE of the Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-04T04:45:00Z",
+      "id": "stlwater-stlouiscity-fillmore-leona-ray-20261203",
+      "last_updated": "2026-12-04T04:45:00Z",
+      "location": "Fillmore St between Leona and Ray, south St. Louis City (Carondelet/Dutchtown area)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outage, Fillmore St between Leona St and Ray Ave",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
@@ -9931,16 +9949,16 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 7:45 PM CT 12/3 (Lane 1 only): wateroos table stamped 7:30 PM lists Leona St out of service from 6:25 PM 12/3, ETR 10:25 PM. No boil advisory. ~7-8 mi SE of the Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 10:45 PM CT 12/3 (Lane 1, stlwater.com/outages.php stamped 10:30 PM): Leona (Bowen–Dover) now listed twice, out since 6:25 PM (ETR 6:25 AM 12/4) and since 9:55 PM (ETR 9:55 AM 12/4); earlier 10:25 PM ETR dropped, restoration now morning. New adjacent Fillmore St outage suggests a widening work area. No boil advisory. No WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-04T01:45:00Z",
       "id": "stlwater-stlouiscity-leona-bowen-20261203",
-      "last_updated": "2026-12-04T01:45:00Z",
+      "last_updated": "2026-12-04T04:45:00Z",
       "location": "Leona St between Bowen St and Dover, south St. Louis City (Carondelet area)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/wateroos.php"
+        "https://www.stlwater.com/outages.php"
       ],
       "status": "open",
       "title": "City Water Division service outage, Leona St (Bowen St to Dover)",
@@ -9967,11 +9985,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 7:45 PM CT 12/3 (Lane 1): listed again on the wateroos table stamped 7:30 PM as a main repair work order opened 2:26 PM 12/3, no status or ETR; reopened. ~5-6 mi SE of the Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 10:45 PM CT 12/3 (Lane 1): row no longer listed on stlwater.com/outages.php (stamped 10:30 PM); restoration not explicitly confirmed, so moved to monitoring, not resolved. No boil advisory. No WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-03T21:45:00Z",
       "id": "stlwater-stlouiscity-louisiana-walsh-20261203",
-      "last_updated": "2026-12-04T01:45:00Z",
+      "last_updated": "2026-12-04T04:45:00Z",
       "location": "Louisiana St & Walsh St, St. Louis City (south City, Dutchtown area)",
       "ring": 2,
       "single_source": true,
@@ -9979,7 +9997,7 @@
         "https://www.stlwater.com/outages.php",
         "https://www.stlwater.com/wateroos.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division main repair, Louisiana St & Walsh St",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
