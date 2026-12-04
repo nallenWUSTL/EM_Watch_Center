@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "6:40 PM CT 12/3 four-lane run: nothing new. MAW 147388, 147447, 147448, 147432, 147438 re-opened, all still posted unchanged. City outages page still stamped 2:30 PM (stale): Cabanne (overdue since 12/2 10:35 PM), Gasconade (overdue), Alabama/Eiler, Page/Goodfellow cluster still listed; Louisiana/Walsh, Kingsland Ct, Clara hydrant still absent (already monitoring). ID probe 147449-147456, 147458, 147462: none Missouri (147450 NJ; others empty); 147457, 147459-147461, 147463+ not checked. KFVS unchanged (Du Quoin only). stlwater.com 'boil advisory' page is the August Chain of Rocks advisory, lifted 8/18 — not active. WashU Emergency, Facilities, Med Campus Facilities, U City: nothing new. Not reached: MO DNR, MSD, MAW alerts list (script-loaded), Clayton news, Post-Dispatch, Reddit, Facebook, X/Nextdoor.",
-    "open_count": 444,
-    "run_at": "2026-12-04T00:40:00Z",
-    "top_incident": "Ring 1: MAW 147388 Clayton main break from 8 AM 12/3, ~10.5 hr in, past its 6-8 hr window, still posted with no restoration notice, street unpublished, no boil advisory, impact possible (West/South Campus, 6200 Forsyth). No boil order in St. Louis City or County. Also carried: MAW U City planned work 12/8 (147283), Tao Tennis chilled-water fire-lane closure through 12/7."
+    "note": "7:45 PM CT 12/3 four-lane run. New: Danforth chilled-water outage (Facilities, through 12/4 5 PM); City Water Leona St (Bowen-Dover) outage 6:25-10:25 PM. Louisiana/Walsh main repair reappeared on wateroos (7:30 PM stamp), reopened. wateroos 7:30 PM no longer lists Alabama/Eiler or Page/Goodfellow (already monitoring); Cabanne and Gasconade still listed, both past ETR. outages page still stamped 2:30 PM. MAW 147388, 147283, 147082 unchanged. ID probe 147457-147459 not Missouri (WV, PA, unknown); 147460-147480 sampled blank. MO DNR and KFVS: no Missouri orders. WashU Emergency and Med Facilities: nothing water-related. Not reached: Reddit, Nextdoor, X, Facebook, fox2now, claytonmo.gov, Post-Dispatch, MSD, Kirkwood. Unverified leads: FOX 2 headline on Page Blvd closure (likely the tracked cluster); U City water-tap construction notice at LOCAL on Delmar (not found on page).",
+    "open_count": 446,
+    "run_at": "2026-12-04T01:45:00Z",
+    "top_incident": "Ring 1 (new): WashU Facilities chilled-water outage at Seigle, Simon, DUC, Lopata House, Village East/House, Frats 6-7, SGH 2 and 4 through 5 PM 12/4; cooling only, not potable. Ring 1 carried: MAW 147388 Clayton main break from 8 AM 12/3, still posted with no street and no restoration notice, impact possible. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -9931,6 +9931,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 7:45 PM CT 12/3 (Lane 1 only): wateroos table stamped 7:30 PM lists Leona St out of service from 6:25 PM 12/3, ETR 10:25 PM. No boil advisory. ~7-8 mi SE of the Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-04T01:45:00Z",
+      "id": "stlwater-stlouiscity-leona-bowen-20261203",
+      "last_updated": "2026-12-04T01:45:00Z",
+      "location": "Leona St between Bowen St and Dover, south St. Louis City (Carondelet area)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/wateroos.php"
+      ],
+      "status": "open",
+      "title": "City Water Division service outage, Leona St (Bowen St to Dover)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Resolved 1:45 AM CT 12/3 (Lanes 1 and 3): no longer on the stlwater.com/outages.php work-order list (stamped 1:30 AM 12/3; list dropped from 8 to 6 entries); treated as repair complete per utility list. Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-11-22T00:40:00Z",
@@ -9949,18 +9967,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 5:40 PM CT 12/3 (Lane 1): no longer listed on stlwater.com outages page (page stamp read as 2:30 PM, so freshness is doubtful); completion not confirmed, so moved to monitoring, not resolved. ~5-6 mi SE of the Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 7:45 PM CT 12/3 (Lane 1): listed again on the wateroos table stamped 7:30 PM as a main repair work order opened 2:26 PM 12/3, no status or ETR; reopened. ~5-6 mi SE of the Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-03T21:45:00Z",
       "id": "stlwater-stlouiscity-louisiana-walsh-20261203",
-      "last_updated": "2026-12-03T23:40:00Z",
+      "last_updated": "2026-12-04T01:45:00Z",
       "location": "Louisiana St & Walsh St, St. Louis City (south City, Dutchtown area)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages.php",
+        "https://www.stlwater.com/wateroos.php"
       ],
-      "status": "monitoring",
+      "status": "open",
       "title": "City Water Division main repair, Louisiana St & Walsh St",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -11187,6 +11206,26 @@
       "title": "City of Warsaw, MO citywide boil advisory pending main repair parts",
       "utility": "City of Warsaw, MO",
       "washu_impact": "none"
+    },
+    {
+      "affected_assets": [
+        "Danforth Campus"
+      ],
+      "assessment": "New 7:45 PM CT 12/3 (Lane 3 only): Facilities notice posted 12/3 gives a chilled-water outage from 5 AM 12/2 to 5 PM 12/4 for the listed buildings. Chilled water, not potable; no domestic water or fire-suppression impact stated. Effect is loss of building and process cooling, including residence halls and DUC dining spaces; low consequence in December unless labs, IT or server rooms depend on it. May relate to the Tao Tennis chilled-water leak repair (not stated). Impact confirmed (minor). Action: confirm with Facilities that no lab, IT or food-service equipment in these buildings relies on chilled water, and that service returns by 5 PM 12/4. Owner: Facilities.",
+      "confidence": "Medium",
+      "first_seen": "2026-12-04T01:45:00Z",
+      "id": "washufacilities-danforth-chilledwater-multibldg-20261202",
+      "last_updated": "2026-12-04T01:45:00Z",
+      "location": "Seigle Hall, Simon Hall, Danforth University Center, Lopata House, Village East, Village House, Fraternity houses 6 and 7, Small Group Housing 2 and 4, Danforth Campus",
+      "ring": 1,
+      "single_source": true,
+      "sources": [
+        "https://facilities.wustl.edu/news/"
+      ],
+      "status": "open",
+      "title": "WashU Facilities chilled-water outage, multiple Danforth buildings (Seigle, Simon, DUC, Lopata House, Village East/House, Frats 6-7, SGH 2 and 4), Dec 2 5 AM - Dec 4 5 PM",
+      "utility": "WashU Facilities (campus chilled-water system)",
+      "washu_impact": "confirmed"
     },
     {
       "affected_assets": [
