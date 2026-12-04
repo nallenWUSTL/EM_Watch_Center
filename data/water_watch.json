@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "11:45 PM CT 12/3 four-lane run. Nothing new in St. Louis City/County. MAW ID probe 147449-147480: newest live 147463, all out of state except Villa Grove IL Cherry Lane break (new, Ring 3) and Andalusia IL boil lift (resolved). stlwater.com/outages fetch looked stale (stamped 2:30 PM 12/3, lacked Fillmore/Leona), so no City status changes made. WashU Alert no active alerts; Facilities notices unchanged (new non-water fire alarm test 12/7). KFVS list unchanged (Du Quoin still listed). Not reached: MO DNR (dataset did not load), MSD, Kirkwood, Clayton news (site error), BJC/Cortex direct; social posts not indexed.",
-    "open_count": 448,
-    "run_at": "2026-12-04T05:45:00Z",
-    "top_incident": "Ring 1 carried: MAW 147388 Clayton main break from 8 AM 12/3, still no street or restoration notice, impact possible. WashU Facilities chilled-water outage (Seigle, Simon, DUC, Village, SGH) through 5 PM 12/4, cooling only. No boil order in St. Louis City or County."
+    "note": "12:45 AM CT 12/4 four-lane run. New: MAW 147464 Fenton Gravois Rd main break from 11 PM 12/3 (Ring 2, impact none). MAW ID probe 147464-147490 plus spot IDs; 147463 out of state; gaps 147491-147560 partly unprobed. stlwater.com/outages still stamped 2:30 PM 12/3 (feed may be stuck); all listed City outages already tracked. KFVS list unchanged (Du Quoin still listed). WashU Alert no active alerts; Facilities chilled-water notices unchanged; new non-water Bayer Lab steam outage 12/8-12/9 noted. Undated stlwater.com 'Boil Advisory Currently In Effect' post is the lifted Aug 2026 advisory, ignored. Not reached: MO DNR (server error), MSD, Kirkwood, BJC/Cortex/Loop/MoDOT direct; social posts poorly indexed.",
+    "open_count": 449,
+    "run_at": "2026-12-04T06:45:00Z",
+    "top_incident": "Ring 1 carried: MAW 147388 Clayton main break from 8 AM 12/3, still posted with no street or restoration notice, impact possible. WashU Facilities chilled-water outage (Seigle, Simon, DUC, Village, SGH) through 5 PM 12/4, cooling only. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -2752,11 +2752,11 @@
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton edge)"
       ],
-      "assessment": "Updated 9:50 PM CT 12/3 (Lane 1 re-opened alert): MAW 147388 still posted ~13.5 hr after 8:00 AM start, well past the 6-8 hr window; no street, end time or Last Updated; no boil advisory. Lanes 2, 3, 4 found no street, news, social, Clayton city or WashU Alert coverage. Clayton hosts West Campus, 6200 Forsyth and part of Danforth, so impact stays possible until located. Action: Facilities confirm no pressure or discoloration at West Campus/Forsyth buildings. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 12:45 AM CT 12/4 (Lanes 1 and 4 re-opened alert): MAW 147388 still posted ~16.5 hr after its 8:00 AM 12/3 start, well past the 6-8 hr window; page labels it St. Louis County with no street, end time or Last Updated; no boil advisory. Possibly stale rather than active (not confirmed). Lanes 2, 3, 4 found no news, social, Clayton city or WashU Alert coverage; WashU Alert shows no active alerts. Clayton hosts West Campus, South Campus and 6200 Forsyth (Ring 1). Impact possible, low. Action: Facilities to check MAW outage map / call MAW for street and status; confirm normal pressure at West Campus, South Campus and 6200 Forsyth. Owner: Facilities with Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-12-03T16:50:00Z",
       "id": "maw-clayton-unlocated-20261203",
-      "last_updated": "2026-12-04T03:50:00Z",
+      "last_updated": "2026-12-04T06:45:00Z",
       "location": "Clayton, MO (St. Louis County; street not published by utility; Clayton named in alert page labels)",
       "ring": 1,
       "single_source": true,
@@ -3148,6 +3148,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Eureka — emergency repairs (alert 146665)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 12:45 AM CT 12/4 (Lane 1 only, ID probe): MAW alert 147464, main break on Gravois Rd from 11:00 PM 12/3, ~6-8 hr estimate (~5-7 AM 12/4); discolored water, low or no pressure possible; no boil advisory. ~8-10 mi from Tyson (well water) and ~15 mi from Danforth; separate pressure zone; no Ring 1 corridor; no WashU asset. Impact none. No news or social corroboration (Lanes 2, 4). Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-04T06:45:00Z",
+      "id": "maw-fenton-gravoisrd-20261203",
+      "last_updated": "2026-12-04T06:45:00Z",
+      "location": "Gravois Rd, Fenton, MO (south St. Louis County; cross street not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147464"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Gravois Rd, Fenton — emergency repairs (alert 147464)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
