@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "1:40 PM CT 12/4 four-lane run. New: MAW 147577 Richmond Heights planned work 12/8 (Ring 1, possible). Updates: City outages Dover Pl, Leona St, Fillmore St dropped from stlwater.com/outages - moved to monitoring; MAW 147580 St. Louis County break (from 12:15 PM, ~6 hr) still has no location; Amherst and Clayton breaks still posted. Not recorded: MAW 147581 Jaxson Estates hydrant flushing (routine, unplaced). MAW ID probe: newest live 147586 (147582-147586 out of state); 147587+ empty - start next at 147587. City advisories none; KFVS list none for MO. KSDK cold-snap lead confirmed old (January). Unverified: undated KSDK 'possible main break in south St. Louis County' (fetch failed) - may be 147580. Not reached: MO DNR (data.mo.gov), MSD, MAW alert list (JS), Reddit (blocked), X/Facebook/Nextdoor, BJC/Cortex/MoDOT, Post-Dispatch (paywall). WashU Alert none.",
-    "open_count": 465,
-    "run_at": "2026-12-04T19:40:00Z",
-    "top_incident": "Ring 1: MAW 147465 Amherst Ave, University City main break (from 12 AM 12/4) still posted ~1:30 PM CT, well past its 6-8 hr estimate; impact possible (Loop properties, North Campus). New: MAW 147577 Richmond Heights planned work Tue 12/8, 8 AM-3 PM, streets unpublished (impact possible, South/West Campus). MAW 147388 Clayton still posted ~29 hr after start (likely stale). U City planned work Mon 12/7 (147566) and Tue 12/8 (147283). No boil order in St. Louis City or County."
+    "note": "2:40 PM CT 12/4 four-lane run. New (Ring 2, impact none): City outage N 20th St at Madison (1:03-5:03 PM, Lanes 1+4); City work order 3025 W Norwood Dr & Greer Ave; MAW 147591 Fenton break (2 PM, ~6 hr). Update: Louisiana & Walsh work order re-listed, reopened. Still posted unchanged: MAW 147465 Amherst, 147388 Clayton, 147580 County; City Cabanne, Gasconade, Kingsland Ct (ETR 11:29 PM). WashU chilled-water outage (Seigle/Simon/DUC etc.) scheduled to end 5 PM 12/4 - no completion notice yet. FYI non-water: Medical Campus air-handling shutdowns 12/5 at Cancer Research Bldg and Couch Biomedical. KSDK undated south County item is Aug 2024 (dropped). MAW ID probe: newest live 147592 (147587-147590, 147592 out of state); 147593+ empty - start next at 147593. City advisories none; KFVS list none for MO/IL/KY. City Water banner: Code Blue Level 2 on 12/7. Not reached: MO DNR, MSD, Kirkwood pages, Clayton news page (failed), Cortex/Loop/MoDOT. Social: nothing current. WashU Alert none (winter weather banner only).",
+    "open_count": 468,
+    "run_at": "2026-12-04T20:40:00Z",
+    "top_incident": "Ring 1: MAW 147465 Amherst Ave, University City main break (from 12 AM 12/4) still posted ~2:40 PM CT, ~14 hr past start with no end time; impact possible (Loop properties, North Campus). MAW 147388 Clayton still posted ~30 hr (likely stale). Planned MAW work U City Mon 12/7 (147566) and Tue 12/8 (147283), Richmond Heights Tue 12/8 (147577) during Code Blue cold snap from 12/7. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -3349,6 +3349,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Fenton — emergency repairs (alerts 147550, 147551, 147552)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 2:40 PM CT 12/4 (Lane 1 only, ID probe): emergency main-break repair from 2:00 PM 12/4, ~6 hr estimate (~8 PM); no street; no boil notice. Separate ID from tracked Fenton 147464/147497/147534/147550-52. ~14 mi from South Campus; Tyson on own well; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-04T20:40:00Z",
+      "id": "maw-fenton-unlocated-20261204b",
+      "last_updated": "2026-12-04T20:40:00Z",
+      "location": "Fenton, MO (southwest St. Louis County; street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147591"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Fenton — emergency repairs (alert 147591)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -10328,11 +10346,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 10:45 PM CT 12/3 (Lane 1): row no longer listed on stlwater.com/outages.php (stamped 10:30 PM); restoration not explicitly confirmed, so moved to monitoring, not resolved. No boil advisory. No WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 2:40 PM CT 12/4 (Lane 4): main-repair work order (opened 2:26 PM 12/3) listed again on stlwater.com/outages.php (stamped 2:30 PM 12/4); no outage or ETR listed; no boil advisory. Reopened from monitoring. South City; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-03T21:45:00Z",
       "id": "stlwater-stlouiscity-louisiana-walsh-20261203",
-      "last_updated": "2026-12-04T04:45:00Z",
+      "last_updated": "2026-12-04T20:40:00Z",
       "location": "Louisiana St & Walsh St, St. Louis City (south City, Dutchtown area)",
       "ring": 2,
       "single_source": true,
@@ -10340,7 +10358,7 @@
         "https://www.stlwater.com/outages.php",
         "https://www.stlwater.com/wateroos.php"
       ],
-      "status": "monitoring",
+      "status": "open",
       "title": "City Water Division main repair, Louisiana St & Walsh St",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -10528,6 +10546,25 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division main repair, Morganford Rd & Humphrey St (south City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 2:40 PM CT 12/4 (Lanes 1 and 4, stlwater.com/outages stamped 2:30 PM): out of service from 1:03 PM 12/4, ETR 5:03 PM 12/4; no boil advisory. ~3.5 mi from Medical Campus; separate local main; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped/restored. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-04T20:40:00Z",
+      "id": "stlwater-stlouiscity-n20th-madison-20261204",
+      "last_updated": "2026-12-04T20:40:00Z",
+      "location": "N 20th St from Madison St to ~143 ft south of Madison, near-north downtown, St. Louis City",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages",
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outage, N 20th St at Madison St",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
@@ -11529,6 +11566,24 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division service outage, William Pl between Ashland Ave and Lexington Ave (north City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 2:40 PM CT 12/4 (Lane 4 only, stlwater.com/outages.php stamped 2:30 PM): main-repair work order opened 2:02 PM 12/4; no outage or ETR listed; no boil advisory. North City, several mi from Medical Campus; no WashU asset; no Ring 1 corridor. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-04T20:40:00Z",
+      "id": "stlwater-stlouiscity-wnorwood-greer-20261204",
+      "last_updated": "2026-12-04T20:40:00Z",
+      "location": "3025 W Norwood Dr at Greer Ave, north St. Louis City",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division main repair work order, 3025 W Norwood Dr & Greer Ave",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
