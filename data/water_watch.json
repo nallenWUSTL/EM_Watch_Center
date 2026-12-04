@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "5:45 AM CT 12/4 four-lane run: nothing new. MAW IDs 147466-147470, 147472, 147475 blank; newest live ID still 147465. stlwater.com/outages stamped 5:30 AM 12/4: S Grand & Russell hydrant entry dropped (moved to monitoring); Cabanne Ave, Leona St (two entries), Fillmore St, Gasconade St still listed. KFVS list unchanged since 12/2 (Du Quoin IL only). WashU Alert no active alerts; Tao Tennis fire-lane closure through 12/7; Danforth chilled-water outage notice not found on Facilities news list (end still 5 PM 12/4, unconfirmed); Medical Campus Facilities no water notices; U City and City Public Utilities news nothing new. Not reached: MSD, Kirkwood, MO DNR table, BJC, Cortex/Loop/Forest Park, MoDOT; social posts not indexed for last 24 hr.",
+    "note": "6:40 AM CT 12/4 four-lane run: nothing new, no status changes. MAW IDs 147466-147475, 147477, 147480, 147485 blank. stlwater.com/outages stamped 6:30 AM 12/4: Leona St (6:25 AM ETR, now passed), second Leona entry, Fillmore, Gasconade, Cabanne still listed; repair list still shows S Grand & Russell, Louisiana & Walsh and Kingsland Ct (tracker has them in monitoring) plus older hydrant work orders at Prairie & MLK and Potomac & Michigan (Ring 2, >24 hr). WashU Alert no active alerts; Danforth chilled-water outage unchanged, end 5 PM 12/4; Tao Tennis fire-lane closure through 12/7; Medical Campus Facilities no water items (AHU shutdowns 12/5 only). KFVS list unchanged (Du Quoin IL only). Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex/Loop/Forest Park, MoDOT; social posts not indexed for last 24 hr.",
     "open_count": 450,
-    "run_at": "2026-12-04T11:45:00Z",
-    "top_incident": "Carried Ring 1: MAW 147465 main break repair on Amherst Ave, University City, from 12 AM 12/4 (~6-8 hr), re-verified still posted at ~5:40 AM CT (Lanes 1 and 4); impact possible (Loop properties, North Campus). MAW 147388 Clayton break still posted ~21.5 hr past start, likely stale. No boil order in St. Louis City or County."
+    "run_at": "2026-12-04T12:40:00Z",
+    "top_incident": "Carried Ring 1: MAW 147465 main break repair on Amherst Ave, University City, from 12 AM 12/4 (~6-8 hr), still posted at ~6:40 AM CT with no update (Lanes 1 and 4); impact possible (Loop properties, North Campus). MAW 147388 Clayton break still posted ~22.5 hr past start, likely stale. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
