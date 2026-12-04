@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:50 PM CT 12/3 four-lane run. No new incidents. Clara & St. Louis Ave hydrant work order reappeared on stlwater.com/outages.php (8:30 PM), reopened. Still listed past ETR: Cabanne (~22 hr), Gasconade; Leona listed, ETR 10:25 PM. Alabama/Eiler and Page/Goodfellow absent (already monitoring). MAW 147388, 147447, 147438, 147431, 147409, 147387, 147282, 147283, 147082 unchanged; 147448 county investigation already tracked. ID probe 147449-147470 not Missouri. MO DNR dataset, Kirkwood, MSD, WashU Alert, WashU Medicine facilities: nothing water-related. Non-water: Bayer Lab planned steam outage 8 PM 12/8-2 PM 12/9 (autoclaves). Not reached: Reddit, Nextdoor, X, Facebook, BJC, Cortex, MoDOT feed; dnr.mo.gov boil page errored. Lane 4 read a stale 2:30 PM outage page; superseded by Lanes 1 and 3. FOX 2 Page Blvd and U City LOCAL/Delmar leads still unconfirmed.",
+    "note": "9:50 PM CT 12/3 four-lane run. No new incidents. stlwater.com/outages.php (updated 9:30 PM): Cabanne (~23 hr past ETR), Gasconade (past ETR), Leona (ETR 10:25 PM), Louisiana/Walsh, Kingsland Ct still listed; Clara & St. Louis Ave hydrant status unknown (hydrant list not in fetched text), left open. MAW 147388 still posted. MAW probe 147471/473/476/480/485 empty. KFVS Heartland list unchanged (MO none; IL Du Quoin only). WashU Alert: winter-weather banner only; WashU Medicine facilities nothing new. U City LOCAL on Delmar water tap notice and FOX 2 Page Blvd lead still unconfirmed. Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT, WashU Facilities page, Eureka/Richmond Heights/Brentwood/Maplewood/Ladue pages; no social posts indexed for the window.",
     "open_count": 447,
-    "run_at": "2026-12-04T02:50:00Z",
-    "top_incident": "Ring 1 carried: MAW 147388 Clayton main break from 8 AM 12/3, still posted ~12.5 hr in with no street or restoration notice, impact possible. WashU Facilities chilled-water outage (Seigle, Simon, DUC, Village, SGH) through 5 PM 12/4, cooling only. No boil order in St. Louis City or County."
+    "run_at": "2026-12-04T03:50:00Z",
+    "top_incident": "Ring 1 carried: MAW 147388 Clayton main break from 8 AM 12/3, still posted ~13.5 hr in with no street or restoration notice, impact possible. WashU Facilities chilled-water outage (Seigle, Simon, DUC, Village, SGH) through 5 PM 12/4, cooling only. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -2732,11 +2732,11 @@
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton edge)"
       ],
-      "assessment": "Updated 8:50 PM CT 12/3 (Lane 1 re-opened alert): MAW 147388 still posted ~12.5 hr after 8:00 AM start, past the 6-8 hr window; street, Last Updated and end time still blank; no boil advisory. Lanes 2, 3, 4 found no street, news, social, WashU Alert or Facilities coverage. Clayton hosts West Campus, 6200 Forsyth and part of Danforth, so impact stays possible until located. Action: Facilities confirm no pressure or discoloration at West Campus/Forsyth buildings. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 9:50 PM CT 12/3 (Lane 1 re-opened alert): MAW 147388 still posted ~13.5 hr after 8:00 AM start, well past the 6-8 hr window; no street, end time or Last Updated; no boil advisory. Lanes 2, 3, 4 found no street, news, social, Clayton city or WashU Alert coverage. Clayton hosts West Campus, 6200 Forsyth and part of Danforth, so impact stays possible until located. Action: Facilities confirm no pressure or discoloration at West Campus/Forsyth buildings. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-12-03T16:50:00Z",
       "id": "maw-clayton-unlocated-20261203",
-      "last_updated": "2026-12-04T02:50:00Z",
+      "last_updated": "2026-12-04T03:50:00Z",
       "location": "Clayton, MO (St. Louis County; street not published by utility; Clayton named in alert page labels)",
       "ring": 1,
       "single_source": true,
@@ -9295,7 +9295,7 @@
       "confidence": "Medium",
       "first_seen": "2026-12-02T23:40:00Z",
       "id": "stlwater-stlouiscity-cabanne-academy-20261202",
-      "last_updated": "2026-12-04T02:50:00Z",
+      "last_updated": "2026-12-04T03:50:00Z",
       "location": "Cabanne Ave between Academy Ave and N Kingshighway Blvd, West End, St. Louis City",
       "ring": 2,
       "single_source": true,
