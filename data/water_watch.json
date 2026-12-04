@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "10:45 AM CT 12/4 four-lane run: new MAW 147566 U City planned work 12/7 (Ring 1, possible). MAW 147465 Amherst and 147388 Clayton still posted, no end time. stlwater.com/outages.php stamped 10:30 AM: Dover ETR 12 PM, Fillmore 11:50 AM, Leona 11:55 AM/12:25 PM; Gasconade and Cabanne past ETRs; Keokuk/S Spring still gone. MAW ID probe: 147561-147568 out of region; 147569-147573 empty; start next at 147569. KFVS unchanged (Du Quoin IL only). WashU Alert none; Danforth chilled-water outage ends 5 PM today. Not reached: MAW boil page, MO DNR, MSD, Kirkwood, X/Reddit, Post-Dispatch (paywall), BJC/Cortex/Forest Park pages.",
+    "note": "11:45 AM CT 12/4 four-lane run: no new incidents near WashU. Updates: City Water Kingsland Ct (Giles-Spring) outage relisted on stlwater.com (11:30 AM stamp) - reopened, Ring 2; Du Quoin IL dropped from KFVS list (16:39 UTC) - monitoring. City outages Dover (ETR 12 PM), Fillmore (11:50 AM), Leona (11:55 AM/12:25 PM) still posted; Gasconade and Cabanne past ETRs. MAW ID probe: 147569-147574 out of region; 147575-147579, 147581 empty; 147580 and 147582+ not opened - start next at 147580. WashU Alert none; Danforth chilled-water outage ends 5 PM today; FYI non-water: Bayer Lab HP steam outage 8 PM 12/8-2 PM 12/9. Not reached: MAW boil page (error), MAW alert list, MO DNR, MSD, Kirkwood, Reddit/X (blocked), Post-Dispatch (paywall), BJC/Cortex/Forest Park/MoDOT pages.",
     "open_count": 463,
-    "run_at": "2026-12-04T16:45:00Z",
-    "top_incident": "Ring 1: MAW 147465 Amherst Ave, University City main break (from 12 AM 12/4) still posted ~10:35 AM CT, past its 6-8 hr estimate; impact possible (Loop properties, North Campus). New: MAW 147566 planned U City work Mon 12/7 8 AM-12 PM (streets not named), in addition to 147283 on Tue 12/8. No boil order in St. Louis City or County."
+    "run_at": "2026-12-04T17:45:00Z",
+    "top_incident": "Ring 1: MAW 147465 Amherst Ave, University City main break (from 12 AM 12/4) still posted ~11:35 AM CT, ~3.5 hr past its 6-8 hr estimate; impact possible (Loop properties, North Campus). MAW 147388 Clayton still posted >27 hr after start (possibly stale). Planned U City work Mon 12/7 (147566) and Tue 12/8 (147283). No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -211,18 +211,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 3:45 PM CT 12/2 (Lane 2): KFVS Heartland list (modified 21:12 UTC 12/2) now also names S Greenwood Ave and says repairs are underway; still the only Illinois order; no lift. ~75-85 mi SE; separate system; no WashU asset. Impact none. Resolve when lift reported. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:45 AM CT 12/4 (Lane 2): KFVS Heartland boil list (modified 16:39 UTC 12/4) now shows nothing to report for Missouri and Illinois; Du Quoin no longer listed. Lift not confirmed by the city, so moved to monitoring, not resolved. ~75-85 mi SE; separate system; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-12-02T19:45:00Z",
       "id": "duquoin-duquoin-nleonardst-20261202",
-      "last_updated": "2026-12-02T21:45:00Z",
+      "last_updated": "2026-12-04T17:45:00Z",
       "location": "Streets around N Leonard, Davisville, S Greenwood Ave, Olive and E Cole, plus Lonesome Dove/Cowboy Way and Pawnee subdivisions, Du Quoin, IL (Perry County)",
       "ring": 3,
       "single_source": true,
       "sources": [
         "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City of Du Quoin, IL boil order, N Leonard / Davisville / Olive / E Cole area plus Lonesome Dove-Cowboy Way and Pawnee subdivisions",
       "utility": "City of Du Quoin, IL",
       "washu_impact": "none"
@@ -10176,18 +10176,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 5:40 PM CT 12/3 (Lane 1): no longer listed on stlwater.com outages page (page stamp read as 2:30 PM, so freshness is doubtful); completion not confirmed, so moved to monitoring, not resolved. South City, ~3-5 mi SE of the Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:45 AM CT 12/4 (Lane 1): stlwater.com outages page (stamped 11:30 AM) again lists a service outage on Kingsland Ct between Giles and Spring, no start time or ETR; work order for the 3838 Kingsland Ct main repair (opened 12/2 8:19 PM) likely the same job. Reopened. No boil advisory. South City, ~4-5 mi SE of the Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-03T02:45:00Z",
       "id": "stlwater-stlouiscity-kingslandct-20261202",
-      "last_updated": "2026-12-03T23:40:00Z",
-      "location": "3838 Kingsland Ct, St. Louis, MO 63116 (South City; cross street not listed)",
+      "last_updated": "2026-12-04T17:45:00Z",
+      "location": "Kingsland Ct between Giles and Spring; main repair at 3838 Kingsland Ct, St. Louis, MO 63116 (South City)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "monitoring",
+      "status": "open",
       "title": "City Water Division main repair, 3838 Kingsland Ct (South City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
