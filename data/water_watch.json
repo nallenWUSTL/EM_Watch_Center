@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "5:40 PM CT 12/3 four-lane run. New Ring 2: MAW 147447 Rock Hill main break (4:45 PM, ETR ~10:45 PM) and 147448 County investigation (location unknown), both impact none. Louisiana/Walsh and Kingsland Ct dropped from City outages page -> monitoring (page stamp 2:30 PM, possibly stale; it still lists Cabanne, Gasconade, Alabama/Eiler and Page/Goodfellow). MAW 147388, 147438, 147432 still posted unchanged. MAW 147449-147450 other states; 147451-147454 empty. KFVS unchanged (Du Quoin only). WashU Emergency, Facilities, Med Campus Facilities, U City, Clayton: nothing water-related. open_count counts open plus monitoring. Not reached: MO DNR (server error), MAW alerts list, MSD, Kirkwood, BJC, Cortex, MoDOT, Post-Dispatch, STLPR, social platforms (login), Yahoo/FOX 2 Clayton story.",
+    "note": "6:40 PM CT 12/3 four-lane run: nothing new. MAW 147388, 147447, 147448, 147432, 147438 re-opened, all still posted unchanged. City outages page still stamped 2:30 PM (stale): Cabanne (overdue since 12/2 10:35 PM), Gasconade (overdue), Alabama/Eiler, Page/Goodfellow cluster still listed; Louisiana/Walsh, Kingsland Ct, Clara hydrant still absent (already monitoring). ID probe 147449-147456, 147458, 147462: none Missouri (147450 NJ; others empty); 147457, 147459-147461, 147463+ not checked. KFVS unchanged (Du Quoin only). stlwater.com 'boil advisory' page is the August Chain of Rocks advisory, lifted 8/18 — not active. WashU Emergency, Facilities, Med Campus Facilities, U City: nothing new. Not reached: MO DNR, MSD, MAW alerts list (script-loaded), Clayton news, Post-Dispatch, Reddit, Facebook, X/Nextdoor.",
     "open_count": 444,
-    "run_at": "2026-12-03T23:40:00Z",
-    "top_incident": "Ring 1: MAW 147388 Clayton main break from 8 AM 12/3, ~9.5 hr in, past its 6-8 hr window, still posted with no restoration notice, street unpublished, no boil advisory, impact possible (West/South Campus, 6200 Forsyth). No boil order in St. Louis City or County. Also carried: MAW U City planned work 12/8 (147283), Tao Tennis chilled-water fire-lane closure through 12/7."
+    "run_at": "2026-12-04T00:40:00Z",
+    "top_incident": "Ring 1: MAW 147388 Clayton main break from 8 AM 12/3, ~10.5 hr in, past its 6-8 hr window, still posted with no restoration notice, street unpublished, no boil advisory, impact possible (West/South Campus, 6200 Forsyth). No boil order in St. Louis City or County. Also carried: MAW U City planned work 12/8 (147283), Tao Tennis chilled-water fire-lane closure through 12/7."
   },
   "incidents": [
     {
@@ -2732,11 +2732,11 @@
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton edge)"
       ],
-      "assessment": "Updated 5:40 PM CT 12/3 (Lane 1 re-opened alert): MAW 147388 still posted ~9.5 hr after 8:00 AM start, past the 6-8 hr window; street, Last Updated and end time still blank; no boil advisory. Lanes 2, 3, 4 found no street: Yahoo/FOX 2 Clayton story still unreachable and undated; undated KSDK S Hanley (Bonhomme-Forsyth) story not tied to this event; Clayton city, WashU Emergency and Facilities pages show nothing. Impact possible for West Campus, South Campus and 6200 Forsyth pending location. Action: Facilities to call MAW for the street and confirm no Clayton-side WashU service or fire line is affected. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 6:40 PM CT 12/3 (Lane 1 re-opened alert): MAW 147388 still posted ~10.5 hr after 8:00 AM start, well past the 6-8 hr window; street, Last Updated and end time still blank; no boil advisory. Lanes 2, 3, 4 found no street or news coverage; Clayton city news page unreachable; WashU Emergency and Facilities pages show nothing water-related. Impact possible for West Campus, South Campus and 6200 Forsyth pending location. Action: Facilities to call MAW for the street and confirm no Clayton-side WashU service or fire line is affected. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-12-03T16:50:00Z",
       "id": "maw-clayton-unlocated-20261203",
-      "last_updated": "2026-12-03T23:40:00Z",
+      "last_updated": "2026-12-04T00:40:00Z",
       "location": "Clayton, MO (St. Louis County; street not published by utility; Clayton named in alert page labels)",
       "ring": 1,
       "single_source": true,
