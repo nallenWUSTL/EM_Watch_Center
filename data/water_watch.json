@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "2:32 AM CT 12/4 four-lane run: nothing new. MAW ID probe 147466-147471, 147474, 147480, 147490, 147500 blank; newest live ID still 147465. stlwater.com/outages still stamped 2:30 PM 12/3; Cabanne Ave (Academy-Kingshighway) still listed past its 10:35 PM 12/2 estimate. stlwater.com boil-advisory page is a stale August item (lifted 8/18). KFVS list unchanged since 12/2 (Du Quoin IL only). MO DNR open data: nothing in St. Louis region. WashU Alert no active alerts; Medical Campus Facilities notices Dec 3 are electrical/elevator/AHU only. Not reached: MO DNR current-report page, MSD, Kirkwood, street-closure feeds; social posts poorly indexed.",
+    "note": "3:35 AM CT 12/4 four-lane run: nothing new. MAW IDs 147466-147468, 147470, 147475 blank; newest live ID still 147465. stlwater.com/outages stamped 3:30 AM 12/4: Cabanne Ave (Academy-Kingshighway) still listed ~29 hr past estimate; Leona St now has a second entry; Alabama/Eiler and Page/Goodfellow no longer in outage table (not confirmed resolved). stlwater boil-advisory page is a stale August item. KFVS list unchanged since 12/2 (Du Quoin IL only). WashU Alert no active alerts; Facilities chilled-water outage (Danforth) still scheduled to end 5 PM 12/4; Medical Campus notices not water. Not reached: MSD, Kirkwood, MO DNR, MoDOT, BJC/Cortex feeds; social posts not indexed.",
     "open_count": 450,
-    "run_at": "2026-12-04T08:45:00Z",
-    "top_incident": "Carried Ring 1: MAW 147465 main break repair on Amherst Ave, University City, from 12 AM 12/4 (~6-8 hr), still posted at 2:32 AM CT; impact possible (Loop properties, North Campus). MAW 147388 Clayton break still posted, ~18 hr past start, likely stale. No boil order in St. Louis City or County."
+    "run_at": "2026-12-04T09:45:00Z",
+    "top_incident": "Carried Ring 1: MAW 147465 main break repair on Amherst Ave, University City, from 12 AM 12/4 (~6-8 hr), still posted unchanged at 3:35 AM CT; impact possible (Loop properties, North Campus). MAW 147388 Clayton break still posted ~19 hr past start, likely stale. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -10009,11 +10009,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 10:45 PM CT 12/3 (Lane 1, stlwater.com/outages.php stamped 10:30 PM): Leona (Bowen–Dover) now listed twice, out since 6:25 PM (ETR 6:25 AM 12/4) and since 9:55 PM (ETR 9:55 AM 12/4); earlier 10:25 PM ETR dropped, restoration now morning. New adjacent Fillmore St outage suggests a widening work area. No boil advisory. No WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 3:45 AM CT 12/4 (Lane 1): stlwater.com outages (stamped 3:30 AM 12/4) now lists two Leona St (Bowen-Dover) entries: out 6:25 PM 12/3 (est. 6:25 AM 12/4) and out 9:55 PM 12/3 (est. 9:55 AM 12/4). South City (Carondelet), Ring 2, ~7+ mi from any WashU asset; no boil advisory. Impact none. Resolve when dropped from the outage table. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-04T01:45:00Z",
       "id": "stlwater-stlouiscity-leona-bowen-20261203",
-      "last_updated": "2026-12-04T04:45:00Z",
+      "last_updated": "2026-12-04T09:45:00Z",
       "location": "Leona St between Bowen St and Dover, south St. Louis City (Carondelet area)",
       "ring": 2,
       "single_source": true,
