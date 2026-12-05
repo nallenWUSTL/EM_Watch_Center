@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "5:35 PM CT 12/4 four-lane run. New: MAW 147603 Florissant main break (4:30 PM, ~6 hr; Ring 2, impact none); IAW 147604 Mt. Prospect IL boil order (Ring 3, none). Updates: WashU chilled-water outage window ended 5 PM, no completion notice -> monitoring; Amherst 147465 and Clayton 147388 re-checked, unchanged. City Water page (5:30 PM): no new entries; Cabanne and Gasconade still listed past ETR; Dover/Leona/Fillmore/N 20th no longer listed. Facilities: new non-water Bayer Lab steam outage 12/8-12/9. City Code Blue cold alert from 12/7 may raise main-break risk. MAW ID probe: newest live 147604; 147605-147608 empty - start next at 147605. KFVS list unchanged. Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT, Forest Park; KSDK/FOX2 pages blocked or stale. Social: nothing current.",
-    "open_count": 475,
-    "run_at": "2026-12-04T23:35:00Z",
-    "top_incident": "Ring 1: MAW 147465 Amherst Ave University City break still posted ~17.5 hr (no end time) and MAW 147596 University City investigation still posted; MAW 147388 Clayton still posted ~33.5 hr. Impact possible (North Campus, Loop, Danforth UCity side), unchanged. No boil order in St. Louis City or County."
+    "note": "6:35 PM CT 12/4 four-lane run. New: MAW 147605 St. Louis County investigation (no location; Ring 2, none). Mountain View MO boil advisory already tracked, unchanged. Re-checked unchanged: MAW 147465, 147596, 147388; City Water Cabanne and Gasconade still listed past ETR; no new City work orders since 2:35 PM. WashU Facilities: no chilled-water completion notice; Tao Tennis leak repair runs to 12/7. WashU Alert quiet. KFVS list: MO/IL nothing to report. MAW ID probe: newest live 147605; 147606-147610 empty - start next at 147606. Code Blue cold alert from 12/7 may raise main-break risk. Not reached: BJC, Cortex, Delmar Loop, Forest Park, MoDOT, MSD, Kirkwood, MO DNR; MAW alerts index (script-loaded). Social: nothing current.",
+    "open_count": 476,
+    "run_at": "2026-12-05T00:35:00Z",
+    "top_incident": "Ring 1: MAW 147465 Amherst Ave University City break still posted ~18.5 hr (no end time) and MAW 147596 University City item (now titled main break, no street) still posted; MAW 147388 Clayton still posted ~34.5 hr. Impact possible (North Campus, Loop, Danforth UCity side), unchanged. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -6996,6 +6996,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main-break investigation, St. Louis County — possible low/no pressure (alert 147542)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 6:35 PM CT 12/4 (Lane 1 only, ID probe): alert 147605, investigation, low or no pressure possible; start/end blank; no location or boil advisory. Cannot be placed against WashU assets beyond Ring 2. Impact none on current information. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-05T00:35:00Z",
+      "id": "maw-stlouiscounty-investigation-20261204b",
+      "last_updated": "2026-12-05T00:35:00Z",
+      "location": "St. Louis County, MO (town and street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147605"
+      ],
+      "status": "open",
+      "title": "Missouri American Water service investigation, St. Louis County — possible low/no pressure (alert 147605)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
