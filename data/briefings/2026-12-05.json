@@ -1,0 +1,213 @@
+{
+  "bluf": "Cold front brings 1-2 in. of rain tonight, heaviest midnight-6 AM Sunday, low chance of wind-driven storms Sunday afternoon; no NWS watches, warnings or advisories for St. Louis City/County. Today's decisions are pre-storm: West Campus drains and below-grade archives, 6200 Forsyth loose material, snow-cracked limbs on busy paths. Temps drop ~20F for last day of classes (Dec 7) and finals (from Dec 10). Federal stopgap expires Dec 11; DHS/FEMA coverage unconfirmed. No Ring 1 violent incident, threat naming WashU, local health advisory or WashU outage found.",
+  "briefing_url": "https://claude.ai/artifact/PQDBEHFSwm98aSkyyUectx",
+  "date": "2026-12-05",
+  "dissents": [
+    {
+      "note": "Limb walk and generator check added to action 1; severity held at 2 (Red Team 3) because NWS calls wind threat low.",
+      "title": "Front plus snow-damaged canopy: limb falls and outages",
+      "verdict": "Partly adopted"
+    },
+    {
+      "note": "Converges with Weather cold snap; Code Blue start date unconfirmed.",
+      "title": "Temperature crash and Code Blue from Dec 7",
+      "verdict": "Adopted in part"
+    },
+    {
+      "note": "No snow or ice in 72-hour forecast.",
+      "title": "Winter storm/snow overrated",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Timed entry, below 5,000 threshold.",
+      "title": "Zoo Wild Lights crowds overrated",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Sev 4, Low, Low. Heavy rain supported by NWS; damaging wind not forecast. Hedge is in action 1.",
+      "title": "Scenario: overnight Medical Campus power loss and generator failure",
+      "verdict": "Carried as dissent"
+    }
+  ],
+  "lanes_quiet": [
+    2,
+    3
+  ],
+  "lookahead": [
+    {
+      "date": "2026-12-05",
+      "dow": "Sat",
+      "loads": [
+        "Glade Welcome Weekend",
+        "Zoo Wild Lights (North Entrance closed)",
+        "Dirt Nationals at The Dome",
+        "Distant Worlds at the Fox"
+      ],
+      "stacked": true,
+      "wx": "Low 60s; rain from evening, storms after midnight"
+    },
+    {
+      "date": "2026-12-06",
+      "dow": "Sun",
+      "loads": [
+        "Glade final day",
+        "Blues vs Nashville 4 PM"
+      ],
+      "stacked": true,
+      "wx": "Rain/storms AM and PM, mid 60s, 1-2 in.; NW wind, low mid 30s"
+    },
+    {
+      "date": "2026-12-07",
+      "dow": "Mon",
+      "loads": [
+        "Last day of classes",
+        "Wild Lights sensory night",
+        "Public Scholars on Tap 6:30 PM",
+        "Code Blue Level 2 start (unconfirmed)"
+      ],
+      "stacked": true,
+      "wx": "Clear, upper 40s/upper 20s, dry commute"
+    },
+    {
+      "date": "2026-12-08",
+      "dow": "Tue",
+      "loads": [
+        "Reading day 1",
+        "Women's basketball vs Greenville 7 PM",
+        "Blues vs Colorado 7 PM",
+        "FEMA PA webinar noon CT"
+      ],
+      "stacked": true,
+      "wx": "Clear, upper 40s/upper 20s"
+    },
+    {
+      "date": "2026-12-09",
+      "dow": "Wed",
+      "loads": [
+        "Reading day 2",
+        "MO PSC questions Ameren"
+      ],
+      "stacked": false,
+      "wx": "Clear, upper 40s/near 30"
+    },
+    {
+      "date": "2026-12-10",
+      "dow": "Thu",
+      "loads": [
+        "Finals begin",
+        "Lindsey Stirling at the Fox",
+        "Wild Lights (North Entrance closed)",
+        "Chanukah at the Arch 5:30 PM"
+      ],
+      "stacked": true,
+      "wx": "Partly cloudy, upper 40s/low 30s"
+    },
+    {
+      "date": "2026-12-11",
+      "dow": "Fri",
+      "loads": [
+        "Finals day 2",
+        "SLAM Festive Friday",
+        "Wild Lights (North Entrance closed)",
+        "Federal stopgap expires 11 PM CT"
+      ],
+      "stacked": true,
+      "wx": "Sunny, low 50s"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "active",
+      "summary": "Rain/storms tonight-Sun, no NWS products in effect; SPC Day 2 Enhanced is TN Valley/Southeast. Cold snap Mon-Thu (40s/upper 20s). Mississippi 3.7 ft rising to ~8.3 ft (flood 30). No M2.5+ within 150 mi. AQI unverified."
+    },
+    {
+      "name": "Life safety",
+      "pir": 2,
+      "status": "quiet",
+      "summary": "Nothing at threshold. Watch national swatting pattern ahead of finals and Dec 13 Brown shooting anniversary; animal-rights march Loop to campus reported Dec 3."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "quiet",
+      "summary": "No advisory, college outbreak or diversion. Flu rising nationally (H1N1), Missouri region below baseline. Measles 33 MO cases in 2026, one St. Louis County, no active exposures."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "watch",
+      "summary": "Azure APIM KEV (today). Ameren storm restoration essentially complete; PSC hearing Dec 9. College Board CSS Profile breach (single source). No boil advisory; Metro/MoDOT unverified."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "watch",
+      "summary": "Last class Dec 7, reading days Dec 8-9, finals Dec 10-16. Dec 8 evening stacks women's basketball and Blues. No Ring 1 event over 5,000 confirmed."
+    },
+    {
+      "name": "Policy and funding",
+      "pir": 6,
+      "status": "watch",
+      "summary": "Federal stopgap expires Fri Dec 11 11 PM CT; DHS/FEMA coverage unconfirmed; clear pending FEMA/SEMA drawdowns. MO pre-filing open, no campus-safety bills seen. No State Dept L3/4 changes found."
+    }
+  ],
+  "posture": "Normal",
+  "published_at": "2026-12-05T11:59:04Z",
+  "run_note": "All seven lanes reported by 05:58 CT; charter read (rev 10); published ~06:00 CT. PIR 2 and PIR 3 nothing at threshold. Only Sev 4 item (Red Team scenario) re-checked against NWS LSX AFD 05:51 CT.",
+  "title": "WashU EM Daily Intelligence Briefing, December 5, 2026",
+  "today_items": [
+    {
+      "action": "Clear drains/test sumps at West Campus archives and Medical Campus low spots; secure 6200 Forsyth and confirm crane wind procedure; walk busy paths for cracked limbs; confirm weekend freezer-alarm and generator coverage.",
+      "confidence": "High",
+      "likelihood": "High",
+      "owner": "Facilities, EM",
+      "pir": 1,
+      "rank": 1,
+      "severity": 2,
+      "source": "https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=AFDLSX&fmt=text&limit=1&order=desc",
+      "title": "Heavy rain and thunder, Sat 7 PM to Sun (1-2 in.)",
+      "ttd": "Today"
+    },
+    {
+      "action": "Expect evening parking and pedestrian load in east Forest Park; watch for weather cancellation; WashU branding raises visibility.",
+      "confidence": "Medium",
+      "likelihood": "Occurring",
+      "owner": "WUPD, Communications",
+      "pir": 5,
+      "rank": 2,
+      "severity": 2,
+      "source": "https://source.washu.edu/2026/12/forest-park-to-debut-22-acre-glade/",
+      "title": "Forest Park Glade Welcome Weekend (bands 5 PM Sat, through Sun)",
+      "ttd": "Today"
+    },
+    {
+      "action": "Ask WashU IT Security to confirm whether WashU or WashU Medicine run APIM Classic; patch or check for compromise.",
+      "confidence": "Medium",
+      "likelihood": "Low",
+      "owner": "EM, with IT",
+      "pir": 4,
+      "rank": 3,
+      "severity": 2,
+      "source": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/",
+      "title": "Exploited Azure API Management (Classic) flaw added to CISA KEV Dec 4",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "Before dusk: clear drains and check West Campus below-grade archives, secure 6200 Forsyth, walk busy paths for snow-cracked limbs ahead of 1-2 in. of rain Sat night-Sun.",
+  "unreachable": [
+    "SPC Day 1 (current)",
+    "WPC excessive rainfall outlook",
+    "AirNow St. Louis AQI",
+    "Missouri River and Meramec gauges",
+    "api.weather.gov",
+    "cisa.gov KEV page",
+    "Metro rider alerts",
+    "MoDOT 2026 work zones",
+    "SLMPD/Clayton/UCity/County PD release pages",
+    "MO DHSS flu dashboard and CDC wastewater",
+    "The Hill",
+    "BleepingComputer"
+  ]
+}
