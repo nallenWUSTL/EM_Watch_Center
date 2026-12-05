@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "9:35 AM CT 12/5 four-lane run: nothing new or changed. City Water outages.php updated 9:30 AM 12/5: River Des Peres Blvd/Poinciana outage ETR 7:54 PM 12/5 unchanged; Gasconade and Cabanne still listed with long-past ETRs (likely stale); Keokuk & S Spring and Potomac & Michigan work orders dropped off the list (completion not stated, not resolved). No City boil advisories. KFVS list unchanged (16:39 UTC 12/4, MO/IL nothing). Olive Blvd Fee Fee-Mason 20-inch break: no report newer than KSDK 6 PM 12/4. Lansdowne & Chippewa 20-inch break story judged most likely March 2026 (matches City boil advisory 3/15-3/16/2026); not logged. MAW IDs 147610-147613 out of region; 147614-147616, 147620 empty shells; resume probe at 147614. emergency.washu.edu no active alerts; Medical Campus Facilities outages today are HVAC only. Not reached: MSD, Kirkwood, MO DNR, MAW boil page, BJC, Cortex, Forest Park, MoDOT, Clayton news; Reddit/X/Facebook/Nextdoor not readable. Code Blue Level 2 from 12/7 raises main-break risk.",
-    "open_count": 472,
-    "run_at": "2026-12-05T15:45:00Z",
-    "top_incident": "Ring 1 standing items unchanged: MAW 147465 Amherst Ave University City break (start 12:00 AM 12/4) and MAW 147388 Clayton break (start 8 AM 12/3) with no status update (likely stale); MAW 147596/147082 U City investigations still tracked. Planned MAW work U City Mon 12/7 (147566) and Tue 12/8 (147283), Richmond Heights Tue 12/8 (147577). Impact possible (North Campus, Loop, Danforth U City side, West/South Campus). No boil order in St. Louis City or County."
+    "note": "10:35 AM CT 12/5 four-lane run. New: City Water outage on River Des Peres Blvd & Loughborough (10:26 AM, ETR 3:26 PM), next to the Poinciana outage (ETR 7:54 PM unchanged); Ring 2, impact none. Cabanne and Gasconade are still listed with ETRs long past, so probably stale. Olive Blvd Fee Fee-Mason break: KSDK has no update since 6 PM 12/4. Tao Tennis closure runs through 12/7. The 12/2 Danforth chilled-water notice is off the Facilities home page, but the fix is not confirmed, so it was not resolved. stlwater.com/?p=9725 boil advisory page has no date and matches the Aug 17 Chain of Rocks event; judged stale and not logged. KFVS list unchanged (16:39 UTC 12/4). MAW alerts 147614, 147618, 147625 and 147635 came back as empty shells; resume probing at 147614. Not reached: MAW alert index, MSD, Kirkwood, MO DNR, BJC, Cortex, Forest Park, MoDOT, KMOV, Post-Dispatch, Reddit/X/Facebook/Nextdoor. Code Blue Level 2 from 12/7 raises the risk of main breaks.",
+    "open_count": 473,
+    "run_at": "2026-12-05T16:45:00Z",
+    "top_incident": "Ring 1 standing items unchanged: MAW 147465 Amherst Ave University City break (start 12:00 AM 12/4) and MAW 147388 Clayton break (start 8 AM 12/3), with no status update (likely stale); MAW 147596 and 147082 U City investigations still tracked. Planned MAW work in U City Mon 12/7 (147566) and Tue 12/8 (147283), and in Richmond Heights Tue 12/8 (147577). Impact possible (North Campus, Loop, Danforth U City side, West/South Campus). No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -11220,6 +11220,24 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division service outage, Rhodes Ave between Childress Ave and January Ave (south City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 10:45 AM CT 12/5 (Lane 1 only): new outage entry from 10:26 AM 12/5, ETR 3:26 PM 12/5, crews on site (outages page updated 10:30 AM). Adjoins the tracked River Des Peres/Poinciana outage (ETR 7:54 PM 12/5); probably the same repair widening north (not confirmed). ~5-6 mi SE of South Campus; not on a Ring 1 corridor; no WashU asset. No boil advisory. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-05T16:45:00Z",
+      "id": "stlwater-stlouiscity-riverdesperes-loughborough-20261205",
+      "last_updated": "2026-12-05T16:45:00Z",
+      "location": "River Des Peres Blvd between Loughborough Ave and Poinciana, St. Louis City (southwest City)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outage, River Des Peres Blvd & Loughborough Ave (Loughborough to Poinciana)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
