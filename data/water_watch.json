@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "6:35 PM CT 12/4 four-lane run. New: MAW 147605 St. Louis County investigation (no location; Ring 2, none). Mountain View MO boil advisory already tracked, unchanged. Re-checked unchanged: MAW 147465, 147596, 147388; City Water Cabanne and Gasconade still listed past ETR; no new City work orders since 2:35 PM. WashU Facilities: no chilled-water completion notice; Tao Tennis leak repair runs to 12/7. WashU Alert quiet. KFVS list: MO/IL nothing to report. MAW ID probe: newest live 147605; 147606-147610 empty - start next at 147606. Code Blue cold alert from 12/7 may raise main-break risk. Not reached: BJC, Cortex, Delmar Loop, Forest Park, MoDOT, MSD, Kirkwood, MO DNR; MAW alerts index (script-loaded). Social: nothing current.",
-    "open_count": 476,
-    "run_at": "2026-12-05T00:35:00Z",
-    "top_incident": "Ring 1: MAW 147465 Amherst Ave University City break still posted ~18.5 hr (no end time) and MAW 147596 University City item (now titled main break, no street) still posted; MAW 147388 Clayton still posted ~34.5 hr. Impact possible (North Campus, Loop, Danforth UCity side), unchanged. No boil order in St. Louis City or County."
+    "note": "7:45 PM CT 12/4 four-lane run. New (Ring 2, impact none): MAW 147609 St. Louis County main break (no location); KSDK Olive Blvd 20-inch break Fee Fee-Mason, Creve Coeur (page undated; possibly same as 147609). Mt. Prospect IL 147607 added to tracked 147604. Unchanged: MAW 147465, 147596, 147388, planned U City 12/7 (147566) and 12/8 (147283), Richmond Heights 12/8 (147577). City Water: Cabanne and Gasconade still listed past ETR; no work orders newer than 2:35 PM; N 20th/Madison, Dover/Leona, Fillmore/Leona, Leona/Bowen, Alabama/Eiler, Page/Goodfellow no longer listed (completion not confirmed, left in monitoring). WashU Facilities: chilled-water window ended 5 PM 12/4, no completion notice; Tao Tennis repair to 12/7. WashU Alert quiet. KFVS MO/IL none. MAW ID probe: newest live 147609; 147610-147614 empty - start next at 147610. Code Blue Level 2 from 12/7 may raise main-break risk. Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex, Loop, Forest Park, MoDOT (search only). Social: nothing current.",
+    "open_count": 478,
+    "run_at": "2026-12-05T01:45:00Z",
+    "top_incident": "Ring 1: MAW 147465 Amherst Ave University City break still posted ~19.5 hr (no end time); MAW 147596 University City main break/investigation still posted, no street; MAW 147388 Clayton still posted ~35.5 hr. Impact possible (North Campus, Loop, Danforth UCity side, West/South Campus), unchanged. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -1231,16 +1231,17 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 5:35 PM CT 12/4 (Lane 1 only, ID probe): emergency repairs with boil order. ~280 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "assessment": "Updated 7:45 PM CT 12/4 (Lane 1, ID probe): IAW alert 147607 reports a Mt. Prospect main break with boil order once service is restored; likely the same event as 147604 (not confirmed). ~280 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-04T23:35:00Z",
       "id": "ilaw-mtprospect-unlocated-20261204",
-      "last_updated": "2026-12-04T23:35:00Z",
+      "last_updated": "2026-12-05T01:45:00Z",
       "location": "Mt. Prospect, IL (Cook County, Chicago area; streets not published)",
       "ring": 3,
       "single_source": true,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/147604"
+        "https://alertsdetail.awapps.com/alert/147604",
+        "https://alertsdetail.awapps.com/alert/147607"
       ],
       "status": "open",
       "title": "Illinois American Water emergency repairs with boil order, Mt. Prospect, IL (alert 147604)",
@@ -2927,6 +2928,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Creve Coeur — confirmed from investigation (alert 143416)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 7:45 PM CT 12/4 (Lane 4 only; page re-opened by supervisor): KSDK reports a 20-inch MAW main break closing Olive Blvd; as of 6 PM 'Friday' one lane each way open, repairs expected late into the night, no reopening ETR, no boil advisory. Page carries no date or year, so 'Friday' is assumed to be 12/4 but not confirmed. ~7-9 mi NW of West Campus/Danforth; no WashU asset; not a Ring 1 corridor; traffic effect only. Impact none. Confirm date; resolve when reopened. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-05T01:45:00Z",
+      "id": "maw-crevecoeur-olivefeefee-20261204",
+      "last_updated": "2026-12-05T01:45:00Z",
+      "location": "Olive Blvd between Fee Fee Rd and Mason Rd (~0.5 mi), Creve Coeur area, St. Louis County, MO",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.ksdk.com/article/news/local/olive-boulevard-closed-water-main-break-st-louis-county/63-5cc5cd11-73fc-4561-a371-3e15030b251e"
+      ],
+      "status": "open",
+      "title": "Missouri American Water 20-inch main break, Olive Blvd between Fee Fee Rd and Mason Rd, Creve Coeur (date unconfirmed)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -8020,6 +8039,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, St. Louis County — emergency repairs (alert 147580)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 7:45 PM CT 12/4 (Lane 1 only, ID probe): alert 147609, emergency main-break repairs started 12/4 (no time), ~4-6 hr estimate; no street, end time or boil notice. Possibly the KSDK-reported Olive Blvd Creve Coeur 20-inch break (tracked separately) but not confirmed. No location, so treated as Ring 2. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-05T01:45:00Z",
+      "id": "maw-stlouiscounty-unlocated-20261204b",
+      "last_updated": "2026-12-05T01:45:00Z",
+      "location": "St. Louis County, MO (municipality and street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147609"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, St. Louis County — emergency repairs (alert 147609)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
