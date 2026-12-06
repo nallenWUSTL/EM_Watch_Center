@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "6:45 PM CT 12/5 four-lane run: nothing new or changed. MAW 147614, 147615, 147620 blank (newest real ID still 147613; script probe of wider range failed). MAW alerts index unreadable (script-rendered). stlwater.com/outages.php (6:30 PM) still lists River Des Peres/Poinciana (ETR 7:54 PM 12/5), River Des Peres/Loughborough (ETR 3:26 PM passed), Gasconade/S Broadway and Cabanne/Academy (stale ETRs); empty Current Advisories; work orders unchanged since 12/4. KFVS list none for MO/IL/KY (10:39 AM 12/4). City Water news: no December items. No news update on Creve Coeur Olive 20-inch. Facilities: Danforth chilled-water outage (12/2-12/4) still no completion notice; Tao Tennis closure through 12/7. emergency.washu.edu: no active alerts (cached copy). Leads: FOX 2 'little to no water' story appears to be the Jan 28, 2026 cold-snap article (old, not current); Richmond Heights PD Nextdoor post still unfound (search hits were Richmond Heights, Ohio). Code Blue Level 2 starts 12/7 (freeze-break risk). Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex, Forest Park Forever, MoDOT, Reddit (blocked), X/Facebook, municipal pages for U City/Clayton/Richmond Heights.",
+    "note": "7:45 PM CT 12/5 four-lane run: nothing new. One update: City Water River Des Peres/Loughborough still listed at ~7:30 PM past its 3:26 PM ETR; River Des Peres/Poinciana still listed (ETR 7:54 PM 12/5). Gasconade/S Broadway and Cabanne/Academy still listed with stale ETRs; S Grand/Russell hydrant unchanged. stlwater Current Advisories empty. MAW 147614/147625 blank; probe of 147614-147660 returned empty pages (script-rendered, inconclusive); 147612 is an Indiana alert. MAW alerts index unreadable. KFVS list (cached 12/5 02:33 UTC) nothing for St. Louis; Mountain View MO citywide advisory already tracked. City Water news: no December items. Facilities: Danforth chilled-water outage (12/2-12/4) still no completion notice; Tao Tennis closure through 12/7; non-water: Bayer Lab steam off 8 PM 12/8-2 PM 12/9. emergency.washu.edu no active alerts (cached). Old stories rejected: FOX 2/Yahoo Jan 28 2026 cold-snap breaks, Kirkwood May 2025, Olivette June 2026. Not reached: MSD, Kirkwood, MO DNR (report did not load), BJC, Cortex, Loop, Forest Park Forever, MoDOT, Metro, Reddit (blocked), X/Facebook/Nextdoor (not indexed), municipal pages except U City news. Code Blue Level 2 starts 12/7 (freeze-break risk).",
     "open_count": 473,
-    "run_at": "2026-12-06T00:45:00Z",
-    "top_incident": "No change. Ring 1 standing items: MAW 147465 Amherst Ave University City break (start 12:00 AM 12/4, re-verified still posted 6:35 PM 12/5, no end time, no boil advisory), MAW 147388 Clayton break (12/3) and MAW 147596 U City investigation, all well past estimates (likely stale, not confirmed closed). Planned MAW work U City Mon 12/7 8 AM-12 PM (147566), U City Tue 12/8 9 AM-3 PM (147283), Richmond Heights Tue 12/8 8 AM-3 PM (147577); streets still unpublished. Impact possible (North Campus, Loop, Danforth U City side, West/South Campus). No boil order in St. Louis City or County."
+    "run_at": "2026-12-06T01:45:00Z",
+    "top_incident": "No change. Ring 1 standing items: MAW 147465 Amherst Ave University City break (start 12:00 AM 12/4, re-verified still posted ~7:35 PM 12/5, no end time, no boil advisory), MAW 147388 Clayton break (12/3, still posted) and MAW 147596 U City investigation, all well past estimates (likely stale, not confirmed closed). Planned MAW work U City Mon 12/7 8 AM-12 PM (147566), U City Tue 12/8 9 AM-3 PM (147283), Richmond Heights Tue 12/8 8 AM-3 PM (147577); streets still unpublished. Impact possible (North Campus, Loop, Danforth U City side, West/South Campus). No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -11225,16 +11225,17 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 10:45 AM CT 12/5 (Lane 1 only): new outage entry from 10:26 AM 12/5, ETR 3:26 PM 12/5, crews on site (outages page updated 10:30 AM). Adjoins the tracked River Des Peres/Poinciana outage (ETR 7:54 PM 12/5); probably the same repair widening north (not confirmed). ~5-6 mi SE of South Campus; not on a Ring 1 corridor; no WashU asset. No boil advisory. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 7:40 PM CT 12/5 (Lane 1): still listed as a current outage on stlwater.com/outages at ~7:30 PM, past its 3:26 PM ETR (overdue or page not refreshed). Segment Loughborough to Poinciana; adjoins the Poinciana/Olde English outage (ETR 7:54 PM 12/5). ~5-6 mi SE of South Campus; not on a Ring 1 corridor; no WashU asset. No boil advisory. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-05T16:45:00Z",
       "id": "stlwater-stlouiscity-riverdesperes-loughborough-20261205",
-      "last_updated": "2026-12-05T16:45:00Z",
+      "last_updated": "2026-12-06T01:40:00Z",
       "location": "River Des Peres Blvd between Loughborough Ave and Poinciana, St. Louis City (southwest City)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages.php",
+        "https://www.stlwater.com/outages"
       ],
       "status": "open",
       "title": "City Water Division water service outage, River Des Peres Blvd & Loughborough Ave (Loughborough to Poinciana)",
