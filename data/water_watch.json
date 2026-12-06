@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:45 PM CT 12/5 four-lane run: nothing new. Updates: City Water River Des Peres Loughborough-Poinciana (~5 hr past 3:26 PM ETR) and Poinciana-Olde English (past 7:54 PM ETR) still listed at 8:30 PM; Cabanne/Academy still listed ~3 days past ETR; S Grand/Russell hydrant dropped from outages page (moved to monitoring). Facilities: Danforth chilled-water notice gone from homepage, no completion notice; Tao Tennis closure through 12/7. MAW 147465/147596/147609 still posted; probes 147615/147617/147620/147630/147640 blank (script-rendered, inconclusive); MAW alerts index and boil page unreadable. KFVS list (12/4 10:39 AM) nothing for Missouri. WashU Alert no active alerts (cached). Creve Coeur Olive Blvd: KSDK, one lane each way, repairs ran late Fri. Not reached: MSD, Kirkwood, MO DNR, BJC, Forest Park Forever, Cortex, MoDOT, Post-Dispatch, STLPR, most municipal pages; social platforms not indexed. Code Blue Level 2 starts 12/7 (freeze-break risk).",
-    "open_count": 473,
-    "run_at": "2026-12-06T02:45:00Z",
-    "top_incident": "No change. Ring 1 standing items: MAW 147465 Amherst Ave University City break (start 12:00 AM 12/4, still posted ~8:40 PM 12/5, no end time, no boil advisory), MAW 147388 Clayton break (12/3) and MAW 147596 U City investigation, all well past estimates (likely stale, not confirmed closed). Planned MAW work U City Mon 12/7 8 AM-12 PM (147566), U City Tue 12/8 9 AM-3 PM (147283), Richmond Heights Tue 12/8 8 AM-3 PM (147577); streets unpublished. Impact possible (North Campus, Loop, Danforth U City side, West/South Campus). No boil order in St. Louis City or County."
+    "note": "9:45 PM CT 12/5 four-lane run. Updates: MAW 147596 U City retitled main break; Prairie & MLK hydrant dropped by name from City outages page (monitoring). New Ring 3: AW 147608 Riverside Estates booster station (location unconfirmed). MAW alert IDs currently end ~147613; 147614+ empty, so next run should probe from 147614. City Water: River Des Peres (2 segments), Gasconade/S Broadway, Cabanne/Academy outages still listed past ETR; no outages in CWE, Skinker-DeBaliviere, Forest Park or Euclid. Creve Coeur Olive Blvd 20-inch break: one lane each way Fri 6 PM (KSDK), no close-out. Facilities: Tao Tennis fire-lane closure through 12/7; chilled-water outage notice still gone, no completion notice; Med Campus Archkey manhole work 12/8-1/1 (type unstated). KFVS list (12/4) none for MO/IL. WashU Alert no active alerts (cached ~22 hr). Not reached: MAW alerts index and boil page, MO DNR table, MSD, Kirkwood, Reddit, X, Facebook, Nextdoor. Code Blue Level 2 starts 12/7 (freeze-break risk).",
+    "open_count": 474,
+    "run_at": "2026-12-06T03:45:00Z",
+    "top_incident": "MAW 147596 University City retitled 'Main Break' (no street, times or boil notice; may be the same event as Amherst Ave 147465). Ring 1 standing items: MAW 147465 Amherst Ave U City (12/4) and 147388 Clayton (12/3) still posted, well past estimates. Planned MAW work U City Mon 12/7 8 AM-12 PM (147566), U City Tue 12/8 9 AM-3 PM (147283), Richmond Heights Tue 12/8 8 AM-3 PM (147577). Impact possible (North Campus, Loop, Danforth U City side, West/South Campus). No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -41,6 +41,24 @@
       "status": "open",
       "title": "American Water service investigation, Mt Olive (alert 146761)",
       "utility": "Illinois American Water (probable)",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 9:45 PM CT 12/5 (Lane 1 only, ID probe): booster station issue with emergency repairs from 7:00 PM 12/4, ~1 hr estimate; no municipality, street or boil order. Location unconfirmed; no WashU asset known nearby. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-06T03:45:00Z",
+      "id": "aw-riversideestates-boosterstation-20261204",
+      "last_updated": "2026-12-06T03:45:00Z",
+      "location": "Riverside Estates (state, municipality and street not printed; not confirmed to be in the St. Louis region)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147608"
+      ],
+      "status": "open",
+      "title": "American Water booster station investigation, Riverside Estates (alert 147608)",
+      "utility": "American Water (state subsidiary not printed)",
       "washu_impact": "none"
     },
     {
@@ -8254,11 +8272,11 @@
         "Delmar Loop properties",
         "Danforth Campus (University City side)"
       ],
-      "assessment": "New 3:45 PM CT 12/4 (Lane 1; page re-opened by supervisor): alert 147596 titled University City main break; investigating a possible service issue, low or no pressure possible; times blank; no boil advisory. Could be a second break or follow-up to Amherst Ave (147465, still posted ~16 hr). University City borders Danforth and North Campus; Loop properties served by MAW. Impact possible. Action: Facilities confirm location via MAW Customer Advisory Map and check pressure at North Campus / Loop properties and Danforth UCity-side buildings. Owner: Facilities with Emergency Management.",
+      "assessment": "Updated 9:45 PM CT 12/5 (Lane 1): MAW 147596 is now titled 'University City: Main Break', so the earlier investigation appears to be a confirmed break. The body still has no street, start or end time and no boil notice. It may be the same event as Amherst Ave 147465 (not confirmed). No news, social, U City or WashU Alert coverage (Lanes 2-4). Impact possible (North Campus, Delmar Loop properties, Danforth U City side) if on a shared main. Action: Facilities check water pressure and quality at North Campus and Loop buildings Sunday morning; EM watch MAW map. Owner: Facilities / Emergency Management.",
       "confidence": "Low",
       "first_seen": "2026-12-04T21:45:00Z",
       "id": "maw-universitycity-investigation-20261204",
-      "last_updated": "2026-12-04T21:45:00Z",
+      "last_updated": "2026-12-06T03:45:00Z",
       "location": "University City, MO (St. Louis County; street, start and end not published; may relate to tracked Amherst Ave break 147465, not confirmed)",
       "ring": 1,
       "single_source": true,
@@ -8266,7 +8284,7 @@
         "https://alertsdetail.awapps.com/alert/147596"
       ],
       "status": "open",
-      "title": "Missouri American Water main-break investigation, University City — possible low/no pressure (alert 147596)",
+      "title": "Missouri American Water main break, University City (alert 147596; retitled from investigation)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
     },
@@ -11188,18 +11206,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 8:45 PM CT 11/28 (Lane 1 only): City Water work order logged 5:52 PM 11/28 for a fire hydrant repair; no outage listed, no restoration estimate. ~3.5-4 mi NE of Medical Campus; not on a Ring 1 corridor; no WashU asset. Impact none. Resolve when dropped from the outages page. Owner: Emergency Management (track only).",
+      "assessment": "Updated 9:45 PM CT 12/5 (Lane 1): the Prairie & MLK hydrant is no longer listed by name on the stlwater.com outages page (updated 7:30 PM 12/5). An unlocated hydrant repair dated 12/4 10:40 AM may be the same one. Completion not confirmed, so moved to monitoring. North City; no WashU asset; impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-29T02:45:00Z",
       "id": "stlwater-stlouiscity-prairie-mlk-hydrant-20261128",
-      "last_updated": "2026-11-29T02:45:00Z",
+      "last_updated": "2026-12-06T03:45:00Z",
       "location": "Prairie Ave & Dr. Martin Luther King Dr, St. Louis City (north City)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water fire hydrant repair work order, Prairie Ave & Dr. Martin Luther King Dr (north City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
