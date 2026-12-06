@@ -1,0 +1,207 @@
+{
+  "bluf": "Quiet Sunday with one weather window. A cold front this afternoon brings NNW gusts of about 25-35 mph and a drop to the low 30s tonight. No NWS products for STL; severe risk is SE of the metro, 3-6 PM. Trees and lines are still weakened from the Thanksgiving storm, so expect scattered outages and limbs down. Redwire extortion claims against two academic medical centers merit a credential-exposure check today. Classes end Mon, finals start Thu, federal CR expires Fri 10:59 PM CT.",
+  "briefing_url": "https://claude.ai/artifact/KBEAzhi9M1DbAuH5gZ3iJq",
+  "date": "2026-12-06",
+  "dissents": [
+    {
+      "note": "Kept the vulnerability framing; rejected the 60 mph figure as stale against today's 02:32 AFD (20-30 kt).",
+      "title": "Wind on storm-weakened trees underrated",
+      "verdict": "Partly adopted"
+    },
+    {
+      "note": "Today's AFD forecasts lows in the low-mid 30s with no refreeze mention; kept as a cheap Grounds check.",
+      "title": "Monday black ice underrated",
+      "verdict": "Adopted at lower confidence"
+    },
+    {
+      "note": "Brief heavy rain; tornado risk SE of the metro.",
+      "title": "Flash flood and tornado overrated",
+      "verdict": "Agreed"
+    },
+    {
+      "note": "Sev 5, Low likelihood; confirm generator fuel and freezer-alarm callouts before 3 PM.",
+      "title": "LPHC: Medical Campus outage with backup-power failure overnight",
+      "verdict": "Carried as dissent"
+    }
+  ],
+  "lanes_quiet": [
+    2,
+    3
+  ],
+  "lookahead": [
+    {
+      "date": "2026-12-06",
+      "dow": "Sun",
+      "loads": [
+        "Blues vs NSH 4 PM",
+        "Zoo Wild Lights",
+        "Garden Glow",
+        "Redwire Ochsner deadline ~9 PM"
+      ],
+      "stacked": true,
+      "wx": "Front, gusts ~30 mph, 60s falling to low 30s"
+    },
+    {
+      "date": "2026-12-07",
+      "dow": "Mon",
+      "loads": [
+        "Last day of classes",
+        "City Code Blue begins",
+        "Azure APIM KEV deadline"
+      ],
+      "stacked": false,
+      "wx": "Sunny, mid 40s / mid 20s"
+    },
+    {
+      "date": "2026-12-08",
+      "dow": "Tue",
+      "loads": [
+        "Reading day",
+        "Bears WBB vs Greenville 7 PM",
+        "Blues vs COL 7 PM",
+        "FEMA PA webinar noon"
+      ],
+      "stacked": true,
+      "wx": "Sunny, upper 40s"
+    },
+    {
+      "date": "2026-12-09",
+      "dow": "Wed",
+      "loads": [
+        "Reading day",
+        "PSC Ameren hearing"
+      ],
+      "stacked": false,
+      "wx": "Clear, ~50; 30% light rain overnight"
+    },
+    {
+      "date": "2026-12-10",
+      "dow": "Thu",
+      "loads": [
+        "Finals begin",
+        "Wild Lights via Kiener Gate",
+        "Fox and Loop shows"
+      ],
+      "stacked": false,
+      "wx": "Partly cloudy, upper 40s"
+    },
+    {
+      "date": "2026-12-11",
+      "dow": "Fri",
+      "loads": [
+        "Finals",
+        "Federal CR expires 10:59 PM CT",
+        "Wild Lights via Kiener Gate"
+      ],
+      "stacked": false,
+      "wx": "Clear, mid 50s"
+    },
+    {
+      "date": "2026-12-12",
+      "dow": "Sat",
+      "loads": [
+        "Finals",
+        "Fox and Pageant shows",
+        "Wild Lights",
+        "Garden Glow",
+        "Possible Steinberg/Glade welcome weekend (unconfirmed)"
+      ],
+      "stacked": true,
+      "wx": "Sunny, mid 50s"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and Natural Hazards",
+      "pir": 1,
+      "status": "watch",
+      "summary": "Front passes this afternoon; severe SE of metro 3-6 PM; gusts 20-30 kt; lows in the low-mid 30s; dry week ahead. No New Madrid M2.5+. AQI and river stages not read."
+    },
+    {
+      "name": "Life Safety",
+      "pir": 2,
+      "status": "quiet",
+      "summary": "No violent incident in Ring 1, no threat naming WashU. Overnight homicide on Manchester Ave about 1 mi south of the Medical Campus. Anniversary window Dec 6-13 (Brown shooting anniversary falls during finals)."
+    },
+    {
+      "name": "Public Health / Medical Campus",
+      "pir": 3,
+      "status": "watch",
+      "summary": "Threshold not met. CDC measles HAN-00534 (Dec 4): send an MMR reminder before travel and align Medical Campus triage. Flu H1N1 rising nationally."
+    },
+    {
+      "name": "Cyber and Infrastructure",
+      "pir": 4,
+      "status": "watch",
+      "summary": "No outage at a WashU asset. Redwire targeting academic medical centers. KEV: PingIDM and Azure APIM Classic (Dec 7 deadline). MetroLink Blue Line cut back through Dec 23. PSC Ameren hearing Dec 9."
+    },
+    {
+      "name": "Scheduled Activity",
+      "pir": 5,
+      "status": "watch",
+      "summary": "Classes end Dec 7; reading days Dec 8-9; finals Dec 10-16; halls close Dec 17. No Ring 1 event over 5,000. WashU events calendar unreachable."
+    },
+    {
+      "name": "Policy, Legal, Funding",
+      "pir": 6,
+      "status": "watch",
+      "summary": "Federal CR expires Dec 11 at 10:59 PM CT; a further CR is likely but not certain; a lapse would slow FEMA/DHS grant actions. Missouri pre-filing opened with no campus-safety bill identified."
+    }
+  ],
+  "posture": "Normal",
+  "published_at": "2026-12-06T11:58:18Z",
+  "run_note": "Charter read (rev 10). All 7 lanes reported; published 05:58 CT. Gust-speed dissent resolved against today's 02:32 LSX AFD (20-30 kt). No Sev 4-5 items.",
+  "title": "WashU EM Daily Intelligence Briefing, December 6, 2026",
+  "today_items": [
+    {
+      "action": "Watch LSX noon-6 PM; secure 6200 Forsyth crane and loose material; Facilities debris crews on call; Ameren map on Watch Desk; check below-grade spaces at West Campus and Medical Campus",
+      "confidence": "High",
+      "likelihood": "High",
+      "owner": "EM / Facilities / 6200 Forsyth PM",
+      "pir": 1,
+      "rank": 1,
+      "severity": 2,
+      "source": "https://tgftp.ncep.noaa.gov/data/raw/fx/fxus63.klsx.afd.lsx.txt",
+      "title": "Cold front gusts on storm-weakened trees and lines",
+      "ttd": "Today"
+    },
+    {
+      "action": "Check infostealer and credential exposure for wustl.edu and research repositories; brief WashU Medicine privacy on Redwire contacting patients directly",
+      "confidence": "Low-Medium",
+      "likelihood": "Medium",
+      "owner": "WashU Information Security / WashU Medicine IT-Privacy",
+      "pir": 4,
+      "rank": 2,
+      "severity": 3,
+      "source": "https://breachnews.com/breaches/ochsner-health-redwire-data-leak-claim/",
+      "title": "Redwire extortion group targeting academic medical centers (UChicago Medicine, URMC, Ochsner)",
+      "ttd": "Today"
+    },
+    {
+      "action": "Pre-dawn Grounds check of walkways, stairs and garage ramps; salt shaded spots; update the Winter Weather COP",
+      "confidence": "Medium",
+      "likelihood": "Low-Medium",
+      "owner": "Facilities-Grounds / Parking",
+      "pir": 1,
+      "rank": 3,
+      "severity": 2,
+      "source": "https://tgftp.ncep.noaa.gov/data/forecasts/zone/il/ilz100.txt",
+      "title": "Monday-morning slick spots after tonight's drop to the low 30s",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "Cold front this afternoon: gusts of 25-35 mph on storm-weakened trees. Secure the 6200 Forsyth crane, keep Facilities debris crews on call, check West Campus below-grade archives.",
+  "unreachable": [
+    "api.weather.gov / alerts.weather.gov",
+    "SPC Day 1 (stale)",
+    "AirNow",
+    "NWS river forecasts",
+    "cisa.gov Dec 4 alert",
+    "events.washu.edu",
+    "KSDK / FOX 2 pages",
+    "Clayton, UCity, County PD releases",
+    "Hospital diversion status",
+    "MO DHSS flu data",
+    "City Water Division"
+  ]
+}
