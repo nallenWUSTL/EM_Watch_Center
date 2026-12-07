@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "12:45 AM CT 12/7 four-lane run: nothing new, no status changes. Lane 1: stlwater outages page (12:30 AM 12/7) still lists Cabanne Academy-Kingshighway, River Des Peres x2, Gasconade/S Broadway, all ETRs lapsed; no City boil advisory. MAW index script-rendered; 147811-147870 empty shells; 147566/147577/147465/147596 unchanged. MO DNR report did not load; data.mo.gov feed no St. Louis-area entries. MSD, Kirkwood not reached. Lane 2: no Dec 5-7 news; KFVS list unchanged (12/4); stale Aug Chain of Rocks advisory page ignored. Lane 3: Facilities Tao Tennis closure ends today 12/7, completion unconfirmed; no WashU Alert water notices (cached); Medical Campus outages none before 12/10. Lane 4: nothing. Code Blue cold alert 12/7-12/8; freeze-break reports likely with morning news.",
+    "note": "1:45 AM CT 12/7 four-lane run: nothing new, no status changes. Lane 1: stlwater outages page (cached 10:30 PM 12/6) unchanged — Cabanne Academy-Kingshighway, River Des Peres x2, Gasconade/S Broadway, ETRs lapsed; no City boil advisory (Aug Chain of Rocks page stale). MAW alert pages rendered empty; MAW status unverified. MSD, Kirkwood, MO DNR not reached. Lane 2: no Dec 6-7 news; KFVS list unreachable; undated KSDK I-44 geyser and FOX 2 north City break videos could not be opened. Lane 3: Tao Tennis closure ends 12/7 3 PM, completion unconfirmed; multi-building chilled-water window (12/2-12/4) passed with no extension, completion unconfirmed; Bayer Lab steam outage 12/8 8 PM-12/9 2 PM (not water). Lane 4: nothing; stale Jan 2026 FOX 2 freeze-break story ignored. Code Blue cold 12/7-12/8.",
     "open_count": 478,
-    "run_at": "2026-12-07T06:45:00Z",
-    "top_incident": "No new Ring 1 incidents. MAW planned work U City Mon 12/7 8 AM-12 PM (147566, still posted), U City Tue 12/8 9 AM-3 PM (147283), Richmond Heights Tue 12/8 8 AM-3 PM (147577), weather permitting. Older MAW U City/Clayton alerts (147465, 147596, 147388) still posted, likely stale. Impact possible (North Campus, Loop, Danforth U City side, West/South Campus). No boil order in St. Louis City or County."
+    "run_at": "2026-12-07T07:45:00Z",
+    "top_incident": "No new Ring 1 incidents. MAW planned work U City Mon 12/7 8 AM-12 PM (147566), Wellston Mon 12/7 (147282), U City Tue 12/8 9 AM-3 PM (147283), Richmond Heights Tue 12/8 8 AM-3 PM (147577), weather permitting. Impact possible (North Campus, Loop, Danforth U City side, West/South Campus). No boil order in St. Louis City or County."
   },
   "incidents": [
     {
