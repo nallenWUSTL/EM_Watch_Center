@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "11:45 AM CT 12/7 four-lane run: one new City outage (Madison/N 20th, Ring 2). MAW IDs 147809, 147811, 147813-147816, 147818, 147822 empty; 147817, 147819, 147821, 147823-147840 unchecked. Cabanne Ave (Academy-Kingshighway) still listed on stlwater.com, ETR 12/2 stale. City boil advisories none; KFVS list none MO/IL/KY (12/4). WashU Alert none (cached ~1:30 AM CT); Tao Tennis chilled-water closure ends today 3 PM, completion unconfirmed; Bayer Lab steam 12/8 8 PM-12/9 2 PM (not water). Rejected as stale: Jan 28 2026 FOX2/Yahoo roundup (incl. Linden/Pershing U City), Dec 2010 Patch Heights story, Mar 2026 South City boil advisory. Unverified: KSDK cold-snap and Ferguson Haplin Dr stories (undated). Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT, live social. Code Blue 12/7-12/8; watch for freeze breaks.",
-    "open_count": 484,
-    "run_at": "2026-12-07T17:45:00Z",
-    "top_incident": "No new Ring 1 incidents. New Ring 2: City Water outage Madison St (N 19th-N 20th) from 11:05 AM 12/7, no ETR, no WashU impact. MAW U City planned work today 8 AM-12 PM (147566) no status update; Tue 12/8 U City 9 AM-3 PM (147283) and Richmond Heights 8 AM-3 PM (147577) still pending, no streets. No boil order in St. Louis City or County."
+    "note": "12:45 PM CT 12/7 four-lane run. stlwater.com outages only reachable as cached 10:30 PM 12/6 copy (Cabanne, Gasconade, two River Des Peres segments; Madison/N 20th absent from that older copy, so status unchanged). MAW IDs 147817, 147819-147825, 147828 empty; next probe above 147870. Ring 3+ MO alerts (Joplin, Jefferson City, unplaced 'Unincorporated' 12/9 planned 147859) not tracked. Tao Tennis chilled-water closure ends today 3 PM, completion unconfirmed. KFVS list none (stale 12/4). Stale rejected: Jan 28 2026 FOX2/Yahoo roundup, June 2026 Olivette/U City advisory. Unverified: KSDK Ferguson Haplin Dr story (undated). Not reached: MSD, Kirkwood, MO DNR (data did not load), BJC, Cortex, MoDOT, live social. Code Blue 12/7-12/8; freeze breaks likely overnight.",
+    "open_count": 487,
+    "run_at": "2026-12-07T18:45:00Z",
+    "top_incident": "No new Ring 1 incidents. New Ring 2 MAW main breaks today: Town and Country (147841), Manchester (147842), Jennings (147843), ~6 hr ETRs, no WashU impact. MAW U City planned work 12/7 (147566) past its noon end, completion unconfirmed; U City 12/8 (147283) and Richmond Heights 12/8 (147577) pending, no streets. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -4649,6 +4649,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 12:45 PM CT 12/7 (Lane 1 only, ID probe): main break from 8:00 AM 12/7, ~6 hr estimate (~2 PM); no street or boil notice. ~6 mi N of North Campus; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-07T18:45:00Z",
+      "id": "maw-jennings-unlocated-20261207",
+      "last_updated": "2026-12-07T18:45:00Z",
+      "location": "Jennings, MO (north St. Louis County; street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147843"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Jennings — emergency repairs (alert 147843)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 2:40 PM CT 11/12 (Lane 1 only, ID probe): MAW alert 144903, planned work Fri 11/13 9:00 AM to ~2:00 PM; no boil advisory. Planned, not a failure. ~250 mi SW; separate system; no WashU asset. Impact none. Resolve after the window if dropped. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-12T20:40:00Z",
@@ -5191,6 +5209,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Manchester — emergency repairs (alert 147052)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 12:45 PM CT 12/7 (Lane 1 only, ID probe): main break from 7:30 AM 12/7, ~6 hr estimate (~1:30 PM); no street or boil notice. ~14 mi W of Danforth, ~12 mi from Tyson (own well); no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-07T18:45:00Z",
+      "id": "maw-manchester-unlocated-20261207",
+      "last_updated": "2026-12-07T18:45:00Z",
+      "location": "Manchester, MO (west St. Louis County; street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147842"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Manchester — emergency repairs (alert 147842)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -8351,6 +8387,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 12:45 PM CT 12/7 (Lane 1 only, ID probe): main break from 7:30 AM 12/7, ~6 hr estimate (~1:30 PM); no street or boil notice. ~10 mi W of Danforth; no WashU asset; no Ring 1 corridor. Likely cold-related (Code Blue). Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-07T18:45:00Z",
+      "id": "maw-townandcountry-unlocated-20261207",
+      "last_updated": "2026-12-07T18:45:00Z",
+      "location": "Town and Country, MO (west-central St. Louis County; street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147841"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Town and Country — emergency repairs (alert 147841)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 9:32 PM CT 10/30 (Lane 1 only): MAW alert 143422, reported main break being located; customers may see low pressure, discolored water or no water; no street, start time or estimate; no boil advisory (MAW boil page none). South County, not adjacent to any campus; no WashU asset identified; no Ring 1 corridor. Impact none. No news or social corroboration (Lanes 2-4). Monitor; resolve when dropped from MAW index. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-10-31T02:32:00Z",
@@ -8479,11 +8533,11 @@
         "North Campus",
         "Delmar Loop properties"
       ],
-      "assessment": "New 10:45 AM CT 12/4 (Lane 1 only, ID probe): MAW alert 147566, planned improvements Mon 12/7 8 AM to ~12 PM, weather permitting; discolored water, low pressure or no water possible; no streets; no boil advisory. Separate from tracked 147283 (Tue 12/8). U City borders Danforth's north edge, North Campus and the Delmar Loop; location unconfirmed and City Water serves City-side portions. Impact possible (low). Action: Facilities ask MAW (1-866-430-0820) which streets/mains are affected on 12/7 and 12/8; if near campus, notify Residential Life and Dining. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 12:45 PM CT 12/7 (Lane 1 re-opened alert): MAW 147566 still posted after its ~12 PM scheduled end; no completion note, streets or boil advisory. Probably complete, not confirmed. No news, social, U City or WashU Alert signal (Lanes 2-4). Impact possible (low). Action: Facilities confirm normal pressure at North Campus, Loop and U City-side Danforth buildings; ask MAW (1-866-430-0820) for streets for 12/8 work (147283). Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-12-04T16:45:00Z",
       "id": "maw-universitycity-planned-20261207",
-      "last_updated": "2026-12-04T16:45:00Z",
+      "last_updated": "2026-12-07T18:45:00Z",
       "location": "University City, MO (St. Louis County; streets not published by utility)",
       "ring": 1,
       "single_source": true,
