@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:45 PM CT 12/6 four-lane run: 4 new, all Ring 2, impact none. Lane 1: MAW IDs 147691-147810 sampled; new 147804 Moline Acres main break, 147785 Berkeley emergency repairs, 147700 Jennings main break (12/5), 147803 County investigation with no municipality (newest; re-check first, Ring 1 not excluded); Ring 3 147802 Kimberling City and 147792 Jefferson City not tracked. Ring 1 alerts unchanged; 144457/144507 not re-opened. Supervisor re-opened stlwater outages (8:30 PM): same 4 City outages, no boil advisory. MSD, Kirkwood, MO DNR not checked. Lane 2: no Dec 5-6 St. Louis news; prior KSDK Clayton/Creve Coeur/U City boil story dated June 2026 (stale, drop); Post-Dispatch freeze-break story likely Jan 2026 (unconfirmed); Mountain View MO boil advisory unchanged. Lane 3: WashU Alert no active alerts; Tao Tennis chilled-water closure window ends 12/7; Dec 2-4 chilled-water outage no closeout; Med Campus no water outages. Lane 4: nothing; social largely not indexed. Code Blue hard freeze from 12/7: elevated freeze-break risk overnight.",
+    "note": "9:45 PM CT 12/6 four-lane run: nothing new in St. Louis City or County. Lane 1: MAW 147811/147812/147815/147820/147835 not yet live (bulk probe of 147811-147860 refused by proxy; other IDs unchecked); 147803 County investigation still has no municipality. stlwater outages page (updated 9:30 PM): Clara & St. Louis Ave hydrant dropped (moved to monitoring); Cabanne/Academy-Kingshighway, River Des Peres Blvd x2, Gasconade/S Broadway still listed with lapsed ETRs; Current Advisories empty. MSD, Kirkwood, MO DNR not checked. Lane 2: no Dec 6-7 news; KFVS Heartland list unchanged (none to report, modified 12/4); stlwater.com/?p=9725 boil page undated, matches Aug 17 Chain of Rocks event (stale, unconfirmed lift). Lane 3: WashU Alert no alerts (cached copy); Med Campus Facilities: Scott Ave closure/McKinley crane 12/7-9 (roofing, not water), Archkey manhole work 12/8-1/1 (utility unspecified). Lane 4: nothing; social not indexed. Code Blue hard freeze from 12/7: elevated overnight freeze-break risk.",
     "open_count": 478,
-    "run_at": "2026-12-07T02:45:00Z",
-    "top_incident": "No new or changed Ring 1 incidents. MAW 147596 (U City main break), 147465 (Amherst Ave U City), 147388 (Clayton) and older U City/Clayton/Richmond Heights alerts re-opened, still posted unchanged, likely stale. Planned MAW work U City Mon 12/7 8 AM-12 PM (147566), U City Tue 12/8 9 AM-3 PM (147283), Richmond Heights Tue 12/8 8 AM-3 PM (147577), weather permitting. Impact possible (North Campus, Loop, Danforth U City side, West/South Campus). No boil order in St. Louis City or County."
+    "run_at": "2026-12-07T03:45:00Z",
+    "top_incident": "No new or changed Ring 1 incidents. MAW U City/Clayton/Richmond Heights alerts still open and likely stale. Planned MAW work U City Mon 12/7 8 AM-12 PM (147566), U City Tue 12/8 9 AM-3 PM (147283), Richmond Heights Tue 12/8 8 AM-3 PM (147577), weather permitting. Impact possible (North Campus, Loop, Danforth U City side, West/South Campus). No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -9926,18 +9926,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 4:45 PM CT 12/4 (Lanes 1 and 4, stlwater.com/outages.php stamped 4:30 PM): Clara & St. Louis Ave hydrant repair (opened 2:07 PM 12/2) listed again; reopened from monitoring. No outage or boil advisory. North City, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 9:45 PM CT 12/6 (Lane 1): Clara Ave & St. Louis Ave hydrant item no longer listed on the City Water Division outages page (page updated 9:30 PM 12/6); completion not stated, so moved to monitoring, not resolved. North City; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-02T23:40:00Z",
       "id": "stlwater-stlouiscity-clara-stlouisave-hydrant-20261202",
-      "last_updated": "2026-12-04T22:45:00Z",
+      "last_updated": "2026-12-07T03:45:00Z",
       "location": "Clara Ave & St. Louis Ave, north St. Louis City",
       "ring": 2,
       "single_source": false,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division fire hydrant repair, Clara Ave & St. Louis Ave",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
