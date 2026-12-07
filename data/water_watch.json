@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:45 AM CT 12/7 four-lane run: no new incidents. stlwater outages page (8:30 AM 12/7) now lists only Cabanne Ave Academy-Kingshighway (out since 12/2, ETR ~4.5 days stale); Gasconade/S Broadway and both River Des Peres segments dropped off and moved to monitoring (completion not stated). Current Advisories empty. MAW alert pages readable again: 147566, 147282, 147465 (U City Amherst), 147596, 147388 (Clayton) still posted, unchanged; newest IDs 147803 (St. Louis County investigation, unplaced) and 147804 (Moline Acres) already tracked. KFVS list none MO/IL/KY (updated 12/4). WashU Alert no active alerts; Tao Tennis chilled-water window ends today, completion not confirmed. Bayer Lab steam outage 12/8-12/9 (not water). Unverified undated items: Post-Dispatch County cold-snap breaks (paywalled), FOX2 Berkeley break. Not reached: MSD, Kirkwood, MO DNR, BJC/Cortex/MoDOT, live social feeds. Code Blue 12/7-12/8; watch for freeze breaks.",
+    "note": "9:45 AM CT 12/7 four-lane run: no new or changed incidents affecting WashU. stlwater outages page (9:30 AM 12/7) lists only Cabanne Ave Academy-Kingshighway (out since 12/2, ETR stale); River Des Peres/Poinciana now a repair work order only; Current Advisories empty. MAW alert 147805 is Mt. Pleasant Township (out of state); 147806-147815 not yet populated. KFVS list none MO/IL/KY (12/4). WashU Alert none; Tao Tennis chilled-water closure scheduled to end today 3 PM, completion unconfirmed. U City CivicAlerts nothing new. Unverified/unreachable: KSDK Ferguson Haplin Dr break (undated), Yahoo U City basements-flooded story (undated), Glendale recent-breaks page, Post-Dispatch, MSD, Kirkwood, MO DNR, BJC/Cortex/MoDOT, social feeds. Code Blue 12/7-12/8; watch for freeze breaks.",
     "open_count": 483,
-    "run_at": "2026-12-07T14:45:00Z",
-    "top_incident": "No new Ring 1 incidents. MAW planned work today: U City 8 AM-12 PM (147566), Wellston 9 AM-3 PM (147282); Tue 12/8 U City 9 AM-3 PM (147283) and Richmond Heights 8 AM-3 PM (147577); no streets published. Impact possible (North Campus, Loop, Danforth U City side, West/South Campus). No boil order in St. Louis City or County."
+    "run_at": "2026-12-07T15:45:00Z",
+    "top_incident": "No new Ring 1 incidents. MAW planned work today in U City 8 AM-12 PM (147566) and Wellston (147282); Tue 12/8 U City 9 AM-3 PM (147283) and Richmond Heights 8 AM-3 PM (147577); no streets published. Impact possible (North Campus, Loop, Danforth U City side, West/South Campus). No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -11426,11 +11426,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 8:45 AM CT 12/7 (Lanes 1 and 3, stlwater.com outages page stamped 8:30 AM 12/7): Poinciana-Olde English no longer listed as a current outage; River Des Peres & Poinciana (12/4) now appears only as a recent main repair. Service likely restored, completion not stated, so moved to monitoring, not resolved. Southwest City; Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 9:45 AM CT 12/7 (Lane 1, stlwater.com outages page stamped 9:30 AM 12/7): River Des Peres/Poinciana no longer listed as an outage; now shown only under recent repair work orders (initiated 2:35 PM 12/4). Completion not stated, so kept in monitoring. Southwest City, far from WashU assets; impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-04T21:45:00Z",
       "id": "stlwater-stlouiscity-riverdesperes-poinciana-20261204",
-      "last_updated": "2026-12-07T14:45:00Z",
+      "last_updated": "2026-12-07T15:45:00Z",
       "location": "River Des Peres Blvd between Poinciana and Olde English, St. Louis City (southwest City)",
       "ring": 2,
       "single_source": true,
