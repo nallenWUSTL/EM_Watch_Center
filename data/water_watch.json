@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "10:45 PM CT 12/6 four-lane run: nothing new or changed. Lane 1: stlwater outages page (updated 10:30 PM) unchanged: Cabanne/Academy-Kingshighway, River Des Peres Blvd x2, Gasconade/S Broadway, all with lapsed ETRs; no City boil advisory. MAW alert detail pages 147811/147820/147840/147850 returned empty shells (unverified); MAW alerts index showed no St. Louis County boil advisory. MSD, Kirkwood, MO DNR not checked. Lane 2: no Dec 6-7 news; KFVS Heartland list unchanged (none to report, modified 12/4). Lane 3: WashU Alert no alerts (cached); Facilities lists Tao Tennis chilled-water closure through 12/7, no completion notice; multi-building chilled-water outage not on Facilities page (status unconfirmed); U City CivicAlerts silent on 12/7 planned work. Lane 4: nothing; social not indexed. Code Blue hard freeze: elevated overnight freeze-break risk on Ring 1 corridors.",
+    "note": "11:45 PM CT 12/6 four-lane run: nothing new. Lane 1: stlwater outages page (10:30 PM) dropped Partridge/McLaran and Riverview/N Broadway (moved to monitoring); Cabanne Academy-Kingshighway, River Des Peres x2, Gasconade/S Broadway still out with lapsed ETRs; no City boil advisory. MAW 147811/147860 detail pages empty shells; 147820/147840/147850 unread; MAW alerts index script-rendered, unreadable. MSD, Kirkwood, MO DNR not checked. Lane 2: no Dec 5-7 news; KFVS list unchanged (12/4). Lane 3: Facilities still lists Tao Tennis closure ending 12/7, no completion; multi-building chilled-water notice gone; WashU Alert cached, no alerts. Lane 4: nothing; social not indexed in real time. Hard freeze: freeze-break risk peaks with morning reports.",
     "open_count": 478,
-    "run_at": "2026-12-07T04:45:00Z",
-    "top_incident": "No new or changed Ring 1 incidents. MAW U City/Clayton/Richmond Heights alerts still open and likely stale. Planned MAW work U City Mon 12/7 8 AM-12 PM (147566), U City Tue 12/8 9 AM-3 PM (147283), Richmond Heights Tue 12/8 8 AM-3 PM (147577), weather permitting. Impact possible (North Campus, Loop, Danforth U City side, West/South Campus). No boil order in St. Louis City or County."
+    "run_at": "2026-12-07T05:45:00Z",
+    "top_incident": "No new Ring 1 incidents. MAW planned work U City Mon 12/7 8 AM-12 PM (147566), U City Tue 12/8 9 AM-3 PM (147283), Richmond Heights Tue 12/8 8 AM-3 PM (147577), weather permitting. Older MAW U City/Clayton/Richmond Heights alerts still open and likely stale. Impact possible (North Campus, Loop, Danforth U City side, West/South Campus). No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -11151,16 +11151,16 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 11:45 AM CT 11/27 (Lane 1): no longer listed on the stlwater.com outage table (page stamped 11:30 AM 11/27), suggesting restoration; not confirmed by a notice, so kept in monitoring. Far north City; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:45 PM CT 12/6 (Lane 1): no longer listed in the outage or repair tables on the stlwater.com outages page (stamped 10:30 PM 12/6); likely complete, but completion not stated, so moved to monitoring, not resolved. Ring 2; no WashU asset served. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-18T17:45:00Z",
       "id": "stlwater-stlouiscity-partridge-mclaran-20261118",
-      "last_updated": "2026-11-27T17:45:00Z",
+      "last_updated": "2026-12-07T05:45:00Z",
       "location": "Partridge Ave & McLaran Ave, St. Louis City (Walnut Park area, far north City)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages"
       ],
       "status": "monitoring",
       "title": "City of St. Louis Water Division main repair, Partridge Ave & McLaran Ave (north City)",
@@ -11411,17 +11411,16 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 11:45 AM CT 11/21 (Lane 1): City outages page (stamped 11:30 AM 11/21) no longer lists a service outage at Riverview & N Broadway; it appears only as a main-break work order opened 5:35 PM 11/19, so service likely restored but repair not confirmed complete. Moved to monitoring. North City, Ring 2, several miles from any WashU asset; impact none. Resolve when the work order clears. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:45 PM CT 12/6 (Lane 1): no longer listed in the outage or repair tables on the stlwater.com outages page (stamped 10:30 PM 12/6); likely complete, but completion not stated, so moved to monitoring, not resolved. North City, Ring 2; no WashU asset served. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-20T03:40:00Z",
       "id": "stlwater-stlouiscity-riverview-nbroadway-20261119",
-      "last_updated": "2026-11-21T17:45:00Z",
+      "last_updated": "2026-12-07T05:45:00Z",
       "location": "Riverview Blvd & N Broadway, north St. Louis City (Baden / riverfront)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages",
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages"
       ],
       "status": "monitoring",
       "title": "City of St. Louis Water Division main repair, Riverview Blvd & N Broadway",
