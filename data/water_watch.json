@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "1:45 AM CT 12/7 four-lane run: nothing new, no status changes. Lane 1: stlwater outages page (cached 10:30 PM 12/6) unchanged — Cabanne Academy-Kingshighway, River Des Peres x2, Gasconade/S Broadway, ETRs lapsed; no City boil advisory (Aug Chain of Rocks page stale). MAW alert pages rendered empty; MAW status unverified. MSD, Kirkwood, MO DNR not reached. Lane 2: no Dec 6-7 news; KFVS list unreachable; undated KSDK I-44 geyser and FOX 2 north City break videos could not be opened. Lane 3: Tao Tennis closure ends 12/7 3 PM, completion unconfirmed; multi-building chilled-water window (12/2-12/4) passed with no extension, completion unconfirmed; Bayer Lab steam outage 12/8 8 PM-12/9 2 PM (not water). Lane 4: nothing; stale Jan 2026 FOX 2 freeze-break story ignored. Code Blue cold 12/7-12/8.",
-    "open_count": 478,
-    "run_at": "2026-12-07T07:45:00Z",
-    "top_incident": "No new Ring 1 incidents. MAW planned work U City Mon 12/7 8 AM-12 PM (147566), Wellston Mon 12/7 (147282), U City Tue 12/8 9 AM-3 PM (147283), Richmond Heights Tue 12/8 8 AM-3 PM (147577), weather permitting. Impact possible (North Campus, Loop, Danforth U City side, West/South Campus). No boil order in St. Louis City or County."
+    "note": "2:45 AM CT 12/7 four-lane run: one new Ring 3 item (MAW St. Albans investigation 147610, impact none); no status changes. Lane 1: stlwater outages page (2:30 AM 12/7) unchanged — Cabanne Academy-Kingshighway, River Des Peres x2, Gasconade, ETRs lapsed; MAW 147596 U City, 147388 Clayton, 147577 Richmond Heights unchanged; 147611-147613 out of state, 147614/147615/147620 blank; MO DNR, MSD, Kirkwood not reached. Lane 2: no Dec 6-7 news; KFVS list none for MO; MO DNR table did not load; Clayton news page errored. Lane 3: MAW 147566 still no streets; Tao Tennis closure ends 12/7 3 PM, completion unconfirmed; Medical Campus Archkey manhole work 12/8-1/1 (utility unnamed). Lane 4: nothing dated Dec 6-7. Code Blue cold 12/7-12/8; recheck after 6-7 AM for overnight freeze breaks.",
+    "open_count": 479,
+    "run_at": "2026-12-07T08:45:00Z",
+    "top_incident": "No new Ring 1 incidents. MAW planned work U City Mon 12/7 8 AM-12 PM (147566), Wellston Mon 12/7 (147282), U City Tue 12/8 9 AM-3 PM (147283), Richmond Heights Tue 12/8 8 AM-3 PM (147577), weather permitting; no streets published. Impact possible (North Campus, Loop, Danforth U City side, West/South Campus). No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -6168,6 +6168,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break investigation, South St. Louis County — crews locating break (alert 145088)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 2:45 AM CT 12/7 (Lane 1 only, ID probe): MAW alert 147610, investigation of a possible service issue, low or no pressure possible; no streets, start or restoration time; no boil advisory. ~30 mi W of Danforth; Tyson Research Center ~12-15 mi away on its own well; no WashU asset served. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-07T08:45:00Z",
+      "id": "maw-stalbans-investigation-20261207",
+      "last_updated": "2026-12-07T08:45:00Z",
+      "location": "St. Albans, MO (Franklin County, west of St. Louis County; street not published by utility)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147610"
+      ],
+      "status": "open",
+      "title": "Missouri American Water service investigation, St. Albans — possible low/no pressure (alert 147610)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
