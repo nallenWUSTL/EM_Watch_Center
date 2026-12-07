@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "3:45 PM CT 12/7 four-lane run. stlwater.com outages live (3 outages). MAW IDs probed 147891-147900; highest live 147897 (none in Missouri); next probe from 147898. KFVS list unchanged since 12/4 (none). Not reached: MAW index (cached), MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT, Post-Dispatch, STLPR, live X/Reddit/Facebook. Code Blue 12/7-12/8; freeze breaks likely overnight.",
-    "open_count": 491,
-    "run_at": "2026-12-07T21:45:00Z",
-    "top_incident": "No new Ring 1 incidents and no boil order in St. Louis City or County. New Ring 2 City main repair at Dekalb St & Victor St (from 2:36 PM). Gasconade St outage dropped from City list (restoration unconfirmed). Cabanne Ave outage (Academy-N Kingshighway) still listed with stale 12/2 ETR. Tao Tennis chilled-water window ended 3 PM, completion unconfirmed."
+    "note": "4:45 PM CT 12/7 four-lane run. stlwater.com live 4:30 PM (3 outages, 10 repair orders). MAW IDs probed 147898-147908, 147910; highest live 147902; next probe from 147903. KFVS list unchanged since 12/4 (none). Not reached: MAW index (script), MAW boil page, MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT, KSDK, FOX 2, Post-Dispatch, live Facilities/WashU Alert (cached copies), X/Reddit/Facebook. Code Blue 12/7-12/8; freeze breaks likely overnight.",
+    "open_count": 493,
+    "run_at": "2026-12-07T22:45:00Z",
+    "top_incident": "No new Ring 1 incidents and no boil order in St. Louis City or County. New Ring 2 MAW main breaks in Eureka (147900; Tyson on own well) and Florissant (147902), both from 4:30 PM, ~6 hr. City outages unchanged: Sulphur Ave (ETR 12:12 AM 12/8), Madison St N 19th-20th, Cabanne Ave (stale 12/2 ETR). Tao Tennis chilled-water window ended 3 PM, completion unconfirmed."
   },
   "incidents": [
     {
@@ -3334,6 +3334,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 4:45 PM CT 12/7 (Lane 1 only, ID probe): MAW alert 147900 posted 4:30 PM 12/7, main break with emergency repairs, ~6 hr estimate; no street; no boil advisory. Tyson Research Center is in the Eureka area but runs on its own well, so no direct service impact; watch only for access-road closures near Tyson. No news or social corroboration (Lanes 2-4). Impact none. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-07T22:45:00Z",
+      "id": "maw-eureka-unlocated-20261207",
+      "last_updated": "2026-12-07T22:45:00Z",
+      "location": "Eureka, MO (west St. Louis County; street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147900"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, emergency repairs, Eureka (alert 147900)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 7:55 AM CT 12/4 (Lane 1 only, ID probe): main break repair dated 12/4, ~8 hr estimate; low/no pressure or discolored water possible; no boil notice. ~10 mi from Tyson (on its own well); different pressure zone; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-04T13:55:00Z",
@@ -4170,6 +4188,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Florissant — emergency repairs (alert 147603)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 4:45 PM CT 12/7 (Lane 1 only, ID probe): MAW alert 147902 posted 4:30 PM 12/7, main break with emergency repairs, ~6 hr estimate; no street; no boil advisory. ~8+ mi N of Danforth; no Ring 1 corridor; no WashU asset. Impact none. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-07T22:45:00Z",
+      "id": "maw-florissant-unlocated-20261207",
+      "last_updated": "2026-12-07T22:45:00Z",
+      "location": "Florissant, MO (north St. Louis County; street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147902"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, emergency repairs, Florissant (alert 147902)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
