@@ -1,9 +1,9 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "3:45 AM CT 12/7 four-lane run: new Eureka MAW main break 147786 (Ring 2, impact none; Tyson on own well) and Ring 3 items Urbana IL Florida Dr boil order 147797, Kimberling City 147802, Jefferson City 147792. St. Albans 147610/147795 corrected to West Virginia. Ring 1 MAW alerts (147566, 147282, 147283, 147577, 147596, 147465, 147388) unchanged; 147465/147388 likely stale. Highest live MAW ID 147805. stlwater outages (cached ~10:30 PM 12/6) unchanged: Cabanne/Academy-Kingshighway, River Des Peres x2, Gasconade. MO DNR none for STL; KFVS list none for MO (last update 12/4). Lanes 2-4: nothing dated Dec 6-7; WashU Alert no active alerts; Danforth chilled-water notice (12/2-12/4) re-posted, no extension; Tao Tennis closure ends 12/7 3 PM; Medical Campus Archkey manhole work 12/7-1/1 weekdays. Not reached: MSD, Kirkwood, FOX 2, Clayton news, live MAW index. Code Blue cold 12/7-12/8; recheck after 6 AM for freeze breaks.",
+    "note": "4:45 AM CT 12/7 four-lane run: nothing new or changed. MAW IDs 147806-147830 not yet live; 147805 is Mt. Pleasant Twp (likely PA), not tracked. stlwater outages (updated 10:30 PM 12/6) unchanged: Cabanne/Academy-Kingshighway, River Des Peres at Poinciana and Loughborough, Gasconade; posted ETRs passed. City Water news latest 8/25; KFVS list no MO entries (last 12/4). WashU Alert no active alerts; Tao Tennis closure ends 12/7 3 PM. Old Jan 2026 cold-snap break stories (U City Linden/Pershing) resurfacing in search; not current. Not reached: Reddit (blocked), MSD, Kirkwood, MO DNR, BJC/Cortex/MoDOT, individual Ring 1 MAW alert pages. Code Blue 12/7-12/8; freeze breaks most likely in morning commute window.",
     "open_count": 483,
-    "run_at": "2026-12-07T09:45:00Z",
+    "run_at": "2026-12-07T10:45:00Z",
     "top_incident": "No new Ring 1 incidents. MAW planned work today: U City 8 AM-12 PM (147566), Wellston 9 AM-3 PM (147282); Tue 12/8 U City 9 AM-3 PM (147283) and Richmond Heights 8 AM-3 PM (147577); no streets published. Impact possible (North Campus, Loop, Danforth U City side, West/South Campus). No boil order in St. Louis City or County."
   },
   "incidents": [
