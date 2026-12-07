@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "7:45 PM CT 12/6 four-lane run: nothing new. Lane 1: MAW IDs 147665-147690 sampled (8 opened) all empty, incl. 147670 now empty; 147596, 147465, 147388, 147566, 147577 re-opened unchanged; other Ring 1 IDs not re-checked; stlwater no active boil advisory (cached 12/6); City Water news index stale; MSD, Kirkwood, MO DNR nothing dated. Lane 2: no Dec 5-6 local news items; KFVS list (modified 12/4) none MO/IL/KY; MO DNR list did not load; undated KSDK story on a lifted Clayton/Creve Coeur/U City/Overland/Olivette boil advisory could not be opened (likely old; recheck). Lane 3: WashU Alert no active alerts (Winter Weather Operations banner); Tao Tennis chilled-water closure ends 12/7; Dec 2-4 chilled-water outage no closeout; Med Campus no water outages Dec 4-10; Bayer Lab steam shutdown 12/8 8 PM-12/9 2 PM (non-water). Lane 4: nothing dated; paywalled Post-Dispatch story on County freeze breaks undated (recheck). Code Blue hard freeze starts 12/7: elevated freeze-break risk overnight into Monday.",
-    "open_count": 474,
-    "run_at": "2026-12-07T01:45:00Z",
-    "top_incident": "No new or changed Ring 1 incidents this run. MAW 147596 (U City main break; no street/times), 147465 (Amherst Ave U City) and 147388 (Clayton) re-opened and still posted unchanged, long past estimates; likely stale, not confirmed closed. Planned MAW work U City Mon 12/7 8 AM-12 PM (147566), U City Tue 12/8 9 AM-3 PM (147283), Richmond Heights Tue 12/8 8 AM-3 PM (147577), still posted. Impact possible (North Campus, Loop, Danforth U City side, West/South Campus). No boil order in St. Louis City or County."
+    "note": "8:45 PM CT 12/6 four-lane run: 4 new, all Ring 2, impact none. Lane 1: MAW IDs 147691-147810 sampled; new 147804 Moline Acres main break, 147785 Berkeley emergency repairs, 147700 Jennings main break (12/5), 147803 County investigation with no municipality (newest; re-check first, Ring 1 not excluded); Ring 3 147802 Kimberling City and 147792 Jefferson City not tracked. Ring 1 alerts unchanged; 144457/144507 not re-opened. Supervisor re-opened stlwater outages (8:30 PM): same 4 City outages, no boil advisory. MSD, Kirkwood, MO DNR not checked. Lane 2: no Dec 5-6 St. Louis news; prior KSDK Clayton/Creve Coeur/U City boil story dated June 2026 (stale, drop); Post-Dispatch freeze-break story likely Jan 2026 (unconfirmed); Mountain View MO boil advisory unchanged. Lane 3: WashU Alert no active alerts; Tao Tennis chilled-water closure window ends 12/7; Dec 2-4 chilled-water outage no closeout; Med Campus no water outages. Lane 4: nothing; social largely not indexed. Code Blue hard freeze from 12/7: elevated freeze-break risk overnight.",
+    "open_count": 478,
+    "run_at": "2026-12-07T02:45:00Z",
+    "top_incident": "No new or changed Ring 1 incidents. MAW 147596 (U City main break), 147465 (Amherst Ave U City), 147388 (Clayton) and older U City/Clayton/Richmond Heights alerts re-opened, still posted unchanged, likely stale. Planned MAW work U City Mon 12/7 8 AM-12 PM (147566), U City Tue 12/8 9 AM-3 PM (147283), Richmond Heights Tue 12/8 8 AM-3 PM (147577), weather permitting. Impact possible (North Campus, Loop, Danforth U City side, West/South Campus). No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -2311,6 +2311,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 8:45 PM CT 12/6 (Lane 1 only, ID probe): emergency repairs from 10:00 AM 12/6, ~8 hr estimate; discolored water possible; no street; no boil advisory. ~6-7 mi NW of Danforth; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-07T02:45:00Z",
+      "id": "maw-berkeley-unlocated-20261206",
+      "last_updated": "2026-12-07T02:45:00Z",
+      "location": "Berkeley, MO (north St. Louis County; street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147785"
+      ],
+      "status": "open",
+      "title": "Missouri American Water emergency repairs, Berkeley — discolored water possible (alert 147785)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Updated 12:40 AM CT 11/12 (Lane 1): MAW alert 144809 title now 'Black Jack: Main Break'; body still describes investigation of a possible service issue with low or no pressure; no street, times or boil advisory. ~11 mi N of North Campus; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-11-12T05:45:00Z",
@@ -4559,6 +4577,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 8:45 PM CT 12/6 (Lane 1 only, ID probe): main break from 8:00 AM 12/5, 6-8 hr estimate; no streets; no boil advisory. ~7-8 mi NE of Danforth; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-07T02:45:00Z",
+      "id": "maw-jennings-unlocated-20261205",
+      "last_updated": "2026-12-07T02:45:00Z",
+      "location": "Jennings, MO (north St. Louis County; streets not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147700"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Jennings — emergency repairs (alert 147700)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 2:40 PM CT 11/12 (Lane 1 only, ID probe): MAW alert 144903, planned work Fri 11/13 9:00 AM to ~2:00 PM; no boil advisory. Planned, not a failure. ~250 mi SW; separate system; no WashU asset. Impact none. Resolve after the window if dropped. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-12T20:40:00Z",
@@ -5448,6 +5484,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Moline Acres — emergency repairs (alert 147553)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 8:45 PM CT 12/6 (Lane 1 only, ID probe): emergency main-break repairs dated 12/6, ~8 hr estimate; no street; no boil advisory. Separate ID from tracked 147553 (12/4). ~9-10 mi N of Danforth; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-07T02:45:00Z",
+      "id": "maw-molineacres-unlocated-20261206",
+      "last_updated": "2026-12-07T02:45:00Z",
+      "location": "Moline Acres, MO (north St. Louis County; street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147804"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Moline Acres — emergency repairs (alert 147804)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -7051,6 +7105,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water service investigation, St. Louis County — possible low/no pressure (alert 147605)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 8:45 PM CT 12/6 (Lane 1 only, ID probe): investigation of a possible service issue, low or no pressure possible; start, end and last-updated blank; no municipality or street; no boil advisory. Among the newest live IDs, likely posted in the last ~2 hr. Location unknown, so Ring 1 cannot be excluded; re-check first next run. Impact none pending location. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-07T02:45:00Z",
+      "id": "maw-stlouiscounty-investigation-20261206",
+      "last_updated": "2026-12-07T02:45:00Z",
+      "location": "St. Louis County, MO (municipality and street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147803"
+      ],
+      "status": "open",
+      "title": "Missouri American Water service investigation, St. Louis County — possible low/no pressure (alert 147803)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
