@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "9:45 AM CT 12/7 four-lane run: no new or changed incidents affecting WashU. stlwater outages page (9:30 AM 12/7) lists only Cabanne Ave Academy-Kingshighway (out since 12/2, ETR stale); River Des Peres/Poinciana now a repair work order only; Current Advisories empty. MAW alert 147805 is Mt. Pleasant Township (out of state); 147806-147815 not yet populated. KFVS list none MO/IL/KY (12/4). WashU Alert none; Tao Tennis chilled-water closure scheduled to end today 3 PM, completion unconfirmed. U City CivicAlerts nothing new. Unverified/unreachable: KSDK Ferguson Haplin Dr break (undated), Yahoo U City basements-flooded story (undated), Glendale recent-breaks page, Post-Dispatch, MSD, Kirkwood, MO DNR, BJC/Cortex/MoDOT, social feeds. Code Blue 12/7-12/8; watch for freeze breaks.",
+    "note": "10:45 AM CT 12/7 four-lane run: no new or changed incidents. MAW IDs 147806-147808, 147810, 147812, 147820 empty (147809, 147811, 147813-147815 unchecked; curl blocked). Tracked U City/Clayton MAW alerts still posted, Last Updated blank. stlwater outages page (last updated 10:30 PM 12/6) unchanged: Cabanne Ave, River Des Peres x2, Gasconade; City boil advisories none. KFVS list none MO/IL/KY (12/4). WashU Alert none (page modified 12/3); Tao Tennis chilled-water closure ends today 3 PM, completion unconfirmed; Bayer Lab steam interruption 12/8 8 PM-12/9 2 PM (not water). Rejected as stale: FOX2/Yahoo frigid main breaks (1/28/2026), Bridgeton boil advisory (Feb/Mar 2026). Unverified/unreachable: FOX2 north St. Louis break video (undated), Yahoo Berkeley break, Richmond Heights PD Nextdoor post, KSDK low-pressure story, Reddit, MSD, Kirkwood, MO DNR, BJC/Cortex/MoDOT. Code Blue 12/7-12/8; watch for freeze breaks overnight.",
     "open_count": 483,
-    "run_at": "2026-12-07T15:45:00Z",
-    "top_incident": "No new Ring 1 incidents. MAW planned work today in U City 8 AM-12 PM (147566) and Wellston (147282); Tue 12/8 U City 9 AM-3 PM (147283) and Richmond Heights 8 AM-3 PM (147577); no streets published. Impact possible (North Campus, Loop, Danforth U City side, West/South Campus). No boil order in St. Louis City or County."
+    "run_at": "2026-12-07T16:45:00Z",
+    "top_incident": "No new Ring 1 incidents. MAW planned work today in U City 8 AM-12 PM (147566, no status) and Wellston (147282); Tue 12/8 U City 9 AM-3 PM main retirement (147283) and Richmond Heights 8 AM-3 PM (147577); no streets published. Impact possible (North Campus, Loop, Danforth U City side, West/South Campus). No boil order in St. Louis City or County."
   },
   "incidents": [
     {
