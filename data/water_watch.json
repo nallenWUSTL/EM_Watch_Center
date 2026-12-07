@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "12:45 PM CT 12/7 four-lane run. stlwater.com outages only reachable as cached 10:30 PM 12/6 copy (Cabanne, Gasconade, two River Des Peres segments; Madison/N 20th absent from that older copy, so status unchanged). MAW IDs 147817, 147819-147825, 147828 empty; next probe above 147870. Ring 3+ MO alerts (Joplin, Jefferson City, unplaced 'Unincorporated' 12/9 planned 147859) not tracked. Tao Tennis chilled-water closure ends today 3 PM, completion unconfirmed. KFVS list none (stale 12/4). Stale rejected: Jan 28 2026 FOX2/Yahoo roundup, June 2026 Olivette/U City advisory. Unverified: KSDK Ferguson Haplin Dr story (undated). Not reached: MSD, Kirkwood, MO DNR (data did not load), BJC, Cortex, MoDOT, live social. Code Blue 12/7-12/8; freeze breaks likely overnight.",
-    "open_count": 487,
-    "run_at": "2026-12-07T18:45:00Z",
-    "top_incident": "No new Ring 1 incidents. New Ring 2 MAW main breaks today: Town and Country (147841), Manchester (147842), Jennings (147843), ~6 hr ETRs, no WashU impact. MAW U City planned work 12/7 (147566) past its noon end, completion unconfirmed; U City 12/8 (147283) and Richmond Heights 12/8 (147577) pending, no streets. No boil order in St. Louis City or County."
+    "note": "1:45 PM CT 12/7 four-lane run. stlwater.com outages live (1:30 PM). MAW IDs probed to 147884 (highest live); 147885+ blank; next probe above 147884. MAW 147861 'Unincorporated, Missouri' 12/9 planned work unplaced, not tracked. Tao Tennis chilled-water closure ends 3 PM today, completion unconfirmed; Bayer Lab steam shutdown 12/8 8 PM-12/9 2 PM (not water). KFVS list none (12/4). KSDK Ferguson Haplin Dr story dated Jan 2025, stale. Not reached: MAW alert index and boil page (script-loaded/failed), MO DNR (server error), MSD, BJC, Cortex, MoDOT, live social. Code Blue 12/7-12/8; freeze breaks likely overnight.",
+    "open_count": 488,
+    "run_at": "2026-12-07T19:45:00Z",
+    "top_incident": "No new Ring 1 incidents and no boil order in St. Louis City or County. New Ring 2: City Water outage Sulphur Ave & January Ave (out 12:12 PM, ETR 12:12 AM 12/8). MAW Wellston main retirement 12/7 (147875) folded into tracked Wellston planned work. Gasconade and both River Des Peres City outages dropped off the outages list (restoration unconfirmed). U City 147566 and Amherst 147465 still without completion notice."
   },
   "incidents": [
     {
@@ -9170,16 +9170,17 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 2:45 PM CT 12/2 (Lane 1 only, ID probe): planned work 12/7, 9 AM-3 PM; no street; no boil advisory. Separate from tracked 146952 (12/2) and 147128 (12/3). ~1-2 mi N of North Campus; WashU assets there on separate mains; no Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 1:45 PM CT 12/7 (Lane 1, ID probe): MAW alert 147875 (filed under University City: Planned Work, text says Wellston) describes a water main retirement 12/7, 9 AM-~3 PM, weather permitting; no streets; no boil advisory. Likely the same work as 147282. ~1.5-2 mi N of North Campus/Danforth; no Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-02T20:45:00Z",
       "id": "maw-wellston-planned-20261207",
-      "last_updated": "2026-12-02T20:45:00Z",
+      "last_updated": "2026-12-07T19:45:00Z",
       "location": "Wellston, MO (St. Louis County; streets not published)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/147282"
+        "https://alertsdetail.awapps.com/alert/147282",
+        "https://alertsdetail.awapps.com/alert/147875"
       ],
       "status": "open",
       "title": "Missouri American Water planned work, Wellston, Mon Dec 7 (alert 147282)",
@@ -10356,11 +10357,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 8:45 AM CT 12/7 (Lane 1, stlwater.com outages page stamped 8:30 AM 12/7): Gasconade St (S Broadway-1st St) no longer listed as an outage or repair; likely restored, but completion not stated, so moved to monitoring, not resolved. South riverfront; Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 1:45 PM CT 12/7 (Lane 1): no longer on the stlwater.com outages list (1:30 PM 12/7); probably restored, but no restoration notice, so kept in monitoring. No WashU asset; impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-03T10:45:00Z",
       "id": "stlwater-stlouiscity-gasconade-sbroadway-20261203",
-      "last_updated": "2026-12-07T14:45:00Z",
+      "last_updated": "2026-12-07T19:45:00Z",
       "location": "Gasconade St between S Broadway and 1st St, St. Louis City (Marine Villa / Dutchtown area, south riverfront)",
       "ring": 2,
       "single_source": true,
@@ -10767,11 +10768,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 11:45 AM CT 12/7 (Lane 1 only, stlwater.com outages page stamped 11:30 AM 12/7): main out of service from 11:05 AM 12/7; no ETR posted; no boil advisory. Separate event from the 12/4 N 20th/Madison outage (resolved 12/5), possibly a repeat at the same location. ~4.5-5 mi NE of Medical Campus; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped from the outages page. Owner: Emergency Management (track only).",
+      "assessment": "Updated 1:45 PM CT 12/7 (Lane 1): stlwater.com outages list (1:30 PM) shows Madison St N 19th-20th out of service from 11:05 AM 12/7, no ETR; possibly a fresh shutdown. North City, ~5+ mi from Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-07T17:45:00Z",
       "id": "stlwater-stlouiscity-madison-n20th-20261207",
-      "last_updated": "2026-12-07T17:45:00Z",
+      "last_updated": "2026-12-07T19:45:00Z",
       "location": "Madison St between N 19th St and N 20th St, St. Louis City (Old North / St. Louis Place)",
       "ring": 2,
       "single_source": true,
@@ -11479,11 +11480,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 8:45 AM CT 12/7 (Lane 1, stlwater.com outages page stamped 8:30 AM 12/7): River Des Peres Blvd Loughborough-Poinciana no longer listed as an outage; likely restored, but completion not stated, so moved to monitoring, not resolved. Southwest City; Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 1:45 PM CT 12/7 (Lane 1): no longer on the stlwater.com outages list (1:30 PM 12/7); probably restored, but no restoration notice, so kept in monitoring. South City; no WashU asset; impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-05T16:45:00Z",
       "id": "stlwater-stlouiscity-riverdesperes-loughborough-20261205",
-      "last_updated": "2026-12-07T14:45:00Z",
+      "last_updated": "2026-12-07T19:45:00Z",
       "location": "River Des Peres Blvd between Loughborough Ave and Poinciana, St. Louis City (southwest City)",
       "ring": 2,
       "single_source": true,
@@ -11498,11 +11499,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 9:45 AM CT 12/7 (Lane 1, stlwater.com outages page stamped 9:30 AM 12/7): River Des Peres/Poinciana no longer listed as an outage; now shown only under recent repair work orders (initiated 2:35 PM 12/4). Completion not stated, so kept in monitoring. Southwest City, far from WashU assets; impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 1:45 PM CT 12/7 (Lane 1): no longer on the stlwater.com outages list (1:30 PM 12/7); probably restored, but no restoration notice, so kept in monitoring. South City; no WashU asset; impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-04T21:45:00Z",
       "id": "stlwater-stlouiscity-riverdesperes-poinciana-20261204",
-      "last_updated": "2026-12-07T15:45:00Z",
+      "last_updated": "2026-12-07T19:45:00Z",
       "location": "River Des Peres Blvd between Poinciana and Olde English, St. Louis City (southwest City)",
       "ring": 2,
       "single_source": true,
@@ -11759,6 +11760,24 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division service outage, Sublette Ave between Wilson Ave and Elizabeth Ave (south City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 1:45 PM CT 12/7 (Lane 1 only): out of service 12:12 PM 12/7, ETR 12:12 AM 12/8; no boil advisory. ~2-2.5 mi from South Campus, ~3 mi from Medical Campus; separate local main; no Ring 1 corridor. Impact none. Resolve when dropped from outages list with restoration. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-07T19:45:00Z",
+      "id": "stlwater-stlouiscity-sulphur-january-20261207",
+      "last_updated": "2026-12-07T19:45:00Z",
+      "location": "Sulphur Ave between Sutherland Ave and January Ave, south St. Louis City (Clifton Heights / Lindenwood Park area)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outage, Sulphur Ave & January Ave (Sutherland to January)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
