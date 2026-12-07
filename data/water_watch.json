@@ -1,9 +1,9 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "4:45 AM CT 12/7 four-lane run: nothing new or changed. MAW IDs 147806-147830 not yet live; 147805 is Mt. Pleasant Twp (likely PA), not tracked. stlwater outages (updated 10:30 PM 12/6) unchanged: Cabanne/Academy-Kingshighway, River Des Peres at Poinciana and Loughborough, Gasconade; posted ETRs passed. City Water news latest 8/25; KFVS list no MO entries (last 12/4). WashU Alert no active alerts; Tao Tennis closure ends 12/7 3 PM. Old Jan 2026 cold-snap break stories (U City Linden/Pershing) resurfacing in search; not current. Not reached: Reddit (blocked), MSD, Kirkwood, MO DNR, BJC/Cortex/MoDOT, individual Ring 1 MAW alert pages. Code Blue 12/7-12/8; freeze breaks most likely in morning commute window.",
+    "note": "5:45 AM CT 12/7 four-lane run: nothing new or changed. MAW IDs 147806-147835 (sampled) not yet live. stlwater outages (cached, updated 10:30 PM 12/6) unchanged: Cabanne/Academy-Kingshighway, River Des Peres at Poinciana and Loughborough, Gasconade; posted ETRs passed. City Water news latest 8/25; KFVS list none MO/IL/KY (updated 12/4). WashU Alert no active alerts; Med Campus Facilities outages non-water only; Tao Tennis chilled-water closure scheduled to end 12/7, completion not confirmed. U City alerts no water items. Old Jan 2026 and June 2026 break/boil stories resurfacing; not current. Not reached: fresh stlwater copy, MO DNR list, MSD, X/Reddit/Nextdoor live, BJC/Cortex/MoDOT. Code Blue 12/7-12/8; recheck after 7 AM for commute-window freeze breaks.",
     "open_count": 483,
-    "run_at": "2026-12-07T10:45:00Z",
+    "run_at": "2026-12-07T11:45:00Z",
     "top_incident": "No new Ring 1 incidents. MAW planned work today: U City 8 AM-12 PM (147566), Wellston 9 AM-3 PM (147282); Tue 12/8 U City 9 AM-3 PM (147283) and Richmond Heights 8 AM-3 PM (147577); no streets published. Impact possible (North Campus, Loop, Danforth U City side, West/South Campus). No boil order in St. Louis City or County."
   },
   "incidents": [
