@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "1:45 PM CT 12/7 four-lane run. stlwater.com outages live (1:30 PM). MAW IDs probed to 147884 (highest live); 147885+ blank; next probe above 147884. MAW 147861 'Unincorporated, Missouri' 12/9 planned work unplaced, not tracked. Tao Tennis chilled-water closure ends 3 PM today, completion unconfirmed; Bayer Lab steam shutdown 12/8 8 PM-12/9 2 PM (not water). KFVS list none (12/4). KSDK Ferguson Haplin Dr story dated Jan 2025, stale. Not reached: MAW alert index and boil page (script-loaded/failed), MO DNR (server error), MSD, BJC, Cortex, MoDOT, live social. Code Blue 12/7-12/8; freeze breaks likely overnight.",
-    "open_count": 488,
-    "run_at": "2026-12-07T19:45:00Z",
-    "top_incident": "No new Ring 1 incidents and no boil order in St. Louis City or County. New Ring 2: City Water outage Sulphur Ave & January Ave (out 12:12 PM, ETR 12:12 AM 12/8). MAW Wellston main retirement 12/7 (147875) folded into tracked Wellston planned work. Gasconade and both River Des Peres City outages dropped off the outages list (restoration unconfirmed). U City 147566 and Amherst 147465 still without completion notice."
+    "note": "2:45 PM CT 12/7 four-lane run. stlwater.com outages live (2:30 PM). MAW IDs probed 147885-147897; highest live 147890 (none in St. Louis region); next probe above 147890. River Des Peres/Poinciana back as main repair only. Tao Tennis chilled-water closure ends 3 PM today, completion unconfirmed. KFVS list unchanged since 12/4 (none). Not reached: MAW index/boil page, MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT, live X/Reddit/Facebook. Code Blue 12/7-12/8; freeze breaks likely overnight.",
+    "open_count": 490,
+    "run_at": "2026-12-07T20:45:00Z",
+    "top_incident": "No new Ring 1 incidents and no boil order in St. Louis City or County. New Ring 2 City repairs: valve repair MLK Dr & N 20th (from 12:58 PM, next to Madison St outage) and main repair Potomac St & Gustine Ave (from 11:54 AM). Sulphur/January (ETR 12:12 AM 12/8), Madison St and Cabanne Ave outages still listed. MAW U City 147566 and Amherst 147465 still posted without completion."
   },
   "incidents": [
     {
@@ -10899,6 +10899,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 2:45 PM CT 12/7 (Lane 1 only): listed under Maintenance/Repair on stlwater.com outages page (updated 2:30 PM), started 12:58 PM 12/7; no status or ETR; no boil advisory. Likely same work area as the Madison St N 19th-20th outage. ~4 mi from Medical Campus; not on a Ring 1 corridor; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-07T20:45:00Z",
+      "id": "stlwater-stlouiscity-mlk-n20th-valve-20261207",
+      "last_updated": "2026-12-07T20:45:00Z",
+      "location": "Dr. Martin Luther King Dr & N 20th St, north St. Louis City (Carr Square / Old North); adjacent to tracked Madison St N 19th-20th outage",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division valve repair, Dr. Martin Luther King Dr & N 20th St",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Resolved 7:45 PM CT 12/1 (Lane 1; page re-opened by supervisor): stlwater.com outages page, freshly stamped 7:30 PM 12/1, states no active water main outages; MLK Dr (Penrose to Annie Malone) no longer listed. North City, Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-12-01T16:40:00Z",
@@ -11406,6 +11424,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 2:45 PM CT 12/7 (Lane 1 only): listed under Maintenance/Repair on stlwater.com outages page (updated 2:30 PM), started 11:54 AM 12/7; no status or ETR; no boil advisory. Likely freeze-related. ~4-5 mi SE of Medical Campus; no Ring 1 corridor; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-07T20:45:00Z",
+      "id": "stlwater-stlouiscity-potomac-gustine-20261207",
+      "last_updated": "2026-12-07T20:45:00Z",
+      "location": "Potomac St & Gustine Ave, south St. Louis City (Gravois Park / Dutchtown area)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division main repair, Potomac St & Gustine Ave",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Updated 12:45 PM CT 12/4 (Lane 1): Potomac & Michigan hydrant work order no longer appears on stlwater.com outages/work orders (page stamped 12:30 PM); completion not confirmed, so moved to monitoring, not resolved. ~4-5 mi SE of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-27T14:40:00Z",
@@ -11499,11 +11535,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 1:45 PM CT 12/7 (Lane 1): no longer on the stlwater.com outages list (1:30 PM 12/7); probably restored, but no restoration notice, so kept in monitoring. South City; no WashU asset; impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 2:45 PM CT 12/7 (Lane 1): reappears on stlwater.com (2:30 PM) as a main repair dated 12/4 under Maintenance/Repair, not as a service outage; no restoration notice. Kept in monitoring. South City; no WashU asset; impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-04T21:45:00Z",
       "id": "stlwater-stlouiscity-riverdesperes-poinciana-20261204",
-      "last_updated": "2026-12-07T19:45:00Z",
+      "last_updated": "2026-12-07T20:45:00Z",
       "location": "River Des Peres Blvd between Poinciana and Olde English, St. Louis City (southwest City)",
       "ring": 2,
       "single_source": true,
