@@ -1,0 +1,203 @@
+{
+  "bluf": "Nothing meets an action threshold: no NWS product for St. Louis, no Ring 1 core violent incident, no threat naming WashU, no outage at a WashU asset. Last day of fall classes today; reading days Dec 8-9, finals Dec 10-16. Today: City Code Blue Level 2 (through Dec 8) and a walk-check of storm-damaged tree limbs on reading-day routes. This week: federal funding lapses ~11 PM CT Fri Dec 11; Dec 13 is the Brown University shooting anniversary, inside WashU finals.",
+  "briefing_url": "https://claude.ai/artifact/W31TiYqL4YyNbp9NaaPzMh",
+  "date": "2026-12-07",
+  "dissents": [
+    {
+      "note": "Severity raised 2 to 3 (overrules Lane 6); Lambert-departures claim rejected for now.",
+      "title": "Shutdown deadline underrated",
+      "verdict": "Adopted in part"
+    },
+    {
+      "note": "Today action; single-source, likelihood Low given light winds.",
+      "title": "Storm-damaged trees underrated",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Agrees with Lane 4 Monitor.",
+      "title": "Ameren grid fragility overrated",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "No lane reported them as current.",
+      "title": "Vanderbilt/UNM ransomware treated as current",
+      "verdict": "Rejected"
+    },
+    {
+      "note": "~1-2% today, Sev 5; watch ISAC alerts, MFA spikes, BJC diversion.",
+      "title": "Scenario: ransomware vs WashU/BJC during finals",
+      "verdict": "Carried as dissent"
+    }
+  ],
+  "lanes_quiet": [
+    1
+  ],
+  "lookahead": [
+    {
+      "date": "2026-12-07",
+      "dow": "Mon",
+      "loads": [
+        "Last day of classes",
+        "Code Blue L2",
+        "Zoo Wild Lights sensory night 5-8:30 PM"
+      ],
+      "stacked": false,
+      "wx": "Clearing, 45/29"
+    },
+    {
+      "date": "2026-12-08",
+      "dow": "Tue",
+      "loads": [
+        "Reading day",
+        "WashU WBB vs Greenville 7 PM Field House",
+        "Blues vs Colorado 7 PM",
+        "PSC questions Ameren",
+        "FEMA PA webinar noon"
+      ],
+      "stacked": true,
+      "wx": "Sunny, 49/30"
+    },
+    {
+      "date": "2026-12-09",
+      "dow": "Wed",
+      "loads": [
+        "Reading day",
+        "Shutdown continuity check"
+      ],
+      "stacked": false,
+      "wx": "Sunny, 50/34"
+    },
+    {
+      "date": "2026-12-10",
+      "dow": "Thu",
+      "loads": [
+        "Finals begin",
+        "History Museum holiday market",
+        "Fox: Lindsey Stirling; SLSO"
+      ],
+      "stacked": false,
+      "wx": "Mostly sunny, 49/33"
+    },
+    {
+      "date": "2026-12-11",
+      "dow": "Fri",
+      "loads": [
+        "Finals",
+        "Federal funding expires ~11 PM CT",
+        "SLAM Festive Friday; SLSO"
+      ],
+      "stacked": true,
+      "wx": "Sunny, 54/38"
+    },
+    {
+      "date": "2026-12-12",
+      "dow": "Sat",
+      "loads": [
+        "Finals",
+        "Frostbite 3K/12K 8-11 AM Grand Dr",
+        "SLAM; Muny pop-up",
+        "For King + Country, Enterprise Center",
+        "Fox; SLSO"
+      ],
+      "stacked": true,
+      "wx": "Mostly sunny, 55"
+    },
+    {
+      "date": "2026-12-13",
+      "dow": "Sun",
+      "loads": [
+        "Finals",
+        "Brown shooting anniversary",
+        "Blues vs Tampa Bay 7 PM",
+        "SLAM; Fox; SLSO"
+      ],
+      "stacked": true,
+      "wx": "No forecast yet"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "quiet",
+      "summary": "No NWS products; dry 45-55F through Sat; first freezes Mon/Tue nights 29-30F; no M2.5+ quakes within 150 mi. River and AQI not assessed."
+    },
+    {
+      "name": "Life safety",
+      "pir": 2,
+      "status": "watch",
+      "summary": "Brown shooting anniversary Dec 13 during finals (Sev 4, Low); exam-venue swatting pattern (UIUC Nov 11, Detroit Dec 3); fatal shooting Manchester Ave Sat night ~1 mi SE of Medical Campus, not a pattern."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "watch",
+      "summary": "Code Blue L2 Dec 7-8; flu (H1N1) and COVID rising, wastewater high; norovirus high nationally; measles background, no active exposures; diversion status unknown."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "watch",
+      "summary": "Blue Line cut back to Forest Park-DeBaliviere through Dec 23 (+10-15 min); CISA AI-framework advisory and KEV GeoServer/Drupal additions; PSC questions Ameren Dec 9."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "watch",
+      "summary": "Last class day today; reading days Dec 8-9; finals Dec 10-16. Stacked: Dec 8, 11, 12, 13. Nothing at threshold."
+    },
+    {
+      "name": "Policy and funding",
+      "pir": 6,
+      "status": "watch",
+      "summary": "CR expires ~11 PM CT Fri Dec 11 (Sev 3, Medium); confirm shutdown continuity guidance by Dec 9. MO prefiling incl. license-plate-reader standards; no State Dept level changes."
+    }
+  ],
+  "posture": "Normal",
+  "published_at": "2026-12-07T11:58:42Z",
+  "run_note": "All 7 lanes reported; charter rev 10 read. No Sev 4-5 occurring; Brown anniversary item re-verified. River gauges, AirNow, outage maps, water/boil sources, local PD releases, DHSS flu dashboard and hospital diversion status unreachable or stale.",
+  "title": "WashU EM Daily Intelligence Briefing, December 7, 2026",
+  "today_items": [
+    {
+      "action": "Brief WUPD and Medical Campus Security on overnight sheltering in garages, vestibules, CWE MetroLink area; refer to City warming centers; expect some cold-exposure ED visits.",
+      "confidence": "Medium",
+      "likelihood": "Occurring",
+      "owner": "WUPD; Medical Campus Security",
+      "pir": "PIR 3 / 1",
+      "rank": 1,
+      "severity": 2,
+      "source": "https://www.stlouis-mo.gov/government/departments/health/news/index.cfm",
+      "title": "Code Blue Level 2 cold-weather alert, Dec 7-8",
+      "ttd": "Today"
+    },
+    {
+      "action": "Grounds walks primary pedestrian routes and South 40 paths before reading-day traffic; confirm Forest Park path status.",
+      "confidence": "Medium",
+      "likelihood": "Low",
+      "owner": "Facilities Grounds, with EM",
+      "pir": "PIR 1",
+      "rank": 2,
+      "severity": 3,
+      "source": "https://www.stlouis-mo.gov/government/departments/parks/news/cleanup-efforts-following-storm-damage.cfm",
+      "title": "Storm-damaged trees: hanging limbs on Danforth and Forest Park routes (single-source)",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "Code Blue Level 2 cold alert Dec 7-8: brief WUPD and Medical Campus Security on people sheltering overnight in garages and vestibules (lows 29-30F); refer to City warming centers.",
+  "unreachable": [
+    "NOAA river gauges (stale)",
+    "AirNow",
+    "NWS alerts API",
+    "SPC outlook geography",
+    "St. Louis Water Division / Missouri American Water alerts",
+    "Ameren and Spire outage maps",
+    "MoDOT 2026 work zones",
+    "Clayton, University City, County PD releases",
+    "Missouri DHSS flu dashboard",
+    "City flu reports",
+    "BJC/regional diversion status",
+    "LegiScan",
+    "The Hill",
+    "travel.state.gov listing"
+  ]
+}
