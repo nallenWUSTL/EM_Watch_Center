@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "2:45 PM CT 12/7 four-lane run. stlwater.com outages live (2:30 PM). MAW IDs probed 147885-147897; highest live 147890 (none in St. Louis region); next probe above 147890. River Des Peres/Poinciana back as main repair only. Tao Tennis chilled-water closure ends 3 PM today, completion unconfirmed. KFVS list unchanged since 12/4 (none). Not reached: MAW index/boil page, MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT, live X/Reddit/Facebook. Code Blue 12/7-12/8; freeze breaks likely overnight.",
-    "open_count": 490,
-    "run_at": "2026-12-07T20:45:00Z",
-    "top_incident": "No new Ring 1 incidents and no boil order in St. Louis City or County. New Ring 2 City repairs: valve repair MLK Dr & N 20th (from 12:58 PM, next to Madison St outage) and main repair Potomac St & Gustine Ave (from 11:54 AM). Sulphur/January (ETR 12:12 AM 12/8), Madison St and Cabanne Ave outages still listed. MAW U City 147566 and Amherst 147465 still posted without completion."
+    "note": "3:45 PM CT 12/7 four-lane run. stlwater.com outages live (3 outages). MAW IDs probed 147891-147900; highest live 147897 (none in Missouri); next probe from 147898. KFVS list unchanged since 12/4 (none). Not reached: MAW index (cached), MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT, Post-Dispatch, STLPR, live X/Reddit/Facebook. Code Blue 12/7-12/8; freeze breaks likely overnight.",
+    "open_count": 491,
+    "run_at": "2026-12-07T21:45:00Z",
+    "top_incident": "No new Ring 1 incidents and no boil order in St. Louis City or County. New Ring 2 City main repair at Dekalb St & Victor St (from 2:36 PM). Gasconade St outage dropped from City list (restoration unconfirmed). Cabanne Ave outage (Academy-N Kingshighway) still listed with stale 12/2 ETR. Tao Tennis chilled-water window ended 3 PM, completion unconfirmed."
   },
   "incidents": [
     {
@@ -10166,6 +10166,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 3:45 PM CT 12/7 (Lane 1 only): listed as a main repair work order on stlwater.com outages page, started 2:36 PM 12/7; no outage, ETR or boil advisory. Likely freeze-related. ~3.5 mi from Medical Campus; no Ring 1 corridor; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-07T21:45:00Z",
+      "id": "stlwater-stlouiscity-dekalb-victor-20261207",
+      "last_updated": "2026-12-07T21:45:00Z",
+      "location": "Dekalb St & Victor St, south St. Louis City (Benton Park / Soulard area)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division main repair, Dekalb St & Victor St",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Resolved 12:40 AM CT 12/5 (Lane 1): no longer listed on the City outages page (updated 12:30 AM 12/5) or the work-order list; treated as service restored. Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-12-04T14:45:00Z",
@@ -10357,11 +10375,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 1:45 PM CT 12/7 (Lane 1): no longer on the stlwater.com outages list (1:30 PM 12/7); probably restored, but no restoration notice, so kept in monitoring. No WashU asset; impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 3:45 PM CT 12/7 (Lane 1): no longer listed among active outages on stlwater.com (3 outages now listed); probably restored but the City does not confirm, so kept in monitoring, not resolved. Ring 2; no WashU asset; impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-03T10:45:00Z",
       "id": "stlwater-stlouiscity-gasconade-sbroadway-20261203",
-      "last_updated": "2026-12-07T19:45:00Z",
+      "last_updated": "2026-12-07T21:45:00Z",
       "location": "Gasconade St between S Broadway and 1st St, St. Louis City (Marine Villa / Dutchtown area, south riverfront)",
       "ring": 2,
       "single_source": true,
@@ -12181,11 +12199,11 @@
       "affected_assets": [
         "Danforth Campus"
       ],
-      "assessment": "Updated 9:45 AM CT 12/4 (Lane 3): Facilities notice still posted; work scheduled Nov 25 to Dec 7, 7 AM-3 PM, fire lane and sidewalk west of Tao Tennis Courts closed. Chilled water, not potable. Impact possible (minor access/fire-lane). Owner: Facilities.",
+      "assessment": "Updated 3:45 PM CT 12/7 (Lane 3): Facilities homepage still shows the Nov 25-Dec 7 notice with no completion or extension posted; scheduled window ended 3 PM today, completion unconfirmed. Chilled water, not potable. Impact possible (minor access/fire-lane). Action: Facilities confirm the fire lane west of Tao Tennis Courts has reopened. Owner: Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-11-20T21:45:00Z",
       "id": "washufacilities-danforth-taotennis-chilledwater-20261120",
-      "last_updated": "2026-12-04T15:45:00Z",
+      "last_updated": "2026-12-07T21:45:00Z",
       "location": "Fire lane and sidewalk just west of the Tao Tennis Courts, Danforth Campus (no street or cross street published)",
       "ring": 1,
       "single_source": true,
