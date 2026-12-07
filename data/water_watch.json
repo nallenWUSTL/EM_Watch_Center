@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "2:45 AM CT 12/7 four-lane run: one new Ring 3 item (MAW St. Albans investigation 147610, impact none); no status changes. Lane 1: stlwater outages page (2:30 AM 12/7) unchanged — Cabanne Academy-Kingshighway, River Des Peres x2, Gasconade, ETRs lapsed; MAW 147596 U City, 147388 Clayton, 147577 Richmond Heights unchanged; 147611-147613 out of state, 147614/147615/147620 blank; MO DNR, MSD, Kirkwood not reached. Lane 2: no Dec 6-7 news; KFVS list none for MO; MO DNR table did not load; Clayton news page errored. Lane 3: MAW 147566 still no streets; Tao Tennis closure ends 12/7 3 PM, completion unconfirmed; Medical Campus Archkey manhole work 12/8-1/1 (utility unnamed). Lane 4: nothing dated Dec 6-7. Code Blue cold 12/7-12/8; recheck after 6-7 AM for overnight freeze breaks.",
-    "open_count": 479,
-    "run_at": "2026-12-07T08:45:00Z",
-    "top_incident": "No new Ring 1 incidents. MAW planned work U City Mon 12/7 8 AM-12 PM (147566), Wellston Mon 12/7 (147282), U City Tue 12/8 9 AM-3 PM (147283), Richmond Heights Tue 12/8 8 AM-3 PM (147577), weather permitting; no streets published. Impact possible (North Campus, Loop, Danforth U City side, West/South Campus). No boil order in St. Louis City or County."
+    "note": "3:45 AM CT 12/7 four-lane run: new Eureka MAW main break 147786 (Ring 2, impact none; Tyson on own well) and Ring 3 items Urbana IL Florida Dr boil order 147797, Kimberling City 147802, Jefferson City 147792. St. Albans 147610/147795 corrected to West Virginia. Ring 1 MAW alerts (147566, 147282, 147283, 147577, 147596, 147465, 147388) unchanged; 147465/147388 likely stale. Highest live MAW ID 147805. stlwater outages (cached ~10:30 PM 12/6) unchanged: Cabanne/Academy-Kingshighway, River Des Peres x2, Gasconade. MO DNR none for STL; KFVS list none for MO (last update 12/4). Lanes 2-4: nothing dated Dec 6-7; WashU Alert no active alerts; Danforth chilled-water notice (12/2-12/4) re-posted, no extension; Tao Tennis closure ends 12/7 3 PM; Medical Campus Archkey manhole work 12/7-1/1 weekdays. Not reached: MSD, Kirkwood, FOX 2, Clayton news, live MAW index. Code Blue cold 12/7-12/8; recheck after 6 AM for freeze breaks.",
+    "open_count": 483,
+    "run_at": "2026-12-07T09:45:00Z",
+    "top_incident": "No new Ring 1 incidents. MAW planned work today: U City 8 AM-12 PM (147566), Wellston 9 AM-3 PM (147282); Tue 12/8 U City 9 AM-3 PM (147283) and Richmond Heights 8 AM-3 PM (147577); no streets published. Impact possible (North Campus, Loop, Danforth U City side, West/South Campus). No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -1647,6 +1647,24 @@
       ],
       "status": "monitoring",
       "title": "Illinois American Water main break with boil order, E University Ave, Urbana, IL (alert 146138)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 3:45 AM CT 12/7 (Lane 1 only, ID probe): alert 147797 carries a boil order on Florida Dr; times not reported. ~170 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-07T09:45:00Z",
+      "id": "ilaw-urbana-floridadr-20261207",
+      "last_updated": "2026-12-07T09:45:00Z",
+      "location": "Florida Dr, Urbana, IL (Champaign County; cross street not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147797"
+      ],
+      "status": "open",
+      "title": "Illinois American Water boil order, Florida Dr, Urbana, IL (alert 147797)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
     },
@@ -3298,6 +3316,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 3:45 AM CT 12/7 (Lane 1 only, ID probe): main-break emergency repairs from 9:00 AM 12/6, ~8 hr estimate, still posted; no street; no boil advisory. Separate ID from earlier tracked Eureka alerts. Tyson Research Center a few miles away but on its own well; check access roads only if a street near Tyson is published. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-07T09:45:00Z",
+      "id": "maw-eureka-unlocated-20261206",
+      "last_updated": "2026-12-07T09:45:00Z",
+      "location": "Eureka, MO (far SW St. Louis County; street not published by utility)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147786"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Eureka — emergency repairs (alert 147786)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 7:55 AM CT 12/4 (Lane 1 only, ID probe): main break repair dated 12/4, ~8 hr estimate; low/no pressure or discolored water possible; no boil notice. ~10 mi from Tyson (on its own well); different pressure zone; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-04T13:55:00Z",
@@ -4412,6 +4448,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 3:45 AM CT 12/7 (Lane 1 only, ID probe): investigation of a possible service issue; no street, times or boil advisory. ~120 mi W; separate system; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-07T09:45:00Z",
+      "id": "maw-jeffersoncity-investigation-20261206",
+      "last_updated": "2026-12-07T09:45:00Z",
+      "location": "Jefferson City, MO (Cole County; street not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147792"
+      ],
+      "status": "open",
+      "title": "Missouri American Water service investigation, Jefferson City, MO (alert 147792)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 12:40 AM CT 11/12 (Lane 1 only, ID probe): MAW alert 144801, planned work Thu 11/12 8:00 AM to ~3:00 PM; no street; no boil advisory. Planned, not a failure. Separate from tracked 144728 and 144638/144640. ~120 mi W; separate system; no WashU asset. Impact none. Resolve after the window if dropped. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-12T06:40:00Z",
@@ -4846,6 +4900,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Joplin — W Belle Center Rd (alert 145163)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 3:45 AM CT 12/7 (Lane 1 only, ID probe): main break from 5:30 PM 12/6, ~2 hr repair estimate; no boil advisory reported. ~230 mi SW; separate system; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-07T09:45:00Z",
+      "id": "maw-kimberlingcity-unlocated-20261206",
+      "last_updated": "2026-12-07T09:45:00Z",
+      "location": "Kimberling City, MO (Stone County, SW Missouri; street not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147802"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Kimberling City, MO (alert 147802)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -6173,20 +6245,21 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 2:45 AM CT 12/7 (Lane 1 only, ID probe): MAW alert 147610, investigation of a possible service issue, low or no pressure possible; no streets, start or restoration time; no boil advisory. ~30 mi W of Danforth; Tyson Research Center ~12-15 mi away on its own well; no WashU asset served. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Corrected 3:45 AM CT 12/7 (Lane 1): alerts 147610 and 147795 are West Virginia American Water, not Missouri; earlier attribution to St. Albans, MO was wrong. Out of region; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-12-07T08:45:00Z",
       "id": "maw-stalbans-investigation-20261207",
-      "last_updated": "2026-12-07T08:45:00Z",
-      "location": "St. Albans, MO (Franklin County, west of St. Louis County; street not published by utility)",
+      "last_updated": "2026-12-07T09:45:00Z",
+      "location": "St. Albans, WV (Kanawha County; street not published) — corrected from St. Albans, MO",
       "ring": 3,
       "single_source": true,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/147610"
+        "https://alertsdetail.awapps.com/alert/147610",
+        "https://alertsdetail.awapps.com/alert/147795"
       ],
       "status": "open",
-      "title": "Missouri American Water service investigation, St. Albans — possible low/no pressure (alert 147610)",
-      "utility": "Missouri American Water",
+      "title": "West Virginia American Water service investigation, St. Albans, WV (alerts 147610, 147795)",
+      "utility": "West Virginia American Water",
       "washu_impact": "none"
     },
     {
