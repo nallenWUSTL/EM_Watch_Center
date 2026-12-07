@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "4:45 PM CT 12/7 four-lane run. stlwater.com live 4:30 PM (3 outages, 10 repair orders). MAW IDs probed 147898-147908, 147910; highest live 147902; next probe from 147903. KFVS list unchanged since 12/4 (none). Not reached: MAW index (script), MAW boil page, MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT, KSDK, FOX 2, Post-Dispatch, live Facilities/WashU Alert (cached copies), X/Reddit/Facebook. Code Blue 12/7-12/8; freeze breaks likely overnight.",
+    "note": "5:45 PM CT 12/7 four-lane run. stlwater.com live 5:30 PM (3 outages; no new repair orders after 2:36 PM). MAW IDs probed 147903-147910; 147903 (WV) and 147904 (PA, probable) live, out of area; 147905-147910 blank; highest live 147904; next probe from 147905. KFVS list unchanged since 12/4 (none). Facilities: new scheduled Bayer Lab steam outage 8 PM 12/8-2 PM 12/9 (not water). Search surfaced Jan 2026 cold-break stories (Linden/Pershing U City), excluded as stale. Not reached: MAW index (no content), MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT, live X/Reddit/Facebook.",
     "open_count": 493,
-    "run_at": "2026-12-07T22:45:00Z",
-    "top_incident": "No new Ring 1 incidents and no boil order in St. Louis City or County. New Ring 2 MAW main breaks in Eureka (147900; Tyson on own well) and Florissant (147902), both from 4:30 PM, ~6 hr. City outages unchanged: Sulphur Ave (ETR 12:12 AM 12/8), Madison St N 19th-20th, Cabanne Ave (stale 12/2 ETR). Tao Tennis chilled-water window ended 3 PM, completion unconfirmed."
+    "run_at": "2026-12-07T23:45:00Z",
+    "top_incident": "No new or changed incidents affecting WashU; no boil order in St. Louis City or County. City outages unchanged (stlwater.com 5:30 PM): Sulphur Ave (ETR 12:12 AM 12/8), Madison St N 19th-20th, Cabanne Ave Academy-Kingshighway (stale 12/2 ETR, ~1.5-2 mi N of Medical Campus). MAW Eureka 147900 and Florissant 147902 still active (~10:30 PM ETR). Tomorrow 12/8: MAW planned work U City 9 AM-3 PM (147283) and Richmond Heights 8 AM-3 PM (147577), streets unpublished. Tao Tennis chilled-water window ended 3 PM 12/7, completion unconfirmed."
   },
   "incidents": [
     {
