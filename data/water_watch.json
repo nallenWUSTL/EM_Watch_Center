@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "10:45 AM CT 12/7 four-lane run: no new or changed incidents. MAW IDs 147806-147808, 147810, 147812, 147820 empty (147809, 147811, 147813-147815 unchecked; curl blocked). Tracked U City/Clayton MAW alerts still posted, Last Updated blank. stlwater outages page (last updated 10:30 PM 12/6) unchanged: Cabanne Ave, River Des Peres x2, Gasconade; City boil advisories none. KFVS list none MO/IL/KY (12/4). WashU Alert none (page modified 12/3); Tao Tennis chilled-water closure ends today 3 PM, completion unconfirmed; Bayer Lab steam interruption 12/8 8 PM-12/9 2 PM (not water). Rejected as stale: FOX2/Yahoo frigid main breaks (1/28/2026), Bridgeton boil advisory (Feb/Mar 2026). Unverified/unreachable: FOX2 north St. Louis break video (undated), Yahoo Berkeley break, Richmond Heights PD Nextdoor post, KSDK low-pressure story, Reddit, MSD, Kirkwood, MO DNR, BJC/Cortex/MoDOT. Code Blue 12/7-12/8; watch for freeze breaks overnight.",
-    "open_count": 483,
-    "run_at": "2026-12-07T16:45:00Z",
-    "top_incident": "No new Ring 1 incidents. MAW planned work today in U City 8 AM-12 PM (147566, no status) and Wellston (147282); Tue 12/8 U City 9 AM-3 PM main retirement (147283) and Richmond Heights 8 AM-3 PM (147577); no streets published. Impact possible (North Campus, Loop, Danforth U City side, West/South Campus). No boil order in St. Louis City or County."
+    "note": "11:45 AM CT 12/7 four-lane run: one new City outage (Madison/N 20th, Ring 2). MAW IDs 147809, 147811, 147813-147816, 147818, 147822 empty; 147817, 147819, 147821, 147823-147840 unchecked. Cabanne Ave (Academy-Kingshighway) still listed on stlwater.com, ETR 12/2 stale. City boil advisories none; KFVS list none MO/IL/KY (12/4). WashU Alert none (cached ~1:30 AM CT); Tao Tennis chilled-water closure ends today 3 PM, completion unconfirmed; Bayer Lab steam 12/8 8 PM-12/9 2 PM (not water). Rejected as stale: Jan 28 2026 FOX2/Yahoo roundup (incl. Linden/Pershing U City), Dec 2010 Patch Heights story, Mar 2026 South City boil advisory. Unverified: KSDK cold-snap and Ferguson Haplin Dr stories (undated). Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT, live social. Code Blue 12/7-12/8; watch for freeze breaks.",
+    "open_count": 484,
+    "run_at": "2026-12-07T17:45:00Z",
+    "top_incident": "No new Ring 1 incidents. New Ring 2: City Water outage Madison St (N 19th-N 20th) from 11:05 AM 12/7, no ETR, no WashU impact. MAW U City planned work today 8 AM-12 PM (147566) no status update; Tue 12/8 U City 9 AM-3 PM (147283) and Richmond Heights 8 AM-3 PM (147577) still pending, no streets. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -10708,6 +10708,24 @@
       ],
       "status": "monitoring",
       "title": "City of St. Louis Water Division main repair work order, Lynch St & S Broadway (Soulard / Benton Park)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 11:45 AM CT 12/7 (Lane 1 only, stlwater.com outages page stamped 11:30 AM 12/7): main out of service from 11:05 AM 12/7; no ETR posted; no boil advisory. Separate event from the 12/4 N 20th/Madison outage (resolved 12/5), possibly a repeat at the same location. ~4.5-5 mi NE of Medical Campus; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped from the outages page. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-07T17:45:00Z",
+      "id": "stlwater-stlouiscity-madison-n20th-20261207",
+      "last_updated": "2026-12-07T17:45:00Z",
+      "location": "Madison St between N 19th St and N 20th St, St. Louis City (Old North / St. Louis Place)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outage, Madison St between N 19th St and N 20th St",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
