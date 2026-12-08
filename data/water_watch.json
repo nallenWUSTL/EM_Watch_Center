@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "2:35 PM CT 12/8 four-lane run. Lane 1: ID probe 147983-147992 populated (147983/147984 Eureka added; others out of region incl. 147988 Whispering Hills IL lift, 147990 Gary IN lift); 147993-147997 blank, so next run starts at 147993. stlwater outage table (2:30 PM): Darby, Carter (ETR 2:34 PM, not yet cleared), Madison St, Cabanne (stale ETR) listed; repair-projects table not itemized. MO DNR none in St. Louis City/County. Lane 2: KFVS Missouri none; Illinois Millstone WD only; Olive Blvd Creve Coeur reopening still unconfirmed. Lane 3: no WashU water alerts (stored copies only through ~6:30 AM); Tao Tennis chilled-water completion still unconfirmed; Bayer Lab steam outage 8 PM 12/8-2 PM 12/9 (not water). Lane 4: nothing; Reddit blocked. Code Blue cold through 12/9. Gaps: MSD, Kirkwood, KMOV, Post-Dispatch, STLPR, BJC, Cortex, Forest Park, MoDOT not reached; amwater.com alerts list loaded empty.",
-    "open_count": 510,
-    "run_at": "2026-12-08T20:35:00Z",
-    "top_incident": "No boil order in St. Louis City or County. New: MAW Eureka emergency repairs 147984 (from 1:45 PM, ~5 hr, street unpublished; Tyson on own well); impact none. No new Ring 1 incidents. MAW planned work in University City (147283) and Richmond Heights (147577) still posted with no completion notice; Clayton and University City stale MAW breaks remain open at possible impact."
+    "note": "3:45 PM CT 12/8 four-lane run. Lane 1: ID probe 147993-148002 populated (148000-148002 St. Louis region; 147993-147999 out of region); 148003-148007 blank, so next run starts at 148003. stlwater table (3:30 PM): Carter still listed past 2:34 PM ETR; Darby, Madison, Cabanne unchanged; Potomac now work orders only (moved to monitoring); new Itaska & Kingwood work order. Ladue 147940 past ETR, still posted. MO DNR page failed; MSD not checked. Lane 2: KFVS Missouri none, Illinois Millstone WD only; Olive Blvd Creve Coeur reopening still unconfirmed; undated KSDK Hyde Park (13th & Branch) low-pressure story not dated, treated as old. Lane 3: no WashU water alerts (cached pages ~2:30-6:30 AM); Tao Tennis completion unconfirmed; Med Campus Archkey manhole work 12/8-1/1 (not stated as water). Lane 4: nothing; Reddit blocked.",
+    "open_count": 514,
+    "run_at": "2026-12-08T21:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County. New: MAW St. Louis County emergency break 148000 (3:15 PM, ~8 hr, location unpublished), investigation 148001, Florissant break 148002; City work order Itaska & Kingwood. All impact none. MAW planned work in University City (147283) and Richmond Heights (147577) windows ended 3 PM, alerts still posted with no completion; impact possible (low). No new Ring 1 incidents."
   },
   "incidents": [
     {
@@ -4342,6 +4342,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 3:45 PM CT 12/8 (Lane 1 only, ID probe): main break, emergency repairs from 3:30 PM 12/8, ~8 hr estimate (~11:30 PM); no streets or boil notice. ~8+ mi N of North Campus; no Ring 1 corridor; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-08T21:45:00Z",
+      "id": "maw-florissant-unlocated-20261208",
+      "last_updated": "2026-12-08T21:45:00Z",
+      "location": "Florissant, MO (North St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148002"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Florissant — emergency repairs (alert 148002)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 3:45 PM CT 11/26 (Lane 1 only, ID probe): MAW alert 146602, investigation of a possible service issue, low or no pressure possible; no street, times or boil advisory. ~35+ mi from Tyson (own well supply), farther from the campuses; separate system; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-11-26T21:45:00Z",
@@ -5271,11 +5289,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 8:45 AM CT 12/8 (Lane 1 only, ID probe): main break, emergency repairs from 8:30 AM 12/8, ~6 hr estimate (~2:30 PM); no street; no boil notice. Ladue adjoins Clayton to the west, ~1-3 mi from West/South Campus; no WashU asset in Ladue; street unknown, so no Ring 1 corridor confirmed. Impact none (consistent with prior Ladue alerts). Escalate if street is on Clayton Rd or near the Clayton line. Owner: Emergency Management (track only).",
+      "assessment": "Updated 3:45 PM CT 12/8 (Lane 1 re-opened alert): MAW 147940 still posted ~1 hr past its ~2:30 PM estimate; no street, completion note or boil notice. Ladue adjoins Clayton to the west, ~1-3 mi from West/South Campus; no WashU asset; no Ring 1 corridor confirmed. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-12-08T14:45:00Z",
       "id": "maw-ladue-unlocated-20261208",
-      "last_updated": "2026-12-08T14:45:00Z",
+      "last_updated": "2026-12-08T21:45:00Z",
       "location": "Ladue, MO (St. Louis County; street not published by utility)",
       "ring": 2,
       "single_source": true,
@@ -6282,11 +6300,11 @@
         "South Campus",
         "West Campus"
       ],
-      "assessment": "New 1:40 PM CT 12/4 (Lane 3 only, alert page opened): planned work Tue 12/8, ~8 AM to 3 PM, weather permitting; discolored water, low pressure or no water possible; no boil advisory. Richmond Heights adjoins Clayton and the Clayton Rd corridor near South and West Campus; streets unknown, so overlap with any WashU-served main is unconfirmed. Same day as U City planned work 147283. Impact possible. Action: Facilities to call MAW (1-866-430-0820) for affected streets before 12/8 and confirm no South/West Campus service is in the work area. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 3:45 PM CT 12/8 (Lane 1 re-opened alert): MAW 147577 planned work window (8 AM-3 PM 12/8) has ended; alert still posted with no completion note or streets; no boil advisory. No news, social or WashU Facilities signal of low pressure or discoloration (Lanes 2-4). Richmond Heights adjoins Clayton and the Clayton Rd corridor near South and West Campus. Impact possible (low). Action: Facilities confirm normal pressure and clear water at South/West Campus; resolve when MAW drops the alert. Owner: Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-12-04T19:40:00Z",
       "id": "maw-richmondheights-planned-20261208",
-      "last_updated": "2026-12-04T19:40:00Z",
+      "last_updated": "2026-12-08T21:45:00Z",
       "location": "Richmond Heights, MO (St. Louis County; streets not published)",
       "ring": 1,
       "single_source": true,
@@ -7494,6 +7512,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 3:45 PM CT 12/8 (Lane 1 only, ID probe): investigation of a possible service issue, low or no pressure possible; no location, times or boil notice. Location unknown; no WashU signal. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-08T21:45:00Z",
+      "id": "maw-stlouiscounty-investigation-20261208",
+      "last_updated": "2026-12-08T21:45:00Z",
+      "location": "St. Louis County, MO (location not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148001"
+      ],
+      "status": "open",
+      "title": "Missouri American Water service investigation, St. Louis County — possible low/no pressure (alert 148001)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 1:50 PM CT 11/19 (Lane 1 only): planned work ~11 AM-4 PM 11/19; no streets or municipality; no boil advisory. Location unknown, so WashU proximity cannot be assessed; no WashU Alert or Facilities notice (Lane 3). Impact none. Escalate if the MAW map shows Clayton, University City or Richmond Heights. Resolve after window if dropped. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-11-19T19:50:00Z",
@@ -8572,6 +8608,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 3:45 PM CT 12/8 (Lane 1 only, ID probe): emergency main-break repairs from 3:15 PM 12/8, ~8 hr estimate (~11:15 PM); no municipality, street or boil notice. Location unknown, so overlap with WashU-served mains cannot be excluded, but no WashU, news or social signal (Lanes 2-4). Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-08T21:45:00Z",
+      "id": "maw-stlouiscounty-unlocated-20261208d",
+      "last_updated": "2026-12-08T21:45:00Z",
+      "location": "St. Louis County, MO (municipality and street not published; alert points to advisory map)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148000"
+      ],
+      "status": "open",
+      "title": "Missouri American Water emergency main-break repairs, St. Louis County (alert 148000)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 4:40 PM CT 11/30 (Lane 1 only, ID probe): MAW alert 146949, main-break emergency repairs from 3:45 PM 11/30, ~6 hr estimate (~9:45 PM); discolored water, low or no pressure possible; no street; no boil advisory. ~7-8 mi SSW of South Campus and Danforth; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-30T22:40:00Z",
@@ -8848,11 +8902,11 @@
         "North Campus",
         "Delmar Loop properties"
       ],
-      "assessment": "New 2:45 PM CT 12/2 (Lane 1 only, ID probe): MAW alert 147283, planned improvements 12/8, ~9 AM-3 PM, weather permitting; no streets; no boil advisory. U City borders Danforth's north edge, North Campus and the Delmar Loop, so a Ring 1 asset could lose service or pressure during the window, though location is unconfirmed and City Water serves the City-side portions. Impact possible (low). Action: Facilities ask MAW which streets/mains are affected before 12/8; if near campus, notify Residential Life and Dining. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 3:45 PM CT 12/8 (Lane 1 re-opened alert): MAW 147283 planned work window (9 AM-3 PM 12/8) has ended; alert still posted with no completion note or streets; no boil advisory. No news, social, U City or WashU signal (Lanes 2-4). U City borders Danforth's north edge, North Campus and the Delmar Loop. Impact possible (low). Action: Facilities confirm normal pressure and clear water at North Campus and Loop properties; resolve when MAW drops the alert. Owner: Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-12-02T20:45:00Z",
       "id": "maw-universitycity-planned-20261208",
-      "last_updated": "2026-12-02T20:45:00Z",
+      "last_updated": "2026-12-08T21:45:00Z",
       "location": "University City, MO (St. Louis County; streets not published)",
       "ring": 1,
       "single_source": true,
@@ -10364,11 +10418,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 9:45 AM CT 12/8 (Lane 1 only, stlwater.com outages page stamped 9:30 AM 12/8): water off since 8:34 AM 12/8, ETR 2:34 PM 12/8; no boil advisory. Same block as the 11/18 outage (resolved 11/20); recurrence. ~3.5-4 mi NNE of Medical Campus; no WashU asset served; not a Ring 1 corridor. Impact none. Resolve when dropped from the outage table. Owner: Emergency Management (track only).",
+      "assessment": "Updated 3:45 PM CT 12/8 (Lane 1, stlwater.com table updated 3:30 PM): Carter Ave (N Euclid-Shreve) still listed as out of service ~1 hr past its 2:34 PM ETR; no boil advisory. Recurrence of the 11/18 outage on the same block. North City (Carter Ave near N Euclid), ~3.5-4 mi N of Medical Campus; not a Ring 1 corridor; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-08T15:45:00Z",
       "id": "stlwater-stlouiscity-carter-neuclid-20261208",
-      "last_updated": "2026-12-08T15:45:00Z",
+      "last_updated": "2026-12-08T21:45:00Z",
       "location": "Carter Ave between N Euclid Ave and Shreve Ave, St. Louis City (north City)",
       "ring": 2,
       "single_source": true,
@@ -10847,6 +10901,24 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division main repair and service outages, Itaska St / Tennessee Ave / Clifton (south City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 3:45 PM CT 12/8 (Lane 1 only, stlwater.com table updated 3:30 PM): main-repair work order from 1:38 PM 12/8; no status, outage or ETR listed; no boil advisory. South City, several miles from Danforth and Medical Campus; not a Ring 1 corridor; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-08T21:45:00Z",
+      "id": "stlwater-stlouiscity-itaska-kingwood-20261208",
+      "last_updated": "2026-12-08T21:45:00Z",
+      "location": "Itaska Dr & Kingwood Dr, South St. Louis City",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division main repair work order, Itaska Dr & Kingwood Dr (South City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
@@ -11791,18 +11863,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 11:45 AM CT 12/8 (Lane 1, stlwater.com outages page stamped 11:30 AM 12/8): a new main-repair work order at Potomac St & Gustine Ave started 11:10 AM 12/8, alongside the 12/7 11:54 AM order; likely a repeat or continued repair. No water-off listing, ETR or boil advisory. South City, ~4-5 mi SE of Medical Campus; no WashU asset; not a Ring 1 corridor. Impact none. Code Blue cold (12/7-12/9) raises break risk. Owner: Emergency Management (track only).",
+      "assessment": "Updated 3:45 PM CT 12/8 (Lane 1, stlwater.com table updated 3:30 PM): Potomac St (Gustine-Roger) no longer in the outage table; shown only as main-repair work orders dated 12/7 and 12/8. Service probably restored, not confirmed, so moved to monitoring. South City; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-07T20:45:00Z",
       "id": "stlwater-stlouiscity-potomac-gustine-20261207",
-      "last_updated": "2026-12-08T17:45:00Z",
+      "last_updated": "2026-12-08T21:45:00Z",
       "location": "Potomac St between Gustine Ave and Roger St, south St. Louis City (Gravois Park / Dutchtown area)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division main repair and water service outage, Potomac St between Gustine Ave and Roger St",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
