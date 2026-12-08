@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "11:45 AM CT 12/8 four-lane run. Lane 1: probes 147964-147969 now populated (Kokomo IN, Uniontown, Dilliner/Mount Morris, Mount Lebanon, Duarte out of region; 147968 Joplin MO planned 12/9 added, Ring 3); 147970-147975 blank, so next run starts at 147970. stlwater outages 11:30 AM: Carter/N Euclid (ETR 2:34 PM), Madison N19th-20th, Cabanne (stale ETR) unchanged; new Potomac & Gustine main-repair order 11:10 AM (reopened). Lane 2: KFVS list unchanged (Missouri none; Millstone WD IL). Lane 3: no WashU alerts; emergency.washu.edu/washualerts errored. Lane 4: nothing; social platforms not surfaced. City Code Blue Level 2 cold 12/7-12/9 raises break risk. Gaps: MO DNR, MSD, Kirkwood, BJC, Cortex, MoDOT, TV homepages not reached.",
-    "open_count": 503,
-    "run_at": "2026-12-08T17:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County. MAW planned work in University City (147283, 9 AM-3 PM) and Richmond Heights (147577, 8 AM-3 PM) still posted, no status change, streets unpublished. Tao Tennis chilled-water repair window ended 12/7; completion unconfirmed (fire lane). MAW Eureka repairs (147956, ETR ~4:15 PM) active, impact none."
+    "note": "12:45 PM CT 12/8 four-lane run. Lane 1: probes 147970-147978 populated (147971 St. Louis County emergency repairs and 147975 Ladue planned 12/10 added; 147973 Peoria IL boil order added; Sacramento, Washington PA, Canonsburg, Scranton, Gary IN, Lowell IN out of region); 147979-147984 blank, so next run starts at 147979. stlwater table 12:30 PM: Carter/N Euclid (ETR 2:34 PM), Madison N19th-20th, Cabanne (stale ETR) unchanged; Sulphur/January, Gasconade, Partridge, Riverview, Loughborough dropped (kept monitoring). Lane 2: KFVS list Missouri none; Millstone WD IL only. Lane 3: no WashU alerts (emergency.washu.edu modified 12/3); OFMD notices non-water. Lane 4: nothing. Gaps: MSD, Kirkwood, MO DNR, BJC, Cortex, Forest Park, MoDOT, municipal pages not reached; TV pages cached early morning.",
+    "open_count": 506,
+    "run_at": "2026-12-08T18:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County. MAW planned work in University City (147283, 9 AM-3 PM) and Richmond Heights (147577, 8 AM-3 PM) still posted, no change, streets unpublished. New MAW St. Louis County emergency repairs (147971, from 11:45 AM, ~7 hr, location unpublished) and Ladue planned work Thu 12/10 (147975); impact none. Tao Tennis fire-lane closure completion still unconfirmed."
   },
   "incidents": [
     {
@@ -1517,6 +1517,24 @@
       ],
       "status": "resolved",
       "title": "Illinois American Water main break with boil order on restoration, Peoria, IL (alerts 146687, 146689)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 12:45 PM CT 12/8 (Lane 1 only, ID probe): main break from ~12:30 PM 12/8 with boil order to follow. ~150 mi NNE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-08T18:45:00Z",
+      "id": "ilaw-peoria-unlocated-20261208",
+      "last_updated": "2026-12-08T18:45:00Z",
+      "location": "Peoria, IL (Peoria County; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147973"
+      ],
+      "status": "open",
+      "title": "Illinois American Water main break with boil order to follow, Peoria, IL (alert 147973)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
     },
@@ -5107,6 +5125,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 12:45 PM CT 12/8 (Lane 1 only, alert page opened): planned work Thu 12/10, 9 AM to ~3 PM, weather permitting; no streets; no boil advisory. Ladue lies west of Clayton, near but not on West/South Campus corridors; streets unknown. Impact none at present. Action if desired: Facilities ask MAW for affected streets before 12/10. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-08T18:45:00Z",
+      "id": "maw-ladue-planned-20261210",
+      "last_updated": "2026-12-08T18:45:00Z",
+      "location": "Ladue, MO (St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147975"
+      ],
+      "status": "open",
+      "title": "Missouri American Water planned water system improvements, Ladue, Thu Dec 10 (alert 147975)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 4:40 PM CT 11/17 (Lane 1 only, ID probe): MAW alert 145479, main-break emergency repairs 11/17, restoration ~9:45 PM (wording ambiguous); no street, no start time; no boil advisory (MO DNR none in St. Louis City/County). Ladue borders Clayton; ~1-3 mi W of West Campus, Danforth and South Campus depending on location; pressure zone unknown; no WashU asset; not on a Ring 1 corridor as far as known. Impact none. Escalate if a street east of Lindbergh near Clayton Rd, Litzsinger, Warson or Brentwood Blvd is published, or a boil advisory is posted. No news or social corroboration (Lanes 2, 4). Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-17T22:40:00Z",
@@ -8462,6 +8498,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 12:45 PM CT 12/8 (Lane 1 only, ID probe): emergency main-break repairs from 11:45 AM 12/8, ~7 hr estimate (~6:45 PM); no street, municipality or boil advisory. Location unknown, so overlap with WashU-served mains cannot be ruled out but nothing points to Ring 1. Impact none pending location. Code Blue cold (12/7-12/9) raises break risk. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-08T18:45:00Z",
+      "id": "maw-stlouiscounty-unlocated-20261208b",
+      "last_updated": "2026-12-08T18:45:00Z",
+      "location": "St. Louis County, MO (municipality and streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147971"
+      ],
+      "status": "open",
+      "title": "Missouri American Water emergency main-break repairs, St. Louis County (alert 147971)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 4:40 PM CT 11/30 (Lane 1 only, ID probe): MAW alert 146949, main-break emergency repairs from 3:45 PM 11/30, ~6 hr estimate (~9:45 PM); discolored water, low or no pressure possible; no street; no boil advisory. ~7-8 mi SSW of South Campus and Danforth; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-30T22:40:00Z",
@@ -10595,11 +10649,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 3:45 PM CT 12/7 (Lane 1): no longer listed among active outages on stlwater.com (3 outages now listed); probably restored but the City does not confirm, so kept in monitoring, not resolved. Ring 2; no WashU asset; impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 12:45 PM CT 12/8 (Lane 1): no longer listed on the stlwater.com table (updated 12:30 PM 12/8); likely closed but not confirmed, so kept in monitoring. No WashU asset; impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-03T10:45:00Z",
       "id": "stlwater-stlouiscity-gasconade-sbroadway-20261203",
-      "last_updated": "2026-12-07T21:45:00Z",
+      "last_updated": "2026-12-08T18:45:00Z",
       "location": "Gasconade St between S Broadway and 1st St, St. Louis City (Marine Villa / Dutchtown area, south riverfront)",
       "ring": 2,
       "single_source": true,
@@ -11572,11 +11626,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 11:45 PM CT 12/6 (Lane 1): no longer listed in the outage or repair tables on the stlwater.com outages page (stamped 10:30 PM 12/6); likely complete, but completion not stated, so moved to monitoring, not resolved. Ring 2; no WashU asset served. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 12:45 PM CT 12/8 (Lane 1): no longer listed on the stlwater.com table (updated 12:30 PM 12/8); likely closed but not confirmed, so kept in monitoring. No WashU asset; impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-18T17:45:00Z",
       "id": "stlwater-stlouiscity-partridge-mclaran-20261118",
-      "last_updated": "2026-12-07T05:45:00Z",
+      "last_updated": "2026-12-08T18:45:00Z",
       "location": "Partridge Ave & McLaran Ave, St. Louis City (Walnut Park area, far north City)",
       "ring": 2,
       "single_source": true,
@@ -11755,11 +11809,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 1:45 PM CT 12/7 (Lane 1): no longer on the stlwater.com outages list (1:30 PM 12/7); probably restored, but no restoration notice, so kept in monitoring. South City; no WashU asset; impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 12:45 PM CT 12/8 (Lane 1): Loughborough row no longer listed on the stlwater.com table (updated 12:30 PM 12/8); likely closed but not confirmed, so kept in monitoring. No WashU asset; impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-05T16:45:00Z",
       "id": "stlwater-stlouiscity-riverdesperes-loughborough-20261205",
-      "last_updated": "2026-12-07T19:45:00Z",
+      "last_updated": "2026-12-08T18:45:00Z",
       "location": "River Des Peres Blvd between Loughborough Ave and Poinciana, St. Louis City (southwest City)",
       "ring": 2,
       "single_source": true,
@@ -11850,11 +11904,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 11:45 PM CT 12/6 (Lane 1): no longer listed in the outage or repair tables on the stlwater.com outages page (stamped 10:30 PM 12/6); likely complete, but completion not stated, so moved to monitoring, not resolved. North City, Ring 2; no WashU asset served. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 12:45 PM CT 12/8 (Lane 1): no longer listed on the stlwater.com table (updated 12:30 PM 12/8); likely closed but not confirmed, so kept in monitoring. No WashU asset; impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-20T03:40:00Z",
       "id": "stlwater-stlouiscity-riverview-nbroadway-20261119",
-      "last_updated": "2026-12-07T05:45:00Z",
+      "last_updated": "2026-12-08T18:45:00Z",
       "location": "Riverview Blvd & N Broadway, north St. Louis City (Baden / riverfront)",
       "ring": 2,
       "single_source": true,
@@ -12040,11 +12094,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 8:45 PM CT 12/7 (Lane 1, live outages page stamped 8:30 PM 12/7): Sulphur Ave (Sutherland-January) no longer on the outages list or recent work orders; restoration not stated, so moved to monitoring, not resolved. No boil advisory. ~2-2.5 mi from South Campus; no Ring 1 corridor. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 12:45 PM CT 12/8 (Lane 1): no longer listed on the stlwater.com outage/work-order table (updated 12:30 PM 12/8); likely closed but not confirmed, so kept in monitoring. No WashU asset; impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-07T19:45:00Z",
       "id": "stlwater-stlouiscity-sulphur-january-20261207",
-      "last_updated": "2026-12-08T02:45:00Z",
+      "last_updated": "2026-12-08T18:45:00Z",
       "location": "Sulphur Ave between Sutherland Ave and January Ave, south St. Louis City (Clifton Heights / Lindenwood Park area)",
       "ring": 2,
       "single_source": true,
