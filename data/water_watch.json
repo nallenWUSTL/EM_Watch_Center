@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:45 AM CT 12/8 four-lane run. Lane 1: MAW probes 147932-147947; new local alerts 147936 (St. Louis County, unlocated), 147937 Ballwin, 147938 Riverview, 147940 Ladue, all main breaks ~6 hr, no streets, no boil notices; others out of region; 147944-147947 blank, so next run starts at 147944. stlwater.com/outages copy still stamped 10:30 PM 12/7 (Cabanne and Madison only). Lane 2: KFVS list unchanged since 12/4; no new local news. Lane 3: WashU Emergency no active alerts; Med Campus facilities no water items; Tao Tennis notice still posted, completion unconfirmed. Lane 4: no social reports (low confidence). Gaps: MO DNR (server error), MSD, Kirkwood, BJC, Cortex, MoDOT not reached; amwater index returned no list.",
-    "open_count": 498,
-    "run_at": "2026-12-08T14:45:00Z",
-    "top_incident": "No new or changed incidents affecting WashU; no boil order in St. Louis City or County. New MAW Ladue main break 147940 (8:30 AM, ~6 hr, street unpublished) nearest new item. Tue 12/8: MAW planned work U City 9 AM-3 PM (147283) and Richmond Heights 8 AM-3 PM (147577); streets still unpublished."
+    "note": "9:45 AM CT 12/8 four-lane run. Lane 1: MAW probes 147944-147950 all out of region (Alexandria VA, Neosho MO, Davenport IA, New Albany IN, PA); 147951-147954 blank, so next run starts at 147951. stlwater outages page 9:30 AM 12/8: new Carter/N Euclid outage; Cabanne and Madison still listed; Sulphur Ave and Gasconade no longer listed (restoration not stated, left as is). Lane 2: KFVS list unchanged since 12/4; no local news. Lane 3: WashU Emergency no alerts; Tao Tennis notice still posted, completion unconfirmed; Bayer Lab steam outage 12/8 8 PM-12/9 2 PM (not water). Lane 4: no social reports; Reddit blocked. Gaps: MO DNR, MSD, Kirkwood, BJC, Cortex, MoDOT not reached.",
+    "open_count": 499,
+    "run_at": "2026-12-08T15:45:00Z",
+    "top_incident": "No new incidents affecting WashU; no boil order in St. Louis City or County. MAW planned work today in University City (147283, 9 AM-3 PM, main retirement) and Richmond Heights (147577, 8 AM-3 PM) still active, streets unpublished. New City Water outage Carter Ave N Euclid-Shreve (Ring 2, ETR 2:34 PM)."
   },
   "incidents": [
     {
@@ -10179,6 +10179,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 9:45 AM CT 12/8 (Lane 1 only, stlwater.com outages page stamped 9:30 AM 12/8): water off since 8:34 AM 12/8, ETR 2:34 PM 12/8; no boil advisory. Same block as the 11/18 outage (resolved 11/20); recurrence. ~3.5-4 mi NNE of Medical Campus; no WashU asset served; not a Ring 1 corridor. Impact none. Resolve when dropped from the outage table. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-08T15:45:00Z",
+      "id": "stlwater-stlouiscity-carter-neuclid-20261208",
+      "last_updated": "2026-12-08T15:45:00Z",
+      "location": "Carter Ave between N Euclid Ave and Shreve Ave, St. Louis City (north City)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outage, Carter Ave between N Euclid Ave and Shreve Ave",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Resolved 4:35 AM CT 11/20 (Lane 1): no longer listed on the City Water outage/repair table stamped 4:30 AM 11/20, which now shows only 7 rows; treated as restored per utility page (restoration not explicitly stated). No City boil advisory posted. Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-11-17T15:40:00Z",
@@ -12330,16 +12348,17 @@
       "affected_assets": [
         "Danforth Campus"
       ],
-      "assessment": "Updated 3:45 PM CT 12/7 (Lane 3): Facilities homepage still shows the Nov 25-Dec 7 notice with no completion or extension posted; scheduled window ended 3 PM today, completion unconfirmed. Chilled water, not potable. Impact possible (minor access/fire-lane). Action: Facilities confirm the fire lane west of Tao Tennis Courts has reopened. Owner: Facilities.",
+      "assessment": "Updated 9:45 AM CT 12/8 (Lane 3): Facilities news page still lists the Nov 25-Dec 7 notice unchanged, no completion or extension; window ended 3 PM 12/7. Chilled water, not potable. Impact possible (minor fire-lane/sidewalk access). Action: Facilities confirm the fire lane west of Tao Tennis Courts has reopened. Owner: Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-11-20T21:45:00Z",
       "id": "washufacilities-danforth-taotennis-chilledwater-20261120",
-      "last_updated": "2026-12-07T21:45:00Z",
+      "last_updated": "2026-12-08T15:45:00Z",
       "location": "Fire lane and sidewalk just west of the Tao Tennis Courts, Danforth Campus (no street or cross street published)",
       "ring": 1,
       "single_source": true,
       "sources": [
-        "https://facilities.wustl.edu/"
+        "https://facilities.wustl.edu/",
+        "https://facilities.wustl.edu/11-25-12-7-tao-tennis-courts-fire-lane-and-sidewalk-closure-for-chilled-water-leak-repair/"
       ],
       "status": "open",
       "title": "WashU Facilities chilled-water leak repair, fire lane and sidewalk closure west of Tao Tennis Courts (Danforth), Nov 25-Dec 7",
