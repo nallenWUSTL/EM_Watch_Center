@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "1:45 PM CT 12/8 four-lane run. Lane 1: probes 147979-147982 populated (147979 Gary IN lift, 147981 Mt Prospect IL lift, 147980 and 147982 added); 147983-147988 blank, so next run starts at 147983. stlwater table 1:30 PM: Carter/N Euclid still out (ETR 2:34 PM); Madison, Cabanne (stale ETR), Potomac/Gustine, Dekalb/Victor, RDP/Poinciana, W Norwood/Greer, Louisiana/Walsh, Kingsland Ct still listed; Darby/Penrose new. Lane 2: KFVS list Missouri none; Illinois Millstone WD only. Lane 3: no WashU water alerts (emergency.washu.edu modified 12/3); Medical Campus Archkey manhole work Dec 8-Jan 1 not described as water. Lane 4: nothing. Code Blue cold through 12/9. Gaps: MSD, Kirkwood, MO DNR, KSDK/FOX2/Post-Dispatch pages, BJC, Cortex, Forest Park, MoDOT not reached; amwater.com alerts list loaded empty.",
-    "open_count": 509,
-    "run_at": "2026-12-08T19:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County. New: MAW St. Louis County emergency repairs 147980 (from 1:30 PM, ~6 hr, location unpublished), MAW Bellefontaine Neighbors planned overnight 12/8-9 (147982), City outage Darby Ave Penrose-Dressell (north City, ETR 6:40 PM); impact none. MAW planned work in University City (147283) and Richmond Heights (147577) still posted; Tao Tennis fire-lane closure (window ended 12/7) completion still unconfirmed."
+    "note": "2:35 PM CT 12/8 four-lane run. Lane 1: ID probe 147983-147992 populated (147983/147984 Eureka added; others out of region incl. 147988 Whispering Hills IL lift, 147990 Gary IN lift); 147993-147997 blank, so next run starts at 147993. stlwater outage table (2:30 PM): Darby, Carter (ETR 2:34 PM, not yet cleared), Madison St, Cabanne (stale ETR) listed; repair-projects table not itemized. MO DNR none in St. Louis City/County. Lane 2: KFVS Missouri none; Illinois Millstone WD only; Olive Blvd Creve Coeur reopening still unconfirmed. Lane 3: no WashU water alerts (stored copies only through ~6:30 AM); Tao Tennis chilled-water completion still unconfirmed; Bayer Lab steam outage 8 PM 12/8-2 PM 12/9 (not water). Lane 4: nothing; Reddit blocked. Code Blue cold through 12/9. Gaps: MSD, Kirkwood, KMOV, Post-Dispatch, STLPR, BJC, Cortex, Forest Park, MoDOT not reached; amwater.com alerts list loaded empty.",
+    "open_count": 510,
+    "run_at": "2026-12-08T20:35:00Z",
+    "top_incident": "No boil order in St. Louis City or County. New: MAW Eureka emergency repairs 147984 (from 1:45 PM, ~5 hr, street unpublished; Tyson on own well); impact none. No new Ring 1 incidents. MAW planned work in University City (147283) and Richmond Heights (147577) still posted with no completion notice; Clayton and University City stale MAW breaks remain open at possible impact."
   },
   "incidents": [
     {
@@ -3460,6 +3460,25 @@
       "status": "open",
       "title": "Missouri American Water investigation then emergency repairs, Eureka (alerts 147954, 147956)",
       "utility": "Missouri American Water (state not printed; probable)",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 2:35 PM CT 12/8 (Lane 1 only, ID probe): 147983 investigation of possible low/no pressure (no state, streets or times) and 147984 emergency main-break repairs from 1:45 PM 12/8, ~5 hr estimate (~6:45 PM); discolored water, low or no pressure possible; no boil advisory. Separate IDs from tracked 147954/147956 earlier today; may be related. Tyson Research Center is in the Eureka area but on its own well; watch only for access-road closures. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-08T20:35:00Z",
+      "id": "maw-eureka-unlocated-20261208b",
+      "last_updated": "2026-12-08T20:35:00Z",
+      "location": "Eureka, MO (far SW St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147983",
+        "https://alertsdetail.awapps.com/alert/147984"
+      ],
+      "status": "open",
+      "title": "Missouri American Water emergency repairs, Eureka — investigation then main break (alerts 147983, 147984)",
+      "utility": "Missouri American Water",
       "washu_impact": "none"
     },
     {
