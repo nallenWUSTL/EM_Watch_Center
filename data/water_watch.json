@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "3:45 PM CT 12/8 four-lane run. Lane 1: ID probe 147993-148002 populated (148000-148002 St. Louis region; 147993-147999 out of region); 148003-148007 blank, so next run starts at 148003. stlwater table (3:30 PM): Carter still listed past 2:34 PM ETR; Darby, Madison, Cabanne unchanged; Potomac now work orders only (moved to monitoring); new Itaska & Kingwood work order. Ladue 147940 past ETR, still posted. MO DNR page failed; MSD not checked. Lane 2: KFVS Missouri none, Illinois Millstone WD only; Olive Blvd Creve Coeur reopening still unconfirmed; undated KSDK Hyde Park (13th & Branch) low-pressure story not dated, treated as old. Lane 3: no WashU water alerts (cached pages ~2:30-6:30 AM); Tao Tennis completion unconfirmed; Med Campus Archkey manhole work 12/8-1/1 (not stated as water). Lane 4: nothing; Reddit blocked.",
-    "open_count": 514,
-    "run_at": "2026-12-08T21:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County. New: MAW St. Louis County emergency break 148000 (3:15 PM, ~8 hr, location unpublished), investigation 148001, Florissant break 148002; City work order Itaska & Kingwood. All impact none. MAW planned work in University City (147283) and Richmond Heights (147577) windows ended 3 PM, alerts still posted with no completion; impact possible (low). No new Ring 1 incidents."
+    "note": "4:45 PM CT 12/8 four-lane run. Lane 1: ID probe 148003-148007 populated (148006 Ladue planned, 148007 St. Louis County break; 148003-148005 IA/WV/PA); 148008-148012 blank, so next run starts at 148008. 147940 Ladue, 147283, 147577 no completion text. stlwater fetch returned a stale cached copy (10:30 PM 12/7), so no City items changed status this run. MAW boil page fetch failed; MO DNR, MSD, Kirkwood not checked. Lane 2: KFVS Missouri none, Illinois Millstone WD only (modified 16:10 UTC 12/8); Olive Blvd reopening still unconfirmed; undated KSDK Olive Blvd Questover-Tempo story set aside. Lane 3: no WashU water alerts; Tao Tennis completion still unconfirmed; non-water: Bayer Lab steam outage 8 PM 12/8-2 PM 12/9. Lane 4: nothing dated 12/7-8; two undated KSDK items (St. Louis low-pressure 'Tuesday night' with lifted boil advisory; lifted emergency boil advisory for Clayton/Creve Coeur/U City/Overland/Olivette) could not be opened or dated, treated as unverified and not ingested. Code Blue cold 12/7-12/9.",
+    "open_count": 515,
+    "run_at": "2026-12-08T22:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County. New: MAW St. Louis County emergency break 148007 (3:15 PM, ~8 hr, location unpublished; possibly duplicate of 148000), impact none; Ladue 12/10 planned work reissued as 148006. No new Ring 1 incidents. U City (147283) and Richmond Heights (147577) planned-work alerts still posted with no completion; impact possible (low)."
   },
   "incidents": [
     {
@@ -5181,16 +5181,17 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 12:45 PM CT 12/8 (Lane 1 only, alert page opened): planned work Thu 12/10, 9 AM to ~3 PM, weather permitting; no streets; no boil advisory. Ladue lies west of Clayton, near but not on West/South Campus corridors; streets unknown. Impact none at present. Action if desired: Facilities ask MAW for affected streets before 12/10. Owner: Emergency Management (track only).",
+      "assessment": "Updated 4:45 PM CT 12/8 (Lane 1, ID probe): MAW posted alert 148006, Ladue 'cut and cap' planned work Thu 12/10, 9 AM to ~3 PM, weather permitting; no streets; no boil advisory. Treated as a reissue or detail of 147975 (not confirmed). Ladue lies west of Clayton, near but not on West/South Campus corridors. Impact none at present. Action if desired: Facilities ask MAW for affected streets before 12/10. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-08T18:45:00Z",
       "id": "maw-ladue-planned-20261210",
-      "last_updated": "2026-12-08T18:45:00Z",
+      "last_updated": "2026-12-08T22:45:00Z",
       "location": "Ladue, MO (St. Louis County; streets not published)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/147975"
+        "https://alertsdetail.awapps.com/alert/147975",
+        "https://alertsdetail.awapps.com/alert/148006"
       ],
       "status": "open",
       "title": "Missouri American Water planned water system improvements, Ladue, Thu Dec 10 (alert 147975)",
@@ -8621,6 +8622,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water emergency main-break repairs, St. Louis County (alert 148000)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 4:45 PM CT 12/8 (Lane 1 only, ID probe): emergency main-break repairs from 3:15 PM 12/8, ~8 hr estimate (~11:15 PM); no streets, municipality or boil advisory; end field blank. Same start time as tracked 148000, possibly a duplicate posting (not confirmed). Location unknown, so no WashU asset tied; no Ring 1 corridor named. No news or social corroboration (Lanes 2-4). Impact none. Code Blue cold through 12/9 raises break risk. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-08T22:45:00Z",
+      "id": "maw-stlouiscounty-unlocated-20261208e",
+      "last_updated": "2026-12-08T22:45:00Z",
+      "location": "St. Louis County, MO (municipality and streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148007"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, St. Louis County — emergency repairs (alert 148007)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
