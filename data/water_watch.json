@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "10:45 AM CT 12/8 four-lane run. Lane 1: MAW probes 147951-147963 (147954/147956 Eureka new; 147952 Tolono IL boil order; 147962/147963 Urbana lift; rest out of region); 147964-147967 blank, so next run starts at 147964. stlwater outages page 10:30 AM: only Carter/N Euclid, Madison/N19th-20th, Cabanne (ETR long passed); six other rows dropped, restoration not stated, left as monitoring. Undated stlwater.com ?p=9725 boil page judged stale (Aug 17 advisory). Lane 2: KFVS list adds Millstone WD, Pope County IL; Missouri none. Lane 3: no WashU alerts; Medical Campus Scott Ave closure 12/9 (crane, not water). Lane 4: nothing; Reddit and Nextdoor blocked. Gaps: MO DNR, MSD, Kirkwood, BJC, Cortex, MoDOT not reached; MAW alerts index cached/empty.",
-    "open_count": 502,
-    "run_at": "2026-12-08T16:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County. MAW planned work today in University City (147283, 9 AM-3 PM) and Richmond Heights (147577, 8 AM-3 PM) still active, streets unpublished. Tao Tennis chilled-water repair window ended 12/7; completion unconfirmed (fire lane). New MAW Eureka repairs (147956, ETR ~4:15 PM), impact none."
+    "note": "11:45 AM CT 12/8 four-lane run. Lane 1: probes 147964-147969 now populated (Kokomo IN, Uniontown, Dilliner/Mount Morris, Mount Lebanon, Duarte out of region; 147968 Joplin MO planned 12/9 added, Ring 3); 147970-147975 blank, so next run starts at 147970. stlwater outages 11:30 AM: Carter/N Euclid (ETR 2:34 PM), Madison N19th-20th, Cabanne (stale ETR) unchanged; new Potomac & Gustine main-repair order 11:10 AM (reopened). Lane 2: KFVS list unchanged (Missouri none; Millstone WD IL). Lane 3: no WashU alerts; emergency.washu.edu/washualerts errored. Lane 4: nothing; social platforms not surfaced. City Code Blue Level 2 cold 12/7-12/9 raises break risk. Gaps: MO DNR, MSD, Kirkwood, BJC, Cortex, MoDOT, TV homepages not reached.",
+    "open_count": 503,
+    "run_at": "2026-12-08T17:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County. MAW planned work in University City (147283, 9 AM-3 PM) and Richmond Heights (147577, 8 AM-3 PM) still posted, no status change, streets unpublished. Tao Tennis chilled-water repair window ended 12/7; completion unconfirmed (fire lane). MAW Eureka repairs (147956, ETR ~4:15 PM) active, impact none."
   },
   "incidents": [
     {
@@ -4809,6 +4809,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water planned water system improvements, Joplin, MO, Wed Dec 2 (alert 147116)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 11:45 AM CT 12/8 (Lane 1 only, ID probe): planned improvements Wed 12/9, 9 AM-3 PM, weather permitting; no streets; no boil order. ~250 mi SW; separate system; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-08T17:45:00Z",
+      "id": "maw-joplin-planned-20261209",
+      "last_updated": "2026-12-08T17:45:00Z",
+      "location": "Joplin, MO (Jasper County, SW Missouri; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147968"
+      ],
+      "status": "open",
+      "title": "Missouri American Water planned water system improvements, Joplin, MO, Wed Dec 9 (alert 147968)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -11645,20 +11663,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 10:45 PM CT 12/7 (Lane 4 only, outages page stamped 10:30 PM 12/7): Potomac (Gustine-Roger) no longer listed among current outages, ahead of its 9:41 AM 12/8 ETR; restoration not stated, so moved to monitoring, not resolved. Lane 1 could not load the page this run. No boil advisory. ~3.5-5 mi SE of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:45 AM CT 12/8 (Lane 1, stlwater.com outages page stamped 11:30 AM 12/8): a new main-repair work order at Potomac St & Gustine Ave started 11:10 AM 12/8, alongside the 12/7 11:54 AM order; likely a repeat or continued repair. No water-off listing, ETR or boil advisory. South City, ~4-5 mi SE of Medical Campus; no WashU asset; not a Ring 1 corridor. Impact none. Code Blue cold (12/7-12/9) raises break risk. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-07T20:45:00Z",
       "id": "stlwater-stlouiscity-potomac-gustine-20261207",
-      "last_updated": "2026-12-08T04:45:00Z",
+      "last_updated": "2026-12-08T17:45:00Z",
       "location": "Potomac St between Gustine Ave and Roger St, south St. Louis City (Gravois Park / Dutchtown area)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages.php",
-        "https://www.stlwater.com/outages/?r=1207",
-        "https://www.stlwater.com/outages/"
+        "https://www.stlwater.com/outages.php"
       ],
-      "status": "monitoring",
+      "status": "open",
       "title": "City Water Division main repair and water service outage, Potomac St between Gustine Ave and Roger St",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
