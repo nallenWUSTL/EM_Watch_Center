@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "5:45 PM CT 12/7 four-lane run. stlwater.com live 5:30 PM (3 outages; no new repair orders after 2:36 PM). MAW IDs probed 147903-147910; 147903 (WV) and 147904 (PA, probable) live, out of area; 147905-147910 blank; highest live 147904; next probe from 147905. KFVS list unchanged since 12/4 (none). Facilities: new scheduled Bayer Lab steam outage 8 PM 12/8-2 PM 12/9 (not water). Search surfaced Jan 2026 cold-break stories (Linden/Pershing U City), excluded as stale. Not reached: MAW index (no content), MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT, live X/Reddit/Facebook.",
+    "note": "6:45 PM CT 12/7 four-lane run. stlwater.com outages only cached (10:30 PM 12/6), so City list not re-verified; prior 5:30 PM list carried unchanged. MAW IDs: 147905 Coarsegold CA (out of area); 147906-147910 and 147912 blank; 147911, 147913+ not reached; next probe from 147906. KFVS list unchanged since 12/4 (none). WashU Emergency site no active alerts. Unverified lead: Post-Dispatch story on several County main breaks in freezing temps (paywalled, undated; likely the tracked MAW breaks). KSDK Ferguson/Haplin Dr break story undated, not opened. Not reached: MSD, Kirkwood, MO DNR (table did not load), BJC, Cortex, MoDOT, fox2now (blocked), live X/Reddit/Facebook.",
     "open_count": 493,
-    "run_at": "2026-12-07T23:45:00Z",
-    "top_incident": "No new or changed incidents affecting WashU; no boil order in St. Louis City or County. City outages unchanged (stlwater.com 5:30 PM): Sulphur Ave (ETR 12:12 AM 12/8), Madison St N 19th-20th, Cabanne Ave Academy-Kingshighway (stale 12/2 ETR, ~1.5-2 mi N of Medical Campus). MAW Eureka 147900 and Florissant 147902 still active (~10:30 PM ETR). Tomorrow 12/8: MAW planned work U City 9 AM-3 PM (147283) and Richmond Heights 8 AM-3 PM (147577), streets unpublished. Tao Tennis chilled-water window ended 3 PM 12/7, completion unconfirmed."
+    "run_at": "2026-12-08T00:45:00Z",
+    "top_incident": "No new or changed incidents affecting WashU; no boil order in St. Louis City or County. Tracked MAW alerts re-verified still posted: Eureka 147900 and Florissant 147902 (~10:30 PM ETR), U City 147596 (now worded as investigation, no streets). Tomorrow 12/8: MAW planned work U City 9 AM-3 PM (147283) and Richmond Heights 8 AM-3 PM (147577), streets still unpublished. Tao Tennis chilled-water closure window ended 3 PM 12/7, completion unconfirmed."
   },
   "incidents": [
     {
