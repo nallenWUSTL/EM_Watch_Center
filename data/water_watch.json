@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "7:45 PM CT 12/7 four-lane run. stlwater.com/outages live via cache-buster (?r=1207), updated 7:30 PM. Several City items dropped off the outages page (River Des Peres at Loughborough and Poinciana, Gasconade/S Broadway, Riverview/N Broadway, Partridge/McLaran, Prairie/MLK and S Grand/Russell hydrants); restoration not stated, so left at monitoring. MAW 147900 Eureka and 147902 Florissant still posted (~10:30 PM ETR). MAW ID probe: 147901 IN, 147903 WV, 147904 Collier Twp, 147905 CA; 147911, 147913-147916, 147918, 147920, 147925 blank; next probe from 147917. Tao Tennis chilled-water window ended 3 PM 12/7 and Danforth multi-building chilled-water window ended 12/4 5 PM, completion unconfirmed for both. Not water: Bayer Lab steam outage 12/8 8 PM to 12/9 2 PM. Unverified leads: Post-Dispatch County breaks story (paywalled, undated); KSDK Ferguson Halpin Dr story (undated, did not load). Not reached: MSD, MO DNR, Reddit (blocked), X/Facebook live.",
+    "note": "8:45 PM CT 12/7 four-lane run. stlwater.com/outages live (?r=1207b), stamped 8:30 PM: Potomac (Gustine-Roger) still out, ETR 9:41 AM 12/8; Madison (N 19th-20th) still out, no ETR; Cabanne/Academy still listed (ETR 12/2, stale); MLK/N 20th valve and Dekalb/Victor now work orders only; Sulphur/January dropped. City advisories section empty. GAP: MAW alert pages (alertsdetail.awapps.com) returned empty shells and amwater.com alerts page was a stale cache, so no MAW alerts verified this run (147283, 147577, 147900, 147902 status unknown); next probe from 147917 again. KFVS Heartland list (updated 12/4) shows none for MO/IL/KY. Facilities pages were cached copies (Tao Tennis notice still posted, completion unconfirmed). Undated KSDK leads not opened (ksdk.com blocked): MRH School District closed due to boil order; St. Louis County boil advisory; Ferguson Halpin Dr break. Not reached: KSDK, Post-Dispatch, Reddit, X, MSD, MO DNR.",
     "open_count": 493,
-    "run_at": "2026-12-08T01:45:00Z",
-    "top_incident": "No new incidents affecting WashU; no boil order in St. Louis City or County. Only change: City Water outage on Potomac St (Gustine-Roger), out since 5:41 PM, ETR 9:41 AM 12/8, Ring 2, impact none. Tomorrow 12/8: MAW planned work U City 9 AM-3 PM (147283) and Richmond Heights 8 AM-3 PM (147577), streets still unpublished."
+    "run_at": "2026-12-08T02:45:00Z",
+    "top_incident": "No new incidents affecting WashU; no boil order in St. Louis City or County. Only change: City Water Sulphur Ave (Sutherland-January) outage dropped off the outages list, moved to monitoring (Ring 2, impact none). Tue 12/8: MAW planned work U City 9 AM-3 PM (147283) and Richmond Heights 8 AM-3 PM (147577), streets still unpublished."
   },
   "incidents": [
     {
@@ -11856,18 +11856,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 1:45 PM CT 12/7 (Lane 1 only): out of service 12:12 PM 12/7, ETR 12:12 AM 12/8; no boil advisory. ~2-2.5 mi from South Campus, ~3 mi from Medical Campus; separate local main; no Ring 1 corridor. Impact none. Resolve when dropped from outages list with restoration. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 PM CT 12/7 (Lane 1, live outages page stamped 8:30 PM 12/7): Sulphur Ave (Sutherland-January) no longer on the outages list or recent work orders; restoration not stated, so moved to monitoring, not resolved. No boil advisory. ~2-2.5 mi from South Campus; no Ring 1 corridor. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-07T19:45:00Z",
       "id": "stlwater-stlouiscity-sulphur-january-20261207",
-      "last_updated": "2026-12-07T19:45:00Z",
+      "last_updated": "2026-12-08T02:45:00Z",
       "location": "Sulphur Ave between Sutherland Ave and January Ave, south St. Louis City (Clifton Heights / Lindenwood Park area)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages.php",
+        "https://www.stlwater.com/outages?r=1207b"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division water service outage, Sulphur Ave & January Ave (Sutherland to January)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
