@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "10:45 PM CT 12/7 four-lane run. stlwater.com/outages (stamped 10:30 PM, Lane 4): Potomac (Gustine-Roger), MLK/N 20th valve and Dekalb/Victor dropped from list, moved to monitoring; Madison (N 19th-20th) still out, no ETR; Cabanne/Academy still listed (ETR 12/2, likely stale). Lane 1 got site-side errors on stlwater.com. MAW ID probe 147910-147920: 147910 is Blue Bell (PA), others blank; no new Missouri alerts. Lane 3: emergency.washu.edu no active alerts; Facilities Tao Tennis notice still unclosed; non-water Bayer Lab steam outage 12/8 8 PM-12/9 2 PM noted. Lane 2: no Dec 6-7 news items; KSDK Ferguson/Haplin Dr break lead undated and unopened. KFVS list (12/4) none for MO. Gaps: MAW alerts index empty shell; MO DNR boil page server error; MSD robots blocked; Kirkwood stale; Post-Dispatch paywalled.",
+    "note": "11:45 PM CT 12/7 four-lane run. Lane 1: MAW ID probe 147901-147917, highest live 147912, none in Missouri (IN, WV, PA, CA, VA, IL Peoria); next run start at 147913. MAW index empty shell; MAW boil page site error. stlwater.com/outages (10:30 PM): Madison N 19th-20th still out, no ETR; Cabanne/Academy still listed (ETR 12/2, stale); Sulphur/January aged off list (not confirmed closed); River Des Peres entry now shows Poinciana cross street (likely same job). MAW 147900 Eureka, 147902 Florissant active; Clayton 147388, U City 147465/147596 still posted, likely stale. Lane 2: no Dec 7-8 news; Olive Blvd KSDK story undated, no completion; KFVS list (12/4) none to report. Lane 3: WashU Alert no active alerts; Tao Tennis notice window ended 12/7 but unclosed; Danforth chilled-water notice window 12/2-4, no closure notice; non-water: Bayer Lab steam outage 12/8 8 PM-12/9 2 PM, Med Campus Archkey manhole work weekdays 12/7-1/1. Lane 4: no social-only reports. Gaps: MSD, Kirkwood, MO DNR not reached; several institutional pages cached 7-22 hr old. No incident records changed this run.",
     "open_count": 493,
-    "run_at": "2026-12-08T04:45:00Z",
-    "top_incident": "No new or changed incidents affecting WashU; no boil order in St. Louis City or County. Tue 12/8: MAW planned work U City 9 AM-3 PM (147283) and Richmond Heights 8 AM-3 PM (147577), streets still unpublished; no WashU notice references either."
+    "run_at": "2026-12-08T05:45:00Z",
+    "top_incident": "No new or changed incidents affecting WashU; no boil order in St. Louis City or County. Tue 12/8: MAW planned work U City 9 AM-3 PM (147283) and Richmond Heights 8 AM-3 PM (147577), streets still unpublished; no WashU, U City or Richmond Heights notice names streets."
   },
   "incidents": [
     {
