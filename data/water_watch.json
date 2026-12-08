@@ -1,9 +1,9 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "4:45 AM CT 12/8 four-lane run. Lane 1: stlwater.com/outages (page updated 10:30 PM 12/7) lists only Madison St N 19th-20th (from 11:05 AM 12/7, no ETR) and Cabanne Ave Academy-Kingshighway (stale 12/2 ETR); other tracked City entries absent from this cached copy, not closed pending confirmation. MAW IDs 147913/147914/147918/147925 empty; highest live still 147912. Lane 2: no Dec 7-8 St. Louis news; KFVS list (12/4) none for MO; MO DNR list did not render; KSDK Ferguson/Halpin Dr break story found but undated and unopenable, kept off tracker. Lane 3: WashU Emergency no active alerts; Tao Tennis chilled-water closure window ended 12/7 with no close-out notice; Danforth multi-building chilled-water window ended 12/4 with no close-out notice; non-water: Medical Campus manhole work 12/8-1/1 (utility unnamed), Bayer Lab steam shutdown 12/8 8 PM-12/9 2 PM. Lane 4: no social reports; FOX 2 north St. Louis video still undated, judged old. Gaps: MSD, Kirkwood, MO DNR, BJC, Cortex, Forest Park, MoDOT not reached. No incident records changed this run.",
-    "open_count": 493,
-    "run_at": "2026-12-08T10:45:00Z",
+    "note": "5:45 AM CT 12/8 four-lane run. Lane 1: stlwater.com/outages copy still the 10:30 PM 12/7 snapshot listing only Madison St N 19th-20th and Cabanne Ave Academy-Kingshighway; other tracked City entries absent but not closed (same stale copy as prior run). New MAW ID 147926 'Saint Albans' investigation, state unprinted, added Ring 3; empty IDs 147919-147922, 147927-147930, 147932, 147935; 147923/147924/147931/147933/147934 untested. Lane 2: KFVS list (12/4) none for MO/IL; U City alerts only leaf collection; nothing dated Dec 7-8. Lane 3: WashU Emergency no active alerts; Tao Tennis chilled-water notice still listed 11/25-12/7 without close-out; Danforth multi-building chilled-water notice no longer posted, close-out unconfirmed. Lane 4: no social reports. Gaps: MSD, Kirkwood, MO DNR, BJC, Cortex, Forest Park, MoDOT not reached; several fetches were cached copies.",
+    "open_count": 494,
+    "run_at": "2026-12-08T11:45:00Z",
     "top_incident": "No new or changed incidents affecting WashU; no boil order in St. Louis City or County. Tue 12/8: MAW planned work U City 9 AM-3 PM (147283) and Richmond Heights 8 AM-3 PM (147577); streets still unpublished."
   },
   "incidents": [
@@ -59,6 +59,24 @@
       "status": "open",
       "title": "American Water booster station investigation, Riverside Estates (alert 147608)",
       "utility": "American Water (state subsidiary not printed)",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 5:45 AM CT 12/8 (Lane 1 only, ID probe): alert 147926, investigation of a possible service issue, low or no pressure possible; no streets, times or boil order. If St. Albans, MO: ~25 mi W of Danforth, ~10 mi NW of Tyson (Tyson on own well); separate from any WashU-serving system. Impact none. Confirm location; resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-08T11:45:00Z",
+      "id": "aw-saintalbans-investigation-20261208",
+      "last_updated": "2026-12-08T11:45:00Z",
+      "location": "Saint Albans (state not printed; possibly St. Albans, Franklin County, MO, or St. Albans, WV; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/147926"
+      ],
+      "status": "open",
+      "title": "American Water service investigation, Saint Albans — possible low/no pressure (alert 147926)",
+      "utility": "American Water (state subsidiary not printed; possibly Missouri American Water)",
       "washu_impact": "none"
     },
     {
