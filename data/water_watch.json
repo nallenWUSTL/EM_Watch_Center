@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:45 PM CT 12/7 four-lane run. stlwater.com/outages live (?r=1207b), stamped 8:30 PM: Potomac (Gustine-Roger) still out, ETR 9:41 AM 12/8; Madison (N 19th-20th) still out, no ETR; Cabanne/Academy still listed (ETR 12/2, stale); MLK/N 20th valve and Dekalb/Victor now work orders only; Sulphur/January dropped. City advisories section empty. GAP: MAW alert pages (alertsdetail.awapps.com) returned empty shells and amwater.com alerts page was a stale cache, so no MAW alerts verified this run (147283, 147577, 147900, 147902 status unknown); next probe from 147917 again. KFVS Heartland list (updated 12/4) shows none for MO/IL/KY. Facilities pages were cached copies (Tao Tennis notice still posted, completion unconfirmed). Undated KSDK leads not opened (ksdk.com blocked): MRH School District closed due to boil order; St. Louis County boil advisory; Ferguson Halpin Dr break. Not reached: KSDK, Post-Dispatch, Reddit, X, MSD, MO DNR.",
+    "note": "9:45 PM CT 12/7 four-lane run. stlwater.com/outages live (?r=1207c), stamped 9:30 PM: Potomac (Gustine-Roger) out, ETR 9:41 AM 12/8; Madison (N 19th-20th) out, no ETR; Cabanne/Academy still listed (ETR 12/2, likely stale); work orders unchanged; no city boil advisory. MAW: 147900 Eureka and 147902 Florissant still posted, repairs under way (~6 hr from 4:30 PM); ID probe 147901-147920 found no new Missouri alerts (newest live ~147910, all out of state). Tao Tennis fire-lane notice window ended 12/7, completion still unposted. Older KSDK leads (MRH boil order, St. Louis County boil advisory, Ferguson break) confirmed as 2019/2025/early-2026 stories, dropped. KFVS list (12/4) none for MO/IL/KY. Gaps: MAW alerts index empty shell; MO DNR boil page server error; MSD, Kirkwood, BJC, Cortex, MoDOT not checked; X/Nextdoor/Reddit poorly indexed.",
     "open_count": 493,
-    "run_at": "2026-12-08T02:45:00Z",
-    "top_incident": "No new incidents affecting WashU; no boil order in St. Louis City or County. Only change: City Water Sulphur Ave (Sutherland-January) outage dropped off the outages list, moved to monitoring (Ring 2, impact none). Tue 12/8: MAW planned work U City 9 AM-3 PM (147283) and Richmond Heights 8 AM-3 PM (147577), streets still unpublished."
+    "run_at": "2026-12-08T03:45:00Z",
+    "top_incident": "No new or changed incidents affecting WashU; no boil order in St. Louis City or County. Tue 12/8: MAW planned work U City 9 AM-3 PM (147283) and Richmond Heights 8 AM-3 PM (147577), streets still unpublished."
   },
   "incidents": [
     {
