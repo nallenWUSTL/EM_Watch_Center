@@ -1,0 +1,223 @@
+{
+  "bluf": "Posture Normal. No NWS product, no threat naming WashU, no outage at a WashU asset. Top item: flu rising early and fast in Missouri as finals begin Dec 10; push stay-home and make-up-exam messaging today. Two lanes flagged hoax/swatting risk for finals and the Dec 13 Brown shooting anniversary; ready WUPD and WashU Alert templates before Thursday. Federal funding lapses Fri Dec 11 10:59 PM CT absent a deal; Sat Dec 12 warm and windy on dry fuels near Tyson.",
+  "briefing_url": "https://claude.ai/artifact/JQXitQgrJbtV8fNWoZRmkG",
+  "date": "2026-12-08",
+  "dissents": [
+    {
+      "note": "Moved to Today; Sev 3 rejected, Sev 2 stands.",
+      "title": "Grove shooting underrated (Red Team)",
+      "verdict": "Adopted in part"
+    },
+    {
+      "note": "Added as This week item; single-source, Medium confidence.",
+      "title": "RedWire research-data extortion underrated (Red Team)",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Health lane has dated Dec 7 and CDC week 47 data; no local advisory, Sev 2.",
+      "title": "Respiratory surge overrated (Red Team)",
+      "verdict": "Rejected"
+    },
+    {
+      "note": "Supervisor confirmed Dec 7 source naming the Friday deadline.",
+      "title": "Federal shutdown overrated (Red Team)",
+      "verdict": "Rejected"
+    },
+    {
+      "note": "Merged with Public Safety anniversary item; convergence moved it to Today.",
+      "title": "Hoax gunman call during finals (Red Team scenario)",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "No BJC capacity source; Low confidence.",
+      "title": "Medical Campus ED surge (Health lane inference)",
+      "verdict": "Carried"
+    }
+  ],
+  "lanes_quiet": [
+    1,
+    3,
+    4,
+    5
+  ],
+  "lookahead": [
+    {
+      "date": "2026-12-08",
+      "dow": "Tue",
+      "loads": [
+        "Reading day 1",
+        "WBB vs Greenville 7 PM Field House",
+        "Blues vs Colorado 7 PM (Ring 2)"
+      ],
+      "stacked": true,
+      "wx": "Sunny, 52/29F"
+    },
+    {
+      "date": "2026-12-09",
+      "dow": "Wed",
+      "loads": [
+        "Reading day 2",
+        "Ameren PSC hearing"
+      ],
+      "stacked": false,
+      "wx": "Mostly sunny, 53/33F, brisk late"
+    },
+    {
+      "date": "2026-12-10",
+      "dow": "Thu",
+      "loads": [
+        "Finals begin",
+        "Zoo Wild Lights"
+      ],
+      "stacked": false,
+      "wx": "40% AM light rain, 46/28F, gusts 24 mph"
+    },
+    {
+      "date": "2026-12-11",
+      "dow": "Fri",
+      "loads": [
+        "Finals",
+        "Federal funding deadline 10:59 PM CT",
+        "Wild Lights"
+      ],
+      "stacked": false,
+      "wx": "Sunny, 54/37F"
+    },
+    {
+      "date": "2026-12-12",
+      "dow": "Sat",
+      "loads": [
+        "Finals",
+        "Frostbite 3K/12K Forest Park 8-11 AM",
+        "SLAM Winter Celebrations",
+        "Wild Lights",
+        "Possible federal lapse",
+        "Tyson fire-weather watch"
+      ],
+      "stacked": true,
+      "wx": "Warm, windy 59F; front at night, 40% rain"
+    },
+    {
+      "date": "2026-12-13",
+      "dow": "Sun",
+      "loads": [
+        "Finals",
+        "Brown shooting anniversary",
+        "SLAM; Wild Lights",
+        "Blues vs Tampa Bay 7 PM (Ring 2)",
+        "Bridal expo America's Center"
+      ],
+      "stacked": true,
+      "wx": "20% rain, 46/27F"
+    },
+    {
+      "date": "2026-12-14",
+      "dow": "Mon",
+      "loads": [
+        "Finals"
+      ],
+      "stacked": false,
+      "wx": "Mostly sunny, 45F"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "watch",
+      "summary": "No NWS products. Sat Dec 12 warm, windy, front at night; fire-weather concern at Tyson, crane wind at 6200 Forsyth. Thu AM light rain. Code Blue status tonight unconfirmed."
+    },
+    {
+      "name": "Life-safety threats",
+      "pir": 2,
+      "status": "watch",
+      "summary": "No threat naming WashU, no WashU Alert in 72 h. Grove homicide Dec 5 near Medical Campus. Hoax/swatting risk for finals and Dec 13 anniversary."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "active",
+      "summary": "Early, steep flu rise in Missouri (H1N1). No local advisory, outbreak or diversion. Likely ED respiratory load rise at BJC (inferred, low confidence)."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "watch",
+      "summary": "No outage at WashU assets. RedWire research-data extortion vs academic medical centers (single-source). KEV: Azure APIM, PingIDM. Blue Line truncated to Forest Park-DeBaliviere through Dec 23; Page lane closure."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "quiet",
+      "summary": "Reading days Dec 8-9, finals Dec 10-16. No Ring 1 event over 5,000. Stacked: Dec 8, 12, 13 (minor). 6200 Forsyth now opening early 2027."
+    },
+    {
+      "name": "Policy, legal, funding",
+      "pir": 6,
+      "status": "watch",
+      "summary": "Federal CR expires Fri Dec 11 10:59 PM CT; no deal as of Dec 7. FEMA PA $2.6M to St. Louis City for 2025 tornado. No SEMA, Clery or Missouri weapons-law change."
+    }
+  ],
+  "posture": "Normal",
+  "published_at": "2026-12-08T11:57:46Z",
+  "run_note": "Charter read (rev 10). All seven lanes reported. Sev 4 evidence re-verified. NWS alerts API, SPC, river gauges, CISA alert page, Ameren/Spire maps and several health pages unreachable or stale; Code Blue status for tonight unconfirmed.",
+  "title": "WashU EM Daily Intelligence Briefing, December 8, 2026",
+  "today_items": [
+    {
+      "action": "Pre-finals messaging: stay home when sick, make-up exam flexibility, vaccine access, hygiene; confirm Habif tests and antivirals.",
+      "confidence": "Medium",
+      "likelihood": "Occurring",
+      "owner": "Student Affairs (Habif), Provost, Communications",
+      "pir": 3,
+      "rank": 1,
+      "severity": 2,
+      "source": "https://www.firstalert4.com/2026/12/07/st-louis-area-urgent-cares-report-spike-flu-covid-cases/",
+      "title": "Flu rising fast in Missouri as finals begin",
+      "ttd": "Today"
+    },
+    {
+      "action": "Before Dec 10, refresh hoax-verification steps with WUPD dispatch; pre-stage WashU Alert unverified-threat and all-clear templates; confirm extended library-hours coverage.",
+      "confidence": "Medium",
+      "likelihood": "Low",
+      "owner": "WUPD, EM, Communications",
+      "pir": 2,
+      "rank": 2,
+      "severity": 4,
+      "source": "https://fingerlakes1.com/2026/12/04/south-seneca-schools-locked-down-after-apparent-swatting-call",
+      "title": "Hoax active-threat call during finals or Dec 13 Brown anniversary",
+      "ttd": "Today"
+    },
+    {
+      "action": "Confirm Medical Campus security shift briefings carry it; no posture change.",
+      "confidence": "High",
+      "likelihood": "Occurred; repeat Low",
+      "owner": "Medical Campus Security, WUPD",
+      "pir": 2,
+      "rank": 3,
+      "severity": 2,
+      "source": "https://www.firstalert4.com/2026/12/06/homicide-detectives-investigate-overnight-shooting-that-left-1-dead-1-injured/",
+      "title": "Fatal shooting in The Grove, 4100 block Manchester (Dec 5)",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "Flu rising fast in Missouri as finals begin: send pre-finals stay-home and make-up-exam messaging today; confirm Habif test and antiviral supply.",
+  "unreachable": [
+    "NWS alerts API and CAP feed",
+    "SPC current outlooks",
+    "NWPS/USGS river gauges",
+    "AirNow and Missouri DNR AQI",
+    "cisa.gov alert page",
+    "congress.gov",
+    "LegiScan",
+    "ABC17",
+    "Clayton, University City and County PD release pages",
+    "Medical Campus crime log (stale)",
+    "City of St. Louis flu reports (stale)",
+    "Missouri DHSS alerts and dashboard",
+    "St. Louis County DPH",
+    "FDA recalls (stale)",
+    "Ameren and Spire outage maps",
+    "City Water news (stale)",
+    "WashU IT status (stale)"
+  ]
+}
