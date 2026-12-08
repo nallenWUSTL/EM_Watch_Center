@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "9:45 PM CT 12/7 four-lane run. stlwater.com/outages live (?r=1207c), stamped 9:30 PM: Potomac (Gustine-Roger) out, ETR 9:41 AM 12/8; Madison (N 19th-20th) out, no ETR; Cabanne/Academy still listed (ETR 12/2, likely stale); work orders unchanged; no city boil advisory. MAW: 147900 Eureka and 147902 Florissant still posted, repairs under way (~6 hr from 4:30 PM); ID probe 147901-147920 found no new Missouri alerts (newest live ~147910, all out of state). Tao Tennis fire-lane notice window ended 12/7, completion still unposted. Older KSDK leads (MRH boil order, St. Louis County boil advisory, Ferguson break) confirmed as 2019/2025/early-2026 stories, dropped. KFVS list (12/4) none for MO/IL/KY. Gaps: MAW alerts index empty shell; MO DNR boil page server error; MSD, Kirkwood, BJC, Cortex, MoDOT not checked; X/Nextdoor/Reddit poorly indexed.",
+    "note": "10:45 PM CT 12/7 four-lane run. stlwater.com/outages (stamped 10:30 PM, Lane 4): Potomac (Gustine-Roger), MLK/N 20th valve and Dekalb/Victor dropped from list, moved to monitoring; Madison (N 19th-20th) still out, no ETR; Cabanne/Academy still listed (ETR 12/2, likely stale). Lane 1 got site-side errors on stlwater.com. MAW ID probe 147910-147920: 147910 is Blue Bell (PA), others blank; no new Missouri alerts. Lane 3: emergency.washu.edu no active alerts; Facilities Tao Tennis notice still unclosed; non-water Bayer Lab steam outage 12/8 8 PM-12/9 2 PM noted. Lane 2: no Dec 6-7 news items; KSDK Ferguson/Haplin Dr break lead undated and unopened. KFVS list (12/4) none for MO. Gaps: MAW alerts index empty shell; MO DNR boil page server error; MSD robots blocked; Kirkwood stale; Post-Dispatch paywalled.",
     "open_count": 493,
-    "run_at": "2026-12-08T03:45:00Z",
-    "top_incident": "No new or changed incidents affecting WashU; no boil order in St. Louis City or County. Tue 12/8: MAW planned work U City 9 AM-3 PM (147283) and Richmond Heights 8 AM-3 PM (147577), streets still unpublished."
+    "run_at": "2026-12-08T04:45:00Z",
+    "top_incident": "No new or changed incidents affecting WashU; no boil order in St. Louis City or County. Tue 12/8: MAW planned work U City 9 AM-3 PM (147283) and Richmond Heights 8 AM-3 PM (147577), streets still unpublished; no WashU notice references either."
   },
   "incidents": [
     {
@@ -10202,18 +10202,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 3:45 PM CT 12/7 (Lane 1 only): listed as a main repair work order on stlwater.com outages page, started 2:36 PM 12/7; no outage, ETR or boil advisory. Likely freeze-related. ~3.5 mi from Medical Campus; no Ring 1 corridor; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 10:45 PM CT 12/7 (Lane 4 only, outages page stamped 10:30 PM 12/7): Dekalb & Victor main repair no longer listed; completion not stated, so moved to monitoring, not resolved. ~3.5 mi from Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-07T21:45:00Z",
       "id": "stlwater-stlouiscity-dekalb-victor-20261207",
-      "last_updated": "2026-12-07T21:45:00Z",
+      "last_updated": "2026-12-08T04:45:00Z",
       "location": "Dekalb St & Victor St, south St. Louis City (Benton Park / Soulard area)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages.php",
+        "https://www.stlwater.com/outages/"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division main repair, Dekalb St & Victor St",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -10953,18 +10954,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 2:45 PM CT 12/7 (Lane 1 only): listed under Maintenance/Repair on stlwater.com outages page (updated 2:30 PM), started 12:58 PM 12/7; no status or ETR; no boil advisory. Likely same work area as the Madison St N 19th-20th outage. ~4 mi from Medical Campus; not on a Ring 1 corridor; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 10:45 PM CT 12/7 (Lane 4 only, outages page stamped 10:30 PM 12/7): MLK & N 20th valve repair no longer listed; completion not stated, so moved to monitoring, not resolved. Adjacent Madison St N 19th-20th outage still listed. ~4 mi from Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-07T20:45:00Z",
       "id": "stlwater-stlouiscity-mlk-n20th-valve-20261207",
-      "last_updated": "2026-12-07T20:45:00Z",
+      "last_updated": "2026-12-08T04:45:00Z",
       "location": "Dr. Martin Luther King Dr & N 20th St, north St. Louis City (Carr Square / Old North); adjacent to tracked Madison St N 19th-20th outage",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages.php",
+        "https://www.stlwater.com/outages/"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division valve repair, Dr. Martin Luther King Dr & N 20th St",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -11478,19 +11480,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 7:45 PM CT 12/7 (Lane 1): stlwater.com outages page (updated 7:30 PM) now lists an active service outage on Potomac between Gustine and Roger, out since 5:41 PM 12/7, ETR 9:41 AM 12/8; no boil advisory. ~3.5-5 mi SE of Medical Campus; no Ring 1 corridor; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 10:45 PM CT 12/7 (Lane 4 only, outages page stamped 10:30 PM 12/7): Potomac (Gustine-Roger) no longer listed among current outages, ahead of its 9:41 AM 12/8 ETR; restoration not stated, so moved to monitoring, not resolved. Lane 1 could not load the page this run. No boil advisory. ~3.5-5 mi SE of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-07T20:45:00Z",
       "id": "stlwater-stlouiscity-potomac-gustine-20261207",
-      "last_updated": "2026-12-08T01:45:00Z",
+      "last_updated": "2026-12-08T04:45:00Z",
       "location": "Potomac St between Gustine Ave and Roger St, south St. Louis City (Gravois Park / Dutchtown area)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php",
-        "https://www.stlwater.com/outages/?r=1207"
+        "https://www.stlwater.com/outages/?r=1207",
+        "https://www.stlwater.com/outages/"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division main repair and water service outage, Potomac St between Gustine Ave and Roger St",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
