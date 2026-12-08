@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "6:45 PM CT 12/7 four-lane run. stlwater.com outages only cached (10:30 PM 12/6), so City list not re-verified; prior 5:30 PM list carried unchanged. MAW IDs: 147905 Coarsegold CA (out of area); 147906-147910 and 147912 blank; 147911, 147913+ not reached; next probe from 147906. KFVS list unchanged since 12/4 (none). WashU Emergency site no active alerts. Unverified lead: Post-Dispatch story on several County main breaks in freezing temps (paywalled, undated; likely the tracked MAW breaks). KSDK Ferguson/Haplin Dr break story undated, not opened. Not reached: MSD, Kirkwood, MO DNR (table did not load), BJC, Cortex, MoDOT, fox2now (blocked), live X/Reddit/Facebook.",
+    "note": "7:45 PM CT 12/7 four-lane run. stlwater.com/outages live via cache-buster (?r=1207), updated 7:30 PM. Several City items dropped off the outages page (River Des Peres at Loughborough and Poinciana, Gasconade/S Broadway, Riverview/N Broadway, Partridge/McLaran, Prairie/MLK and S Grand/Russell hydrants); restoration not stated, so left at monitoring. MAW 147900 Eureka and 147902 Florissant still posted (~10:30 PM ETR). MAW ID probe: 147901 IN, 147903 WV, 147904 Collier Twp, 147905 CA; 147911, 147913-147916, 147918, 147920, 147925 blank; next probe from 147917. Tao Tennis chilled-water window ended 3 PM 12/7 and Danforth multi-building chilled-water window ended 12/4 5 PM, completion unconfirmed for both. Not water: Bayer Lab steam outage 12/8 8 PM to 12/9 2 PM. Unverified leads: Post-Dispatch County breaks story (paywalled, undated); KSDK Ferguson Halpin Dr story (undated, did not load). Not reached: MSD, MO DNR, Reddit (blocked), X/Facebook live.",
     "open_count": 493,
-    "run_at": "2026-12-08T00:45:00Z",
-    "top_incident": "No new or changed incidents affecting WashU; no boil order in St. Louis City or County. Tracked MAW alerts re-verified still posted: Eureka 147900 and Florissant 147902 (~10:30 PM ETR), U City 147596 (now worded as investigation, no streets). Tomorrow 12/8: MAW planned work U City 9 AM-3 PM (147283) and Richmond Heights 8 AM-3 PM (147577), streets still unpublished. Tao Tennis chilled-water closure window ended 3 PM 12/7, completion unconfirmed."
+    "run_at": "2026-12-08T01:45:00Z",
+    "top_incident": "No new incidents affecting WashU; no boil order in St. Louis City or County. Only change: City Water outage on Potomac St (Gustine-Roger), out since 5:41 PM, ETR 9:41 AM 12/8, Ring 2, impact none. Tomorrow 12/8: MAW planned work U City 9 AM-3 PM (147283) and Richmond Heights 8 AM-3 PM (147577), streets still unpublished."
   },
   "incidents": [
     {
@@ -11478,19 +11478,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 2:45 PM CT 12/7 (Lane 1 only): listed under Maintenance/Repair on stlwater.com outages page (updated 2:30 PM), started 11:54 AM 12/7; no status or ETR; no boil advisory. Likely freeze-related. ~4-5 mi SE of Medical Campus; no Ring 1 corridor; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 7:45 PM CT 12/7 (Lane 1): stlwater.com outages page (updated 7:30 PM) now lists an active service outage on Potomac between Gustine and Roger, out since 5:41 PM 12/7, ETR 9:41 AM 12/8; no boil advisory. ~3.5-5 mi SE of Medical Campus; no Ring 1 corridor; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-07T20:45:00Z",
       "id": "stlwater-stlouiscity-potomac-gustine-20261207",
-      "last_updated": "2026-12-07T20:45:00Z",
-      "location": "Potomac St & Gustine Ave, south St. Louis City (Gravois Park / Dutchtown area)",
+      "last_updated": "2026-12-08T01:45:00Z",
+      "location": "Potomac St between Gustine Ave and Roger St, south St. Louis City (Gravois Park / Dutchtown area)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages.php",
+        "https://www.stlwater.com/outages/?r=1207"
       ],
       "status": "open",
-      "title": "City Water Division main repair, Potomac St & Gustine Ave",
+      "title": "City Water Division main repair and water service outage, Potomac St between Gustine Ave and Roger St",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
