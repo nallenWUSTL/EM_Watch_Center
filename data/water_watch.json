@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "9:35 AM CT 12/9 four-lane run, nothing new or changed recorded. Lane 1: stlwater.com outages and home page only as 10:30 PM 12/8 cached copy (no boil advisory; newest post Morganford Bridge slip-line project 12/7, not an outage); MAW alerts index and detail probes 148215/148220 loaded empty. Lane 2: KFVS list unchanged (MO none; Millstone WD IL already tracked); KSDK pages would not load, three undated KSDK stories not recorded; Jan 2026 cold-snap breaks story rejected as old. Lane 3: emergency.washu.edu no active alerts; Tao Tennis chilled-water notice still posted past 12/7 end; non-water FYI: Somers/Wilson/McDonnell window washing with parking and roadway impacts 12/10-14, Bryan Hall labs work from 12/14. BJC, WashU Medicine, Cortex, Forest Park, MoDOT not reached. Lane 4: no social posts dated 12/8-9; X, Reddit and Facebook indexing stale (low coverage). Darby, Fyler, Sulphur & January and River Des Peres absent from cached City table; not resolved without a live read.",
-    "open_count": 516,
-    "run_at": "2026-12-09T15:35:00Z",
-    "top_incident": "No boil order in St. Louis City or County. No new Ring 1 incidents. City outages still listed on stlwater.com (10:30 PM 12/8 cached copy), all past ETR: Carter Ave (N Euclid-Shreve), Cabanne Ave (Academy-N Kingshighway, ~1.5-2 mi N of Medical Campus), Madison St (N 19th-20th). U City, Clayton and Richmond Heights MAW alerts carried at impact possible (low); not re-verified this run."
+    "note": "10:45 AM CT 12/9 four-lane run. Lane 1: live stlwater.com table (10:30 AM 12/9) lists only N Kingshighway/Penrose (new), Carter Ave and Madison St; Cabanne moved to monitoring (dropped from live table); Darby, Sulphur & January, River Des Peres also absent on live read, already monitoring. MAW alerts 148086-148092 (County main breaks) and 148094 (St. Charles planned 12/10) recorded; highest populated ID ~148118; 148017-148085 not fully probed; MAW list page, boil page, MSD, Kirkwood and MO DNR not reached. Lane 2: no current local news on water; KFVS list unchanged (MO none). Lane 3: emergency.washu.edu no active alerts; WashU Medicine Facilities lists Archkey manhole work across Medical Campus 12/8-1/1 (utility unspecified, no water interruption stated; not recorded); Clayton, Cortex, BJC, MoDOT not reached. Lane 4: social indexing stale, nothing dated 12/8-9. Undated stlwater.com 'boil advisory in effect' page judged the old Aug 2026 advisory, contradicted by live table.",
+    "open_count": 525,
+    "run_at": "2026-12-09T16:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County. No new Ring 1 incidents. New City outage on N Kingshighway (Penrose-Shreve, north City, ~3.5-4 mi N of Medical Campus, ETR 9:09 PM 12/9). Seven new MAW County main-break alerts this morning (Chesterfield x2, Frontenac, Florissant, Crestwood, two unlocated), ~8 hr repairs, no boil orders. U City, Clayton and Richmond Heights MAW alerts still carried at impact possible (low)."
   },
   "incidents": [
     {
@@ -2730,6 +2730,42 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 10:45 AM CT 12/9 (Lane 1 only, ID probe): main-break emergency repairs from 8:15 AM 12/9, ~8 hr estimate; no streets or boil order. ~15 mi W of Danforth; no WashU asset served. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-09T16:45:00Z",
+      "id": "maw-chesterfield-alert148086-20261209",
+      "last_updated": "2026-12-09T16:45:00Z",
+      "location": "Chesterfield, MO (west St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148086"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Chesterfield — emergency repairs (alert 148086)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 10:45 AM CT 12/9 (Lane 1 only, ID probe): main-break emergency repairs from 8:15 AM 12/9, ~8 hr estimate; no streets or boil order. ~15 mi W of Danforth; second Chesterfield alert this morning; no WashU asset served. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-09T16:45:00Z",
+      "id": "maw-chesterfield-alert148089-20261209",
+      "last_updated": "2026-12-09T16:45:00Z",
+      "location": "Chesterfield, MO (west St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148089"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Chesterfield — emergency repairs (alert 148089)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 2:45 PM CT 12/2 (Lane 1 only, ID probe): planned work 12/3, 12 AM-6 AM; duplicate alerts; no street; no boil advisory. ~15 mi W; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-02T20:45:00Z",
@@ -3023,6 +3059,24 @@
       "title": "Missouri American Water main break, Clayton — emergency repairs (alert 147388)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 10:45 AM CT 12/9 (Lane 1 only, ID probe): main-break emergency repairs from 8:30 AM 12/9, ~8 hr estimate; no streets or boil order. ~7 mi SW of South Campus; no WashU asset served. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-09T16:45:00Z",
+      "id": "maw-crestwood-alert148092-20261209",
+      "last_updated": "2026-12-09T16:45:00Z",
+      "location": "Crestwood, MO (south St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148092"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Crestwood — emergency repairs (alert 148092)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
     },
     {
       "affected_assets": [],
@@ -3721,6 +3775,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 10:45 AM CT 12/9 (Lane 1 only, ID probe): main-break emergency repairs from 8:30 AM 12/9, ~8 hr estimate; no streets or boil order. ~10 mi N of Danforth; no WashU asset served. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-09T16:45:00Z",
+      "id": "maw-florissant-alert148091-20261209",
+      "last_updated": "2026-12-09T16:45:00Z",
+      "location": "Florissant, MO (north St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148091"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Florissant — emergency repairs (alert 148091)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 6:40 PM CT 11/17 (Lane 1 only, ID probe): MAW alert 145489, leak investigation, possible low or no pressure; no times or street; no boil advisory. ~10 mi N of North Campus; different pressure zone; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-11-18T00:40:00Z",
@@ -4391,6 +4463,24 @@
       ],
       "status": "open",
       "title": "American Water service investigation, Foristell — possible low/no pressure (alert 146602)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 10:45 AM CT 12/9 (Lane 1 only, ID probe): main-break emergency repairs from 8:15 AM 12/9, ~8 hr estimate; no streets or boil order. ~5-6 mi W of Danforth/West Campus; no WashU asset served. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-09T16:45:00Z",
+      "id": "maw-frontenac-alert148088-20261209",
+      "last_updated": "2026-12-09T16:45:00Z",
+      "location": "Frontenac, MO (St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148088"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Frontenac — emergency repairs (alert 148088)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -6759,6 +6849,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 10:45 AM CT 12/9 (Lane 1 only, ID probe): planned work Thu 12/10 10 AM-1 PM; no boil order. ~20 mi NW; separate system; no WashU asset. Impact none. Resolve after the work window. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-09T16:45:00Z",
+      "id": "maw-stcharles-planned-20261210",
+      "last_updated": "2026-12-09T16:45:00Z",
+      "location": "Saint Charles, MO (St. Charles County; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148094"
+      ],
+      "status": "open",
+      "title": "Missouri American Water planned work, Saint Charles, Thu Dec 10, 10 AM-1 PM (alert 148094)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 10:40 AM CT 11/12 (Lane 1 only, ID probe): MAW alert 144867, main-break emergency repairs began 8:30 AM 11/12, ~4.5 hr estimate (~1:00 PM); no street; no boil advisory. Appears separate from tracked planned leak repair 144593 (same day). >15 mi from any WashU asset; separate service area. Impact none. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-12T16:40:00Z",
@@ -7053,6 +7161,42 @@
       ],
       "status": "resolved",
       "title": "Missouri American Water main break, 'St. Louis' — Trotter Way, emergency repairs (alert 142474)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 10:45 AM CT 12/9 (Lane 1 only, ID probe): main-break emergency repairs from 8:15 AM 12/9, ~8 hr estimate; no streets or boil order. location unknown; no WashU asset served. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-09T16:45:00Z",
+      "id": "maw-stlouiscounty-alert148087-20261209",
+      "last_updated": "2026-12-09T16:45:00Z",
+      "location": "St. Louis County, MO (town and streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148087"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Saint Louis County — emergency repairs (alert 148087)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 10:45 AM CT 12/9 (Lane 1 only, ID probe): main-break emergency repairs from 8:30 AM 12/9, ~8 hr estimate; no streets or boil order. location unknown; no WashU asset served. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-09T16:45:00Z",
+      "id": "maw-stlouiscounty-alert148090-20261209",
+      "last_updated": "2026-12-09T16:45:00Z",
+      "location": "St. Louis County, MO (town and streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148090"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Saint Louis County — emergency repairs (alert 148090)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -10418,18 +10562,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 10:45 AM CT 12/8 (Lane 1): still listed on the stlwater.com outage table (updated 10:30 AM 12/8), out since 2:35 PM 12/2 with its 10:35 PM 12/2 estimate long passed; no boil advisory. ~1.5 mi N of Medical Campus; no WashU asset served; not a Ring 1 corridor. Impact none. Resolve when dropped from the table. Owner: Emergency Management (track only).",
+      "assessment": "Updated 10:45 AM CT 12/9 (Lanes 1-3): no longer listed on the live stlwater.com outage table (updated 10:30 AM 12/9) after a week past its 12/2 ETR; restoration likely but not confirmed, so moved to monitoring, not resolved. ~1.5-2 mi N of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-02T23:40:00Z",
       "id": "stlwater-stlouiscity-cabanne-academy-20261202",
-      "last_updated": "2026-12-08T16:45:00Z",
+      "last_updated": "2026-12-09T16:45:00Z",
       "location": "Cabanne Ave between Academy Ave and N Kingshighway Blvd, West End, St. Louis City",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division water service outage, Cabanne Ave between Academy Ave and N Kingshighway",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -11673,6 +11817,24 @@
       ],
       "status": "resolved",
       "title": "City Water service outage, N Kingshighway Blvd between Penrose St and Lillian Ave",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 10:45 AM CT 12/9 (Lane 1, live stlwater.com outage table updated 10:30 AM 12/9): outage from 9:09 AM 12/9, ETR 9:09 PM 12/9; no boil advisory. North City on the Kingshighway corridor, ~3.5-4 mi N of the Medical Campus; separate from Medical Campus service blocks; possible lane impacts on N Kingshighway only. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-09T16:45:00Z",
+      "id": "stlwater-stlouiscity-nkingshighway-penrose-20261209",
+      "last_updated": "2026-12-09T16:45:00Z",
+      "location": "N Kingshighway Blvd between Penrose St and Shreve Ave, St. Louis City",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outage, N Kingshighway Blvd between Penrose St and Shreve Ave (north City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
