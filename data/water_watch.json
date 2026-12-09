@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "7:45 PM CT 12/8 four-lane run. Lane 1: stlwater.com outages table (updated 7:30 PM 12/8) lists only Carter Ave, Madison St and Cabanne Ave; Darby Ave dropped (monitoring); Itaska/Kingwood now repair-project only. ID probe: 148013 Bass Lake CA, 148014 Merrillville IN (boil lifted), 148015 Middletown (state not printed), 148016 Winfield IL (new, ingested); 148017-148020, 148023, 148026 blank, so next run starts at 148017. MAW alerts page cached with no list, so Clayton/U City/Richmond Heights status unverified; MSD, Kirkwood, MO DNR not checked. Lane 2: KFVS unchanged (modified 16:10 UTC 12/8; MO none; IL Millstone WD only); City Water news newest 8/25/2026, ?p=9725 still judged stale; claytonmo.gov error. Lane 3: no WashU water notices; Tao Tennis notice unchanged; Medical Campus facilities notices not water-related; facilities.washu.edu/outages unreachable again. Lane 4: nothing new; Reddit blocked. Code Blue cold 12/7-12/9 raises overnight main-break risk.",
+    "note": "8:45 PM CT 12/8 four-lane run; no new or updated incidents, no writes to water_incidents. Lane 1: alert ID 148017 is Charleston, probably WV (not ingested). 148018-148023, 148025 and 148030 blank; next run starts at 148024. stlwater.com outages came back only as a cached copy from 10:30 PM 12/7, so no City item was changed; boil advisory page none. The MAW alerts page was cached with no alert list. MSD, Kirkwood and MO DNR were not checked. Lane 2: KFVS unchanged (MO none; IL Millstone WD only); City Water news newest 8/25; U City page shows no water alerts; other municipal pages not checked. Lane 3: no WashU water notices; facilities.washu.edu/outages unreachable again; Medical Campus Archkey manhole work 12/8-1/1 (utility unspecified) noted as context. Lane 4: undated KSDK Hyde Park 13th/Branch story, probably old, not ingested; Nextdoor U City Olive/Eastover post unreachable, date unknown; Reddit blocked. Code Blue cold 12/7-12/9 raises overnight main-break risk.",
     "open_count": 516,
-    "run_at": "2026-12-09T01:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County. No new Ring 1 incidents. U City (147283) and Richmond Heights (147577) planned-work alerts and Clayton/U City breaks remain open with impact possible (low); MAW status unverified this run."
+    "run_at": "2026-12-09T02:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County. No new Ring 1 incidents. U City (147283, 147566) and Richmond Heights (147577) planned-work alerts and Clayton/U City breaks remain open with impact possible (low); MAW status unverified again this run."
   },
   "incidents": [
     {
