@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "5:45 AM CT 12/9 four-lane run, nothing new. Only change: Fyler cluster no longer on stlwater.com table (5:30 AM stamp), moved to monitoring. Lane 1: MAW alert pages 148070-148080 rendered empty, MAW index not rendered, MO DNR boil page server error; MSD, Kirkwood not reached. Lane 2: no Dec 8-9 local water news; KFVS list unchanged (MO none, IL Millstone WD only); Clayton/Ladue/Brentwood municipal pages not checked. Lane 3: Facilities and emergency.washu.edu were cached copies (12/8); no new campus water notices. Lane 4: nothing; social indexing thin. Code Blue cold through 12/9 keeps main-break risk elevated; recheck KSDK/FOX 2 after 6 AM.",
+    "note": "6:45 AM CT 12/9 four-lane run, nothing new or changed. Lane 1: MAW 148017 is a Charleston investigation (state not printed; out of area, not tracked); 148018-148024, 148030, 148050 rendered empty; 148025-148110 otherwise not probed; MAW index not rendered. Lane 2: no Dec 8-9 local water news; KFVS list unchanged (MO none, IL Millstone WD only); KSDK/FOX 2 pages cached old; an undated KSDK 'Tuesday night low pressure' break story could not be loaded, recheck next run. Lane 3: no campus water notices; emergency.washu.edu no active alerts; Bayer Lab steam outage 12/8 8 PM-12/9 2 PM (not water, not recorded). Lane 4: nothing on social; indexing thin. Extreme cold keeps main-break risk elevated.",
     "open_count": 516,
-    "run_at": "2026-12-09T11:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County. No new Ring 1 incidents. City outages still listed (stlwater.com 5:30 AM): Carter Ave (N Euclid-Shreve, past ETR), Cabanne Ave (Academy-N Kingshighway, ~6.5 days past ETR), Madison St (N 19th-20th, no ETR). Fyler cluster dropped off the table (monitoring). U City, Clayton and Richmond Heights MAW alerts remain tracked, impact possible (low); not re-verified this run."
+    "run_at": "2026-12-09T12:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County (stlwater advisories empty; MAW boil page none; MO DNR feed none, copy 12/7). No new Ring 1 incidents. City outages still listed (stlwater.com 6:30 AM): Carter Ave (N Euclid-Shreve, past ETR), Cabanne Ave (Academy-N Kingshighway, ~7 days past ETR), Madison St (N 19th-20th, no ETR). Fyler cluster still off the table. U City (147465 Amherst, 147596, 147283) and Richmond Heights (147577) MAW alerts re-checked: still posted, no completion, impact possible (low)."
   },
   "incidents": [
     {
