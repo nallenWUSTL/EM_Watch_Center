@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "12:45 PM CT 12/9 four-lane run. Lane 1: MAW IDs 148128-148141 populated, only 148134 (Florissant) in the St. Louis area; 148142-148147 blank. stlwater.com outage copy received was the stale 10:30 PM 12/8 version, so no City status changes recorded (Cabanne already moved to monitoring at 10:45 AM). Undated KSDK story on an MSD sewer collapse, Nashville Ave in Dogtown, not confirmed current and not recorded. Lane 2: nothing new; KFVS list MO none; Millstone Water District (Pope County IL) still active, not recorded. Lane 3: emergency.washu.edu no active alerts; Tao Tennis and multi-building chilled-water windows expired without completion notices (kept monitoring); Bayer Lab steam interruption ends 2 PM 12/9 (not water). Lane 4: nothing dated 12/8-9; Jan 2026 items ruled out. Next run: probe MAW from ~148140.",
-    "open_count": 533,
-    "run_at": "2026-12-09T18:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County. No new Ring 1 incidents. One new MAW alert since 11:45 AM: Florissant main break 148134 (12 PM start, ETR ~6 PM, no boil advisory). None placed near a WashU asset. U City, Clayton and Richmond Heights MAW alerts still carried at impact possible (low)."
+    "note": "1:45 PM CT 12/9 four-lane run. Lane 1: MAW 148135-148146 all out of state (PA, IL, IA, WV, TN); 148147/148148/148150 blank. stlwater.com (1:30 PM): N Kingshighway Penrose-Shreve still out, ETR 9:09 PM; Carter Ave still out ~23 hr past ETR; Cabanne, Fyler and Darby not listed (left in monitoring). MSD, Kirkwood, MO DNR not checked. Lane 2: nothing new; KSDK Nashville Ave MSD sewer story judged old (ties to a May break), not recorded. Lane 3: emergency.washu.edu no active alerts; no new Facilities water notices; Tao Tennis window (to 12/7) expired without completion notice. Lane 4: nothing dated 12/8-9; old Aug 17 stlwater boil-advisory page judged stale. Next run: probe MAW from ~148147.",
+    "open_count": 534,
+    "run_at": "2026-12-09T19:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County (stlwater.com Current Advisories empty). No new Ring 1 incidents. One new Ring 2 City work order: main repair at Suson Pl & Hampton Ave (from 11:20 AM, no outage listed). U City, Clayton and Richmond Heights MAW alerts still carried at impact possible (low)."
   },
   "incidents": [
     {
@@ -10743,16 +10743,17 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 7:45 PM CT 12/8 (Lane 1, stlwater.com table updated 7:30 PM): Carter Ave (N Euclid-Shreve) still listed out of service since 8:34 AM 12/8, now ~5 hr past its 2:34 PM ETR; no boil advisory. North City, ~3 mi NE of the Medical Campus; not on a WashU-serving main. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 1:45 PM CT 12/9 (Lane 1, stlwater.com outages page updated 1:30 PM 12/9): Carter Ave (N Euclid-Shreve) still listed out of service since 8:34 AM 12/8, now ~23 hr past its 2:34 PM 12/8 ETR; no boil advisory. North City, ~3 mi NE of the Medical Campus; not on a WashU-serving main. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-08T15:45:00Z",
       "id": "stlwater-stlouiscity-carter-neuclid-20261208",
-      "last_updated": "2026-12-09T01:45:00Z",
+      "last_updated": "2026-12-09T19:45:00Z",
       "location": "Carter Ave between N Euclid Ave and Shreve Ave, St. Louis City (north City)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages.php",
+        "https://www.stlwater.com/outages"
       ],
       "status": "open",
       "title": "City Water Division water service outage, Carter Ave between N Euclid Ave and Shreve Ave",
@@ -12615,6 +12616,24 @@
       ],
       "status": "monitoring",
       "title": "City Water Division water service outage, Sulphur Ave & January Ave (Sutherland to January)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 1:45 PM CT 12/9 (Lane 1 only, live stlwater.com outages page updated 1:30 PM 12/9): main repair work order from 11:20 AM 12/9; listed as work order, not a service outage; no ETR; no boil advisory. ~3 mi S of South Campus (Clayton Rd) across Forest Park/Dogtown (estimate); not a WashU-serving main. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-09T19:45:00Z",
+      "id": "stlwater-stlouiscity-suson-hampton-20261209",
+      "last_updated": "2026-12-09T19:45:00Z",
+      "location": "Suson Pl & Hampton Ave, St. Louis City (Lindenwood Park / Hampton area, south City)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages"
+      ],
+      "status": "open",
+      "title": "City Water Division main repair work order, Suson Pl & Hampton Ave (south City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
