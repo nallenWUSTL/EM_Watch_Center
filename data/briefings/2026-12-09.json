@@ -1,0 +1,167 @@
+{
+  "bluf": "No hazard, threat or outage touches a WashU asset this morning, and NWS shows no products for St. Louis. Before finals open Thursday: confirm every WashU REDCap instance is patched against the flaw tied to RedWire's research-data leaks, and brief WUPD dispatch on swatting triage for the Dec 13 Brown anniversary. Watch the federal CR deadline (Fri 11 PM CT) and a Sun-Mon system that could bring Monday-morning snow; Friday's forecast is the decision point.",
+  "briefing_url": "https://claude.ai/artifact/DZeWDae7dppjFzsupDfyki",
+  "date": "2026-12-09",
+  "dissents": [
+    {
+      "note": "Overrules lane 3 omission; This-week watch at Medium confidence.",
+      "title": "Underrated: Gateway Regional failure could surge Medical Campus",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "No current Ring 1 outage; generator/fuel and crane wind checks before weekend adopted.",
+      "title": "Underrated: Ameren grid fragile after Thanksgiving storm",
+      "verdict": "Partly adopted"
+    },
+    {
+      "note": "Weather analyst 20-30% worst case vs Red Team little accumulation; resolve on Friday forecast.",
+      "title": "Overrated: Sun-Mon rain/snow as campus disruption",
+      "verdict": "Carried as dissent"
+    },
+    {
+      "note": "Monitor only; update County DPH contact.",
+      "title": "Overrated: County public health director resignation",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Converges with RedWire; confirm non-SSO WashU Alert path and IT on-call over break.",
+      "title": "Scenario: Vanderbilt-style ransomware during finals",
+      "verdict": "Carried"
+    }
+  ],
+  "lanes_quiet": [],
+  "lookahead": [
+    {
+      "date": "2026-12-09",
+      "dow": "Wed",
+      "loads": "Reading day 2; House CR vote; PSC-Ameren meeting; Wild Lights, Garden Glow",
+      "stacked": false,
+      "wx": "Sunny, 52/35"
+    },
+    {
+      "date": "2026-12-10",
+      "dow": "Thu",
+      "loads": "Finals begin; Fox (Lindsey Stirling); History Museum market; Zoo North Entrance closed",
+      "stacked": true,
+      "wx": "Partly sunny, 45/29; 20% AM rain; gusts 29 mph"
+    },
+    {
+      "date": "2026-12-11",
+      "dow": "Fri",
+      "loads": "Exams; SLAM Festive Friday; federal CR expires 11 PM CT; weather decision point",
+      "stacked": false,
+      "wx": "Sunny, 52/39"
+    },
+    {
+      "date": "2026-12-12",
+      "dow": "Sat",
+      "loads": "Weekend exams; Frostbite run Forest Park AM; SLU Chaifetz 5:30 PM; Enterprise Center 7 PM; Fox; possible federal lapse",
+      "stacked": true,
+      "wx": "Mild, breezy ~60/36; evening showers, cold front"
+    },
+    {
+      "date": "2026-12-13",
+      "dow": "Sun",
+      "loads": "Exams; Brown anniversary; Blues 7 PM; Fox; SLAM",
+      "stacked": true,
+      "wx": "Rain ~43/25-29; 60% rain/snow overnight"
+    },
+    {
+      "date": "2026-12-14",
+      "dow": "Mon",
+      "loads": "Exams; Monday commute exposed if snow verifies",
+      "stacked": true,
+      "wx": "~43/24; possible AM snow, refreeze"
+    },
+    {
+      "date": "2026-12-15",
+      "dow": "Tue",
+      "loads": "Exams; Blues 7 PM; SLU Chaifetz 7 PM; early move-out",
+      "stacked": true,
+      "wx": "Mostly sunny ~46/28"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "watch",
+      "summary": "No NWS products. Sun-Mon Dec 13-14 rain may turn to snow for Monday commute and exams (~20-30% worst case); decide on Friday's forecast. Thursday gusts to 29 mph."
+    },
+    {
+      "name": "Life safety",
+      "pir": 2,
+      "status": "watch",
+      "summary": "No Ring 1 violent incident in 24 h. Finals span Dec 13 Brown anniversary amid national swatting. Grove fatal shooting Dec 5, 0.5 mi south of Medical Campus, no arrest."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "watch",
+      "summary": "Flu (H1N1) rising fast, COVID rising. Gateway Regional (Granite City) owner in Chapter 11; closure could shift patients to BJC. Missouri measles 33 cases, none active in STL."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "active",
+      "summary": "RedWire leaking research data from academic medical centers; REDCap flaw on KEV. Microsoft Azure/Exchange KEV adds. Ameren grid fragile post-storm. No Ring 1 outages."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "watch",
+      "summary": "Finals Dec 10-16, halls close noon Dec 17. Sat Dec 12 peak regional load. No Ring 1 event over 5,000."
+    },
+    {
+      "name": "Policy, legal, funding",
+      "pir": 6,
+      "status": "watch",
+      "summary": "FY27 CR expires Fri Dec 11 11 PM CT; House votes today on stopgap to Mar 19. No FEMA/SEMA program or State Dept Level 3/4 changes."
+    }
+  ],
+  "posture": "Normal",
+  "published_at": "2026-12-09T11:58:54Z",
+  "run_note": "All seven lanes reported; charter rev 10 read. Severity 3-4 items re-verified (Brown anniversary, RedWire/URMC, NWS point forecast). NWS API, SPC/WPC/AirNow current pages, hospital diversion status and 2026 MoDOT work zones unreachable or stale.",
+  "title": "WashU EM Daily Intelligence Briefing, December 9, 2026",
+  "today_items": [
+    {
+      "action": "Confirm all WashU REDCap instances (incl. test/legacy) are on 16.0.49 LTS, 17.3.10 LTS or 17.4.4; hunt for compromise on any left unpatched; warn study teams of direct extortion emails to participants.",
+      "confidence": "Medium",
+      "likelihood": "Medium",
+      "owner": "IT Security (CISO); Institute for Informatics; Research Office",
+      "pir": 4,
+      "rank": 1,
+      "severity": 3,
+      "source": "https://www.wxxinews.org/local-news/2026-12-07/group-claims-massive-hack-release-of-urmc-patient-research-data",
+      "title": "RedWire research-data extortion; REDCap flaw on CISA KEV",
+      "ttd": "Today"
+    },
+    {
+      "action": "Before exams start Thursday, brief WUPD dispatch on swatting triage; confirm WashU Alert templates and all-clear workflow; consider visible patrols at Olin and large exam venues Dec 12-14.",
+      "confidence": "Medium",
+      "likelihood": "Low",
+      "owner": "WUPD; Emergency Management",
+      "pir": 2,
+      "rank": 2,
+      "severity": 4,
+      "source": "https://www.boston25news.com/news/local/brown-university-prepares-mark-one-year-since-deadly-mass-shooting-campus/4FPE644R5VA6TCQNXUZNDNKPK4/?outputType=amp",
+      "title": "Finals overlap Brown shooting anniversary (Dec 13); swatting risk",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "RedWire research-data extortion and REDCap KEV flaw: confirm all WashU REDCap instances are on a fixed release today and warn study teams about direct participant emails.",
+  "unreachable": [
+    "api.weather.gov (proxy refused)",
+    "SPC/WPC/AirNow current pages",
+    "LSX forecast discussion (stale Dec 7)",
+    "MO DHSS flu dashboard (stale)",
+    "Regional wastewater data",
+    "Regional hospital diversion status",
+    "Health-ISAC",
+    "databreaches.net",
+    "MoDOT 2026 work-zone bulletins",
+    "LegiScan Missouri prefiles",
+    "The Hill",
+    "KSDK CWE robberies page"
+  ]
+}
