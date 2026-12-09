@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "3:45 PM CT 12/9 four-lane run. Lane 1: AW probe 148158-148167 populated; only 148159 (Ferguson MAW main break) in region; rest IN/NJ/PA/KY; 148168-148173 blank (next run probe from 148168). stlwater.com outages only a cached 12/8 10:30 PM copy: Carter Ave and Cabanne still listed, ETRs passed, restoration unverified; Madison/N 20th already tracked. Lane 2: nothing new; KFVS list Missouri none, Millstone WD only; FOX 2 north St. Louis main-break story and Post-Dispatch County breaks story could not be opened (dates/locations unverified). Lane 3: WashU Alert no active alerts; Medical Campus Facilities no water notices; Danforth FP&M page not checked. Lane 4: nothing dated 12/8-9. MO DNR boil table did not load.",
-    "open_count": 538,
-    "run_at": "2026-12-09T21:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County. No new Ring 1 incidents. One new Ring 2 MAW main break in Ferguson (148159, ~6 hr, no boil notice). City Code Blue Level 2 starts 12/10: elevated overnight main-break risk. U City, Clayton and Richmond Heights MAW alerts still carried at impact possible (low)."
+    "note": "4:45 PM CT 12/9 four-lane run. Lane 1: AW probe 148168-148174 populated (only 148170 Bellefontaine Neighbors and 148171 Olivette in region; others PA/NJ/IN/unknown Alexandria); 148175-148180 blank (next run probe from 148175). stlwater.com outages still a stale 12/8 10:30 PM copy: Carter Ave, Cabanne, Madison still listed; N Kingshighway/Penrose not listed but restoration unconfirmed, left open. Lane 2: nothing new; prior FOX 2 lead was a 1/28/2026 story; KFVS list Missouri none. Lane 3: WashU Alert none; Facilities chilled-water notices unchanged (no completion posted); FP&M checked, no water items. Lane 4: nothing confirmed; two undated KSDK headlines (low-pressure precautionary boil lifted 'Tuesday night'; Ferguson Haplin Dr breaks) could not be opened. Not reached: amwater.com list, MSD, Kirkwood, MO DNR, BJC, Cortex/Loop, KMOV, Post-Dispatch.",
+    "open_count": 540,
+    "run_at": "2026-12-09T22:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County. No new Ring 1 incidents. New Ring 2 MAW main break in Olivette (148171, from 4 PM, ~6 hr, no boil notice) and planned Bellefontaine Neighbors work 12/11 (148170). City Code Blue Level 2 starts 12/10: elevated overnight main-break risk. U City, Clayton and Richmond Heights MAW alerts still carried at impact possible (low)."
   },
   "incidents": [
     {
@@ -2345,6 +2345,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water planned work, Bellefontaine Neighbors, Thu Dec 10 9 AM-3 PM (alert 148106)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 4:45 PM CT 12/9 (Lane 1 only, ID probe): planned work 12/11 12:00-~5:00 AM, weather permitting; separate ID from tracked 148106. ~8+ mi from North Campus; no WashU asset. Impact none. Resolve after window. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-09T22:45:00Z",
+      "id": "maw-bellefontaineneighbors-alert148170-20261211",
+      "last_updated": "2026-12-09T22:45:00Z",
+      "location": "Bellefontaine Neighbors, MO (North St. Louis County; street not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148170"
+      ],
+      "status": "open",
+      "title": "Missouri American Water planned water system improvements, Bellefontaine Neighbors, Fri Dec 11 12-5 AM (alert 148170)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -6248,6 +6266,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Northwoods — emergency repairs (alert 146316)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 4:45 PM CT 12/9 (Lane 1 only, ID probe): main break, emergency repairs from 4:00 PM 12/9, ~6 hr estimate (~10 PM CT); discolored water, low pressure or outage possible; no boil order. Olivette is ~3-4 mi W of Danforth/West Campus; street unknown, not on a Ring 1 corridor as far as known. Impact none. Confirm street; resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-09T22:45:00Z",
+      "id": "maw-olivette-alert148171-20261209",
+      "last_updated": "2026-12-09T22:45:00Z",
+      "location": "Olivette, MO (St. Louis County; street not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148171"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Olivette — emergency repairs (alert 148171)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
