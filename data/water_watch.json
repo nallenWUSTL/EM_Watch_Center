@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "12:45 AM CT 12/9 four-lane run; no new or updated WashU-relevant incidents, no writes to water_incidents. Lane 1: re-opened 147596, 147465, 147283, 147577, 147388, all still posted, unchanged (147283/147577 past their 3 PM end times). ID probe 148038-148041 and 148050 blank; newest live ID still 148017; next run probe 148042-148049 and 148051+. stlwater.com outage table (cached 10:30 PM 12/8) unchanged: Carter/Euclid-Shreve (past ETR), Madison/N 20th, Cabanne/Academy-Kingshighway (likely stale); same Ring 2 work orders as last run (Itaska/Kingwood, Potomac/Gustine, Dekalb/Victor, MLK/N 20th), not logged. MSD, Kirkwood, MO DNR not checked; amwater index JS-only. Lane 2: KFVS unchanged (MO none; IL Millstone WD only); U City alerts leaf collection only; Clayton no water items; no Dec 8-9 local water news. Lane 3: Facilities and emergency.washu.edu served as cached copies (Dec 8); Tao Tennis chilled-water notice past its Dec 7 end with no completion posted; Bayer Lab steam through 2 PM 12/9 (not water); BJC, Med Facilities, Cortex, Loop, Forest Park, MoDOT not opened. Lane 4: no Dec 8-9 social posts found. Code Blue cold through 12/9 keeps overnight main-break risk elevated.",
-    "open_count": 516,
-    "run_at": "2026-12-09T06:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County. No new Ring 1 incidents. U City (147283, 147566, 147465 Amherst, 147596), Richmond Heights (147577) and Clayton (147388) MAW alerts remain posted, unchanged, impact possible (low); none marked complete."
+    "note": "1:45 AM CT 12/9 four-lane run. Lane 1: new stlwater.com Fyler Ave shutoff cluster logged (Ring 2, no boil). Re-opened 147596, 147465, 147283, 147577, 147388, 147566: all still posted, unchanged, no boil text. ID probe 148042-148049, 148052, 148054, 148056, 148058, 148060 blank; 148051, 148053, 148055, 148057, 148059 not opened; newest live still 148017 (Charleston, likely WV). Next run probe 148051+ odd IDs and 148061+. stlwater table otherwise unchanged (Carter/Euclid-Shreve and Cabanne past ETR, Madison/N 20th no ETR; work orders unchanged). City boil page none; MO DNR table did not load (try data.mo.gov Boil Order Report). Lane 2: KFVS MO none, IL Millstone WD only; no Dec 8-9 local water news; municipal pages not opened. Lane 3: Facilities and emergency.washu.edu cached Dec 8; Tao Tennis chilled-water notice still posted, no completion; BJC, Cortex, Loop, Forest Park, MoDOT not opened. Lane 4: no Dec 8-9 social posts; Cleveland19 Richmond Heights item is Ohio, ignore. Code Blue cold through 12/9 keeps main-break risk elevated after sunrise.",
+    "open_count": 517,
+    "run_at": "2026-12-09T07:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County. No new Ring 1 incidents. New Ring 2 City shutoffs on Fyler Ave (Sublette/Voerster/Regal), ETR ~11:50 AM 12/9, impact none. U City (147283, 147566, 147465 Amherst, 147596), Richmond Heights (147577) and Clayton (147388) MAW alerts remain posted, unchanged, impact possible (low)."
   },
   "incidents": [
     {
@@ -10789,6 +10789,24 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division service outage, Forest Park Ave & Union Dr (Forest Park, Union to Jewel Box)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 1:45 AM CT 12/9 (Lane 1 only): stlwater.com outage table (updated 1:30 AM) lists three linked segments taken out of service 11:48-11:52 PM 12/8, ETR ~11:50 AM 12/9; no boil advisory on the City boil page. Probably tied to the Potomac/Gustine main repair work orders (Lane 1 inference, not stated). South City, ~2.5 mi S of the Medical Campus (estimate); not on a Ring 1 corridor or Medical Campus route. Impact none. Code Blue cold through 12/9. Resolve when removed from the outage table. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-09T07:45:00Z",
+      "id": "stlwater-stlouiscity-fylerave-20261209",
+      "last_updated": "2026-12-09T07:45:00Z",
+      "location": "Sublette Ave & Fyler Ave (Fyler to Potomac); Voerster Ave & Fyler Ave (Fyler to Southwest); Fyler Ave & Regal Pl (Sublette to Regal), St. Louis City",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City of St. Louis Water Division main shutoffs, Fyler Ave at Sublette, Voerster and Regal Pl (South City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
