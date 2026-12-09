@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "11:45 AM CT 12/9 four-lane run. Lane 1: MAW IDs 148093-148127 populated (148128+ blank); 7 St. Louis-area items recorded, Joplin items skipped; stlwater.com outage page received was a stale 10:30 PM 12/8 copy, so no City status changes confirmed (N Kingshighway, Carter, Madison carried as open); MO DNR boil page errored; MSD and Kirkwood not checked. Lane 2: nothing new; KFVS list MO none, one new Ring 3 IL item (Millstone Water District, Pope County, Rte 145) not recorded. Lane 3: emergency.washu.edu no active alerts; Facilities still posts the Tao Tennis chilled-water closure (window 11/25-12/7 passed, completion not confirmed, kept monitoring); 12/8 Facilities notices not water-related. Lane 4: nothing dated 12/8-9; stale Jan 2026 items ruled out. Next run: probe MAW from ~148120.",
-    "open_count": 532,
-    "run_at": "2026-12-09T17:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County. No new Ring 1 incidents. Seven new MAW alerts since 10:45 AM: emergency main breaks in Ladue (148121, ETR ~7 PM), Creve Coeur (148109), Ferguson (148125), an unlocated County break (148124) and County investigation (148122); planned work in Bellefontaine Neighbors 12/10 and Eureka 12/10-15 (Tyson on own well). None placed near a WashU asset. U City, Clayton and Richmond Heights MAW alerts still carried at impact possible (low)."
+    "note": "12:45 PM CT 12/9 four-lane run. Lane 1: MAW IDs 148128-148141 populated, only 148134 (Florissant) in the St. Louis area; 148142-148147 blank. stlwater.com outage copy received was the stale 10:30 PM 12/8 version, so no City status changes recorded (Cabanne already moved to monitoring at 10:45 AM). Undated KSDK story on an MSD sewer collapse, Nashville Ave in Dogtown, not confirmed current and not recorded. Lane 2: nothing new; KFVS list MO none; Millstone Water District (Pope County IL) still active, not recorded. Lane 3: emergency.washu.edu no active alerts; Tao Tennis and multi-building chilled-water windows expired without completion notices (kept monitoring); Bayer Lab steam interruption ends 2 PM 12/9 (not water). Lane 4: nothing dated 12/8-9; Jan 2026 items ruled out. Next run: probe MAW from ~148140.",
+    "open_count": 533,
+    "run_at": "2026-12-09T18:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County. No new Ring 1 incidents. One new MAW alert since 11:45 AM: Florissant main break 148134 (12 PM start, ETR ~6 PM, no boil advisory). None placed near a WashU asset. U City, Clayton and Richmond Heights MAW alerts still carried at impact possible (low)."
   },
   "incidents": [
     {
@@ -3860,6 +3860,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Florissant — emergency repairs (alert 148091)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 12:45 PM CT 12/9 (Lane 1 only, ID probe): main break, emergency repairs from 12:00 PM 12/9, ~6 hr estimate (~6 PM); discolored water, low pressure or outage possible; no boil advisory. Separate ID from tracked 148091 (8:30 AM start); may be a second break or a re-issue. ~8-10 mi N of North Campus and Danforth; MAW County system, not a WashU-serving main identified. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-09T18:45:00Z",
+      "id": "maw-florissant-alert148134-20261209",
+      "last_updated": "2026-12-09T18:45:00Z",
+      "location": "Florissant, MO (north St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148134"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Florissant — emergency repairs (alert 148134)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
