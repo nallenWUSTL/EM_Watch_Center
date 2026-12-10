@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "3:45 PM CT 12/10 four-lane run. New: Carterville IL Allen Rd boil order (Ring 3, KFVS). Lakeside WD already tracked; Millstone SR 145 lift already recorded. Lane 1 probed AW IDs 148290-148302, 148305, 148310, 148320, 148330; highest non-empty 148294 (148290 Buchanan Co MO, 148292 'Richmond' leak no state, 148294 Mexico MO; all out of region); next probe start 148295 (148303-148304, 148306-148309, 148311-148319 unchecked). Unconfirmed lead: KSDK headline 'Cold snap causes multiple water main breaks Thursday' (page unreachable, undated) — recheck next run. Facilities: no new water notices. Not reached: MSD, Kirkwood, MO DNR, Clayton news, Post-Dispatch, ksdk.com; stlwater outages page only as 7:30 AM cached copy.",
+    "note": "4:45 PM CT 12/10 four-lane run. No new incidents; Olivette 148171 and St. Charles 148226 were already tracked. 19 updates moved items to monitoring (none resolved): 15 Ring 1 MAW alerts are off the active list; stlwater Era Ave and Burd & Minerva are off the 4:30 PM outages list; Ladue 147975 and Bellefontaine Neighbors 148106 windows have ended. Eureka 148117 and Bellefontaine 148170 are off the list before their windows ended; left open. Lane 1 probed AW IDs 148295-148302, 148305, 148310 and 148320. The highest non-empty ID is 148297 (all NJ/WV); next probe starts at 148298 (148303-148304, 148306-148309 and 148311+ unchecked). The KSDK cold-snap main breaks article URL was found but is blocked by the proxy, so its streets are unknown; recheck next run. The Lane 4 and Lane 1 counts of Webster Groves alerts disagree (1 vs 2), so no change was made. Facilities: no new water notices. Not reached: MO DNR, MSD, Kirkwood (old copy only), Clayton news, BJC, Cortex, MoDOT. open_count is carried unchanged (open plus monitoring).",
     "open_count": 558,
-    "run_at": "2026-12-10T21:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County; no new or changed Ring 1 or Ring 2 incidents. City Water N Kingshighway Penrose-Shreve still listed ~18 hr past ETR (7:30 AM cached copy); Madison St still out. Code Blue Level 2 cold 12/10-12/11 raises overnight break risk."
+    "run_at": "2026-12-10T22:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 or Ring 2 incidents. All stale MAW alerts in Clayton, University City and Richmond Heights have dropped off MAW's active list, so they have moved to monitoring. City Water N Kingshighway (Penrose-Shreve) is still listed, ~19 hr past its ETR; Madison St is still out. The Code Blue cold on 12/10-12/11 raises the risk of overnight breaks."
   },
   "incidents": [
     {
@@ -2460,18 +2460,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 11:45 AM CT 12/9 (Lane 1 only, ID probe): planned water system work 12/10, 9 AM to ~3 PM; no boil order. North County, well away from WashU assets. Impact none. Resolve after window. Owner: Emergency Management (track only).",
+      "assessment": "Updated 4:45 PM CT 12/10 (Lane 1): no longer on the MAW Missouri active alert list (copy 3:34 PM CT); planned window 9 AM-3 PM 12/10. Probably complete, not confirmed, so moved to monitoring. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-09T17:45:00Z",
       "id": "maw-bellefontaineneighbors-alert148106-20261210",
-      "last_updated": "2026-12-09T17:45:00Z",
+      "last_updated": "2026-12-10T22:45:00Z",
       "location": "Bellefontaine Neighbors, MO (north St. Louis County; street not published)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/148106"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water planned work, Bellefontaine Neighbors, Thu Dec 10 9 AM-3 PM (alert 148106)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -3173,11 +3173,11 @@
         "Danforth Campus (Clayton portion)",
         "South Campus"
       ],
-      "assessment": "Updated 11:40 PM CT 11/5 (Lane 1, detail page reopened): MAW 144021 still posted as main break, emergency repairs 11/5 4:00–10:00 PM; window passed, no completion text, Last Updated blank; no street; no boil advisory. 144012 not reopened. No WashU Alert or Facilities water notice (Lane 3); no news or social corroboration (Lanes 2, 4). Ring 1 by municipality (West Campus, 6200 Forsyth, Clayton-side Danforth, South Campus edge). Impact possible (low). Action: Facilities confirm no pressure or discoloration complaints at Clayton-side buildings Friday morning; flush if discolored. Escalate if a street on Forsyth, Big Bend, Wydown, Hanley or Brentwood Blvd is published or a boil advisory posted. Resolve when dropped from MAW index. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 4:45 PM CT 12/10 (Lane 1): no longer on the MAW Missouri active alert list (copy 3:34 PM CT 12/10); no completion note. Probably expired or complete, not confirmed, so moved to monitoring, not resolved. No WashU Alert or Facilities water notice (Lane 3). Impact possible (low). Owner: Facilities (confirm normal service at West/South Campus if any report).",
       "confidence": "Medium",
       "first_seen": "2026-11-04T22:40:00Z",
       "id": "maw-clayton-unlocated-20261104",
-      "last_updated": "2026-11-06T05:40:00Z",
+      "last_updated": "2026-12-10T22:45:00Z",
       "location": "Clayton, MO (street not published by utility)",
       "ring": 1,
       "single_source": true,
@@ -3185,7 +3185,7 @@
         "https://alertsdetail.awapps.com/alert/144021",
         "https://alertsdetail.awapps.com/alert/144012"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break and service investigation, Clayton — emergency repairs (alerts 144021, 144012)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
@@ -3197,11 +3197,11 @@
         "Danforth Campus (Clayton portion)",
         "South Campus"
       ],
-      "assessment": "Updated 2:45 AM CT 11/25 (Lanes 1 and 4 re-opened alert): MAW 146283 re-verified still posted ~18.5 hr after its 8 AM 11/24 start (~12.5 hr past ~2 PM ETR); Last Updated blank; no street, completion text or boil advisory. Lane 2 located the KSDK S Hanley Rd (Bonhomme-Forsyth) break story: SB Hanley closed Maryland-Bonhomme from ~3 PM on a Monday, MAW said service not affected; story undated, so not tied to 146283. Impact possible (low) for West Campus, 6200 Forsyth, Clayton-side Danforth and South Campus pending street. Winter Storm Warning from noon 11/25. Resolve when dropped from MAW alerts. Owner: Facilities / Emergency Management (monitor).",
+      "assessment": "Updated 4:45 PM CT 12/10 (Lane 1): alert 146283 no longer on the MAW Missouri active alert list (copy 3:34 PM CT 12/10); no completion note. Probably expired or complete, not confirmed, so moved to monitoring, not resolved. Earlier KSDK story placed a Clayton break on S Hanley Rd (Bonhomme-Forsyth). No WashU signal (Lane 3). Impact possible (low). Owner: Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-11-24T15:45:00Z",
       "id": "maw-clayton-unlocated-20261124",
-      "last_updated": "2026-11-25T08:45:00Z",
+      "last_updated": "2026-12-10T22:45:00Z",
       "location": "Clayton, MO (street not published by utility)",
       "ring": 1,
       "single_source": true,
@@ -3209,7 +3209,7 @@
         "https://alertsdetail.awapps.com/alert/146283",
         "https://ksdk.com/article/news/local/water-main-breaks-temporarily-closes-roads-clayton/63-298497b8-e232-45d7-9a87-32c2dce82044"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break, Clayton — emergency repairs (alert 146283)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
@@ -3221,18 +3221,18 @@
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton portion)"
       ],
-      "assessment": "Updated 10:40 AM CT 12/1 (Lane 1 re-opened the alert page): MAW 146820 still posted unchanged, ~46 hr after its 12:00 PM 11/29 start (~6 hr estimate); no street, end time or Last Updated; no boil advisory. No news, municipal, social or institutional item locates it (Lanes 2-4); emergency.washu.edu no active alerts. Likely stale, not closed by MAW. Impact possible (low) for West/South Campus and 6200 Forsyth if near central Clayton. Action: Facilities confirm no pressure or discoloration at West Campus/6200 Forsyth; resolve when dropped from MAW alerts. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 4:45 PM CT 12/10 (Lane 1): alert 146820 no longer on the MAW Missouri active alert list (copy 3:34 PM CT 12/10); detail page still opens with no completion note. Probably expired or complete, not confirmed, so moved to monitoring, not resolved. No WashU signal (Lane 3). Impact possible (low). Owner: Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-11-29T18:40:00Z",
       "id": "maw-clayton-unlocated-20261129",
-      "last_updated": "2026-12-01T16:40:00Z",
+      "last_updated": "2026-12-10T22:45:00Z",
       "location": "Clayton, MO (St. Louis County; street not published by utility)",
       "ring": 1,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/146820"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break, Clayton — emergency repairs (alert 146820)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
@@ -3244,18 +3244,18 @@
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton edge)"
       ],
-      "assessment": "Updated 5:35 PM CT 12/4 (Lane 1 re-opened alert): MAW 147388 still posted unchanged ~33.5 hr after its 8 AM 12/3 start (6-8 hr estimate); no street, end time or boil notice. Almost certainly stale but not confirmed closed. No news, Clayton, Facilities or WashU Alert signal. Impact possible (West/South Campus, 6200 Forsyth if near). Owner: Emergency Management (track).",
+      "assessment": "Updated 4:45 PM CT 12/10 (Lane 1): alert 147388 no longer on the MAW Missouri active alert list (copy 3:34 PM CT 12/10); no completion note. Probably expired or complete, not confirmed, so moved to monitoring, not resolved. No WashU signal (Lane 3). Impact possible (low). Owner: Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-12-03T16:50:00Z",
       "id": "maw-clayton-unlocated-20261203",
-      "last_updated": "2026-12-04T23:35:00Z",
+      "last_updated": "2026-12-10T22:45:00Z",
       "location": "Clayton, MO (St. Louis County; street not published by utility; Clayton named in alert page labels)",
       "ring": 1,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/147388"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break, Clayton — emergency repairs (alert 147388)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
@@ -5652,11 +5652,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 4:45 PM CT 12/8 (Lane 1, ID probe): MAW posted alert 148006, Ladue 'cut and cap' planned work Thu 12/10, 9 AM to ~3 PM, weather permitting; no streets; no boil advisory. Treated as a reissue or detail of 147975 (not confirmed). Ladue lies west of Clayton, near but not on West/South Campus corridors. Impact none at present. Action if desired: Facilities ask MAW for affected streets before 12/10. Owner: Emergency Management (track only).",
+      "assessment": "Updated 4:45 PM CT 12/10 (Lane 1): Ladue planned work 147975/148006 no longer on the MAW Missouri active alert list (copy 3:34 PM CT); window 9 AM-3 PM 12/10. Probably complete, not confirmed, so moved to monitoring. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-08T18:45:00Z",
       "id": "maw-ladue-planned-20261210",
-      "last_updated": "2026-12-08T22:45:00Z",
+      "last_updated": "2026-12-10T22:45:00Z",
       "location": "Ladue, MO (St. Louis County; streets not published)",
       "ring": 2,
       "single_source": true,
@@ -5664,7 +5664,7 @@
         "https://alertsdetail.awapps.com/alert/147975",
         "https://alertsdetail.awapps.com/alert/148006"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water planned water system improvements, Ladue, Thu Dec 10 (alert 147975)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -6808,18 +6808,18 @@
         "South Campus",
         "West Campus"
       ],
-      "assessment": "Updated 3:45 PM CT 12/8 (Lane 1 re-opened alert): MAW 147577 planned work window (8 AM-3 PM 12/8) has ended; alert still posted with no completion note or streets; no boil advisory. No news, social or WashU Facilities signal of low pressure or discoloration (Lanes 2-4). Richmond Heights adjoins Clayton and the Clayton Rd corridor near South and West Campus. Impact possible (low). Action: Facilities confirm normal pressure and clear water at South/West Campus; resolve when MAW drops the alert. Owner: Facilities.",
+      "assessment": "Updated 4:45 PM CT 12/10 (Lane 1): alert 147577 no longer on the MAW Missouri active alert list (copy 3:34 PM CT 12/10); detail page still opens with no completion note. Planned window ended 12/8. Probably complete, not confirmed, so moved to monitoring. Impact possible (low). Owner: Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-12-04T19:40:00Z",
       "id": "maw-richmondheights-planned-20261208",
-      "last_updated": "2026-12-08T21:45:00Z",
+      "last_updated": "2026-12-10T22:45:00Z",
       "location": "Richmond Heights, MO (St. Louis County; streets not published)",
       "ring": 1,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/147577"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water planned water system improvements, Richmond Heights, Tue Dec 8 (alert 147577)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
@@ -6829,18 +6829,18 @@
         "South Campus",
         "West Campus"
       ],
-      "assessment": "Updated 9:32 PM CT 10/30 (Lanes 1, 2, 4): MAW alert 143300 still active (main break began 10/29 4:45 PM CT, ~6 hr estimate, now ~22 hr overdue); no street, update time or boil advisory; discolored water, low or no pressure possible. Source correction: the Hoodline 'water shooting over trees' story matches a 10/27 Cleveland Water break on Pleasant Trail, Richmond Heights, OHIO (Cleveland19, FOX 8); removed as evidence. Richmond Heights PD Nextdoor post likely old (low post ID), unverified. No WashU Alert or Facilities notice (Lane 3). South Campus (6501 Clayton Rd) on or near the Richmond Heights line, West Campus ~1-2 mi (estimate); pressure zone unknown. Impact possible (low). Action: Facilities confirm no pressure or discoloration complaints at South Campus and West Campus; flush if discolored. EM monitor; resolve when dropped from MAW index or completion posted. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 4:45 PM CT 12/10 (Lane 1): alert 143300 no longer on the MAW Missouri active alert list (copy 3:34 PM CT 12/10); no completion note. Probably expired or complete, not confirmed, so moved to monitoring, not resolved. Impact possible (low). Owner: Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-10-30T23:40:00Z",
       "id": "maw-richmondheights-unlocated-20261029",
-      "last_updated": "2026-10-31T02:32:00Z",
+      "last_updated": "2026-12-10T22:45:00Z",
       "location": "Richmond Heights, MO (street not published by utility)",
       "ring": 1,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/143300"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break, Richmond Heights — emergency repairs (alert 143300)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
@@ -9462,18 +9462,18 @@
         "North Campus",
         "Danforth Campus (U City edge)"
       ],
-      "assessment": "Updated 5:35 PM CT 12/4 (Lane 1 re-opened alert): MAW 147465 still posted unchanged ~17.5 hr after its 12 AM start (6-8 hr estimate); no end time, Last Updated or boil notice; likely stale but not confirmed closed. No news, social, U City or WashU Alert coverage (Lanes 2-4). Amherst is a few blocks north of Delmar; possible low pressure or discolored water at Loop properties / North Campus edge if on the same main. Impact possible. Action: Facilities confirm normal pressure and water quality at Loop and North Campus buildings; EM call MAW (1-866-430-0820) for status. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 4:45 PM CT 12/10 (Lane 1): alert 147465 no longer on the MAW Missouri active alert list (copy 3:34 PM CT 12/10); detail page still opens with no completion note. Probably complete, not confirmed, so moved to monitoring, not resolved. No U City, news or WashU signal (Lanes 2-4). Impact possible (low; Amherst Ave a few blocks N of Delmar). Owner: Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-12-04T07:45:00Z",
       "id": "maw-universitycity-amherstave-20261204",
-      "last_updated": "2026-12-04T23:35:00Z",
+      "last_updated": "2026-12-10T22:45:00Z",
       "location": "Amherst Ave, University City, MO (block and cross street not published; Amherst runs ~6900-8000 blocks, a few blocks north of Delmar Blvd)",
       "ring": 1,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/147465"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break repair, Amherst Ave, University City (alert 147465)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
@@ -9484,18 +9484,18 @@
         "North Campus",
         "Delmar Loop properties"
       ],
-      "assessment": "New 12:45 PM CT 12/1 (Lane 1 ID probe; page re-opened by supervisor): alert 147082, investigation of a possible service issue in the University City area; low or no pressure possible; start, end and last-updated blank; no street; no boil notice. U City borders Danforth (north edge), North Campus and Delmar Loop properties, so a Ring 1 asset could be in the affected zone, but location is unconfirmed. Separate from tracked U City breaks 146125/146193. No news or social corroboration (Lanes 2-4). Consequences if near campus: low pressure to Loop housing/North Campus, fire-suppression pressure. Action: Facilities check MAW Customer Advisory Map and building pressure at North Campus and Loop properties; Emergency Management monitor. Resolve when dropped.",
+      "assessment": "Updated 4:45 PM CT 12/10 (Lane 1): alert 147082 no longer on the MAW Missouri active alert list (copy 3:34 PM CT 12/10). Probably closed, not confirmed, so moved to monitoring. Impact possible (low). Owner: Facilities.",
       "confidence": "Low",
       "first_seen": "2026-12-01T18:45:00Z",
       "id": "maw-universitycity-investigation-20261201",
-      "last_updated": "2026-12-01T18:45:00Z",
+      "last_updated": "2026-12-10T22:45:00Z",
       "location": "University City, MO (St. Louis County; street not published by utility)",
       "ring": 1,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/147082"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water service investigation, University City — possible low/no pressure (alert 147082)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
@@ -9506,18 +9506,18 @@
         "Delmar Loop properties",
         "Danforth Campus (University City side)"
       ],
-      "assessment": "Updated 9:45 PM CT 12/5 (Lane 1): MAW 147596 is now titled 'University City: Main Break', so the earlier investigation appears to be a confirmed break. The body still has no street, start or end time and no boil notice. It may be the same event as Amherst Ave 147465 (not confirmed). No news, social, U City or WashU Alert coverage (Lanes 2-4). Impact possible (North Campus, Delmar Loop properties, Danforth U City side) if on a shared main. Action: Facilities check water pressure and quality at North Campus and Loop buildings Sunday morning; EM watch MAW map. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 4:45 PM CT 12/10 (Lane 1): alert 147596 (U City main break) no longer on the MAW Missouri active alert list (copy 3:34 PM CT 12/10); no completion note. Probably complete, not confirmed, so moved to monitoring. Impact possible (low). Owner: Facilities.",
       "confidence": "Low",
       "first_seen": "2026-12-04T21:45:00Z",
       "id": "maw-universitycity-investigation-20261204",
-      "last_updated": "2026-12-06T03:45:00Z",
+      "last_updated": "2026-12-10T22:45:00Z",
       "location": "University City, MO (St. Louis County; street, start and end not published; may relate to tracked Amherst Ave break 147465, not confirmed)",
       "ring": 1,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/147596"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break, University City (alert 147596; retitled from investigation)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
@@ -9550,18 +9550,18 @@
         "North Campus",
         "Delmar Loop properties"
       ],
-      "assessment": "Updated 12:45 PM CT 12/7 (Lane 1 re-opened alert): MAW 147566 still posted after its ~12 PM scheduled end; no completion note, streets or boil advisory. Probably complete, not confirmed. No news, social, U City or WashU Alert signal (Lanes 2-4). Impact possible (low). Action: Facilities confirm normal pressure at North Campus, Loop and U City-side Danforth buildings; ask MAW (1-866-430-0820) for streets for 12/8 work (147283). Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 4:45 PM CT 12/10 (Lane 1): alert 147566 no longer on the MAW Missouri active alert list (copy 3:34 PM CT 12/10); window ended 12/7. Probably complete, not confirmed, so moved to monitoring. Impact possible (low). Owner: Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-12-04T16:45:00Z",
       "id": "maw-universitycity-planned-20261207",
-      "last_updated": "2026-12-07T18:45:00Z",
+      "last_updated": "2026-12-10T22:45:00Z",
       "location": "University City, MO (St. Louis County; streets not published by utility)",
       "ring": 1,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/147566"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water planned water system improvements, University City, Mon Dec 7 (alert 147566)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
@@ -9572,18 +9572,18 @@
         "North Campus",
         "Delmar Loop properties"
       ],
-      "assessment": "Updated 3:45 PM CT 12/8 (Lane 1 re-opened alert): MAW 147283 planned work window (9 AM-3 PM 12/8) has ended; alert still posted with no completion note or streets; no boil advisory. No news, social, U City or WashU signal (Lanes 2-4). U City borders Danforth's north edge, North Campus and the Delmar Loop. Impact possible (low). Action: Facilities confirm normal pressure and clear water at North Campus and Loop properties; resolve when MAW drops the alert. Owner: Facilities.",
+      "assessment": "Updated 4:45 PM CT 12/10 (Lane 1): alert 147283 no longer on the MAW Missouri active alert list (copy 3:34 PM CT 12/10); window ended 12/8. Probably complete, not confirmed, so moved to monitoring. Impact possible (low). Owner: Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-12-02T20:45:00Z",
       "id": "maw-universitycity-planned-20261208",
-      "last_updated": "2026-12-08T21:45:00Z",
+      "last_updated": "2026-12-10T22:45:00Z",
       "location": "University City, MO (St. Louis County; streets not published)",
       "ring": 1,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/147283"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water planned water system improvements, University City, Tue Dec 8 (alert 147283)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
@@ -9681,18 +9681,18 @@
         "North Campus",
         "Delmar Loop properties"
       ],
-      "assessment": "New 5:40 AM CT 11/10 (Lane 1 ID probe; page re-fetched by supervisor): MAW alert 144457, main-break emergency repairs began 9:30 AM 11/9, ~6 hr estimate (~3:30 PM 11/9); possible discolored/cloudy water, low or no pressure; no street, completion text or Last Updated value; no boil advisory (MO DNR newest 11/5). Likely complete but still posted. No WashU Alert or Facilities water notice (Lane 3); no news or social corroboration (Lanes 2, 4). Ring 1 by municipality: U City-side Danforth buildings, North Campus, Delmar Loop properties. Impact possible (low). Action: Facilities confirm no pressure or discoloration complaints at North Campus, Loop properties and U City-side Danforth this morning; flush if discolored. Escalate if a street on Delmar, Forest Park Pkwy, Skinker or Big Bend is published or a boil advisory is posted. Resolve when dropped from MAW alerts. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 4:45 PM CT 12/10 (Lane 1): alert 144457 no longer on the MAW Missouri active alert list (copy 3:34 PM CT 12/10). Probably complete, not confirmed, so moved to monitoring. Impact possible (low). Owner: Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-11-10T11:40:00Z",
       "id": "maw-universitycity-unlocated-20261109",
-      "last_updated": "2026-11-10T11:40:00Z",
+      "last_updated": "2026-12-10T22:45:00Z",
       "location": "University City, MO (street not published; alert refers to website map)",
       "ring": 1,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/144457"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break, University City — emergency repairs (alert 144457)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
@@ -9703,18 +9703,18 @@
         "North Campus",
         "Delmar Loop properties"
       ],
-      "assessment": "New 6:40 AM CT 11/10 (Lane 1 only, ID probe): MAW alert 144507, main break, emergency repairs began 4:30 PM 11/9, ~6 hr estimate (~10:30 PM 11/9); no street, completion text or boil advisory (MO DNR none in St. Louis City/County). Separate from tracked 144457 (9:30 AM 11/9), so two University City breaks in one day; both still posted. No WashU Alert or Facilities water notice (Lane 3); no news or social corroboration (Lanes 2, 4). Ring 1 by municipality: U City-side Danforth buildings, North Campus, Delmar Loop properties. Impact possible (low). Action: Facilities confirm no pressure or discoloration complaints at North Campus, Loop properties and U City-side Danforth this morning; flush if discolored; EM may call MAW (1-866-430-0820) or check its advisory map for the streets. Escalate if a street on Delmar, Forest Park Pkwy, Skinker or Big Bend or a boil advisory is posted. Resolve when dropped from MAW alerts. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 4:45 PM CT 12/10 (Lane 1): alert 144507 no longer on the MAW Missouri active alert list (copy 3:34 PM CT 12/10). Probably complete, not confirmed, so moved to monitoring. Impact possible (low). Owner: Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-11-10T12:40:00Z",
       "id": "maw-universitycity-unlocated-20261109b",
-      "last_updated": "2026-11-10T12:40:00Z",
+      "last_updated": "2026-12-10T22:45:00Z",
       "location": "University City, MO (street not published; alert refers to MAW website map)",
       "ring": 1,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/144507"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break, University City — second break, emergency repairs (alert 144507)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
@@ -9725,11 +9725,11 @@
         "Delmar Loop properties",
         "Danforth Campus (University City portion)"
       ],
-      "assessment": "Updated 9:40 PM CT 11/23 (Lane 1 re-opened the page): MAW alert 146125 still active ~14 hr after its 7:30 AM start (~8 hr past the ~6 hr estimate); no Last Updated, end time, street or completion text; no boil advisory. Companion 146193 also still active. No WashU Alert, Facilities or Med Facilities water notice (Lane 3); no news or social post names a street (Lanes 2, 4). Impact possible (low) for North Campus, Loop properties and U City side of Danforth. Action: Facilities check for pressure/discoloration complaints at North Campus, Loop and U City-side buildings Tuesday morning. Resolve when dropped from MAW alerts. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 4:45 PM CT 12/10 (Lane 1): alert 146125 no longer on the MAW Missouri active alert list (copy 3:34 PM CT 12/10). Probably complete, not confirmed, so moved to monitoring. Impact possible (low). Owner: Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-11-23T14:40:00Z",
       "id": "maw-universitycity-unlocated-20261123",
-      "last_updated": "2026-11-24T03:40:00Z",
+      "last_updated": "2026-12-10T22:45:00Z",
       "location": "University City, MO (street not published by utility)",
       "ring": 1,
       "single_source": true,
@@ -9737,7 +9737,7 @@
         "https://alertsdetail.awapps.com/alert/146125",
         "https://alertsdetail.awapps.com/alert/146193"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break, University City — emergency repairs (alert 146125)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
@@ -9748,18 +9748,18 @@
         "Delmar Loop properties",
         "Danforth Campus (University City portion)"
       ],
-      "assessment": "Updated 9:40 PM CT 11/23 (Lane 1 re-opened the page): MAW alert 146193 still active, titled St. Louis County emergency repairs, body names University City; dated 11/23, start/end blank; no street, completion text or boil advisory. May duplicate 146125. No WashU, news or social corroboration (Lanes 2-4). Impact possible (low). Resolve when dropped from MAW alerts. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 4:45 PM CT 12/10 (Lane 1): alert 146193 no longer on the MAW Missouri active alert list (copy 3:34 PM CT 12/10). Probably complete, not confirmed, so moved to monitoring. Impact possible (low). Owner: Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-11-23T22:50:00Z",
       "id": "maw-universitycity-unlocated-20261123b",
-      "last_updated": "2026-11-24T03:40:00Z",
+      "last_updated": "2026-12-10T22:45:00Z",
       "location": "University City, MO (street not published by utility)",
       "ring": 1,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/146193"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break, University City — emergency repairs (alert 146193)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
@@ -11087,18 +11087,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 2:45 PM CT 12/10 (Lane 4, from City Water outage page updated 2:30 PM): main-repair work order opened 1:58 PM 12/10; no ETR or boil advisory. ~2.5-3 mi NE of North Campus/Delmar Loop (approximate); not on a Ring 1 corridor or Medical Campus route. Impact none. Code Blue cold 12/10-12/11 raises break risk. Owner: Emergency Management (track only).",
+      "assessment": "Updated 4:45 PM CT 12/10 (Lane 1): no longer on the stlwater.com outages list (updated 4:30 PM). Probably complete; not confirmed, so moved to monitoring. North City; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-10T20:45:00Z",
       "id": "stlwater-stlouiscity-burd-minerva-20261210",
-      "last_updated": "2026-12-10T20:45:00Z",
+      "last_updated": "2026-12-10T22:45:00Z",
       "location": "Burd Ave & Minerva Ave, St. Louis City (Wells-Goodfellow / Hamilton Heights area)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/wateroos.php"
+        "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division main repair, Burd Ave & Minerva Ave, north St. Louis City",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -11463,18 +11463,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 1:45 PM CT 12/10 (Lane 1 only): stlwater.com outages page (updated 1:30 PM) logs a main-break repair work order at 5529 Era Ave from 1:10 PM 12/10; no outage area, restoration time or boil advisory posted. Not on a Ring 1 corridor; distance to Medical Campus not verified. Impact none. Resolve when dropped from the outages page. Owner: Emergency Management (track only).",
+      "assessment": "Updated 4:45 PM CT 12/10 (Lane 1): no longer on the stlwater.com outages list (updated 4:30 PM; only N Kingshighway and Madison St listed). Probably complete; not confirmed, so moved to monitoring. Not on a Ring 1 corridor. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-10T19:45:00Z",
       "id": "stlwater-stlouiscity-eraave-20261210",
-      "last_updated": "2026-12-10T19:45:00Z",
+      "last_updated": "2026-12-10T22:45:00Z",
       "location": "5529 Era Ave, St. Louis City (cross street not published)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division main break repair work order, 5529 Era Ave, St. Louis City",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
