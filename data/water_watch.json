@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "1:45 PM CT 12/10 four-lane run. New: City Water 5529 Era Ave; MAW 148275 Des Peres; AW Smithton 148270/148273/148280 (state unclear); IAW 148282 Champaign W Clark St. Lakeside WD (Jackson County IL) already tracked, unchanged. Lane 1 probed AW IDs 148270-148288; 148284+ empty, so next probe start 148284. Out-of-region IDs ignored (PA, WV, NJ; Joplin planned 148278). Ring 1 MAW alerts 147596, 147465, 147388, 146820, 147577, 147283, 147566 re-opened: all still posted, no completion text (carried unchanged). Facilities: no new water notices; chilled-water items still lack completion notices; generator-test power interruptions 12/10-12/18 noted (not water). Not reached: MSD, Kirkwood, MO DNR, MAW boil page; Facilities, MAW alerts list and emergency.washu.edu were cached copies (~5-8 hr old).",
-    "open_count": 552,
-    "run_at": "2026-12-10T19:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County; no new or changed Ring 1 incidents. New Ring 2: City Water main-break work order at 5529 Era Ave (1:10 PM) and MAW Des Peres repairs overnight 12/11 (148275), both impact none. City Water N Kingshighway Penrose-Shreve still listed ~16.5 hr past ETR; Madison St still out."
+    "note": "2:45 PM CT 12/10 four-lane run. New: City Water Burd/Minerva. Resolved: Millstone WD IL 145 (KFVS lift). Lakeside WD Jackson County IL already tracked. Lane 1 probed AW IDs 148284-148294; 148284-148289 out of region (NJ, CA, WA, VA, WV); 148290+ empty, next probe start 148290. Facilities: no new water notices; Tao Tennis chilled-water window ended 12/7 without completion notice (left unchanged); Medical Campus manhole work 12/8-1/1 (utility unstated). Not reached: MSD, Kirkwood, MO DNR, MAW boil page, facilities.wustl.edu/outages; stlwater outages, Facilities and emergency.washu.edu partly cached copies.",
+    "open_count": 557,
+    "run_at": "2026-12-10T20:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County; no new or changed Ring 1 incidents. New Ring 2: City Water main repair at Burd Ave & Minerva Ave (1:58 PM), impact none. City Water N Kingshighway Penrose-Shreve still listed ~17.5 hr past ETR; Madison St still out. Code Blue Level 2 cold 12/10-12/11 raises overnight break risk."
   },
   "incidents": [
     {
@@ -10577,18 +10577,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 10:45 AM CT 12/8 (Lane 2 only): KFVS Heartland boil list (modified 16:10 UTC 12/8) lists an order issued Dec 8; no restoration estimate. ~150+ mi SE; separate system; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 2:45 PM CT 12/10 (Lane 2): KFVS Heartland boil list (modified 16:02 UTC 12/10) shows the Millstone Water District boil order (Route 145 from 481 to 651, E Glendale Rd and side roads) lifted Thu 12/10. ~150 mi SE; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Low",
       "first_seen": "2026-12-08T16:45:00Z",
       "id": "millstonewd-popecounty-il145-20261208",
-      "last_updated": "2026-12-08T16:45:00Z",
+      "last_updated": "2026-12-10T20:45:00Z",
       "location": "State Route 145 from 481 north to 651, plus East Glendale Rd and all side roads, Pope County, IL",
       "ring": 3,
       "single_source": true,
       "sources": [
         "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
       ],
-      "status": "open",
+      "status": "resolved",
       "title": "Millstone Water District boil order, IL Route 145 (481 north to 651) and E Glendale Rd, Pope County, IL",
       "utility": "Millstone Water District (IL)",
       "washu_impact": "none"
@@ -11064,6 +11064,24 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division hydrant repair, Brooklyn St & N 9th St",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 2:45 PM CT 12/10 (Lane 4, from City Water outage page updated 2:30 PM): main-repair work order opened 1:58 PM 12/10; no ETR or boil advisory. ~2.5-3 mi NE of North Campus/Delmar Loop (approximate); not on a Ring 1 corridor or Medical Campus route. Impact none. Code Blue cold 12/10-12/11 raises break risk. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-10T20:45:00Z",
+      "id": "stlwater-stlouiscity-burd-minerva-20261210",
+      "last_updated": "2026-12-10T20:45:00Z",
+      "location": "Burd Ave & Minerva Ave, St. Louis City (Wells-Goodfellow / Hamilton Heights area)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/wateroos.php"
+      ],
+      "status": "open",
+      "title": "City Water Division main repair, Burd Ave & Minerva Ave, north St. Louis City",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
