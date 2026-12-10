@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "12:45 PM CT 12/10 four-lane run. New: IAW 148267 Jerseyville IL (Ring 3). Lane 1 probed AW IDs 148263-148274; 148270+ not yet populated, so next probe start 148270. 148268 posts a Pontiac IL boil order lift (not tied to a tracked Pontiac event; none changed). Ring 1 MAW alerts not re-opened this run (carried unchanged). Clayton 'water main break' lead resolved as stale (KMOX 2019 S Central; KSDK Bonhomme private line, repair complete); KSDK cold-snap story is from January 2026. Code Blue Level 2 cold alert through 12/11 raises main-break risk. Facilities chilled-water items still lack completion notices. Not reached: MO DNR (fetch failed), MSD, Kirkwood, BJC, Cortex/Loop, Forest Park Forever, MoDOT; Facilities and emergency.washu.edu were ~5 hr old cached copies.",
-    "open_count": 548,
-    "run_at": "2026-12-10T18:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County; no new or changed Ring 1 incidents. City Water N Kingshighway Penrose-Shreve still listed past its 12/9 9:09 PM ETR (page copy 7:30 AM); Madison St still out. U City, Clayton and Richmond Heights MAW items unchanged, still carried at impact possible."
+    "note": "1:45 PM CT 12/10 four-lane run. New: City Water 5529 Era Ave; MAW 148275 Des Peres; AW Smithton 148270/148273/148280 (state unclear); IAW 148282 Champaign W Clark St. Lakeside WD (Jackson County IL) already tracked, unchanged. Lane 1 probed AW IDs 148270-148288; 148284+ empty, so next probe start 148284. Out-of-region IDs ignored (PA, WV, NJ; Joplin planned 148278). Ring 1 MAW alerts 147596, 147465, 147388, 146820, 147577, 147283, 147566 re-opened: all still posted, no completion text (carried unchanged). Facilities: no new water notices; chilled-water items still lack completion notices; generator-test power interruptions 12/10-12/18 noted (not water). Not reached: MSD, Kirkwood, MO DNR, MAW boil page; Facilities, MAW alerts list and emergency.washu.edu were cached copies (~5-8 hr old).",
+    "open_count": 552,
+    "run_at": "2026-12-10T19:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County; no new or changed Ring 1 incidents. New Ring 2: City Water main-break work order at 5529 Era Ave (1:10 PM) and MAW Des Peres repairs overnight 12/11 (148275), both impact none. City Water N Kingshighway Penrose-Shreve still listed ~16.5 hr past ETR; Madison St still out."
   },
   "incidents": [
     {
@@ -77,6 +77,26 @@
       "status": "open",
       "title": "American Water service investigation, Saint Albans — possible low/no pressure (alert 147926)",
       "utility": "American Water (state subsidiary not printed; possibly Missouri American Water)",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 1:45 PM CT 12/10 (Lane 1 only, ID probe): two investigations (possible low/no pressure) and an emergency valve replacement from 12:00 PM 12/10, ~6 hr estimate; no boil order. Separate system; no WashU asset either way. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-10T19:45:00Z",
+      "id": "aw-smithton-valve-20261210",
+      "last_updated": "2026-12-10T19:45:00Z",
+      "location": "Smithton (state not printed; possibly Smithton, MO, Pettis County, or Smithton, IL, St. Clair County; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148270",
+        "https://alertsdetail.awapps.com/alert/148273",
+        "https://alertsdetail.awapps.com/alert/148280"
+      ],
+      "status": "open",
+      "title": "American Water investigation and emergency valve replacement, Smithton (alerts 148270, 148273, 148280)",
+      "utility": "American Water (Spanish text names Missouri American Water; state not printed)",
       "washu_impact": "none"
     },
     {
@@ -826,6 +846,24 @@
       ],
       "status": "open",
       "title": "Illinois American Water service-line repair with boil order, W Church St, Champaign, IL (alert 145425)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 1:45 PM CT 12/10 (Lane 1 only, ID probe): main break from 1:30 PM 12/10, ~4-6 hr estimate, boil order once service is restored. ~170 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-10T19:45:00Z",
+      "id": "ilaw-champaign-wclarkst-20261210",
+      "last_updated": "2026-12-10T19:45:00Z",
+      "location": "W Clark St, Champaign, IL (Champaign County; cross street not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148282"
+      ],
+      "status": "open",
+      "title": "Illinois American Water main break with boil order on restoration, W Clark St, Champaign, IL (alert 148282)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
     },
@@ -3418,6 +3456,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Dellwood — emergency repairs (alert 146128)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 1:45 PM CT 12/10 (Lane 1 only, ID probe): main-break emergency repairs scheduled from 12:00 AM 12/11, ~6 hr estimate; no street or boil advisory. ~6-7 mi W of West Campus (estimate); not a WashU-serving main known. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-10T19:45:00Z",
+      "id": "maw-desperes-alert148275-20261210",
+      "last_updated": "2026-12-10T19:45:00Z",
+      "location": "Des Peres, MO (St. Louis County; street not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148275"
+      ],
+      "status": "open",
+      "title": "Missouri American Water emergency main-break repairs, Des Peres (alert 148275)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -11371,6 +11427,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 1:45 PM CT 12/10 (Lane 1 only): stlwater.com outages page (updated 1:30 PM) logs a main-break repair work order at 5529 Era Ave from 1:10 PM 12/10; no outage area, restoration time or boil advisory posted. Not on a Ring 1 corridor; distance to Medical Campus not verified. Impact none. Resolve when dropped from the outages page. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-10T19:45:00Z",
+      "id": "stlwater-stlouiscity-eraave-20261210",
+      "last_updated": "2026-12-10T19:45:00Z",
+      "location": "5529 Era Ave, St. Louis City (cross street not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division main break repair work order, 5529 Era Ave, St. Louis City",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Resolved 12:40 AM CT 12/5 (Lane 1): no longer listed on the City outages page (updated 12:30 AM 12/5) or the work-order list; treated as service restored. Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-12-04T04:45:00Z",
@@ -12293,14 +12367,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 10:45 AM CT 12/10 (Lane 1, stlwater.com outages page 10:30 AM): N Kingshighway (Penrose-Shreve) still listed, ~13.5 hr past its 9:09 PM 12/9 ETR; one of only two City outages listed; no boil advisory. KSDK Penrose/Blair 36-inch break article opened by Lanes 2 and 4: undated and describes a Friday, so not treated as this event. ~3.5-4 mi N of Medical Campus; separate service area. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 1:45 PM CT 12/10 (Lanes 1, 2, 3; stlwater.com outages page updated 1:30 PM): N Kingshighway (Penrose-Shreve) still listed with the 12/9 9:09 PM ETR, now ~16.5 hr overdue; no boil advisory. ~4 mi N of Medical Campus; separate service area. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-09T16:45:00Z",
       "id": "stlwater-stlouiscity-nkingshighway-penrose-20261209",
-      "last_updated": "2026-12-10T16:45:00Z",
+      "last_updated": "2026-12-10T19:45:00Z",
       "location": "N Kingshighway Blvd between Penrose St and Shreve Ave, St. Louis City",
       "ring": 2,
-      "single_source": true,
+      "single_source": false,
       "sources": [
         "https://www.stlwater.com/outages.php",
         "https://www.stlwater.com/outages/"
