@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "10:45 AM CT 12/10 four-lane run. New: MAW 148233 Warson Woods, 148238 Webster Groves, 148239 Maryland Heights, 148234/148235 Ferguson, 148232 and 148228 County (place unnamed), 148226 St. Charles; Lakeside WD (Jackson Co IL) boil order. Updated: Kingshighway, Olivette 148171 (past window, still posted); stlwater outages list now shows only Kingshighway and Madison, so Carter, Darby, Cabanne, Itaska, Suson, Fyler, Sulphur, Potomac-Gustine noted as dropped (kept monitoring). Lane 1: AW IDs 148221-148255 opened; next probe start 148256. KFVS list Missouri none. KSDK Penrose/Blair 36-inch break article undated (Friday), not current. Unverified leads: KSDK 'cold snap multiple main breaks Thursday' (page failed, undated) and Clayton PD Nextdoor 'Water Main Break UPDATE' (undated, blocked) — check by hand. Lane 3: Bayer Lab steam outage 12/8-12/9 (not water). Not reached: MSD, Kirkwood, MO DNR, amwater.com MO page, BJC, Cortex/Loop, Forest Park Forever, MoDOT, social platforms thin.",
-    "open_count": 546,
-    "run_at": "2026-12-10T16:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. Code Blue cold: six new MAW Ring 2 main-break alerts since 8 AM (Warson Woods, Webster Groves, Maryland Heights, Ferguson, two unnamed County). City Water N Kingshighway Penrose-Shreve outage still listed ~13.5 hr past ETR; Madison St still out. U City, Clayton and Richmond Heights MAW items still carried at impact possible."
+    "note": "11:45 AM CT 12/10 four-lane run. New: MAW 148260 Webster Groves. Lane 1: AW IDs 148256-148268 probed (others out of state); next probe start 148263. Ring 1 MAW alerts 147465, 147596, 147283, 147577, 147388 re-opened: still posted, unchanged. stlwater outages page last updated 7:30 AM (stored copy): Kingshighway and Madison only. KFVS: Missouri none; Lakeside WD (Jackson Co IL) still active; Millstone WD (Pope Co IL, untracked) lifted. Lanes 3-4 nothing new; WashU Facilities and emergency.washu.edu no water notices; Med Campus 12/11 and 12/17 electric notices (not water). Unverified leads still open: KSDK cold-snap main-break story and Yahoo 'Avoid the area: water main break in Clayton' (both failed to load, undated) — check by hand. Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex/Loop, Forest Park Forever, MoDOT, social platforms.",
+    "open_count": 547,
+    "run_at": "2026-12-10T17:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. One new MAW Ring 2 alert: Webster Groves emergency repairs 148260 (11:30 AM, ~8 hr). City Water N Kingshighway Penrose-Shreve still listed past ETR (page last updated 7:30 AM); Madison St still out. U City, Clayton and Richmond Heights MAW items unchanged, still carried at impact possible."
   },
   "incidents": [
     {
@@ -9795,6 +9795,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Webster Groves — emergency repairs (alert 148238)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 11:45 AM CT 12/10 (Lane 1 only, ID probe): emergency repairs from 11:30 AM 12/10, ~8 hr estimate (ETR ~7:30 PM); discolored water, low or no pressure possible; no street or boil order. Likely separate from tracked 148238 (new ID, new start time), not confirmed. ~3-4 mi SE of South Campus; separate distribution area as far as known. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-10T17:45:00Z",
+      "id": "maw-webstergroves-alert148260-20261210",
+      "last_updated": "2026-12-10T17:45:00Z",
+      "location": "Webster Groves, MO (St. Louis County; street not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148260"
+      ],
+      "status": "open",
+      "title": "Missouri American Water emergency repairs, Webster Groves (alert 148260)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
