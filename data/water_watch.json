@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "2:45 PM CT 12/10 four-lane run. New: City Water Burd/Minerva. Resolved: Millstone WD IL 145 (KFVS lift). Lakeside WD Jackson County IL already tracked. Lane 1 probed AW IDs 148284-148294; 148284-148289 out of region (NJ, CA, WA, VA, WV); 148290+ empty, next probe start 148290. Facilities: no new water notices; Tao Tennis chilled-water window ended 12/7 without completion notice (left unchanged); Medical Campus manhole work 12/8-1/1 (utility unstated). Not reached: MSD, Kirkwood, MO DNR, MAW boil page, facilities.wustl.edu/outages; stlwater outages, Facilities and emergency.washu.edu partly cached copies.",
-    "open_count": 557,
-    "run_at": "2026-12-10T20:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County; no new or changed Ring 1 incidents. New Ring 2: City Water main repair at Burd Ave & Minerva Ave (1:58 PM), impact none. City Water N Kingshighway Penrose-Shreve still listed ~17.5 hr past ETR; Madison St still out. Code Blue Level 2 cold 12/10-12/11 raises overnight break risk."
+    "note": "3:45 PM CT 12/10 four-lane run. New: Carterville IL Allen Rd boil order (Ring 3, KFVS). Lakeside WD already tracked; Millstone SR 145 lift already recorded. Lane 1 probed AW IDs 148290-148302, 148305, 148310, 148320, 148330; highest non-empty 148294 (148290 Buchanan Co MO, 148292 'Richmond' leak no state, 148294 Mexico MO; all out of region); next probe start 148295 (148303-148304, 148306-148309, 148311-148319 unchecked). Unconfirmed lead: KSDK headline 'Cold snap causes multiple water main breaks Thursday' (page unreachable, undated) — recheck next run. Facilities: no new water notices. Not reached: MSD, Kirkwood, MO DNR, Clayton news, Post-Dispatch, ksdk.com; stlwater outages page only as 7:30 AM cached copy.",
+    "open_count": 558,
+    "run_at": "2026-12-10T21:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County; no new or changed Ring 1 or Ring 2 incidents. City Water N Kingshighway Penrose-Shreve still listed ~18 hr past ETR (7:30 AM cached copy); Madison St still out. Code Blue Level 2 cold 12/10-12/11 raises overnight break risk."
   },
   "incidents": [
     {
@@ -153,6 +153,24 @@
       "status": "monitoring",
       "title": "City of Cape Girardeau boil water advisory and 6-inch main break, SportsPlex to Hopper Rd",
       "utility": "City of Cape Girardeau",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 3:45 PM CT 12/10 (Lane 2 only): KFVS Heartland boil list (modified 21:08 UTC 12/10) shows a boil order issued 12/10 for all customers on Allen Rd from Stotlar Rd north to 14437 Allen Rd; no lift listed. ~100+ mi SE; separate system; no WashU asset. Impact none. Resolve when lift reported. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-10T21:45:00Z",
+      "id": "carterville-carterville-allenrd-20261210",
+      "last_updated": "2026-12-10T21:45:00Z",
+      "location": "Allen Rd from Stotlar Rd north to 14437 Allen Rd, Carterville, IL (Williamson County)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
+      ],
+      "status": "open",
+      "title": "City of Carterville, IL boil order, Allen Rd from Stotlar Rd north to 14437 Allen Rd",
+      "utility": "City of Carterville, IL",
       "washu_impact": "none"
     },
     {
