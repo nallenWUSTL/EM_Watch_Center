@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:45 AM CT 12/10 four-lane run; nothing new, no records changed. Lane 1: AW probe 148189, 148192-148197, 148200, 148203, 148206, 148210, 148215 blank; 148191 Pittsburgh PA (out of scope); 148198-99, 201-02, 204-05, 207-09, 211-14 not opened (next run resume there). MAW alerts list and MO DNR boil report did not load for Lane 1; Lanes 2/4 saw MAW alerts cache (11:39 UTC) matching tracked list, incl. unplaced St. Louis County alerts 148122/148124 (already tracked). Lane 2: KSDK cold-snap breaks article still unreadable (ksdk.com blocked/403); FOX2 'STL neighborhood little to no water' and KSDK Ferguson Haplin Dr links unreadable, undated, not logged. Lane 3: WashU Alert none; Med Campus outages none water-related (newest 12/3); Danforth notice 12/8 for Somers/Wilson/McDonnell Hall work 12/10-12/14 (parking/roadway; water involvement unknown, not logged); Tao chilled-water completion still not posted. Lane 4: nothing new; Reddit blocked. Not reached: MO DNR data, MSD, Kirkwood (stale), BJC, Cortex/Loop, Forest Park Forever, MoDOT.",
+    "note": "9:45 AM CT 12/10 four-lane run; nothing new. Updated: Kingshighway, Olivette 148171, Danforth chilled-water (planned window 12/2-12/4 passed; Village House also listed), Tao Tennis closure (window ended 12/7) — no completion notices, kept monitoring. Lane 1: AW IDs 148198-148220 opened, all blank except none in scope; next run start at 148221. amwater.com MO alerts page failed. City work-order list may have dropped Fyler, Carter, Darby, Sulphur, Cabanne (summarizer, unconfirmed; not changed). Lane 2: KFVS list 15:11 UTC Missouri none; IL Millstone WD (Pope Co) lifted (not tracked). KSDK cold-snap video and Ferguson Haplin Dr still unreadable/undated. Lane 3: Somers/Wilson/McDonnell 12/10-12/14 is window washing, not water. Lane 4: nothing; KSDK Penrose/Blair main-break headline undated, unopened. Not reached: MO DNR, MSD, Kirkwood, BJC, Medical Campus notices, Cortex/Loop, Forest Park Forever, MoDOT, KMOV, Post-Dispatch, STLPR.",
     "open_count": 538,
-    "run_at": "2026-12-10T14:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County. No new Ring 1 or Ring 2 incidents since 7:45 AM. City Water outages unchanged: N Kingshighway Penrose-Shreve (ETR 9:09 PM 12/9 passed, still listed 7:30 AM 12/10) and Madison St 19th-20th (no ETR). MAW Olivette 148171 still posted, no completion. Code Blue Level 2 12/10-12/11: elevated main-break risk. U City, Clayton and Richmond Heights MAW items still carried at impact possible (low)."
+    "run_at": "2026-12-10T15:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 or Ring 2 incidents. City Water N Kingshighway Penrose-Shreve outage still listed 9:30 AM 12/10, 12+ hr past ETR; Madison St 19th-20th still out (no ETR). MAW Olivette 148171 still posted. Code Blue Level 2 12/10-12/11: elevated main-break risk. U City, Clayton and Richmond Heights MAW items still carried at impact possible (low)."
   },
   "incidents": [
     {
@@ -6307,11 +6307,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 4:45 PM CT 12/9 (Lane 1 only, ID probe): main break, emergency repairs from 4:00 PM 12/9, ~6 hr estimate (~10 PM CT); discolored water, low pressure or outage possible; no boil order. Olivette is ~3-4 mi W of Danforth/West Campus; street unknown, not on a Ring 1 corridor as far as known. Impact none. Confirm street; resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 9:45 AM CT 12/10 (Lane 1): alert 148171 still posted as emergency main repair from 4:00 PM 12/9 (~6 hr estimate), no completion note; no boil order. Olivette ~2.5-4 mi NW of Danforth/West Campus; street unknown. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-09T22:45:00Z",
       "id": "maw-olivette-alert148171-20261209",
-      "last_updated": "2026-12-09T22:45:00Z",
+      "last_updated": "2026-12-10T15:45:00Z",
       "location": "Olivette, MO (St. Louis County; street not published)",
       "ring": 2,
       "single_source": true,
@@ -12112,11 +12112,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 7:45 AM CT 12/10 (Lane 1, stlwater.com outages page updated 7:30 AM 12/10): N Kingshighway (Penrose-Shreve) still listed out since 9:09 AM 12/9, ~10 hr past its 9:09 PM 12/9 ETR; no boil advisory. North City on the Kingshighway corridor, ~3.5-4 mi N of the Medical Campus; separate from Medical Campus service blocks; possible lane impacts on N Kingshighway. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 9:45 AM CT 12/10 (Lane 1, stlwater.com outages page 9:30 AM refresh): N Kingshighway (Penrose-Shreve) still listed out since 9:09 AM 12/9, now 12+ hr past its 9:09 PM 12/9 ETR; no boil advisory. Unverified KSDK headline about a north City main break near Penrose/Blair (undated, page failed) may relate. North City, ~3.5-4 mi N of the Medical Campus; separate from Medical Campus service blocks; possible lane impacts on N Kingshighway. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-09T16:45:00Z",
       "id": "stlwater-stlouiscity-nkingshighway-penrose-20261209",
-      "last_updated": "2026-12-10T13:45:00Z",
+      "last_updated": "2026-12-10T15:45:00Z",
       "location": "N Kingshighway Blvd between Penrose St and Shreve Ave, St. Louis City",
       "ring": 2,
       "single_source": true,
@@ -13107,11 +13107,11 @@
       "affected_assets": [
         "Danforth Campus"
       ],
-      "assessment": "Updated 8:45 PM CT 12/5 (Lane 3): notice no longer appears on the live WashU Facilities homepage; scheduled window (12/2 5 AM to 12/4 5 PM) passed; no completion notice. Probably ended on schedule, not confirmed; remains monitoring. Chilled water, not potable. Owner: Facilities.",
+      "assessment": "Updated 9:45 AM CT 12/10 (Lane 3, facilities.wustl.edu news listing): this was a planned chilled-water interruption, window 5 AM 12/2 to 5 PM 12/4, now passed; notice also lists Village House. No completion notice posted, so kept in monitoring, not resolved. Owner: Facilities (verify completion).",
       "confidence": "Medium",
       "first_seen": "2026-12-04T01:45:00Z",
       "id": "washufacilities-danforth-chilledwater-multibldg-20261202",
-      "last_updated": "2026-12-06T02:45:00Z",
+      "last_updated": "2026-12-10T15:45:00Z",
       "location": "Seigle Hall, Simon Hall, Danforth University Center, Lopata House, Village East, Village House, Fraternity houses 6 and 7, Small Group Housing 2 and 4, Danforth Campus",
       "ring": 1,
       "single_source": true,
@@ -13148,11 +13148,11 @@
       "affected_assets": [
         "Danforth Campus"
       ],
-      "assessment": "Updated 10:45 AM CT 12/8 (Lane 3): the posted work window (Nov 25-Mon Dec 7, 7 AM-3 PM) has ended; notice still on the Facilities homepage with no extension or completion note. Completion unconfirmed, so moved to monitoring, not resolved. Fire lane west of Tao Tennis Courts may still be affected. Impact possible (low). Action: Facilities confirm with the Power Plant Zone Manager that the fire lane and sidewalk have reopened. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 9:45 AM CT 12/10 (Lane 3, facilities.wustl.edu news listing): posted closure window 11/25-12/7 (daily 7 AM-3 PM) has passed; no completion notice posted, so kept in monitoring, not resolved. Owner: Facilities (verify fire lane reopened).",
       "confidence": "Medium",
       "first_seen": "2026-11-20T21:45:00Z",
       "id": "washufacilities-danforth-taotennis-chilledwater-20261120",
-      "last_updated": "2026-12-08T16:45:00Z",
+      "last_updated": "2026-12-10T15:45:00Z",
       "location": "Fire lane and sidewalk just west of the Tao Tennis Courts, Danforth Campus (no street or cross street published)",
       "ring": 1,
       "single_source": true,
