@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "11:45 AM CT 12/10 four-lane run. New: MAW 148260 Webster Groves. Lane 1: AW IDs 148256-148268 probed (others out of state); next probe start 148263. Ring 1 MAW alerts 147465, 147596, 147283, 147577, 147388 re-opened: still posted, unchanged. stlwater outages page last updated 7:30 AM (stored copy): Kingshighway and Madison only. KFVS: Missouri none; Lakeside WD (Jackson Co IL) still active; Millstone WD (Pope Co IL, untracked) lifted. Lanes 3-4 nothing new; WashU Facilities and emergency.washu.edu no water notices; Med Campus 12/11 and 12/17 electric notices (not water). Unverified leads still open: KSDK cold-snap main-break story and Yahoo 'Avoid the area: water main break in Clayton' (both failed to load, undated) — check by hand. Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex/Loop, Forest Park Forever, MoDOT, social platforms.",
-    "open_count": 547,
-    "run_at": "2026-12-10T17:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. One new MAW Ring 2 alert: Webster Groves emergency repairs 148260 (11:30 AM, ~8 hr). City Water N Kingshighway Penrose-Shreve still listed past ETR (page last updated 7:30 AM); Madison St still out. U City, Clayton and Richmond Heights MAW items unchanged, still carried at impact possible."
+    "note": "12:45 PM CT 12/10 four-lane run. New: IAW 148267 Jerseyville IL (Ring 3). Lane 1 probed AW IDs 148263-148274; 148270+ not yet populated, so next probe start 148270. 148268 posts a Pontiac IL boil order lift (not tied to a tracked Pontiac event; none changed). Ring 1 MAW alerts not re-opened this run (carried unchanged). Clayton 'water main break' lead resolved as stale (KMOX 2019 S Central; KSDK Bonhomme private line, repair complete); KSDK cold-snap story is from January 2026. Code Blue Level 2 cold alert through 12/11 raises main-break risk. Facilities chilled-water items still lack completion notices. Not reached: MO DNR (fetch failed), MSD, Kirkwood, BJC, Cortex/Loop, Forest Park Forever, MoDOT; Facilities and emergency.washu.edu were ~5 hr old cached copies.",
+    "open_count": 548,
+    "run_at": "2026-12-10T18:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County; no new or changed Ring 1 incidents. City Water N Kingshighway Penrose-Shreve still listed past its 12/9 9:09 PM ETR (page copy 7:30 AM); Madison St still out. U City, Clayton and Richmond Heights MAW items unchanged, still carried at impact possible."
   },
   "incidents": [
     {
@@ -1051,6 +1051,24 @@
       ],
       "status": "open",
       "title": "Illinois American Water repairs with boil order on restoration, Jerseyville, IL (alert 148151)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 12:45 PM CT 12/10 (Lane 1 only, ID probe): main break, repairs from 11:45 AM 12/10, ~1.5 hr estimate, boil order once service is restored. Separate ID from tracked 148151 (12/9). ~45 mi N; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-10T18:45:00Z",
+      "id": "ilaw-jerseyville-alert148267-20261210",
+      "last_updated": "2026-12-10T18:45:00Z",
+      "location": "Jerseyville, IL (Jersey County; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148267"
+      ],
+      "status": "open",
+      "title": "Illinois American Water main break with boil order on restoration, Jerseyville, IL (alert 148267)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
     },
