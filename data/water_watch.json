@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "4:45 PM CT 12/10 four-lane run. No new incidents; Olivette 148171 and St. Charles 148226 were already tracked. 19 updates moved items to monitoring (none resolved): 15 Ring 1 MAW alerts are off the active list; stlwater Era Ave and Burd & Minerva are off the 4:30 PM outages list; Ladue 147975 and Bellefontaine Neighbors 148106 windows have ended. Eureka 148117 and Bellefontaine 148170 are off the list before their windows ended; left open. Lane 1 probed AW IDs 148295-148302, 148305, 148310 and 148320. The highest non-empty ID is 148297 (all NJ/WV); next probe starts at 148298 (148303-148304, 148306-148309 and 148311+ unchecked). The KSDK cold-snap main breaks article URL was found but is blocked by the proxy, so its streets are unknown; recheck next run. The Lane 4 and Lane 1 counts of Webster Groves alerts disagree (1 vs 2), so no change was made. Facilities: no new water notices. Not reached: MO DNR, MSD, Kirkwood (old copy only), Clayton news, BJC, Cortex, MoDOT. open_count is carried unchanged (open plus monitoring).",
-    "open_count": 558,
-    "run_at": "2026-12-10T22:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 or Ring 2 incidents. All stale MAW alerts in Clayton, University City and Richmond Heights have dropped off MAW's active list, so they have moved to monitoring. City Water N Kingshighway (Penrose-Shreve) is still listed, ~19 hr past its ETR; Madison St is still out. The Code Blue cold on 12/10-12/11 raises the risk of overnight breaks."
+    "note": "5:45 PM CT 12/10 four-lane run. New: Des Peres 148298 (Ring 2). Lakeside WD (Jackson Co IL) boil order already tracked. KFVS shows Millstone WD (Pope Co IL) lift, untracked, not recorded. No status changes confirmed: Tao Tennis closure window (11/25-12/7) passed with no completion notice; Olivette 148171 window ending 12/10, not confirmed closed. Lane 1 probed AW IDs 148298-148304 and 148306; highest non-empty is 148300 (148299 PA, 148300 WV); next probe starts at 148301 (148305, 148307+ unchecked). stlwater outages page read from 7:34 AM cached copy. KSDK cold-snap main breaks article and a Post-Dispatch county breaks article remain unreadable (blocked/paywalled, dates unknown); Yahoo Berkeley main break story failed to load. Not reached: MO DNR, MSD, Kirkwood, Clayton, Eureka, Richmond Heights, Brentwood, Maplewood, Ladue pages. Medical Campus: Archkey daytime manhole work 12/8-1/1 (system unnamed), context only.",
+    "open_count": 559,
+    "run_at": "2026-12-10T23:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. One new Ring 2 MAW main break in Des Peres (148298, ETR ~10:30 PM). City Water N Kingshighway (Penrose-Shreve) still listed, now ~20 hr past ETR; Madison St still out. Code Blue cold 12/10-12/11 keeps overnight break risk elevated."
   },
   "incidents": [
     {
@@ -3492,6 +3492,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water emergency main-break repairs, Des Peres (alert 148275)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 5:45 PM CT 12/10 (Lane 1 only, ID probe): emergency main break repairs from 4:30 PM 12/10, ~6 hr estimate (~10:30 PM); discolored water, low pressure or outage possible; no boil advisory. Separate ID from tracked 148275; same site not confirmed. ~6-8 mi W of West/South Campus; separate pressure area from Clayton campuses as far as known. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-10T23:45:00Z",
+      "id": "maw-desperes-alert148298-20261210",
+      "last_updated": "2026-12-10T23:45:00Z",
+      "location": "Des Peres, MO (St. Louis County; street not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148298"
+      ],
+      "status": "open",
+      "title": "Missouri American Water emergency main break repairs, Des Peres (alert 148298)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
