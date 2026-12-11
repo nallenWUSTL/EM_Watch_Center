@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:45 AM CT 12/11 four-lane run. Lane 1: MAW list jumps 148298 to 148355; new 148393 Webster Groves, 148394 Crestwood, 148355 Mexico MO; 148321-148354 not confirmed one by one; MAW boil page none; stlwater outages 8:30 AM: no new work orders since 12/10 5:26 PM; Carter, Cabanne, Fyler, Sulphur-January, Darby-Penrose no longer listed (not marked resolved, no confirmation); MO DNR, MSD, Kirkwood not checked. Lane 2: KFVS list unchanged since 21:08 UTC 12/10; Millstone WD (Pope Co. IL) lift recorded; KSDK 'cold snap water main breaks Thursday' story unopenable, date unconfirmed (likely Jan 2026). Lane 3: WashU EM no alerts (cached 12/10); Med Campus Facilities only electric notices (12/11 multiple buildings, 12/17 McMillan); IT status Power/Water operational (cached 12/9). Lane 4: no dated social reports.",
-    "open_count": 401,
-    "run_at": "2026-12-11T14:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. New MAW main breaks in Webster Groves (148393, ETR ~2-4 PM) and Crestwood (148394, investigation), both Ring 2, impact none. City outages page (8:30 AM) still lists N Kingshighway (Penrose-Shreve, ETR ~35 hr overdue) and Madison St (N 19th-20th), both Ring 2. Code Blue cold keeps break risk elevated."
+    "note": "9:45 AM CT 12/11 four-lane run. Lane 1: MAW 148401 Crestwood break, 148402 Jennings break; 148395-148400 and 148403 out of region; 148404-148408 empty; stlwater outages 9:30 AM: no new work orders since 12/10 5:26 PM; an undated stlwater page shows an old Chain of Rocks boil advisory (likely Aug 2026, stale; live page shows none); MAW boil page and MO DNR unreachable; MSD, Kirkwood not checked. Lane 2: KFVS list unchanged since 21:08 UTC 12/10 (Carterville Allen Rd, Lakeside WD Blackhawk Dr already tracked); KSDK cold-snap story likely Jan 2026. Lane 3: Facilities news no closeout for Danforth chilled-water items; Med Campus notices non-water; generator testing 12/11 8 AM-12 PM at several Danforth buildings (power, not water). Lane 4: no dated social reports; undated KSDK north-city break video not tied to today.",
+    "open_count": 402,
+    "run_at": "2026-12-11T15:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. New MAW main break in Jennings (148402, ETR ~3-5 PM); Crestwood investigation confirmed as a main break (148401, ETR ~3-5 PM); Webster Groves (148393) unchanged; all Ring 2, impact none. City outages page (9:30 AM) lists only N Kingshighway (Penrose-Shreve, ETR overdue since 12/9) and Madison St (N 19th-20th). Cold keeps break risk elevated."
   },
   "incidents": [
     {
@@ -3316,19 +3316,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 8:45 AM CT 12/11 (Lane 1 only): investigation of a reported main break, low or no pressure possible; no times or boil order. ~6+ mi from South Campus and Danforth; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
-      "confidence": "Low",
+      "assessment": "Updated 9:45 AM CT 12/11 (Lane 1, ID probe): investigation 148394 confirmed as a main break in alert 148401; emergency repairs from 9:00 AM 12/11, ~6-8 hr estimate (about 3-5 PM); discolored water possible afterward; no boil advisory. ~7 mi SW of South Campus; Ring 2; not on a Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
       "first_seen": "2026-12-11T14:45:00Z",
       "id": "maw-crestwood-alert148394-20261211",
-      "last_updated": "2026-12-11T14:45:00Z",
+      "last_updated": "2026-12-11T15:45:00Z",
       "location": "Crestwood, MO (St. Louis County; streets not published)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/148394"
+        "https://alertsdetail.awapps.com/alert/148394",
+        "https://alertsdetail.awapps.com/alert/148401"
       ],
       "status": "open",
-      "title": "Missouri American Water main break investigation, Crestwood — possible low/no pressure (alert 148394)",
+      "title": "Missouri American Water main break, Crestwood — emergency repairs (alerts 148394, 148401)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -5282,6 +5283,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water emergency valve replacement, Jefferson City (alert 145314)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 9:45 AM CT 12/11 (Lane 1 only, ID probe): main break, emergency repairs from 9:00 AM 12/11, ~6-8 hr estimate (about 3-5 PM); no boil advisory. ~6-7 mi NE of North Campus; separate pressure zone from WashU-serving mains; not on a Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-11T15:45:00Z",
+      "id": "maw-jennings-alert148402-20261211",
+      "last_updated": "2026-12-11T15:45:00Z",
+      "location": "Jennings, MO (north St. Louis County; street not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148402"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Jennings — emergency repairs (alert 148402)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
