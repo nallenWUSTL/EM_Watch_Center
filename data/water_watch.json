@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "5:45 AM CT 12/11 four-lane run: no new incidents. Lane 1: stlwater outages page (5:30 AM 12/11) lists only N Kingshighway and Madison St; the other tracked City items are no longer listed (not confirmed restored, so left as is). MAW alerts 148313-148360 could not be read (script-rendered pages; amwater alerts page and stlwater boil page failed) — biggest gap; MSD, Kirkwood, MO DNR not reached. Lane 2: KFVS list (21:08 UTC 12/10) unchanged; Lakeside and Carterville already tracked; KSDK cold-snap main-break headlines unopenable and undated, not logged. stlwater ?p=9725 undated boil page matches the Aug 17 advisory, treated as stale. Lane 3: WashU emergency no alerts; Facilities notices are generator tests, not water. Lane 4: no dated social reports. Recheck MAW alerts after 6 AM CT.",
+    "note": "6:45 AM CT 12/11 four-lane run: no new or changed incidents. Lane 1: stlwater outages (6:30 AM) unchanged; Burd/Minerva and Era Ave work orders already tracked; City news no December water items. MAW alerts 148313+ still unreadable (script shell; amwater alerts page error) — second run with this gap; MSD and MO DNR not reached. Lane 2: KFVS list (21:08 UTC 12/10) unchanged for tracked items; Millstone WD (Pope Co., IL) lifted 12/10, not tracked, not logged; undated KSDK Penrose/Blair 36-inch break judged older. Lane 3: WashU emergency no alerts; Facilities and Med Campus outage notices have no water items; Tao Tennis chilled-water window (to 12/7) passed with no completion notice. Lane 4: no dated social reports.",
     "open_count": 398,
-    "run_at": "2026-12-11T11:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. Live City outages page (5:30 AM 12/11) lists only N Kingshighway (Penrose-Shreve, ETR ~32 hr overdue) and Madison St (N 19th-20th), both Ring 2, impact none. Code Blue cold 12/10-12/11 keeps break risk elevated."
+    "run_at": "2026-12-11T12:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. City outages page (6:30 AM 12/11) still lists only N Kingshighway (Penrose-Shreve, ETR ~33 hr overdue) and Madison St (N 19th-20th), both Ring 2, impact none. Code Blue cold 12/10-12/11 keeps break risk elevated."
   },
   "incidents": [
     {
