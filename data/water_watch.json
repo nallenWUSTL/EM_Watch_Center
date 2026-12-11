@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "10:45 PM CT 12/10 four-lane run. Lane 1: MAW IDs 148306-148308 populated (Green Tree non-emergency leak, state unprinted; Peoria IL W Millbrook Ct lift; Bolingbrook IL Preston Dr boil order, tracked); 148309+ empty, next probe starts 148309. City repair list adds no new streets beyond 20th & N Grand hydrant, Burd & Minerva, Era Ave; Cabanne-Academy, Carter-N Euclid, Darby-Penrose, Fyler, Sulphur-January dropped from repair list (not resolved without confirmation). MO DNR table did not load; MSD and Kirkwood not checked. Lane 2: KFVS Missouri none to report; Carterville and Lakeside IL boil orders still active; Millstone WD IL lift (untracked). Paywalled Post-Dispatch story on several County main breaks amid freezing temps, date unconfirmed. Lane 3: WashU Alert no active alerts; no completion notices for Danforth chilled-water outage or Tao Tennis fire lane repair (Facilities should confirm); no new water notices on Danforth or Medical Campus Facilities. Lane 4: no social reports dated 12/9-12/11.",
+    "note": "11:45 PM CT 12/10 four-lane run. Lane 1: stlwater.com only reachable as a 7:30 AM 12/10 stored copy; no repair-list additions; Burd-Minerva, Era, Cabanne, Carter, Darby-Penrose, Fyler, Sulphur-January, N 20th/N Grand hydrant absent from outage table (unconfirmed, not resolved). AW alert IDs 148309-148313, 148315, 148330, 148360 empty; highest populated 148308; next probe starts 148309. MO DNR list did not render; Kirkwood none; MSD nothing current. Lane 2: no St. Louis-area news items dated 12/10-12/11; KFVS shows Millstone WD IL lifted 12/10 (untracked), Carterville and Lakeside IL unchanged, Missouri none; Post-Dispatch/FOX 2 'frigid temperatures' breaks story confirmed as Jan 2026, not current. Lane 3: WashU Alert no active alerts; Danforth chilled-water notice dropped off Facilities pages without closeout; Tao Tennis notice past 12/7 end with no completion. Lane 4: no dated social reports; MAW alerts page (stored 21:34 UTC) shows Des Peres main break starting 12/11 (likely tracked as alert 148275/148298), no boil advisories; KSDK 'cold snap causes multiple water main breaks Thursday' headline seen in search but page would not load, date unconfirmed.",
     "open_count": 562,
-    "run_at": "2026-12-11T04:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. City outages list (10:30 PM) down to N Kingshighway (Penrose-Shreve, still past 12/9 ETR) and Madison St (N 19th-N 20th, no ETR), both Ring 2, impact none; Era Ave dropped off (likely restored). Code Blue cold 12/10-12/11 keeps overnight break risk elevated."
+    "run_at": "2026-12-11T05:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. City outages list (stored copy, 7:30 AM 12/10) still shows N Kingshighway (Penrose-Shreve, past 12/9 ETR) and Madison St (N 19th-N 20th), both Ring 2, impact none. Code Blue cold 12/10-12/11 keeps overnight break risk elevated."
   },
   "incidents": [
     {
@@ -13470,16 +13470,17 @@
       "affected_assets": [
         "Danforth Campus"
       ],
-      "assessment": "Updated 9:45 AM CT 12/10 (Lane 3, facilities.wustl.edu news listing): this was a planned chilled-water interruption, window 5 AM 12/2 to 5 PM 12/4, now passed; notice also lists Village House. No completion notice posted, so kept in monitoring, not resolved. Owner: Facilities (verify completion).",
+      "assessment": "Updated 11:45 PM CT 12/10 (Lane 3): notice no longer appears on the Facilities homepage or Alerts & Construction Updates page; no completion notice found. Dropped without closeout, so kept at monitoring, not resolved. Owner: Facilities to confirm restoration of chilled water to Seigle, Simon, DUC, Lopata House and Village buildings.",
       "confidence": "Medium",
       "first_seen": "2026-12-04T01:45:00Z",
       "id": "washufacilities-danforth-chilledwater-multibldg-20261202",
-      "last_updated": "2026-12-10T15:45:00Z",
+      "last_updated": "2026-12-11T05:45:00Z",
       "location": "Seigle Hall, Simon Hall, Danforth University Center, Lopata House, Village East, Village House, Fraternity houses 6 and 7, Small Group Housing 2 and 4, Danforth Campus",
       "ring": 1,
       "single_source": true,
       "sources": [
-        "https://facilities.wustl.edu/news/"
+        "https://facilities.wustl.edu/",
+        "https://facilities.wustl.edu/news-alerts/construction-updates/"
       ],
       "status": "monitoring",
       "title": "WashU Facilities chilled-water outage, multiple Danforth buildings (Seigle, Simon, DUC, Lopata House, Village East/House, Frats 6-7, SGH 2 and 4), Dec 2 5 AM - Dec 4 5 PM",
@@ -13511,16 +13512,15 @@
       "affected_assets": [
         "Danforth Campus"
       ],
-      "assessment": "Updated 9:45 AM CT 12/10 (Lane 3, facilities.wustl.edu news listing): posted closure window 11/25-12/7 (daily 7 AM-3 PM) has passed; no completion notice posted, so kept in monitoring, not resolved. Owner: Facilities (verify fire lane reopened).",
+      "assessment": "Updated 11:45 PM CT 12/10 (Lane 3): Facilities notice still posted unchanged (scheduled 11/25-12/7, 7 AM-3 PM, excavation west of courts); scheduled end passed three days ago with no extension or completion note. Completion not confirmed; kept at monitoring. Owner: Facilities (Power Plant zone contacts on notice) to confirm closeout and fire-lane reopening.",
       "confidence": "Medium",
       "first_seen": "2026-11-20T21:45:00Z",
       "id": "washufacilities-danforth-taotennis-chilledwater-20261120",
-      "last_updated": "2026-12-10T15:45:00Z",
+      "last_updated": "2026-12-11T05:45:00Z",
       "location": "Fire lane and sidewalk just west of the Tao Tennis Courts, Danforth Campus (no street or cross street published)",
       "ring": 1,
       "single_source": true,
       "sources": [
-        "https://facilities.wustl.edu/",
         "https://facilities.wustl.edu/11-25-12-7-tao-tennis-courts-fire-lane-and-sidewalk-closure-for-chilled-water-leak-repair/"
       ],
       "status": "monitoring",
