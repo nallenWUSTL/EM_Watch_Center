@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "9:45 AM CT 12/11 four-lane run. Lane 1: MAW 148401 Crestwood break, 148402 Jennings break; 148395-148400 and 148403 out of region; 148404-148408 empty; stlwater outages 9:30 AM: no new work orders since 12/10 5:26 PM; an undated stlwater page shows an old Chain of Rocks boil advisory (likely Aug 2026, stale; live page shows none); MAW boil page and MO DNR unreachable; MSD, Kirkwood not checked. Lane 2: KFVS list unchanged since 21:08 UTC 12/10 (Carterville Allen Rd, Lakeside WD Blackhawk Dr already tracked); KSDK cold-snap story likely Jan 2026. Lane 3: Facilities news no closeout for Danforth chilled-water items; Med Campus notices non-water; generator testing 12/11 8 AM-12 PM at several Danforth buildings (power, not water). Lane 4: no dated social reports; undated KSDK north-city break video not tied to today.",
-    "open_count": 402,
-    "run_at": "2026-12-11T15:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. New MAW main break in Jennings (148402, ETR ~3-5 PM); Crestwood investigation confirmed as a main break (148401, ETR ~3-5 PM); Webster Groves (148393) unchanged; all Ring 2, impact none. City outages page (9:30 AM) lists only N Kingshighway (Penrose-Shreve, ETR overdue since 12/9) and Madison St (N 19th-20th). Cold keeps break risk elevated."
+    "note": "10:45 AM CT 12/11 four-lane run. Lane 1: MAW 148406 W Kirkham (new), 148409 Jennings duplicate, 148411 Smithton MO planned valve (added to tracked Smithton item); 148404, 148410, 148413 and others out of region; 148415-148420, 148422 empty; stlwater outages 10:30 AM: no new outages or work orders; MSD, Kirkwood, MO DNR not checked. Lane 2: KFVS copy from 12/10 shows Lakeside WD Blackhawk Dr active, no Missouri orders; Carterville Allen Rd absent from that older copy (status unconfirmed, left open); Millstone WD (Pope Co. IL) lifted 12/10, not tracked. Several KSDK pages failed to load. Lane 3: no closeout for Danforth chilled-water items (facilities outages page failed to load); Med Campus outages electric only. Lane 4: nothing datable in the last 24 hours.",
+    "open_count": 403,
+    "run_at": "2026-12-11T16:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. New MAW emergency shutdown on W Kirkham Ave (N Rock Hill-Slocum, likely Webster Groves, 148406), Ring 2, impact none. Jennings break reposted as 148409 (ETR ~3-5 PM). City outages page (10:30 AM) still lists N Kingshighway (Penrose-Shreve, ETR overdue since 12/9) and Madison St (N 19th-20th); Carter Ave, Cabanne and Era Ave outages no longer listed (restoration not confirmed). Code Blue Level 2 from 12/12 raises freeze-break risk."
   },
   "incidents": [
     {
@@ -81,18 +81,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 1:45 PM CT 12/10 (Lane 1 only, ID probe): two investigations (possible low/no pressure) and an emergency valve replacement from 12:00 PM 12/10, ~6 hr estimate; no boil order. Separate system; no WashU asset either way. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 10:45 AM CT 12/11 (Lane 1, ID probe): alert 148411 adds a planned valve replacement in Smithton, MO, 11 AM-4 PM 12/11; no boil order. Separate system; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-12-10T19:45:00Z",
       "id": "aw-smithton-valve-20261210",
-      "last_updated": "2026-12-10T19:45:00Z",
+      "last_updated": "2026-12-11T16:45:00Z",
       "location": "Smithton (state not printed; possibly Smithton, MO, Pettis County, or Smithton, IL, St. Clair County; streets not published)",
       "ring": 3,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/148270",
         "https://alertsdetail.awapps.com/alert/148273",
-        "https://alertsdetail.awapps.com/alert/148280"
+        "https://alertsdetail.awapps.com/alert/148280",
+        "https://alertsdetail.awapps.com/alert/148411"
       ],
       "status": "open",
       "title": "American Water investigation and emergency valve replacement, Smithton (alerts 148270, 148273, 148280)",
@@ -5288,16 +5289,17 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 9:45 AM CT 12/11 (Lane 1 only, ID probe): main break, emergency repairs from 9:00 AM 12/11, ~6-8 hr estimate (about 3-5 PM); no boil advisory. ~6-7 mi NE of North Campus; separate pressure zone from WashU-serving mains; not on a Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 10:45 AM CT 12/11 (Lane 1): MAW alert 148409 reposts the Jennings main break with the same 9:00 AM start and 6-8 hr estimate; treated as a duplicate, not a second break. Repairs in progress, ETR ~3-5 PM; no street or boil order. ~6-7 mi from North Campus; Ring 2. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-11T15:45:00Z",
       "id": "maw-jennings-alert148402-20261211",
-      "last_updated": "2026-12-11T15:45:00Z",
+      "last_updated": "2026-12-11T16:45:00Z",
       "location": "Jennings, MO (north St. Louis County; street not published)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/148402"
+        "https://alertsdetail.awapps.com/alert/148402",
+        "https://alertsdetail.awapps.com/alert/148409"
       ],
       "status": "open",
       "title": "Missouri American Water main break, Jennings — emergency repairs (alert 148402)",
@@ -10274,6 +10276,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water emergency shutoff for main repair, Webster Groves (alert 147432)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 10:45 AM CT 12/11 (Lane 1 only, ID probe): emergency shutdown; crews still locating the break; low pressure, discolored or no water possible; no start time, ETR or boil advisory. ~5 mi S of Danforth/South Campus; not on a Ring 1 corridor or a Medical Campus route; separate from WashU-serving mains. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-11T16:45:00Z",
+      "id": "maw-webstergroves-wkirkham-20261211",
+      "last_updated": "2026-12-11T16:45:00Z",
+      "location": "W Kirkham Ave between N Rock Hill Rd and Slocum Ave; municipality not printed, most likely Webster Groves, St. Louis County",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148406"
+      ],
+      "status": "open",
+      "title": "Missouri American Water emergency shutdown for main break, W Kirkham Ave between N Rock Hill Rd and Slocum (alert 148406)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
