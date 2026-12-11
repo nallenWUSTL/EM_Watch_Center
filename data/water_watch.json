@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "10:45 AM CT 12/11 four-lane run. Lane 1: MAW 148406 W Kirkham (new), 148409 Jennings duplicate, 148411 Smithton MO planned valve (added to tracked Smithton item); 148404, 148410, 148413 and others out of region; 148415-148420, 148422 empty; stlwater outages 10:30 AM: no new outages or work orders; MSD, Kirkwood, MO DNR not checked. Lane 2: KFVS copy from 12/10 shows Lakeside WD Blackhawk Dr active, no Missouri orders; Carterville Allen Rd absent from that older copy (status unconfirmed, left open); Millstone WD (Pope Co. IL) lifted 12/10, not tracked. Several KSDK pages failed to load. Lane 3: no closeout for Danforth chilled-water items (facilities outages page failed to load); Med Campus outages electric only. Lane 4: nothing datable in the last 24 hours.",
-    "open_count": 403,
-    "run_at": "2026-12-11T16:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. New MAW emergency shutdown on W Kirkham Ave (N Rock Hill-Slocum, likely Webster Groves, 148406), Ring 2, impact none. Jennings break reposted as 148409 (ETR ~3-5 PM). City outages page (10:30 AM) still lists N Kingshighway (Penrose-Shreve, ETR overdue since 12/9) and Madison St (N 19th-20th); Carter Ave, Cabanne and Era Ave outages no longer listed (restoration not confirmed). Code Blue Level 2 from 12/12 raises freeze-break risk."
+    "note": "11:45 AM CT 12/11 four-lane run. Lane 1: stlwater outages 11:30 AM shows 4 outages (N Kingshighway, Madison, new N 20th/Howard pair); MAW 148412-148417 out of region, 148418-148421 empty; MSD, Kirkwood, MO DNR not checked. Lane 2: KFVS list (12/10 21:08 UTC) Missouri none; Carterville Allen Rd and Lakeside WD still active; no current STL news coverage found. Lane 3: Facilities outages now at facilities.wustl.edu/category/outages/; Danforth chilled-water window ended 12/4, closeout still unconfirmed; Med Campus posts electric only. Lane 4: unverified leads (undated KSDK north City break video; Richmond Heights PD Nextdoor 'Water Main Break' post, fetch blocked) not recorded.",
+    "open_count": 404,
+    "run_at": "2026-12-11T17:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. New City outage N 20th St (Howard-Madison) and Howard St (20th-22nd), ETR ~11 PM tonight, Ring 2, impact none. Jennings MAW break 148409 ETR ~3-5 PM; W Kirkham (Webster Groves) still locating break, no ETR. City outages page (11:30 AM) still lists N Kingshighway (Penrose-Shreve, ETR overdue since 12/9) and Madison St; Carter, Cabanne and Era off the list. Code Blue Level 2 from 12/12 raises freeze-break risk."
   },
   "incidents": [
     {
@@ -12370,6 +12370,24 @@
       ],
       "status": "monitoring",
       "title": "City Water Division fire hydrant repair work order, N 13th St & Pine St",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 11:45 AM CT 12/11 (Lane 1 only; stlwater.com outages page as of 11:30 AM): two outage entries started 11:12-11:13 AM 12/11, ETR ~11:12-11:13 PM tonight; adjacent to tracked Madison St (N 19th-20th) outage, likely the same work area. No boil advisory. ~3 mi E of Medical Campus; not on a Ring 1 corridor. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-11T17:45:00Z",
+      "id": "stlwater-stlouiscity-n20th-howard-20261211",
+      "last_updated": "2026-12-11T17:45:00Z",
+      "location": "N 20th St between Howard St and Madison St, and Howard St between N 20th St and N 22nd St, St. Louis City (Carr Square / Old North)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outage, N 20th St (Howard-Madison) and Howard St (20th-22nd), north St. Louis City",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
