@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "9:45 PM CT 12/10 four-lane run. Nothing new in any lane. Lane 1: stlwater.com outages only reachable as 7:30 AM cached copy; homepage headline mentions River Des Peres main break restoration (treated as tracked River Des Peres item). City advisories empty. MAW alert pages blocked to fetch this run; IDs past ~148305 unchecked; next probe starts 148306. MSD, Kirkwood, MO DNR not checked. Lane 2: KFVS (10:02 AM copy) shows Lakeside WD IL boil order on Blackhawk Dr west of Keokuk Dr still active; Millstone WD (Pope Co IL) lifted, untracked; no Missouri boil orders. Lane 3: WashU Alert no active alerts; Danforth Facilities still lists Tao Tennis chilled-water repair (end 12/7, completion unconfirmed), no new water notices; Medical Campus Facilities no water interruptions. Lane 4: no social reports dated 12/10-12/11. Stale Jan 28 2026 FOX 2 story (Linden/Pershing U City) surfaced in search; ignored.",
-    "open_count": 561,
-    "run_at": "2026-12-11T03:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. Open City outages N Kingshighway (Penrose-Shreve, past ETR), Madison St (N 19th-N 20th, no ETR) and Era Ave (Leonora-Emma, ETR 7:07 AM 12/11) are Ring 2, impact none. Code Blue cold 12/10-12/11 keeps overnight break risk elevated."
+    "note": "10:45 PM CT 12/10 four-lane run. Lane 1: MAW IDs 148306-148308 populated (Green Tree non-emergency leak, state unprinted; Peoria IL W Millbrook Ct lift; Bolingbrook IL Preston Dr boil order, tracked); 148309+ empty, next probe starts 148309. City repair list adds no new streets beyond 20th & N Grand hydrant, Burd & Minerva, Era Ave; Cabanne-Academy, Carter-N Euclid, Darby-Penrose, Fyler, Sulphur-January dropped from repair list (not resolved without confirmation). MO DNR table did not load; MSD and Kirkwood not checked. Lane 2: KFVS Missouri none to report; Carterville and Lakeside IL boil orders still active; Millstone WD IL lift (untracked). Paywalled Post-Dispatch story on several County main breaks amid freezing temps, date unconfirmed. Lane 3: WashU Alert no active alerts; no completion notices for Danforth chilled-water outage or Tao Tennis fire lane repair (Facilities should confirm); no new water notices on Danforth or Medical Campus Facilities. Lane 4: no social reports dated 12/9-12/11.",
+    "open_count": 562,
+    "run_at": "2026-12-11T04:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. City outages list (10:30 PM) down to N Kingshighway (Penrose-Shreve, still past 12/9 ETR) and Madison St (N 19th-N 20th, no ETR), both Ring 2, impact none; Era Ave dropped off (likely restored). Code Blue cold 12/10-12/11 keeps overnight break risk elevated."
   },
   "incidents": [
     {
@@ -604,6 +604,24 @@
       ],
       "status": "monitoring",
       "title": "Illinois American Water main break with boil order on restoration, Belleville, IL (alert 145764)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 10:45 PM CT 12/10 (Lane 1 only, ID probe): main break on Preston Dr with boil water order. ~280 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-11T04:45:00Z",
+      "id": "ilaw-bolingbrook-prestondr-20261210",
+      "last_updated": "2026-12-11T04:45:00Z",
+      "location": "Preston Dr, Bolingbrook, IL (Will County, Chicago area; cross street not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148308"
+      ],
+      "status": "open",
+      "title": "Illinois American Water main break with boil order, Preston Dr, Bolingbrook, IL (alert 148308)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
     },
@@ -11499,18 +11517,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 7:45 PM CT 12/10 (Lane 1): stlwater.com outages page (updated 7:30 PM) now lists Era Ave (Leonora-Emma) out of service from 7:07 PM 12/10, ETR 7:07 AM 12/11; likely the shutoff for the 5529 Era Ave main-repair work order. No boil advisory. North City, ~6-7 mi from North Campus (estimate); not a Ring 1 corridor; no WashU asset served. Impact none. Resolve when dropped from outages list and work orders. Owner: Emergency Management (track only).",
+      "assessment": "Updated 10:45 PM CT 12/10 (Lane 1): stlwater.com outages page (updated 10:30 PM) no longer lists Era Ave (Leonora-Emma) as out of service; the 5529 Era Ave main-repair work order remains on the repair list. Restoration likely but not confirmed, so moved to monitoring, not resolved. No boil advisory. North City; not a Ring 1 corridor; no WashU asset served. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-10T19:45:00Z",
       "id": "stlwater-stlouiscity-eraave-20261210",
-      "last_updated": "2026-12-11T01:45:00Z",
+      "last_updated": "2026-12-11T04:45:00Z",
       "location": "Era Ave between Leonora Ave and Emma Ave (work order at 5529 Era Ave), north St. Louis City",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division main break repair and water service outage, Era Ave between Leonora Ave and Emma Ave (5529 Era Ave), north St. Louis City",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
