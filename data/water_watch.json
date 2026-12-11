@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "11:45 PM CT 12/10 four-lane run. Lane 1: stlwater.com only reachable as a 7:30 AM 12/10 stored copy; no repair-list additions; Burd-Minerva, Era, Cabanne, Carter, Darby-Penrose, Fyler, Sulphur-January, N 20th/N Grand hydrant absent from outage table (unconfirmed, not resolved). AW alert IDs 148309-148313, 148315, 148330, 148360 empty; highest populated 148308; next probe starts 148309. MO DNR list did not render; Kirkwood none; MSD nothing current. Lane 2: no St. Louis-area news items dated 12/10-12/11; KFVS shows Millstone WD IL lifted 12/10 (untracked), Carterville and Lakeside IL unchanged, Missouri none; Post-Dispatch/FOX 2 'frigid temperatures' breaks story confirmed as Jan 2026, not current. Lane 3: WashU Alert no active alerts; Danforth chilled-water notice dropped off Facilities pages without closeout; Tao Tennis notice past 12/7 end with no completion. Lane 4: no dated social reports; MAW alerts page (stored 21:34 UTC) shows Des Peres main break starting 12/11 (likely tracked as alert 148275/148298), no boil advisories; KSDK 'cold snap causes multiple water main breaks Thursday' headline seen in search but page would not load, date unconfirmed.",
-    "open_count": 562,
-    "run_at": "2026-12-11T05:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. City outages list (stored copy, 7:30 AM 12/10) still shows N Kingshighway (Penrose-Shreve, past 12/9 ETR) and Madison St (N 19th-N 20th), both Ring 2, impact none. Code Blue cold 12/10-12/11 keeps overnight break risk elevated."
+    "note": "12:45 AM CT 12/11 four-lane run. Open count now computed from the database (398 non-resolved of 730 records; earlier runs reported 562). Lane 1: fresh MAW alert list (20 alerts, highest ID 148298 Des Peres) shows only tracked St. Louis County items; alertsdetail ID probes 148309/148314 return empty JS shells (not proof of unused IDs); stlwater outages updated 12:30 AM lists only N Kingshighway and Madison; no boil advisories (City, MAW); MSD and MO DNR not checked; Kirkwood page stale. Lane 2: no St. Louis news dated 12/10-12/11; KSDK cold-snap breaks story confirmed as Jan 2026; KFVS shows Lakeside WD IL still active, Carterville IL Allen Rd dropped (moved to monitoring), Millstone already resolved, Missouri none. Lane 3: WashU Alert none; Tao Tennis notice still past 12/7 with no closeout; Danforth chilled-water and Wallace Dr not on Facilities pages, no closeout; Medical Campus Facilities lists a short-notice electric (not water) interruption at multiple buildings 12/11. Lane 4: no dated social reports; stlwater.com/?p=9725 boil advisory page is the stale Aug 2026 Chain of Rocks advisory, not current.",
+    "open_count": 398,
+    "run_at": "2026-12-11T06:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. City outages page (12:30 AM 12/11) still shows N Kingshighway (Penrose-Shreve, ~27 hr past 12/9 ETR) and Madison St (N 19th-20th), both Ring 2, impact none. Code Blue cold through 12/11 keeps break risk elevated."
   },
   "incidents": [
     {
@@ -157,18 +157,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 3:45 PM CT 12/10 (Lane 2 only): KFVS Heartland boil list (modified 21:08 UTC 12/10) shows a boil order issued 12/10 for all customers on Allen Rd from Stotlar Rd north to 14437 Allen Rd; no lift listed. ~100+ mi SE; separate system; no WashU asset. Impact none. Resolve when lift reported. Owner: Emergency Management (track only).",
+      "assessment": "Updated 12:45 AM CT 12/11 (Lane 2): Carterville Allen Rd no longer appears on the KFVS Heartland boil list (modified 16:02 UTC 12/10 per lane); lift not confirmed by the city, so moved to monitoring, not resolved. ~100+ mi SE; separate system; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-12-10T21:45:00Z",
       "id": "carterville-carterville-allenrd-20261210",
-      "last_updated": "2026-12-10T21:45:00Z",
+      "last_updated": "2026-12-11T06:45:00Z",
       "location": "Allen Rd from Stotlar Rd north to 14437 Allen Rd, Carterville, IL (Williamson County)",
       "ring": 3,
       "single_source": true,
       "sources": [
         "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City of Carterville, IL boil order, Allen Rd from Stotlar Rd north to 14437 Allen Rd",
       "utility": "City of Carterville, IL",
       "washu_impact": "none"
@@ -12040,11 +12040,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 1:45 PM CT 12/7 (Lane 1): stlwater.com outages list (1:30 PM) shows Madison St N 19th-20th out of service from 11:05 AM 12/7, no ETR; possibly a fresh shutdown. North City, ~5+ mi from Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 12:45 AM CT 12/11 (Lanes 1, 2; stlwater.com outages page updated 12:30 AM 12/11): Madison St N 19th-20th still out of service since 11:05 AM 12/7, no ETR. North City, ~4-5 mi from Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-07T17:45:00Z",
       "id": "stlwater-stlouiscity-madison-n20th-20261207",
-      "last_updated": "2026-12-07T19:45:00Z",
+      "last_updated": "2026-12-11T06:45:00Z",
       "location": "Madison St between N 19th St and N 20th St, St. Louis City (Old North / St. Louis Place)",
       "ring": 2,
       "single_source": true,
@@ -12475,11 +12475,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 1:45 PM CT 12/10 (Lanes 1, 2, 3; stlwater.com outages page updated 1:30 PM): N Kingshighway (Penrose-Shreve) still listed with the 12/9 9:09 PM ETR, now ~16.5 hr overdue; no boil advisory. ~4 mi N of Medical Campus; separate service area. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 12:45 AM CT 12/11 (Lanes 1, 2; stlwater.com outages page updated 12:30 AM 12/11): N Kingshighway (Penrose-Shreve) still listed with the unrevised 12/9 9:09 PM ETR, now ~27.5 hr overdue; no boil advisory. ~3-4 mi N of Medical Campus; separate service area. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-09T16:45:00Z",
       "id": "stlwater-stlouiscity-nkingshighway-penrose-20261209",
-      "last_updated": "2026-12-10T19:45:00Z",
+      "last_updated": "2026-12-11T06:45:00Z",
       "location": "N Kingshighway Blvd between Penrose St and Shreve Ave, St. Louis City",
       "ring": 2,
       "single_source": false,
