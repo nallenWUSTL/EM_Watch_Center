@@ -1,0 +1,190 @@
+{
+  "bluf": "Normal posture: no NWS products for St. Louis, no Ring 1 violent incident or threat naming WashU, no outage at a WashU asset. Today's decision is cyber: CISA added exploited F5 APM, Cisco email gateway, ASP.NET and Windows IIS flaws Dec 9-10 with federal deadlines Dec 12-13. Weekend: Recognition Ceremony Sat 10 AM on Big Bend, gusts near 28 mph Sat afternoon at the 6200 Forsyth crane, then snow likely after midnight Sunday onto the Monday exam and commute window with a Monday-night refreeze. Federal funding expires 11 PM CT tonight; Senate outcome unconfirmed.",
+  "briefing_url": "https://claude.ai/artifact/1Z2ke39eQHqbjxHsu9umwN",
+  "date": "2026-12-11",
+  "dissents": [
+    {
+      "note": "Severity raised 2 to 3 over Weather for exam-day and travel exposure.",
+      "title": "Underrated: Sun-Mon snow during finals",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Converges with Weather; in today's actions.",
+      "title": "Underrated: Saturday gusts at 6200 Forsyth crane",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Held at Sev 2; kept This week given Dec 9 peer hoax.",
+      "title": "Overrated: Brown anniversary copycat concern",
+      "verdict": "Partly adopted"
+    },
+    {
+      "note": "Monitor; CDC severity low, no diversion found.",
+      "title": "Overrated: flu headlines as BJC strain",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "NWS and Jan 28, 2026 U City precedent confirmed; Facilities confirm water-outage plan this week.",
+      "title": "Scenario: refreeze plus water-main failure Monday (Sev 4, Low)",
+      "verdict": "Carried as dissent"
+    }
+  ],
+  "lanes_quiet": [],
+  "lookahead": [
+    {
+      "date": "2026-12-11",
+      "dow": "Fri",
+      "loads": "Finals; Wild Lights; CR expires 11 PM; KEV patch push",
+      "stacked": false,
+      "wx": "Sunny, 55/44"
+    },
+    {
+      "date": "2026-12-12",
+      "dow": "Sat",
+      "loads": "Recognition Ceremony 10 AM; finals; SLU 5:30 PM; Wild Lights; Garden Glow",
+      "stacked": true,
+      "wx": "Gusts 28 mph PM; rain overnight, 59/38"
+    },
+    {
+      "date": "2026-12-13",
+      "dow": "Sun",
+      "loads": "Finals; Brown anniversary; Blues 7 PM; Bridal Expo",
+      "stacked": true,
+      "wx": "Rain ends AM; snow likely after midnight, 45/30"
+    },
+    {
+      "date": "2026-12-14",
+      "dow": "Mon",
+      "loads": "Finals; AM commute and exams under snow risk; Sandy Hook anniversary",
+      "stacked": false,
+      "wx": "Snow 40%, ~40/26; refreeze at night"
+    },
+    {
+      "date": "2026-12-15",
+      "dow": "Tue",
+      "loads": "Finals; Blues 7 PM and SLU 7 PM",
+      "stacked": true,
+      "wx": "Sunny, ~40/29"
+    },
+    {
+      "date": "2026-12-16",
+      "dow": "Wed",
+      "loads": "Last exams; move-out begins",
+      "stacked": true,
+      "wx": "Mostly sunny, ~45/30"
+    },
+    {
+      "date": "2026-12-17",
+      "dow": "Thu",
+      "loads": "Halls close noon; move-out peak; break posture",
+      "stacked": true,
+      "wx": "Sunny, ~40"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "watch",
+      "summary": "No NWS products. Snow likely after midnight Sun (70%), 40% Mon, low 26 Mon night; hits Monday commute and exams. Sev 3, decide by Sat afternoon. No regional earthquakes."
+    },
+    {
+      "name": "Life-safety threats",
+      "pir": 2,
+      "status": "watch",
+      "summary": "Nothing in Ring 1 in 72 h; no threat naming WashU. Hoax closed Eastern Connecticut State during finals Dec 9; Brown anniversary Dec 13, Sandy Hook Dec 14. Remind dispatch of hoax verification."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "watch",
+      "summary": "City Health reposted CDC measles HAN Dec 9; no local cases found. Pre-break MMR messaging. Missouri flu high; no diversion found."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "watch",
+      "summary": "CISA KEV cluster due Dec 12-13. MetroLink Blue Line ends at Forest Park-DeBaliviere through Dec 23. No outage at WashU assets."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "watch",
+      "summary": "Finals Dec 10-16; Recognition Ceremony Sat 12; halls close noon Thu 17. No Ring 1 event over 5,000. Stacked: Sat 12, Sun 13, Thu 17."
+    },
+    {
+      "name": "Policy, legal, funding",
+      "pir": 6,
+      "status": "watch",
+      "summary": "CR expiry tonight. Missouri 2027 pre-filed firearms bills, none verified to name campuses. No travel advisory or Clery/Title IX change."
+    }
+  ],
+  "posture": "Normal",
+  "published_at": "2026-12-11T11:57:28Z",
+  "run_note": "Charter read (rev 10). All seven lanes reported by 05:57 CT. Sev 4 Red Team scenario re-checked against NWS point forecast. cisa.gov, LSX forecast discussion, SPC, County DPH, BJC status and Senate CR outcome unreachable.",
+  "title": "WashU EM Daily Intelligence Briefing, December 11, 2026",
+  "today_items": [
+    {
+      "action": "Confirm exposure; apply IIS out-of-band update and .NET patch separately; triage if F5 APM or Cisco gateway exposed; check HCP Terraform use.",
+      "confidence": "Medium",
+      "likelihood": "Medium",
+      "owner": "WashU IT / Office of Information Security; BJC IS",
+      "pir": 4,
+      "rank": 1,
+      "severity": 3,
+      "source": "https://health-isac.org/health-isac-daily-cyber-headlines-december-10-2026/",
+      "title": "CISA KEV: exploited F5 APM, Cisco email gateway, ASP.NET, Windows IIS flaws",
+      "ttd": "Today"
+    },
+    {
+      "action": "Confirm Big Bend/Forsyth traffic and parking, EMS standby, Saturday wind check.",
+      "confidence": "High",
+      "likelihood": "High",
+      "owner": "Commencement Office; WUPD; Parking",
+      "pir": 5,
+      "rank": 2,
+      "severity": 2,
+      "source": "https://commencement.washu.edu/ceremonies/december-recognition/",
+      "title": "December Recognition Ceremony, Sat Dec 12 10 AM, Danforth Athletic Complex (Big Bend)",
+      "ttd": "Today"
+    },
+    {
+      "action": "Pass to 6200 Forsyth contractor: crane wind-out limits, securing, weekend contact.",
+      "confidence": "Medium",
+      "likelihood": "High",
+      "owner": "Facilities / Capital Projects",
+      "pir": 1,
+      "rank": 3,
+      "severity": 2,
+      "source": "https://forecast.weather.gov/MapClick.php?lat=38.64&lon=-90.24",
+      "title": "Saturday gusts near 28 mph noon-6 PM, then all-night rain",
+      "ttd": "Today"
+    },
+    {
+      "action": "Confirm Senate passage and signature tonight; if lapse, alert grant managers on FEMA/DHS drawdowns.",
+      "confidence": "Medium",
+      "likelihood": "Low-Medium",
+      "owner": "Sponsored Research Services / Government Relations; EM",
+      "pir": 6,
+      "rank": 4,
+      "severity": 2,
+      "source": "https://www.naco.org/news/house-and-senate-release-separate-short-term-bills-fund-government-and-delay-omb-rule-through",
+      "title": "Federal funding expires 11 PM CT tonight; Senate vote on House CR to Mar 19, 2027 pending",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "CISA KEV cluster (F5 BIG-IP APM, Cisco Secure Email Gateway, ASP.NET, Windows IIS): WashU IT and BJC IS confirm exposure and patch today; federal deadlines Dec 12-13.",
+  "unreachable": [
+    "NWS LSX forecast discussion (stale)",
+    "SPC outlooks (stale)",
+    "api.weather.gov alerts",
+    "cisa.gov alert pages",
+    "St. Louis County DPH",
+    "BJC capacity status",
+    "emergency.wustl.edu",
+    "Clayton/U City/County PD pages",
+    "KSDK/FOX 2/KMOV articles",
+    "MoDOT work zones",
+    "Senate CR outcome"
+  ]
+}
