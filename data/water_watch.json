@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "12:45 AM CT 12/11 four-lane run. Open count now computed from the database (398 non-resolved of 730 records; earlier runs reported 562). Lane 1: fresh MAW alert list (20 alerts, highest ID 148298 Des Peres) shows only tracked St. Louis County items; alertsdetail ID probes 148309/148314 return empty JS shells (not proof of unused IDs); stlwater outages updated 12:30 AM lists only N Kingshighway and Madison; no boil advisories (City, MAW); MSD and MO DNR not checked; Kirkwood page stale. Lane 2: no St. Louis news dated 12/10-12/11; KSDK cold-snap breaks story confirmed as Jan 2026; KFVS shows Lakeside WD IL still active, Carterville IL Allen Rd dropped (moved to monitoring), Millstone already resolved, Missouri none. Lane 3: WashU Alert none; Tao Tennis notice still past 12/7 with no closeout; Danforth chilled-water and Wallace Dr not on Facilities pages, no closeout; Medical Campus Facilities lists a short-notice electric (not water) interruption at multiple buildings 12/11. Lane 4: no dated social reports; stlwater.com/?p=9725 boil advisory page is the stale Aug 2026 Chain of Rocks advisory, not current.",
+    "note": "1:45 AM CT 12/11 four-lane run: all lanes NOTHING NEW; no incident records changed. Lane 1: stlwater outages copy dated 7:30 AM 12/10 (possibly stale) unchanged; stlwater boil page none; City news newest 8/25; MO DNR list did not load; MAW alertsdetail IDs 148299-148330 unreachable (403 / JS shell), so no MAW check this run. Lane 2: no dated St. Louis news 12/10-12/11; KFVS Missouri none, Lakeside WD IL active, Millstone already resolved; KSDK cold-snap story unloadable (likely Jan 2026). Lane 3: WashU Alert none; Tao Tennis notice window past 12/7, no closeout; Danforth chilled-water item gone from Facilities news, no closeout (kept monitoring); Facilities site work at Somers/Wilson/McDonnell 12/10-12/14 not utility-related. Lane 4: no dated social reports.",
     "open_count": 398,
-    "run_at": "2026-12-11T06:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. City outages page (12:30 AM 12/11) still shows N Kingshighway (Penrose-Shreve, ~27 hr past 12/9 ETR) and Madison St (N 19th-20th), both Ring 2, impact none. Code Blue cold through 12/11 keeps break risk elevated."
+    "run_at": "2026-12-11T07:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. City outages page (copy last updated 7:30 AM 12/10) still shows N Kingshighway (Penrose-Shreve, past 12/9 ETR) and Madison St (N 19th-20th), both Ring 2, impact none. Code Blue cold through 12/11 keeps break risk elevated."
   },
   "incidents": [
     {
