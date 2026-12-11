@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "6:35 PM CT 12/10 four-lane run. New: City Water hydrant repair N 20th & N Grand (Ring 2, none). No Missouri MAW alerts above 148298: 148299-148302 are PA/WV/CA; 148303+ empty (148307 unchecked); next probe starts 148303. Individual MAW alerts now at alertsdetail.awapps.com/alert/{ID}. MAW alerts page (3:34 PM cache) shows no MO boil advisories; Saint Charles 148226, St. Charles 148187, Jefferson City 148149 seen (Ring 3/outside, not recorded). City outages page lists N Kingshighway, Madison St, plus work orders Burd & Minerva, Era Ave, Suson & Hampton, Itaska & Kingwood, Potomac & Gustine. WashU Alert: no active alerts; Facilities: no water notices (Dec 10-14 window washing only); Tao Tennis notice still shows Nov 25-Dec 7, no completion. stlwater ?p=9725 boil page is stale (Aug 17-18 advisory, lifted). Not reached: MO DNR (server error), MSD, health departments, Kirkwood. KSDK cold-snap and Yahoo Berkeley stories still unreadable; social lane found no indexed posts from today.",
-    "open_count": 560,
-    "run_at": "2026-12-11T00:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. One new low-impact City Water hydrant repair at N 20th & N Grand (Ring 2). MAW Des Peres 148298 repair under way since 4:30 PM (~6 hr). City Water N Kingshighway (Penrose-Shreve) still listed, ~21 hr past ETR; Madison St still out. Code Blue cold 12/10-12/11 keeps overnight break risk elevated."
+    "note": "7:45 PM CT 12/10 four-lane run. New: Era Ave outage (updated existing 5529 Era record to open); Lakeside Water District IL boil order (Ring 3). Millstone Water District (Pope Co IL) boil lift seen, untracked. MAW IDs 148303-148305 are NJ/IN; 148306-148310 empty; next probe starts 148306. City outages list also still shows older work orders Dekalb & Victor, MLK & N 20th valve, River Des Peres & Poinciana, 3025 W Norwood & Greer, N 13th & Pine hydrant. City Current Advisories empty. WashU Alert: no active alerts (winter weather ops banner); Facilities: no water shutdowns; Tao Tennis notice unchanged. Facilities pages were ~12 hr cached copies. Not reached: MAW Missouri alert list page, MSD, Kirkwood, MO DNR, health departments, Reddit (blocked), municipal pages. Social lane found nothing dated today.",
+    "open_count": 561,
+    "run_at": "2026-12-11T01:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. New City Water outage Era Ave (Leonora-Emma), north City, from 7:07 PM, ETR 7:07 AM 12/11 (Ring 2, none). City Water N Kingshighway (Penrose-Shreve) still listed ~22 hr past ETR; Madison St still out. Code Blue cold 12/10-12/11 keeps overnight break risk elevated."
   },
   "incidents": [
     {
@@ -1980,6 +1980,24 @@
       "status": "monitoring",
       "title": "City of Jackson precautionary boil advisory, Walton Dr (main break at E Jackson Blvd & Walton Dr)",
       "utility": "City of Jackson, MO",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 7:45 PM CT 12/10 (Lane 2 only): KFVS Heartland boil list (modified 12/10) shows a boil order issued Thu 12/10; no lift listed. ~90-100+ mi SE; separate system; no WashU asset. Impact none. Resolve when lift reported. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-11T01:45:00Z",
+      "id": "lakeside-jacksoncountyil-blackhawkdr-20261210",
+      "last_updated": "2026-12-11T01:45:00Z",
+      "location": "Blackhawk Dr west of Keokuk Dr, Jackson County, IL (town not named; listed as Blakhawk)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
+      ],
+      "status": "open",
+      "title": "Lakeside Water District boil order, Blackhawk Dr west of Keokuk Dr (Jackson County, IL)",
+      "utility": "Lakeside Water District (IL)",
       "washu_impact": "none"
     },
     {
@@ -11481,19 +11499,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 4:45 PM CT 12/10 (Lane 1): no longer on the stlwater.com outages list (updated 4:30 PM; only N Kingshighway and Madison St listed). Probably complete; not confirmed, so moved to monitoring. Not on a Ring 1 corridor. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 7:45 PM CT 12/10 (Lane 1): stlwater.com outages page (updated 7:30 PM) now lists Era Ave (Leonora-Emma) out of service from 7:07 PM 12/10, ETR 7:07 AM 12/11; likely the shutoff for the 5529 Era Ave main-repair work order. No boil advisory. North City, ~6-7 mi from North Campus (estimate); not a Ring 1 corridor; no WashU asset served. Impact none. Resolve when dropped from outages list and work orders. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-10T19:45:00Z",
       "id": "stlwater-stlouiscity-eraave-20261210",
-      "last_updated": "2026-12-10T22:45:00Z",
-      "location": "5529 Era Ave, St. Louis City (cross street not published)",
+      "last_updated": "2026-12-11T01:45:00Z",
+      "location": "Era Ave between Leonora Ave and Emma Ave (work order at 5529 Era Ave), north St. Louis City",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "monitoring",
-      "title": "City Water Division main break repair work order, 5529 Era Ave, St. Louis City",
+      "status": "open",
+      "title": "City Water Division main break repair and water service outage, Era Ave between Leonora Ave and Emma Ave (5529 Era Ave), north St. Louis City",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
