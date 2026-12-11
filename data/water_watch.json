@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "1:45 AM CT 12/11 four-lane run: all lanes NOTHING NEW; no incident records changed. Lane 1: stlwater outages copy dated 7:30 AM 12/10 (possibly stale) unchanged; stlwater boil page none; City news newest 8/25; MO DNR list did not load; MAW alertsdetail IDs 148299-148330 unreachable (403 / JS shell), so no MAW check this run. Lane 2: no dated St. Louis news 12/10-12/11; KFVS Missouri none, Lakeside WD IL active, Millstone already resolved; KSDK cold-snap story unloadable (likely Jan 2026). Lane 3: WashU Alert none; Tao Tennis notice window past 12/7, no closeout; Danforth chilled-water item gone from Facilities news, no closeout (kept monitoring); Facilities site work at Somers/Wilson/McDonnell 12/10-12/14 not utility-related. Lane 4: no dated social reports.",
+    "note": "2:45 AM CT 12/11 four-lane run: all lanes NOTHING NEW in St. Louis City/County. Lane 1: stlwater outages copy dated 7:30 AM 12/10 (stale) shows only tracked items; MAW alerts page copy 21:34 UTC 12/10 lists only tracked alerts; alertsdetail IDs 148330/148340 render empty shell; MO DNR and MSD unreachable; Kirkwood page not current. Lane 2: KFVS (21:08 UTC 12/10) Missouri none; Carterville IL Allen Rd boil order active again (reopened); Lakeside WD IL active; Millstone WD IL lifted (already resolved). stlwater.com/?p=9725 still shows an undated City precautionary boil advisory matching the Aug 17 Chain of Rocks event; judged stale, not logged. KSDK cold-snap main-break story unloadable, date unconfirmed; Post-Dispatch story paywalled. Lane 3: WashU Alert none; Facilities news still lists Danforth chilled-water notice without closeout (correction recorded); Med Campus Archkey manhole work 12/8-1/1, utility unspecified. Lane 4: no dated social reports; Reddit blocked.",
     "open_count": 398,
-    "run_at": "2026-12-11T07:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. City outages page (copy last updated 7:30 AM 12/10) still shows N Kingshighway (Penrose-Shreve, past 12/9 ETR) and Madison St (N 19th-20th), both Ring 2, impact none. Code Blue cold through 12/11 keeps break risk elevated."
+    "run_at": "2026-12-11T08:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. City outages page (stale copy, 7:30 AM 12/10) still shows N Kingshighway (Penrose-Shreve) and Madison St (N 19th-20th), both Ring 2, impact none. Code Blue Level 2 cold 12/10-12/11 keeps break risk elevated."
   },
   "incidents": [
     {
@@ -157,18 +157,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 12:45 AM CT 12/11 (Lane 2): Carterville Allen Rd no longer appears on the KFVS Heartland boil list (modified 16:02 UTC 12/10 per lane); lift not confirmed by the city, so moved to monitoring, not resolved. ~100+ mi SE; separate system; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 2:45 AM CT 12/11 (Lane 2): KFVS Heartland boil list (modified 21:08 UTC 12/10) shows the Carterville Allen Rd boil order active again, issued 12/10; reopened from monitoring. ~100+ mi SE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-12-10T21:45:00Z",
       "id": "carterville-carterville-allenrd-20261210",
-      "last_updated": "2026-12-11T06:45:00Z",
+      "last_updated": "2026-12-11T08:45:00Z",
       "location": "Allen Rd from Stotlar Rd north to 14437 Allen Rd, Carterville, IL (Williamson County)",
       "ring": 3,
       "single_source": true,
       "sources": [
         "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
       ],
-      "status": "monitoring",
+      "status": "open",
       "title": "City of Carterville, IL boil order, Allen Rd from Stotlar Rd north to 14437 Allen Rd",
       "utility": "City of Carterville, IL",
       "washu_impact": "none"
@@ -13470,17 +13470,18 @@
       "affected_assets": [
         "Danforth Campus"
       ],
-      "assessment": "Updated 11:45 PM CT 12/10 (Lane 3): notice no longer appears on the Facilities homepage or Alerts & Construction Updates page; no completion notice found. Dropped without closeout, so kept at monitoring, not resolved. Owner: Facilities to confirm restoration of chilled water to Seigle, Simon, DUC, Lopata House and Village buildings.",
+      "assessment": "Updated 2:45 AM CT 12/11 (Lane 3): correction to the 11:45 PM 12/10 note; the Facilities news page (copy fetched 13:33 UTC 12/10, https://facilities.wustl.edu/news/) still lists this notice (window 12/2 5 AM-12/4 5 PM, posted 12/3). No closeout notice; window ended, so kept at monitoring, not resolved. Owner: Facilities to confirm restoration of chilled water to Seigle, Simon, DUC, Lopata House and Village buildings.",
       "confidence": "Medium",
       "first_seen": "2026-12-04T01:45:00Z",
       "id": "washufacilities-danforth-chilledwater-multibldg-20261202",
-      "last_updated": "2026-12-11T05:45:00Z",
+      "last_updated": "2026-12-11T08:45:00Z",
       "location": "Seigle Hall, Simon Hall, Danforth University Center, Lopata House, Village East, Village House, Fraternity houses 6 and 7, Small Group Housing 2 and 4, Danforth Campus",
       "ring": 1,
       "single_source": true,
       "sources": [
         "https://facilities.wustl.edu/",
-        "https://facilities.wustl.edu/news-alerts/construction-updates/"
+        "https://facilities.wustl.edu/news-alerts/construction-updates/",
+        "https://facilities.wustl.edu/news/"
       ],
       "status": "monitoring",
       "title": "WashU Facilities chilled-water outage, multiple Danforth buildings (Seigle, Simon, DUC, Lopata House, Village East/House, Frats 6-7, SGH 2 and 4), Dec 2 5 AM - Dec 4 5 PM",
