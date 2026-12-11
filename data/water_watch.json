@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "7:45 AM CT 12/11 four-lane run: no new or changed incidents (Lakeside WD, Jackson Co. IL boil order surfaced by Lane 2 is already tracked). Lane 1: stlwater outages (7:30 AM) unchanged; no new work orders since 12/10 5:26 PM; MAW alerts 148310-148320 return blank templates (third run with this gap); MAW boil page none; MO DNR table did not load; MSD and Kirkwood not checked. Lane 2: KFVS list unchanged since 21:08 UTC 12/10; no current St. Louis news items. Lane 3: WashU EM no alerts; Facilities and Med Campus outage pages have no water items (cached copies 13-19 hr old); Danforth chilled-water and Tao Tennis notices still posted unchanged. Lane 4: no dated social reports; N 20th/N Grand hydrant not seen on outages page per Lane 4 but Lane 1 still lists it as a work order, left open.",
-    "open_count": 398,
-    "run_at": "2026-12-11T13:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. City outages page (7:30 AM 12/11) still lists only N Kingshighway (Penrose-Shreve, ETR ~34 hr overdue) and Madison St (N 19th-20th), both Ring 2, impact none. Code Blue cold 12/10-12/11 keeps break risk elevated."
+    "note": "8:45 AM CT 12/11 four-lane run. Lane 1: MAW list jumps 148298 to 148355; new 148393 Webster Groves, 148394 Crestwood, 148355 Mexico MO; 148321-148354 not confirmed one by one; MAW boil page none; stlwater outages 8:30 AM: no new work orders since 12/10 5:26 PM; Carter, Cabanne, Fyler, Sulphur-January, Darby-Penrose no longer listed (not marked resolved, no confirmation); MO DNR, MSD, Kirkwood not checked. Lane 2: KFVS list unchanged since 21:08 UTC 12/10; Millstone WD (Pope Co. IL) lift recorded; KSDK 'cold snap water main breaks Thursday' story unopenable, date unconfirmed (likely Jan 2026). Lane 3: WashU EM no alerts (cached 12/10); Med Campus Facilities only electric notices (12/11 multiple buildings, 12/17 McMillan); IT status Power/Water operational (cached 12/9). Lane 4: no dated social reports.",
+    "open_count": 401,
+    "run_at": "2026-12-11T14:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. New MAW main breaks in Webster Groves (148393, ETR ~2-4 PM) and Crestwood (148394, investigation), both Ring 2, impact none. City outages page (8:30 AM) still lists N Kingshighway (Penrose-Shreve, ETR ~35 hr overdue) and Madison St (N 19th-20th), both Ring 2. Code Blue cold keeps break risk elevated."
   },
   "incidents": [
     {
@@ -3316,6 +3316,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 8:45 AM CT 12/11 (Lane 1 only): investigation of a reported main break, low or no pressure possible; no times or boil order. ~6+ mi from South Campus and Danforth; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-11T14:45:00Z",
+      "id": "maw-crestwood-alert148394-20261211",
+      "last_updated": "2026-12-11T14:45:00Z",
+      "location": "Crestwood, MO (St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148394"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break investigation, Crestwood — possible low/no pressure (alert 148394)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 8:36 PM CT 10/30 (Lane 1 only): MAW alert 143412, main break beginning 10/30 4:15 PM, ~6 hr estimate (~10:15 PM); no street, no boil advisory. ~6-7 mi SW of South Campus; different pressure zone; no WashU asset; no Ring 1 corridor. Impact none. No news or social corroboration. Monitor; resolve when dropped from MAW index. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-10-31T01:36:00Z",
@@ -6321,6 +6339,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Maryland Heights — emergency repairs (alert 147554)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 8:45 AM CT 12/11 (Lane 1 only): emergency main break from 6:30 AM 12/11; no boil order stated. ~100 mi NW; separate system; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-11T14:45:00Z",
+      "id": "maw-mexico-alert148355-20261211",
+      "last_updated": "2026-12-11T14:45:00Z",
+      "location": "Mexico, MO (Audrain County; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://amwater-web.matrix.squiz.cloud/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water emergency main break, Mexico, MO (alert 148355)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -9964,6 +10000,25 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 8:45 AM CT 12/11 (Lane 1 only): emergency main break from 8:00 AM 12/11, ~6-8 hr repair estimate (about 2-4 PM CT); no boil advisory stated. ~3-4 mi from South Campus (location approximate); no WashU asset in Webster Groves. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-11T14:45:00Z",
+      "id": "maw-webstergroves-alert148393-20261211",
+      "last_updated": "2026-12-11T14:45:00Z",
+      "location": "Webster Groves, MO (St. Louis County; streets not published, alert points to MAW Customer Advisory Map)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148393",
+        "https://amwater-web.matrix.squiz.cloud/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water emergency main break, Webster Groves (alert 148393)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 3:40 AM CT 11/8 (Lane 1 only): MAW alert 144297, main-break emergency repairs on Big Bend Blvd in Webster Groves, start shown as 11/7 (time likely a placeholder), ~8 hr estimate, no end or update time; no boil advisory. Big Bend is a Ring 1 corridor further north, but the Webster Groves stretch is ~4-6 mi S of Danforth and South Campus (estimate); pressure zone unknown; no WashU asset. Impact none. Escalate if a later alert moves work north of I-64 toward Clayton/Danforth or a boil advisory is posted. Half Marathon detours today may slow crew access elsewhere, not here. No news or social corroboration (Lanes 2, 4). Monitor; resolve when dropped from MAW index. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-08T09:40:00Z",
@@ -10698,6 +10753,24 @@
       ],
       "status": "open",
       "title": "Millstone Water District boil order, Dixon Springs pump station along Route 146 to Homberg Rd",
+      "utility": "Millstone Water District (IL)",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "First seen already resolved 8:45 AM CT 12/11 (Lane 2): KFVS Heartland boil list (modified 21:08 UTC 12/10) shows the order lifted 12/10. ~150 mi SE; no WashU asset; impact none. Owner: Emergency Management (closed).",
+      "confidence": "Low",
+      "first_seen": "2026-12-11T14:45:00Z",
+      "id": "millstonewd-popecounty-sr145-20261210",
+      "last_updated": "2026-12-11T14:45:00Z",
+      "location": "481-651 State Route 145, East Glendale Rd and side roads, Pope County, IL",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
+      ],
+      "status": "resolved",
+      "title": "Millstone Water District boil order, 481-651 State Route 145 incl. East Glendale Rd (lifted 12/10)",
       "utility": "Millstone Water District (IL)",
       "washu_impact": "none"
     },
