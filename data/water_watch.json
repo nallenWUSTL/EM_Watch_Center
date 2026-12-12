@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "11:45 PM CT 12/11 four-lane run. Lane 1: stlwater.com/outages only a cached copy (8:30 AM 12/11) listing N Kingshighway and Madison St; Era, Carter, Cabanne, Darby absent from that copy but restoration not confirmed, so left unchanged. American Water alert pages (148449+) unreachable (403 / JS-only); MAW/IAW alerts not checked this run. City Water news: no December releases. Lane 2: new Ring 3 Lakeside Water District (Jackson Co IL) boil order logged; Carterville Allen Rd still active; KFVS Missouri none; undated KSDK Penrose/Blair and Lansdowne/Chippewa breaks not logged (dates unverified). Lane 3: WashU Alert no active notices; Med Campus 12/11 notice is electrical only; Danforth chilled-water and Tao Tennis closeouts still unposted. Lane 4: no social posts surfaced. Coverage thin; re-sweep news after 6 AM Saturday.",
+    "note": "12:45 AM CT 12/12 four-lane run. Lane 1: stlwater.com/outages only cached copy (8:30 AM 12/11), no changes confirmed; stlwater Current Advisories none; MAW alert pages 148450+ unreadable (JS-only; 148450 is Lexington KY). MSD, Kirkwood, MO DNR not reached. Lane 2: no local news dated 12/11-12; KFVS list (modified 12/10) Missouri none, Millstone WD (Pope Co IL) lifted 12/10 (untracked, Ring 3); stale stlwater ?p=9725 and City South City 3/15 boil pages are old, not active. Lane 3: WashU EM no active alert; facilities.wustl.edu outages unreachable, chilled-water closeouts unconfirmed. Lane 4: no social posts; MAW alerts cache (01:33 UTC) shows Ladue still listed; Jennings, Crestwood, Webster Groves and County entries expired 12/11 (completion not confirmed, left open). Coverage thin; re-sweep after 6 AM.",
     "open_count": 489,
-    "run_at": "2026-12-12T05:45:00Z",
-    "top_incident": "No new or changed incidents affecting WashU; no boil order in St. Louis City or County; no new Ring 1 incidents. Tracked: City outages N Kingshighway Penrose-Shreve (ETR long overdue) and Madison St N19th-N20th (no ETR); MAW Ladue 148448 and County 148442 breaks. Code Blue Level 2 from 12/12 raises overnight freeze-break risk."
+    "run_at": "2026-12-12T06:45:00Z",
+    "top_incident": "No new or changed incidents affecting WashU; no boil order in St. Louis City or County; no new Ring 1 incidents. Tracked: City outages N Kingshighway Penrose-Shreve (ETR long overdue) and Madison St N19th-N20th (no ETR); MAW Ladue 148448 still listed. Code Blue Level 2 12/12-12/17 raises freeze-break risk."
   },
   "incidents": [
     {
