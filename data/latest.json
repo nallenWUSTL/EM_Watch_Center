@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-11",
-  "posture": "Normal",
-  "top_item": "CISA KEV cluster (F5 BIG-IP APM, Cisco Secure Email Gateway, ASP.NET, Windows IIS): WashU IT and BJC IS confirm exposure and patch today; federal deadlines Dec 12-13.",
-  "briefing_url": "https://claude.ai/artifact/1Z2ke39eQHqbjxHsu9umwN",
-  "published_at": "2026-12-11T11:57:28Z"
+  "date": "2026-12-12",
+  "posture": "Elevated",
+  "top_item": "Actively exploited Microsoft IIS/ASP.NET flaws (NemesIIS CVE-2026-142748, CVE-2026-105519): patch and reboot internet-facing IIS servers today; KEV deadline Dec 12.",
+  "briefing_url": "https://claude.ai/artifact/H16KAcbBmTwSes2zXex7Tp",
+  "published_at": "2026-12-12T11:57:15Z"
 }

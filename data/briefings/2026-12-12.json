@@ -1,0 +1,197 @@
+{
+  "bluf": "Elevated. Two actions today: IT confirms internet-facing IIS servers are patched AND rebooted against actively exploited NemesIIS (CVE-2026-142748, KEV due today) and CVE-2026-105519; Facilities/EM/Provost stage for Sun night-Mon snow (1-2 in. Monday during finals, Tuesday AM refreeze) on an Ameren grid that failed at Thanksgiving. No Ring 1 violence, no threat naming WashU, no health advisory or diversion; federal stopgap passed through Mar 19.",
+  "briefing_url": "https://claude.ai/artifact/H16KAcbBmTwSes2zXex7Tp",
+  "date": "2026-12-12",
+  "dissents": [
+    {
+      "note": "Concurs with Weather lane; Ameren Thanksgiving failure added as aggravator. Red Team's ~50% accumulation figure came from Friday's AFD; supervisor uses newer 80% point forecast.",
+      "title": "Snow on a fragile Ameren grid (underrated)",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Converges with hoax pattern; moved to This week. Red Team Severity 5 carried as dissent; likelihood Low.",
+      "title": "Brown shooting anniversary Dec 13 (underrated)",
+      "verdict": "partly adopted"
+    },
+    {
+      "note": "Stopgap passed; Monitor.",
+      "title": "Federal funding deadline (overrated)",
+      "verdict": "adopted"
+    },
+    {
+      "note": "No path to campus in horizon; excluded.",
+      "title": "Missouri Medicaid/data-center headlines (overrated)",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Low-probability scenario; hedge with generator checks and exam relocation policy today.",
+      "title": "Wind-felled limbs cut Ameren feeders, then snow before restoration",
+      "verdict": "carried"
+    }
+  ],
+  "lanes_quiet": [
+    2,
+    3,
+    5,
+    6
+  ],
+  "lookahead": [
+    {
+      "date": "2026-12-12",
+      "dow": "Sat",
+      "loads": "Finals; Zoo Wild Lights, Garden Glow",
+      "stacked": false,
+      "wx": "61/35, gusts 36 mph, PM showers"
+    },
+    {
+      "date": "2026-12-13",
+      "dow": "Sun",
+      "loads": "Finals; Blues 7 PM (Ring 2); Brown anniversary; Monday decision",
+      "stacked": false,
+      "wx": "47/31, rain/snow mix at night"
+    },
+    {
+      "date": "2026-12-14",
+      "dow": "Mon",
+      "loads": "Finals during snowfall; Medical Campus ED weather load",
+      "stacked": true,
+      "wx": "37/25, snow 80%, 1-2 in."
+    },
+    {
+      "date": "2026-12-15",
+      "dow": "Tue",
+      "loads": "Finals; Blues 7 PM",
+      "stacked": true,
+      "wx": "37/22, sunny, AM black ice"
+    },
+    {
+      "date": "2026-12-16",
+      "dow": "Wed",
+      "loads": "Last exam day; move-out begins",
+      "stacked": true,
+      "wx": "41/30, sunny"
+    },
+    {
+      "date": "2026-12-17",
+      "dow": "Thu",
+      "loads": "Move-out peak; Fox show (Ring 2)",
+      "stacked": true,
+      "wx": "40/26, 20% rain/snow"
+    },
+    {
+      "date": "2026-12-18",
+      "dow": "Fri",
+      "loads": "Move-out tail; break posture",
+      "stacked": false,
+      "wx": "High 42, mostly sunny"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "active",
+      "summary": "Sun night-Mon snow 1-2 in., Tue refreeze; gusts to 36 mph today. No NWS headlines in point forecast; no M3.0+ quakes; Tyson fire risk low. AQI, rivers, SPC/WPC unverified."
+    },
+    {
+      "name": "Life-safety threats",
+      "pir": 2,
+      "status": "watch",
+      "summary": "Nothing at threshold. Watch finals-week hoax shooter/bomb calls (ECSU closed Dec 9) and Brown shooting anniversary Dec 13."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "watch",
+      "summary": "No local advisory or diversion. Missouri measles at 44 cases (no active STL exposure); flu above baseline nationally, mostly H1N1."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "active",
+      "summary": "Exploited IIS/ASP.NET flaws and KEV deadlines today. No ED, no university/hospital ransomware in 24h. MetroLink Blue Line truncated at Forest Park-DeBaliviere through Dec 23."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "watch",
+      "summary": "Finals Dec 10-16, move-out through ~Dec 18. No WashU home events; Blues Sun and Tue (Ring 2); holiday lights evenings."
+    },
+    {
+      "name": "Policy and funding",
+      "pir": 6,
+      "status": "quiet",
+      "summary": "Stopgap passed Senate 82-14 Dec 11, funds most agencies to Mar 19, 2027 (signing unconfirmed). No grant, Clery/Title IX or MO campus-carry change."
+    }
+  ],
+  "posture": "Elevated",
+  "published_at": "2026-12-12T11:57:15Z",
+  "run_note": "All 7 lanes reported; charter read (rev 10); Sev 4 IIS item re-verified by supervisor; published ~05:57 CT, before the 06:45 cutoff.",
+  "title": "WashU EM Daily Intelligence Briefing, December 12, 2026",
+  "today_items": [
+    {
+      "action": "Confirm internet-facing IIS servers patched and rebooted and machine-key compromise check done; ask BJC IT for same assurance.",
+      "confidence": "High",
+      "likelihood": "High",
+      "owner": "IT Security (EM informed)",
+      "pir": 4,
+      "rank": 1,
+      "severity": 4,
+      "source": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+      "title": "IIS/ASP.NET flaws under active exploitation (NemesIIS, CVE-2026-105519)",
+      "ttd": "Today"
+    },
+    {
+      "action": "Pre-stage salt and crews for Sunday night; recheck Sunday afternoon NWS update before Monday class/exam decision; pre-draft travel and refreeze messaging.",
+      "confidence": "Medium",
+      "likelihood": "High",
+      "owner": "Facilities, EM, Provost, Communications",
+      "pir": 1,
+      "rank": 2,
+      "severity": 3,
+      "source": "https://forecast.weather.gov/MapClick.php?lat=38.648&lon=-90.305&FcstType=text&unit=0",
+      "title": "Sun night-Mon snow during finals; Tue AM refreeze",
+      "ttd": "Today"
+    },
+    {
+      "action": "Confirm exposure and patch status for email gateway, VPN and VDI.",
+      "confidence": "Medium",
+      "likelihood": "Medium",
+      "owner": "IT Security",
+      "pir": 4,
+      "rank": 3,
+      "severity": 3,
+      "source": "https://health-isac.org/health-isac-daily-cyber-headlines-december-11-2026",
+      "title": "Other KEV flaws due today (Cisco ESA, F5 BIG-IP APM; PAN-OS SAML attempts)",
+      "ttd": "Today"
+    },
+    {
+      "action": "Confirm 6200 Forsyth crane wind limits; secure tents and signage; check generator readiness.",
+      "confidence": "Medium",
+      "likelihood": "High",
+      "owner": "Facilities, EH&S",
+      "pir": 1,
+      "rank": 4,
+      "severity": 2,
+      "source": "https://forecast.weather.gov/MapClick.php?lat=38.648&lon=-90.305&FcstType=text&unit=0",
+      "title": "Gusty south winds to ~36 mph today; evening front showers",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "Actively exploited Microsoft IIS/ASP.NET flaws (NemesIIS CVE-2026-142748, CVE-2026-105519): patch and reboot internet-facing IIS servers today; KEV deadline Dec 12.",
+  "unreachable": [
+    "api.weather.gov alerts (blocked)",
+    "Saturday LSX AFD (Friday copy used)",
+    "SPC Day 1 / WPC outlooks",
+    "AirNow",
+    "NWS Mississippi gauge St. Louis",
+    "Ameren/Spire live outage maps",
+    "MoDOT current work zones",
+    "City Water Division and City Health news (stale)",
+    "DHSS flu/wastewater dashboards",
+    "BJC diversion status",
+    "NPR",
+    "KSDK CWE shooting item",
+    "Clayton/UCity/County PD releases and WUPD daily log (not checked)"
+  ]
+}
