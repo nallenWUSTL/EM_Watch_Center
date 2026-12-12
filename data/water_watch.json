@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "6:45 PM CT 12/11 four-lane run, all lanes NOTHING NEW in Rings 1-2. Lane 1: stlwater.com/outages live via cache-busted URL (6:30 PM); MAW 148444-148446 out of region (Lexington, Huntington WV lifted, Monterey CA); 148447-148450 empty shells; next probe starts 148447. MAW alerts list, MSD, Kirkwood, MO DNR not opened. Lane 2: KFVS list (mod 12/10) Missouri none; Carterville Allen Rd and Lakeside WD Blackhawk Dr active (already tracked); Millstone SR145 lifted. Richmond Heights main-break hits all Richmond Heights, OHIO; MO post still unverified. Undated KSDK 'cold snap breaks' video would not load. Lane 3: WashU Alert none active; facilities.wustl.edu no water notices, Danforth chilled-water and Tao Tennis items still lack closeout; Medical Campus outages list has no water items (Couch AHU shutdown 12/12 7a-7p, non-water). Lane 4: Reddit blocked; X/Nextdoor/Facebook unreachable. open_count carried from prior run.",
-    "open_count": 487,
-    "run_at": "2026-12-12T00:45:00Z",
-    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents; nothing new or changed this run. Tracked: MAW St. Louis County main break 148442 (start 3:45 PM, ETR ~9:45 PM, location not published), City outages N 20th/Howard incl. Howard 20th-22nd (ETR ~11:12 PM; repair at 1724 N 20th St), N Kingshighway Penrose-Shreve (ETR ~45 hr overdue), Madison St (no ETR). Code Blue from 12/12 raises freeze-break risk overnight."
+    "note": "7:45 PM CT 12/11 four-lane run. Lane 1: stlwater.com/outages current via ?nocache= (7:30 PM; ?t= returned stale copy); 4 outages listed; Cabanne, Carter, Fyler, Sulphur/January no longer on the page (likely restored, unconfirmed, left in monitoring). MAW probe: 148447 PA, 148448 Ladue (new), 148449 CA, 148450-148454 empty; next probe starts 148455. MSD, Kirkwood, MO DNR not opened. Lane 2: KFVS list (mod 12/10) Missouri none; Carterville Allen Rd and Lakeside WD active; no Dec 10-11 St. Louis news of breaks. Lane 3: WashU Alert none; facilities.wustl.edu no water notices (chilled-water items still lack closeout); Medical Campus list no water items; BJC/Cortex/Loop/MoDOT not covered. Lane 4: Reddit blocked; X/Nextdoor/Facebook nothing current. open_count = prior +1.",
+    "open_count": 488,
+    "run_at": "2026-12-12T01:45:00Z",
+    "top_incident": "No boil order in St. Louis City or County; no new Ring 1 incidents. New: MAW Ladue main break 148448 (~6 hr repair, streets unpublished, no boil advisory; impact none). Tracked: MAW St. Louis County main break 148442 (start 3:45 PM, ~9:45 PM end, location unpublished); City outages N 20th/Howard (ETR ~11:13 PM; repair at 1724 N 20th St), N Kingshighway Penrose-Shreve (ETR ~46 hr overdue), Madison St (no ETR). Code Blue from 12/12 raises freeze-break risk overnight."
   },
   "incidents": [
     {
@@ -5795,6 +5795,25 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Ladue — emergency repairs (alert 148121)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 7:45 PM CT 12/11 (Lanes 1 and 2, same MAW alert): main break dated 12/11, ~6 hr repair estimate, start hour and streets not published; discolored water, low or no pressure possible; no boil advisory. Ladue adjoins Clayton to the west, ~2-3 mi from West/South Campus (unmeasured); no Ring 1 corridor confirmed. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-12T01:45:00Z",
+      "id": "maw-ladue-alert148448-20261211",
+      "last_updated": "2026-12-12T01:45:00Z",
+      "location": "Ladue, MO (St. Louis County; street not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148448",
+        "https://amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Ladue — emergency repairs (alert 148448)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
