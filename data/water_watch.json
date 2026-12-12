@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "11:45 AM CT 12/12 four-lane run. Lane 1: stlwater outages 11:30 AM shows Hampton Ave gone and no additions; City boil page has none; MAW alerts page failed and alertsdetail IDs 148476-148500 returned 403 or an empty template, so MAW County status is unknown this run; MSD, Kirkwood and MO DNR not reached. Lane 2: KFVS list unchanged (Missouri none); Ferguson 'Haplin' (Halpin) Dr story not found, recommend drop; two possibly stale Post-Dispatch/KSDK boil-advisory stories could not be dated. Lane 3: WashU Alert shows no alerts; facilities.wustl.edu/outages failed again; no Ring 1 water notices; Cabanne still absent from the active list. Lane 4: nothing new; an undated KSDK video of a north City main break was left unverified.",
+    "note": "12:45 PM CT 12/12 four-lane run. Lane 1: stlwater outages 12:30 PM adds Hampton (Watson-Columbia); others unchanged; MAW alert list highest ID still 148448 (cached 5:33 AM); alertsdetail probes blocked or empty, so MAW County status after ~5:30 AM unknown; MAW boil page none; MO DNR and Kirkwood inconclusive. Lane 2: KFVS (18:03 UTC) Missouri none; Carterville IL lifted; Ferguson Halpin Dr still not found, drop; several undated KSDK stories rejected. Lane 3: no Ring 1 water notices; Facilities closeouts for chilled-water items still not posted; facilities.wustl.edu/outages failed; emergency.wustl.edu now redirects to emergency.washu.edu. Lane 4: nothing new; undated KSDK north City video identified as the April 2024 Penrose/Blair break, rejected.",
     "open_count": 493,
-    "run_at": "2026-12-12T17:45:00Z",
-    "top_incident": "No new or changed incidents affecting WashU; no boil order in St. Louis City or County; no new Ring 1 incidents. City outage list (11:30 AM 12/12) is down to 4: Hampton Ave removed (moved to monitoring); Reber Pl ETR 5:43 PM; Howard St/N 20th overdue; Madison St no ETR; N Kingshighway (Penrose-Shreve) overdue (Ring 2, ~3-4 mi N of Medical Campus). Code Blue Level 2 12/12-12/17 and possible Sunday night snow raise the freeze-break risk."
+    "run_at": "2026-12-12T18:45:00Z",
+    "top_incident": "No new or changed incidents affecting WashU; no boil order in St. Louis City or County; no new Ring 1 incidents. New City outage: Hampton Ave, Watson Rd to Columbia Ave (out since 11:52 AM, ETR 11:52 PM 12/12; Ring 2, ~2.5-3 mi from South Campus). Still open: Reber Pl (ETR 5:43 PM), Howard St/N 20th and N Kingshighway (Penrose-Shreve) overdue, Madison St no ETR. Code Blue Level 2 12/12-12/17 raises freeze-break risk."
   },
   "incidents": [
     {
@@ -158,18 +158,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 2:45 AM CT 12/11 (Lane 2): KFVS Heartland boil list (modified 21:08 UTC 12/10) shows the Carterville Allen Rd boil order active again, issued 12/10; reopened from monitoring. ~100+ mi SE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 12:45 PM CT 12/12 (Lane 2): KFVS Heartland boil list (modified 18:03 UTC 12/12) shows the Carterville Allen Rd boil order lifted 12/12. ~100+ mi SE; separate system; no WashU asset. Impact none. Owner: Emergency Management (closed).",
       "confidence": "Low",
       "first_seen": "2026-12-10T21:45:00Z",
       "id": "carterville-carterville-allenrd-20261210",
-      "last_updated": "2026-12-11T08:45:00Z",
+      "last_updated": "2026-12-12T18:45:00Z",
       "location": "Allen Rd from Stotlar Rd north to 14437 Allen Rd, Carterville, IL (Williamson County)",
       "ring": 3,
       "single_source": true,
       "sources": [
         "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
       ],
-      "status": "open",
+      "status": "resolved",
       "title": "City of Carterville, IL boil order, Allen Rd from Stotlar Rd north to 14437 Allen Rd",
       "utility": "City of Carterville, IL",
       "washu_impact": "none"
@@ -12008,6 +12008,24 @@
       ],
       "status": "monitoring",
       "title": "City Water Division water service outage, Hampton Ave between Watson Rd and Southwest Ave",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 12:45 PM CT 12/12 (Lanes 1 and 3; stlwater.com outages updated 12:30 PM): out since 11:52 AM 12/12, ETR 11:52 PM 12/12; no boil advisory. Same Hampton/Watson stretch as the Watson-Southwest segment that dropped off at 11:30 AM, so possibly a reopened or extended repair. ~2.5-3 mi from South Campus; not a Ring 1 corridor or a route to the Medical Campus. Impact none. Resolve when removed and restoration confirmed. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-12T18:45:00Z",
+      "id": "stlwater-stlouiscity-hampton-watson-columbia-20261212",
+      "last_updated": "2026-12-12T18:45:00Z",
+      "location": "Hampton Ave between Watson Rd and Columbia Ave, St. Louis City (Hampton/Southwest Garden corridor)",
+      "ring": 2,
+      "single_source": false,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outage, Hampton Ave between Watson Rd and Columbia Ave",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
