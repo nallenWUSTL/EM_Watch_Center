@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "7:45 AM CT 12/12 four-lane run. Lane 1: stlwater.com reachable (outages updated 7:30 AM): same 5 outages, none cleared; MAW Ladue 148448 unchanged; probes 148452-148470 (sampled) empty; MAW boil page none (cached 12/11); MSD, Kirkwood, MO DNR not checked. Lane 2: no local news 12/11-12; KFVS list adds Lakeside WD (Jackson Co IL) boil order, Missouri none; Carterville unchanged. Lane 3: WashU Emergency no alerts; Facilities chilled-water, Tao and Wallace Dr notices unchanged with no closeout (cached). Lane 4: no social reports. Next run: probe MAW 148461-148500 fully; recheck County MAW alerts and IAW Champaign/Belleville.",
+    "note": "8:45 AM CT 12/12 four-lane run. Lane 1: stlwater.com outages read live (8:30 AM); city news no Dec items; awapps alert pages render client-side so probes 148452/148460 return no text (empty probe is not proof of no alert); amwater.com MO alerts errored; MSD, Kirkwood, MO DNR not checked. Lane 2: no local news 12/11-12; KFVS list (12/10) unchanged, Lakeside WD and Carterville active, Millstone WD (Pope Co IL) lifted 12/10, Missouri none; undated FOX 2 Bridgeton/Maryland Heights boil advisory judged stale, not logged. Lane 3: WashU Emergency no alerts; Facilities chilled-water, Tao and Wallace Dr windows ended, no closeout posted (cached). Lane 4: no social reports. Next run: find a readable MAW alert source; open MSD, MO DNR, BJC, Cortex, municipal pages.",
     "open_count": 493,
-    "run_at": "2026-12-12T13:45:00Z",
-    "top_incident": "No new or changed incidents affecting WashU; no boil order in St. Louis City or County; no new Ring 1 incidents. City outages Hampton Ave (Watson-Southwest) and Reber Pl (Hampton-59th) re-verified open at 7:30 AM (ETR ~5:43 PM, Ring 2); N Kingshighway (Penrose-Shreve) ~2.5 days overdue. Code Blue Level 2 12/12-12/17 raises freeze-break risk."
+    "run_at": "2026-12-12T14:45:00Z",
+    "top_incident": "No new or changed incidents affecting WashU; no boil order in St. Louis City or County; no new Ring 1 incidents. City outage list (8:30 AM 12/12) unchanged at 5: Hampton Ave ETR now 5:44 PM; Howard St (N 20th-22nd) now overdue; N Kingshighway (Penrose-Shreve) ~3 days overdue (Ring 2, ~3 mi N of Medical Campus). Code Blue Level 2 12/12-12/17 raises freeze-break risk."
   },
   "incidents": [
     {
@@ -11994,11 +11994,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 7:45 AM CT 12/12 (Lane 1; stlwater.com outages page updated 7:30 AM 12/12): still listed, out since 1:44 AM 12/12, ETR 5:44 PM 12/12; no boil advisory. Ring 2, ~3 mi from South Campus; not on a Ring 1 corridor. Impact none. Code Blue Level 2 12/12-12/17 raises freeze-break risk. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 AM CT 12/12 (Lane 1): stlwater.com outages (updated 8:30 AM 12/12) still lists Hampton Ave, Watson Rd to Southwest Ave, out since 1:44 AM 12/12; ETR now 5:44 PM 12/12; no boil advisory. ~2.5-3 mi from South Campus; Ring 2; separate from WashU-serving mains. Impact none. Resolve when removed from list. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-12T08:45:00Z",
       "id": "stlwater-stlouiscity-hampton-watson-20261212",
-      "last_updated": "2026-12-12T13:45:00Z",
+      "last_updated": "2026-12-12T14:45:00Z",
       "location": "Hampton Ave between Watson Rd and Southwest Ave, St. Louis City (Lindenwood Park / I-44 area)",
       "ring": 2,
       "single_source": true,
@@ -12575,11 +12575,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 7:45 AM CT 12/12 (Lane 1; stlwater.com outages page updated 7:30 AM 12/12): Howard St (N 20th-22nd) still listed, out since 11:12 AM 12/11, ETR 11:12 PM 12/11 passed (~8.5 hr overdue); no boil advisory. Ring 2, ~4 mi E of Medical Campus. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 AM CT 12/12 (Lane 1): stlwater.com outages (updated 8:30 AM 12/12) lists Howard St, N 20th to N 22nd, out since 11:12 AM 12/11; 11:12 PM 12/11 ETR has passed, now overdue; separate N 20th St segment no longer shown. No boil advisory. ~5 mi from Medical Campus; Ring 2. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-11T17:45:00Z",
       "id": "stlwater-stlouiscity-n20th-howard-20261211",
-      "last_updated": "2026-12-12T13:45:00Z",
+      "last_updated": "2026-12-12T14:45:00Z",
       "location": "N 20th St between Howard St and Madison St, and Howard St between N 20th St and N 22nd St, St. Louis City (Carr Square / Old North)",
       "ring": 2,
       "single_source": true,
