@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "1:45 AM CT 12/12 four-lane run. Lane 1: stlwater.com outages live (1:30 AM) — Era, Fyler, Carter, Cabanne, N20th Howard-Madison and N20th/N Grand hydrant no longer listed (not confirmed restored); Current Advisories empty. MAW alerts 148449-148457 probed: none in Missouri (148451 Champaign IL boil order, untracked Ring 3). MAW alerts page cached ~01:33 UTC; 12/11 County alerts show 12/11 expiry (completion unconfirmed, left open); Ladue 148448 and County 148443 expire 12/12. MSD, Kirkwood, MO DNR not reached. Lane 2: no local news 12/11-12; KFVS list (12/10) Missouri none; Lakeside WD (Jackson Co IL) Blackhawk Dr boil order 12/10 untracked Ring 3. Lane 3: no WashU Alert; Facilities pages show no utility outages, chilled-water closeouts unconfirmed; Couch Biomedical AHU work 12/12 7AM-7PM (HVAC, not water). Lane 4: no social reports. Stale stlwater ?p=9725 and South City March boil pages ignored. Re-sweep after 6 AM.",
-    "open_count": 489,
-    "run_at": "2026-12-12T07:45:00Z",
-    "top_incident": "No new or changed incidents affecting WashU; no boil order in St. Louis City or County; no new Ring 1 incidents. City outages page (1:30 AM 12/12) lists only Howard St N20th-22nd (ETR passed), N Kingshighway Penrose-Shreve (ETR 2+ days overdue) and Madison St N19th-20th. Code Blue Level 2 12/12-12/17 raises freeze-break risk."
+    "note": "2:45 AM CT 12/12 four-lane run. Lane 1: stlwater.com outages (updated 2:30 AM) adds Hampton Ave and Reber Pl outages; Howard St N20th-22nd (ETR passed; repair at 1724 N 20th St from 2:20 PM 12/11), N Kingshighway Penrose-Shreve (ETR overdue) and Madison St N19th-20th still listed; Era, Fyler, Carter, Cabanne, Burd/Minerva, Potomac/Gustine, Sulphur/January, Suson/Hampton, Itaska/Kingwood, Darby/Penrose not listed (restoration unconfirmed, left as is); Current Advisories empty. MAW alert detail pages unreachable (IDs 148458+ unverified) and MAW alerts page errored; MSD, Kirkwood, MO DNR not checked. Lane 2: no local news 12/11-12; KFVS list (12/10) Missouri none; stale Jan 2026 FOX 2 and 2019 Maplewood items ignored. Lane 3: no WashU Alert; Facilities outages page unreachable, chilled-water closeouts unconfirmed; Medical Campus notices electrical only. Lane 4: no social reports; MAW alerts cached 7:33 PM 12/11. Re-sweep MAW and broadcast after 6 AM.",
+    "open_count": 491,
+    "run_at": "2026-12-12T08:45:00Z",
+    "top_incident": "No new or changed incidents affecting WashU; no boil order in St. Louis City or County; no new Ring 1 incidents. Two new Ring 2 City outages (Hampton Ave Watson-Southwest; Reber Pl Hampton-59th), both from ~1:43 AM 12/12, ETR 5:43 PM, no boil advisory. Code Blue Level 2 12/12-12/17 raises freeze-break risk."
   },
   "incidents": [
     {
@@ -11958,6 +11958,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 2:45 AM CT 12/12 (Lane 1 only): stlwater.com outages page (updated 2:30 AM) lists main out of service from 1:44 AM 12/12, ETR 5:44 PM 12/12; no boil advisory. ~2.5-3 mi from South Campus; not on a Ring 1 corridor or Medical Campus route; no WashU asset served. Started one minute apart from Reber Pl outage ~1 mi north; possibly linked, not confirmed. Code Blue cold raises further break risk. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-12T08:45:00Z",
+      "id": "stlwater-stlouiscity-hampton-watson-20261212",
+      "last_updated": "2026-12-12T08:45:00Z",
+      "location": "Hampton Ave between Watson Rd and Southwest Ave, St. Louis City (Lindenwood Park / I-44 area)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outage, Hampton Ave between Watson Rd and Southwest Ave",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Resolved 7:45 AM CT 12/2 (Lane 1): stlwater.com outages page (updated 7:30 AM 12/2) states no active water main outages; this outage is cleared. No WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-11-19T16:40:00Z",
@@ -13078,6 +13096,24 @@
       ],
       "status": "monitoring",
       "title": "City Water fire hydrant repair work order, Prairie Ave & Dr. Martin Luther King Dr (north City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 2:45 AM CT 12/12 (Lane 1 only): stlwater.com outages page (updated 2:30 AM) lists main out of service from 1:43 AM 12/12, ETR 5:43 PM 12/12; no boil advisory. ~1.7 mi from South Campus, ~2.2 mi from Medical Campus, ~2.7 mi from Danforth; not on a Ring 1 corridor; no WashU asset served. Possibly linked to Hampton Ave outage, not confirmed. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-12T08:45:00Z",
+      "id": "stlwater-stlouiscity-reber-hampton-20261212",
+      "last_updated": "2026-12-12T08:45:00Z",
+      "location": "Reber Pl between Hampton Ave and 59th St, St. Louis City (The Hill / Clifton Heights area)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outage, Reber Pl between Hampton Ave and 59th St",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
