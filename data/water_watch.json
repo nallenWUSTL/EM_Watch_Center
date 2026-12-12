@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "10:45 PM CT 12/11 four-lane run. Lane 1: MAW highest live alert 148450 (Lexington KY); 148449 California; 148451-148454 empty; stlwater.com/outages returned only a cached copy (8:30 AM 12/11) listing N Kingshighway and Madison St; N 20th/Howard absent from that stale copy, restoration not confirmed. City Water news: no December releases, no boil advisory. amwater.com listing, MSD, Kirkwood, MO DNR not checked. Lane 2: KFVS list Missouri none; Millstone WD (Pope Co IL) lifted 12/10, not tracked (far Ring 3); undated KSDK video of a north City intersection break on a 'Friday' — possibly the Penrose/Blair item, not logged; KSDK 'cold snap Thursday' video errored. Lane 3: WashU Alert no active notices; Med Campus facilities outages are electric/AHU only (Couch AHU shutdown 12/12 7 AM-7 PM); Danforth chilled-water closeout still unconfirmed; Danforth Facilities, BJC, Cortex, Loop, MoDOT not reached. Lane 4: no social posts surfaced; undated KSDK Olive Blvd/Fee Fee 20-inch break in Creve Coeur matches already-tracked maw-crevecoeur-olivefeefee-20261204, not re-logged. Several fetched pages were cached copies; overnight coverage thin.",
-    "open_count": 488,
-    "run_at": "2026-12-12T04:45:00Z",
-    "top_incident": "No new or changed incidents; no boil order in St. Louis City or County; no new Ring 1 incidents. Tracked: City outages N Kingshighway Penrose-Shreve (north City; ETR long overdue), Madison St N19th-N20th (no ETR), N 20th/Howard (restoration unconfirmed); MAW Ladue 148448 and County 148442 breaks. Code Blue Level 2 from 12/12 raises overnight freeze-break risk."
+    "note": "11:45 PM CT 12/11 four-lane run. Lane 1: stlwater.com/outages only a cached copy (8:30 AM 12/11) listing N Kingshighway and Madison St; Era, Carter, Cabanne, Darby absent from that copy but restoration not confirmed, so left unchanged. American Water alert pages (148449+) unreachable (403 / JS-only); MAW/IAW alerts not checked this run. City Water news: no December releases. Lane 2: new Ring 3 Lakeside Water District (Jackson Co IL) boil order logged; Carterville Allen Rd still active; KFVS Missouri none; undated KSDK Penrose/Blair and Lansdowne/Chippewa breaks not logged (dates unverified). Lane 3: WashU Alert no active notices; Med Campus 12/11 notice is electrical only; Danforth chilled-water and Tao Tennis closeouts still unposted. Lane 4: no social posts surfaced. Coverage thin; re-sweep news after 6 AM Saturday.",
+    "open_count": 489,
+    "run_at": "2026-12-12T05:45:00Z",
+    "top_incident": "No new or changed incidents affecting WashU; no boil order in St. Louis City or County; no new Ring 1 incidents. Tracked: City outages N Kingshighway Penrose-Shreve (ETR long overdue) and Madison St N19th-N20th (no ETR); MAW Ladue 148448 and County 148442 breaks. Code Blue Level 2 from 12/12 raises overnight freeze-break risk."
   },
   "incidents": [
     {
@@ -2072,6 +2072,24 @@
       "status": "resolved",
       "title": "Lakeside Water boil order, N County Line Rd to Brayfield Rd (lifted 11/18)",
       "utility": "Lakeside Water (IL)",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 11:45 PM CT 12/11 (Lane 2 only): KFVS Heartland boil list (modified 3:08 PM CT 12/10) shows a boil order issued Thu 12/10; no restoration time. ~100+ mi S; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-12T05:45:00Z",
+      "id": "lakesidewd-jacksoncounty-blakhawkdr-20261210",
+      "last_updated": "2026-12-12T05:45:00Z",
+      "location": "Blakhawk Dr west of Keokuk Dr (spelling as printed by KFVS), Jackson County, IL",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
+      ],
+      "status": "open",
+      "title": "Lakeside Water District boil order, Blakhawk Dr west of Keokuk Dr (as printed)",
+      "utility": "Lakeside Water District (IL)",
       "washu_impact": "none"
     },
     {
