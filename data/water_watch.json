@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "6:45 PM CT 12/12 four-lane run; all lanes NOTHING NEW. Lane 1: only the 9:30 AM stored copy of stlwater.com/outages reachable (live fetch blocked); newest City work order 1724 N 20th St (12/11) sits by tracked N 20th/Howard and Madison sites, not added; City advisories page lists no active boil advisory; MAW alert pages 148476+ blank or blocked and MAW alerts list failed, so new MAW alerts unconfirmed; MO DNR not checked. Lane 2: KFVS (19:09 UTC) Missouri none, Du Quoin Pawnee and Lakeside WD Blackhawk Dr still open; stale Jan 2026 FOX 2/KSDK break stories and stlwater.com/?p=9725 (Aug 2026 Chain of Rocks advisory) rejected. Lane 3: WashU Facilities and Medical Campus Facilities show no water notices; Danforth chilled-water items still without closeout (alerts page errored); BJC, Cortex, Loop, Forest Park not reached. Lane 4: nothing datable to last 24 h. Next run: get a live outage page copy, confirm Reber and Hampton restoration, retry MAW alerts from 148476.",
+    "note": "7:45 PM CT 12/12 four-lane run; all lanes NOTHING NEW. Lane 1 got a live stlwater.com/outages.php copy (7:30 PM): City advisories section empty; Reber Pl overdue; Hampton Watson-Columbia ETR 11:52 PM unchanged; 1724 N 20th St work order likely the tracked Howard/N 20th repair. MAW alert detail pages blocked (403) and MAW list only a 5:33 AM cache, so MAW alerts above ~148476 unconfirmed; Webster Groves 148393 and W Kirkham 148406 already tracked. Kirkwood, MSD, MO DNR not opened. Lane 2: KFVS (19:09 UTC) Missouri none; Du Quoin Pawnee and Lakeside Blackhawk Dr still open; Jan 2026 frigid-break roundup rejected as stale. Lane 3: WashU EM shows only the Winter Weather Advisory; Facilities shows no new water notices; chilled-water items still without closeout; BJC, Cortex, Loop, Forest Park, MoDOT not opened directly. Undated stlwater.com/?p=9725 boil page (Aug 2026) rejected by Lanes 1 and 3. Lane 4: nothing datable. Next run: confirm Reber and Hampton restoration; retry MAW list; watch for overnight freeze breaks 12/13-12/14.",
     "open_count": 494,
-    "run_at": "2026-12-13T00:45:00Z",
-    "top_incident": "No new or changed incidents affecting WashU; no boil order in St. Louis City or County; no new Ring 1 incidents. Five open City outages unchanged on the 9:30 AM 12/12 outage snapshot (Reber Pl and Hampton Ave at Watson past ETR ~5:43-5:44 PM, restoration unconfirmed; Howard St/N 20th and N Kingshighway Penrose-Shreve overdue; Madison St no ETR). Code Blue Level 2 12/12-12/17 and Winter Weather Advisory 12/14 raise freeze-break risk."
+    "run_at": "2026-12-13T01:45:00Z",
+    "top_incident": "No new or changed incidents affecting WashU; no boil order in St. Louis City or County; no new Ring 1 incidents. Live City outage page (7:30 PM 12/12) still lists the five tracked Ring 2 outages: Reber Pl now ~2 hr past its 5:43 PM ETR; Hampton Ave Watson-Columbia ETR 11:52 PM; Howard St/N 20th and N Kingshighway Penrose-Shreve overdue; Madison St no ETR. Winter Weather Advisory midnight Sun-6 PM Mon 12/14 and Code Blue through 12/17 raise freeze-break risk."
   },
   "incidents": [
     {
@@ -13192,11 +13192,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 11:45 AM CT 12/12 (Lanes 1 and 3): still on the stlwater.com outage list (11:30 AM); started 1:43 AM 12/12, ETR 5:43 PM 12/12; no boil advisory. SW City, ~2.5-3 mi from South Campus; Ring 2. Impact none. Resolve when removed and restoration confirmed. Owner: Emergency Management (track only).",
+      "assessment": "Updated 7:45 PM CT 12/12 (Lane 1, live stlwater.com outage page dated 7:30 PM): still listed ~2 hr past its 5:43 PM ETR with no new ETR; no boil advisory. SW City, ~2.5-3 mi from South Campus; Ring 2. Impact none. Resolve when removed and restoration confirmed. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-12T08:45:00Z",
       "id": "stlwater-stlouiscity-reber-hampton-20261212",
-      "last_updated": "2026-12-12T17:45:00Z",
+      "last_updated": "2026-12-13T01:45:00Z",
       "location": "Reber Pl between Hampton Ave and 59th St, St. Louis City (The Hill / Clifton Heights area)",
       "ring": 2,
       "single_source": true,
