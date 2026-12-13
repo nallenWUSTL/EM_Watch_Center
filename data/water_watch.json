@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "alert",
-    "note": "8:45 PM CT 12/12 four-lane run. Lane 1 (live stlwater.com, 8:30 PM) found the new Taylor/Scott outage; supervisor re-verified. The five tracked City outages are unchanged: Reber Pl and Howard St are overdue, N Kingshighway Penrose-Shreve is overdue, Hampton Watson-Columbia has an ETR of 11:52 PM, and Madison St has no ETR. Lanes 3 and 4 used a stale 9:30 AM copy that showed Hampton Watson-Southwest, which is already tracked separately; the live page confirms Watson-Columbia. MAW alert pages and the list were unreachable again, so MAW status is unconfirmed. Lane 2: KFVS Missouri none; Du Quoin and Lakeside IL orders unchanged. Lane 3: WashU EM shows only the Winter Weather Advisory; there are no Facilities water notices, but generator testing runs 12/15-12/18. Lane 4: nothing datable; Reddit blocked. Next run: confirm Taylor/Scott restoration and building impact, retry MAW, and watch for freeze breaks 12/13-12/14.",
+    "note": "9:45 PM CT 12/12 four-lane run. Lanes 1 and 3 opened the live stlwater.com page (9:30 PM); it lists the same six City outages and no new rows. Taylor/Scott is unchanged and now corroborated by two lanes, with likely buildings identified. Reber Pl, Howard St and N Kingshighway are overdue; Hampton Watson-Columbia's ETR is 11:52 PM; Madison St has no ETR. MAW alert detail returned 403 and the alerts list is a stored 5:33 AM copy, so MAW status after that time is unconfirmed; the MAW boil page shows none. Lane 2: no local news; KFVS shows Missouri none, and Du Quoin and Lakeside IL are unchanged. Lane 4: nothing datable. A Winter Weather Advisory runs from Sunday night into Monday 12/14. Next run: recheck the Taylor ETR, watch for freeze breaks, and retry MAW.",
     "open_count": 495,
-    "run_at": "2026-12-13T02:45:00Z",
-    "top_incident": "NEW Ring 1: City Water Division outage on S Taylor Ave between Scott and McKinley at the Medical Campus edge, out since 8:20 PM 12/12, ETR 8:20 AM 12/13, no boil advisory; WashU impact likely (Medium confidence) pending building confirmation. No boil order in St. Louis City or County."
+    "run_at": "2026-12-13T03:45:00Z",
+    "top_incident": "Ring 1, ongoing: City Water Division outage on S Taylor Ave between Scott and McKinley at the Medical Campus edge. Out since 8:20 PM 12/12, ETR 8:20 AM 12/13, no boil advisory. Likely affects the Taylor Avenue Building (600 S Taylor) and 620 S Taylor; WashU impact likely (Medium confidence). No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -13596,16 +13596,19 @@
       "affected_assets": [
         "Medical Campus"
       ],
-      "assessment": "New 8:45 PM CT 12/12 (Lane 1; supervisor re-opened live stlwater.com outages page, updated 8:30 PM): out of service since 8:20 PM 12/12, ETR 8:20 AM 12/13; no boil advisory listed. Block sits on the south/east edge of the Medical Campus (Scott Ave and McKinley Ave research corridor); which WashU or BJC buildings draw from this main is not confirmed. Possible domestic water loss to research buildings (labs, animal care), and possibly fire-suppression supply if the shutoff isolates a feed; overnight work in Code Blue cold, so ETR may slip. Action: Medical Campus Ops/Facilities to confirm affected buildings and supply status tonight; EH&S and animal care to check lab water dependencies; EM to monitor ETR. Owner: Medical Campus Ops / Facilities.",
+      "assessment": "Updated 9:45 PM CT 12/12 (Lanes 1 and 3 each opened the live stlwater.com outages page, updated 9:30 PM): still out since 8:20 PM 12/12, ETR unchanged at 8:20 AM 12/13; no boil advisory posted and no City news release. Lane 3 says the buildings likely on this block are the Taylor Avenue Building (600 S Taylor), 620 S Taylor and possibly the EH&S/Mid Campus Center at 4522 McKinley; the exact addresses inside the block are not confirmed. The same Taylor main failed at 620 S Taylor in Jan 2017 and left that building without water. The WashU Medicine Facilities outage page (5:33 PM copy) has no notice yet. Risks: loss of domestic water to research buildings (labs, animal care) and possibly fire-suppression supply; the overnight cold may push the ETR. Action: Medical Campus Ops/Facilities to confirm which buildings are affected and their supply status tonight; EH&S and animal care to check lab water dependencies; EM to recheck the ETR at 6 AM and watch for a precautionary boil advisory after repair. Owner: Medical Campus Ops / Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-12-13T02:45:00Z",
       "id": "stlwater-stlouiscity-taylor-scott-20261212",
-      "last_updated": "2026-12-13T02:45:00Z",
+      "last_updated": "2026-12-13T03:45:00Z",
       "location": "S Taylor Ave between Scott Ave and McKinley Ave, Central West End / Forest Park Southeast, St. Louis City",
       "ring": 1,
-      "single_source": true,
+      "single_source": false,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages.php",
+        "https://facilities.med.wustl.edu/category/outages/",
+        "https://universityservices.washu.edu/washu-medical-campus-building-information/",
+        "https://facilities.med.wustl.edu/?p=8490"
       ],
       "status": "open",
       "title": "City Water Division outage, S Taylor Ave between Scott Ave and McKinley Ave (Medical Campus edge)",
