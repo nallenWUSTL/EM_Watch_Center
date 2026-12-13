@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "alert",
-    "note": "3:45 AM CT 12/13 four-lane run. stlwater.com/outages.php (3:30 AM) lists 5 rows: Taylor unchanged; Reber Pl, Howard St, N Kingshighway past ETR; Madison St no ETR; no advisories. New Ring 1: MAW U City Kingsland Ave main break 148555 (from 9 PM 12/12, ~6-8 hr) and U City investigation 148552, both verified by supervisor. New Ring 2: MAW Calverton Park 148540, Oakland 148530 (state unconfirmed), St. Louis County investigation 148550. Lakeside (Jackson Co IL) boil order still listed, already tracked, unchanged. Hampton/Watson reported by Lanes 2 and 4 only from a stale 12/12 cache; already tracked, not on live page. MAW 148561+ unchecked. News and social lanes: nothing datable to last 24 hr. Next run: recheck Taylor at 8:20 AM ETR and Kingsland completion.",
+    "note": "4:45 AM CT 12/13 four-lane run: nothing new or changed. stlwater.com/outages.php (updated 4:30 AM) unchanged: Taylor, Reber Pl, Howard St, N Kingshighway, Madison St still listed; Hampton entries still off; Current Advisories empty. MAW 148555 Kingsland and 148552 U City investigation still active, no completion posted; 148556-148557 out of area, 148558+ not yet issued. News, campus and social lanes: nothing datable to last 24 hr. WashU EM shows Winter Weather Advisory from midnight tonight; City Code Blue through 12/17, so freeze-driven breaks are likely. Not checked: MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT. Next run: recheck Taylor at 8:20 AM ETR and Kingsland completion.",
     "open_count": 501,
-    "run_at": "2026-12-13T09:45:00Z",
-    "top_incident": "Ring 1, ongoing: City Water Division outage on S Taylor Ave between Scott and McKinley (Medical Campus). Out since 8:20 PM 12/12, ETR 8:20 AM 12/13, main repair at 600 S Taylor (Taylor Avenue Building), no boil advisory. WashU impact likely (Medium confidence). New Ring 1: MAW main break repair on Kingsland Ave, University City (148555), impact possible. No boil order in St. Louis City or County."
+    "run_at": "2026-12-13T10:45:00Z",
+    "top_incident": "Ring 1, ongoing: City Water Division outage on S Taylor Ave between Scott and McKinley (Medical Campus). Out since 8:20 PM 12/12, ETR 8:20 AM 12/13, main repair at 600 S Taylor (Taylor Avenue Building), no boil advisory. WashU impact likely (Medium confidence). MAW Kingsland Ave U City break 148555 still shown active past its 3-5 AM repair window. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
