@@ -1,0 +1,197 @@
+{
+  "bluf": "NWS Winter Weather Advisory for St. Louis City/County midnight tonight to 6 PM Mon: 1-3 in. wet snow, locally up to 5 in., worst in the 6-9 AM and 4-6 PM commutes, landing on finals (Dec 10-16) and the Medical Campus shift change; exam-delay and pre-treatment decisions needed today. Refreeze Mon night-Tue AM. Background: Brown shooting anniversary today and Sandy Hook tomorrow raise hoax/copycat risk; influenza A (H1N1) surging regionally before Thursday move-out. No Ring 1 violent incident, WashU outage or credible threat found.",
+  "briefing_url": "https://claude.ai/artifact/HytUYr6ViJN8oYVPiWQe1A",
+  "date": "2026-12-13",
+  "dissents": [
+    {
+      "note": "Merged into item 1 with 6 PM go/no-go.",
+      "title": "Underrated: finals-morning movement and Medical Campus staffing",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Became Today item 5.",
+      "title": "Underrated: Code Blue plus snow drives people into WashU buildings",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Overrules Cyber analyst's Medium likelihood; lighter storm, leaves off trees.",
+      "title": "Overrated: Thanksgiving-scale Ameren outage",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Stopgap signed Dec 12 through Mar 19, 2027.",
+      "title": "Overrated: shutdown and FEMA funding lapse",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Sev 4, Low; hedge is the 6 PM go/no-go.",
+      "title": "LPHC: heavy band stalls, 5-6 in. Mon 4-10 AM, hall outages, stranded students",
+      "verdict": "Carried as dissent"
+    }
+  ],
+  "lanes_quiet": [],
+  "lookahead": [
+    {
+      "date": "2026-12-13",
+      "dow": "Sun",
+      "loads": "Finals; Brown anniversary; Wild Lights (Kiener Gate); Blues 7 PM; Fox",
+      "stacked": true,
+      "wx": "High 47F; rain/snow after midnight"
+    },
+    {
+      "date": "2026-12-14",
+      "dow": "Mon",
+      "loads": "Snow advisory to 6 PM during finals; Sandy Hook anniversary; Grand Blvd closure 3-7:30 PM",
+      "stacked": true,
+      "wx": "Snow 90%, 1-3 in.; high 37F; low 26F"
+    },
+    {
+      "date": "2026-12-15",
+      "dow": "Tue",
+      "loads": "Finals; morning black ice; Blues 7 PM",
+      "stacked": true,
+      "wx": "Sunny, high 38F; low 22F"
+    },
+    {
+      "date": "2026-12-16",
+      "dow": "Wed",
+      "loads": "Last finals; departures begin; quiet hours from 11 PM",
+      "stacked": true,
+      "wx": "High 43F; rain/snow possible after midnight (30%)"
+    },
+    {
+      "date": "2026-12-17",
+      "dow": "Thu",
+      "loads": "Halls close noon, peak move-out; winter break begins; Code Blue ends; Wild Lights",
+      "stacked": true,
+      "wx": "20% morning snow; high 42F"
+    },
+    {
+      "date": "2026-12-18",
+      "dow": "Fri",
+      "loads": "Campus at break levels; Fox Cirque 7 PM",
+      "stacked": false,
+      "wx": "Mostly sunny, high 43F"
+    },
+    {
+      "date": "2026-12-19",
+      "dow": "Sat",
+      "loads": "Wild Lights; three Fox shows",
+      "stacked": false,
+      "wx": "Mostly sunny, high 47F"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "active",
+      "summary": "Winter Weather Advisory Mon; refreeze Mon night-Tue; possible light snow Wed night-Thu AM near move-out. No M3.0+ quakes, no severe convection, no river flooding."
+    },
+    {
+      "name": "Life safety",
+      "pir": 2,
+      "status": "watch",
+      "summary": "No Ring 1 violent incident or credible WashU threat; anniversary hoax window Dec 13-15; Code Blue welfare demand; halls empty after noon Dec 17."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "active",
+      "summary": "Influenza A (H1N1) surge, Missouri cases ~3.5x last year; measles HAN with no active MO exposures; no hospital diversion found."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "watch",
+      "summary": "IIS/.NET KEV exploitation; Ameren pre-staged, large outage unlikely; MetroLink Blue Line cut back through Dec 23. No WashU outage or boil advisory."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "watch",
+      "summary": "Finals end Dec 16; halls close noon Dec 17 (peak move-out); Wild Lights, Blues Sun/Tue, Grand Blvd closure Mon. Nothing at threshold."
+    },
+    {
+      "name": "Policy and funding",
+      "pir": 6,
+      "status": "quiet",
+      "summary": "Stopgap signed Dec 12, next deadline Mar 19, 2027; Oman stays Level 3; MO pre-filed carry bills HB 426, SB 288."
+    }
+  ],
+  "posture": "Elevated",
+  "published_at": "2026-12-13T11:58:14Z",
+  "run_note": "All seven lanes reported; charter read (rev 10). Sev 4 items re-verified. Latest LSX AFD, SPC, NWPS gauges, local PD pages, flu/wastewater dashboards, REN-ISAC and live utility/vendor status pages unreachable or unverified.",
+  "title": "WashU EM Daily Intelligence Briefing, December 13, 2026",
+  "today_items": [
+    {
+      "action": "Exam-delay rule and messaging go/no-go by 6 PM tonight; pre-treat walks/stairs/garages by 4 AM; Provost/Student Affairs start-time call by 5 AM; warn Medical Campus of 6-7 AM shift-change gaps; check generator fuel and freezer alarms.",
+      "confidence": "High",
+      "likelihood": "High",
+      "owner": "EM, Facilities, Provost, Student Affairs, Communications, Medical Campus Security",
+      "pir": 1,
+      "rank": 1,
+      "severity": 3,
+      "source": "https://www.stlouis-mo.gov/events/eventdetails.cfm?Event_ID=56184",
+      "title": "Winter Weather Advisory, 12 AM-6 PM Mon, during finals",
+      "ttd": "Today"
+    },
+    {
+      "action": "Confirm Dec 10 out-of-band fix on internet-facing IIS; review IIS logs for prior compromise; check F5 APM and Cisco ESA inventory.",
+      "confidence": "High",
+      "likelihood": "Medium",
+      "owner": "WashU IT",
+      "pir": 4,
+      "rank": 2,
+      "severity": 3,
+      "source": "https://csoonline.com/article/4259799/microsoft-rushes-out-of-bound-fix-for-another-iis-flaw-just-days-after-nemesiis.html",
+      "title": "Actively exploited Microsoft IIS/.NET flaws (NemesIIS, CVE-2026-105519) plus F5 APM and Cisco ESA KEV adds",
+      "ttd": "Today"
+    },
+    {
+      "action": "Re-treat walkways and stairs Mon evening and before Tue exams; slip-and-fall reminder.",
+      "confidence": "Medium",
+      "likelihood": "High",
+      "owner": "Facilities, EH&S",
+      "pir": 1,
+      "rank": 3,
+      "severity": 2,
+      "source": "https://forecast.weather.gov/MapClick.php?lat=38.64&lon=-90.24",
+      "title": "Refreeze and black ice, 6 PM Mon-10 AM Tue",
+      "ttd": "Today"
+    },
+    {
+      "action": "Refresh swatting/hoax playbook and callback verification; pre-stage non-credible-threat holding statement; check Dec 9 WUPD 'concerning communication' report for threat element.",
+      "confidence": "Medium",
+      "likelihood": "Low",
+      "owner": "WUPD, EM, Communications",
+      "pir": 2,
+      "rank": 4,
+      "severity": 4,
+      "source": "https://www.boston25news.com/news/local/brown-university-mark-one-year-since-deadly-campus-shooting/3LOYURLHJRHBRE6SDFVA34ZEJQ/",
+      "title": "Anniversary copycat and hoax window (Brown Dec 13, Sandy Hook Dec 14)",
+      "ttd": "Today"
+    },
+    {
+      "action": "Brief WUPD and Medical Campus Protective Services on warming-center referral; sweep garages and vestibules overnight.",
+      "confidence": "Medium",
+      "likelihood": "Medium",
+      "owner": "WUPD, Medical Campus Security",
+      "pir": 2,
+      "rank": 5,
+      "severity": 2,
+      "source": "https://www.stlouis-mo.gov/events/eventdetails.cfm?Event_ID=56184",
+      "title": "Code Blue Level 2 plus snow: people seeking warmth on WashU property, through Dec 17",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "Winter Weather Advisory 12 AM-6 PM Mon (1-3 in., locally to 5 in.) during finals: set exam-delay go/no-go by 6 PM tonight; pre-treat by 4 AM Mon.",
+  "unreachable": [
+    "Latest NWS LSX forecast discussion (only Dec 11 cached), api.weather.gov alerts, current SPC outlook, NWPS Mississippi gauge",
+    "Clayton PD, University City PD, St. Louis County PD release pages; WashU Alert archive index",
+    "Missouri flu dashboard; DHSS/CDC wastewater dashboards",
+    "REN-ISAC; live Ameren, Spire, Missouri American Water, Lambert, MoDOT and vendor status pages",
+    "washubears.com calendar",
+    "H.R. 1520 DHS/FEMA provisions; Clery/Title IX action dates"
+  ]
+}
