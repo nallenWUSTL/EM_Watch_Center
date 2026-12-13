@@ -1,9 +1,9 @@
 {
   "latest": {
     "alert_level": "alert",
-    "note": "9:45 PM CT 12/12 four-lane run. Lanes 1 and 3 opened the live stlwater.com page (9:30 PM); it lists the same six City outages and no new rows. Taylor/Scott is unchanged and now corroborated by two lanes, with likely buildings identified. Reber Pl, Howard St and N Kingshighway are overdue; Hampton Watson-Columbia's ETR is 11:52 PM; Madison St has no ETR. MAW alert detail returned 403 and the alerts list is a stored 5:33 AM copy, so MAW status after that time is unconfirmed; the MAW boil page shows none. Lane 2: no local news; KFVS shows Missouri none, and Du Quoin and Lakeside IL are unchanged. Lane 4: nothing datable. A Winter Weather Advisory runs from Sunday night into Monday 12/14. Next run: recheck the Taylor ETR, watch for freeze breaks, and retry MAW.",
+    "note": "10:45 PM CT 12/12 four-lane run. stlwater.com/outages.php (10:30 PM) shows no new rows; Taylor/Scott unchanged (two lanes); Hampton Watson-Columbia removed (moved to monitoring); Reber Pl, Howard St and N Kingshighway still overdue; Madison St no ETR. No WashU/BJC/Cortex notice on Taylor yet. MAW alerts page failed to load again; MAW status after 5:33 AM 12/12 unconfirmed. Lane 2: no local news; KFVS shows Missouri none; Du Quoin Pawnee and Lakeside IL unchanged. Lane 4: nothing datable. stlwater.com/?p=9725 boil-advisory page is undated and matches the Aug 17 advisory; treated as stale. Code Blue through 12/17 and Winter Weather Advisory Sun night-Mon 12/14: watch for freeze breaks. Next run: recheck Taylor ETR and retry MAW.",
     "open_count": 495,
-    "run_at": "2026-12-13T03:45:00Z",
+    "run_at": "2026-12-13T04:45:00Z",
     "top_incident": "Ring 1, ongoing: City Water Division outage on S Taylor Ave between Scott and McKinley at the Medical Campus edge. Out since 8:20 PM 12/12, ETR 8:20 AM 12/13, no boil advisory. Likely affects the Taylor Avenue Building (600 S Taylor) and 620 S Taylor; WashU impact likely (Medium confidence). No boil order in St. Louis City or County."
   },
   "incidents": [
@@ -12049,18 +12049,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 12:45 PM CT 12/12 (Lanes 1 and 3; stlwater.com outages updated 12:30 PM): out since 11:52 AM 12/12, ETR 11:52 PM 12/12; no boil advisory. Same Hampton/Watson stretch as the Watson-Southwest segment that dropped off at 11:30 AM, so possibly a reopened or extended repair. ~2.5-3 mi from South Campus; not a Ring 1 corridor or a route to the Medical Campus. Impact none. Resolve when removed and restoration confirmed. Owner: Emergency Management (track only).",
+      "assessment": "Updated 10:45 PM CT 12/12 (Lanes 1 and 3, stlwater.com/outages.php updated 10:30 PM): row removed from the outage list before its 11:52 PM ETR. Restoration likely but not stated, so moved to monitoring, not resolved. ~2.5-3 mi from South Campus; Ring 2. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-12T18:45:00Z",
       "id": "stlwater-stlouiscity-hampton-watson-columbia-20261212",
-      "last_updated": "2026-12-12T18:45:00Z",
+      "last_updated": "2026-12-13T04:45:00Z",
       "location": "Hampton Ave between Watson Rd and Columbia Ave, St. Louis City (Hampton/Southwest Garden corridor)",
       "ring": 2,
       "single_source": false,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division water service outage, Hampton Ave between Watson Rd and Columbia Ave",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -13596,17 +13596,18 @@
       "affected_assets": [
         "Medical Campus"
       ],
-      "assessment": "Updated 9:45 PM CT 12/12 (Lanes 1 and 3 each opened the live stlwater.com outages page, updated 9:30 PM): still out since 8:20 PM 12/12, ETR unchanged at 8:20 AM 12/13; no boil advisory posted and no City news release. Lane 3 says the buildings likely on this block are the Taylor Avenue Building (600 S Taylor), 620 S Taylor and possibly the EH&S/Mid Campus Center at 4522 McKinley; the exact addresses inside the block are not confirmed. The same Taylor main failed at 620 S Taylor in Jan 2017 and left that building without water. The WashU Medicine Facilities outage page (5:33 PM copy) has no notice yet. Risks: loss of domestic water to research buildings (labs, animal care) and possibly fire-suppression supply; the overnight cold may push the ETR. Action: Medical Campus Ops/Facilities to confirm which buildings are affected and their supply status tonight; EH&S and animal care to check lab water dependencies; EM to recheck the ETR at 6 AM and watch for a precautionary boil advisory after repair. Owner: Medical Campus Ops / Facilities.",
+      "assessment": "Updated 10:45 PM CT 12/12 (Lanes 1 and 3 each opened stlwater.com/outages.php, updated 10:30 PM): still out since 8:20 PM 12/12, ETR unchanged at 8:20 AM 12/13; no boil advisory and no City news release. No WashU, WashU Medicine Facilities, BJC or Cortex notice yet (Medical Campus Facilities outage list shows only electric and elevator items). Likely buildings on the block: Taylor Avenue Building (600 S Taylor) and 620 S Taylor, possibly 4522 McKinley; not confirmed. Risks: loss of domestic water to research buildings (labs, animal care), possible fire-suppression impact; hard freeze and Sunday-night winter weather may push the ETR. Action: Medical Campus Ops/Facilities to confirm affected buildings and supply status tonight; EH&S and animal care to check lab water dependencies; EM to recheck the ETR at 6 AM and watch for a precautionary boil advisory after repair. Owner: Medical Campus Ops / Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-12-13T02:45:00Z",
       "id": "stlwater-stlouiscity-taylor-scott-20261212",
-      "last_updated": "2026-12-13T03:45:00Z",
+      "last_updated": "2026-12-13T04:45:00Z",
       "location": "S Taylor Ave between Scott Ave and McKinley Ave, Central West End / Forest Park Southeast, St. Louis City",
       "ring": 1,
       "single_source": false,
       "sources": [
         "https://www.stlwater.com/outages.php",
         "https://facilities.med.wustl.edu/category/outages/",
+        "https://facilities.med.wustl.edu/?cat=outages",
         "https://universityservices.washu.edu/washu-medical-campus-building-information/",
         "https://facilities.med.wustl.edu/?p=8490"
       ],
