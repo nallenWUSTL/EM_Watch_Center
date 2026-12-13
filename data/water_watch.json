@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:45 AM CT 12/13 four-lane run. stlwater.com/outages.php (8:30 AM): Taylor still absent; Reber, Howard, N Kingshighway, Madison still listed past ETR; Hampton/Watson absent; Current Advisories empty. MAW: newest IDs 148556 (PA) and 148557 (VA); 148555 Kingsland still active; added County 148542, 148532, 148538 (unplaced) and St. Joseph 148554 (Ring 3). KFVS Missouri none. No news, social, WashU, WUSM or BJC water notice. Winter Weather Advisory Sun night-Mon (1-3 in snow) and Code Blue through 12/17 raise break risk Monday morning. Not checked: MSD, Kirkwood, MO DNR, BJC, Clayton news (failed). Next run: confirm Taylor restoration and Kingsland completion.",
-    "open_count": 594,
-    "run_at": "2026-12-13T14:45:00Z",
-    "top_incident": "Ring 1: City Water S Taylor Ave (Scott-McKinley, Medical Campus edge) still off the stlwater.com outage list at 8:30 AM 12/13; 600 S Taylor repair order still listed; restoration likely but unconfirmed, impact possible. MAW Kingsland Ave U City break 148555 still posted ~4-6 hr past its repair window. No boil order in St. Louis City or County."
+    "note": "9:45 AM CT 12/13 four-lane run. stlwater.com/outages.php (9:30 AM): Taylor still absent; Reber, Howard, N Kingshighway, Madison still listed past ETR; no advisories. MAW: probed 148556-148561, no new St. Louis IDs (148556 PA, 148557 VA, 148558+ empty); MAW list was a stored ~6:34 AM copy; added Manchester 148531 (Ring 2). KFVS Missouri none. No news, social, WashU Alert, WUSM or Facilities water notice. Winter Weather Advisory midnight-6 PM Mon (1-3 in, up to 5) and Code Blue through 12/17 raise break risk. Not checked: BJC, Cortex/Loop districts, MoDOT, MO DNR; MAW boil-advisory page errored; social platforms not directly reachable.",
+    "open_count": 595,
+    "run_at": "2026-12-13T15:45:00Z",
+    "top_incident": "Ring 1: City Water S Taylor Ave (Scott-McKinley, Medical Campus edge) still off the stlwater.com outage list at 9:30 AM 12/13; 600 S Taylor repair order still listed; restoration likely but unconfirmed, impact possible. MAW Kingsland Ave U City break 148555 still posted ~5-7 hr past its repair window. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -6126,6 +6126,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 9:45 AM CT 12/13 (Lanes 1, 2, 4 saw it on the MAW alert list, stored copy ~6:34 AM): main break from 8:15 AM 12/12; no streets, ETR or boil advisory captured. West County, ~10+ mi W of West/South Campus and ~12 mi NE of Tyson (Tyson on own well); not on a Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-13T15:45:00Z",
+      "id": "maw-manchester-alert148531-20261212",
+      "last_updated": "2026-12-13T15:45:00Z",
+      "location": "Manchester, MO (west St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Manchester (alert 148531)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 5:40 PM CT 11/10 (Lane 1 only, ID probe): MAW alert 144639, investigation of a possible service issue; some customers may see low or no pressure; no street, start or end time. Not a confirmed break. No boil advisory (MO DNR none in St. Louis City/County). ~12 mi W of Danforth, West and South Campus; Tyson on well water; different pressure zone; no WashU asset; no Ring 1 corridor. Impact none. No news or social corroboration (Lanes 2, 4). Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-11-10T23:40:00Z",
@@ -10047,11 +10065,11 @@
         "North Campus",
         "Danforth Campus (U City edge)"
       ],
-      "assessment": "Updated 8:45 AM CT 12/13 (Lanes 1 and 4 re-opened alert 148555): still posted as active, now ~4-6 hr past its 6-8 hr window (from 9:00 PM 12/12); listing expires 12/13; no completion notice, cross street or boil advisory. U City CivicAlerts and local news silent; no community reports. Kingsland crosses Delmar in the Loop, ~0.3-1 mi from Loop properties and North Campus. Impact possible. Action: Facilities/Residential Life watch for discoloration or low pressure at Loop properties (Lofts, 560 Music Center) and North Campus; flush if needed. Owner: Facilities.",
+      "assessment": "Updated 9:45 AM CT 12/13 (Lane 1 re-opened alert 148555): still posted, Last Updated blank, now ~5-7 hr past its 6-8 hr window (from 9:00 PM 12/12); listing expires 12/13; no completion notice, cross street or boil advisory. U City news flash and local news silent; no social reports. Kingsland crosses Delmar in the Loop, ~0.3-1 mi from Loop properties and North Campus. Impact possible. Action: Facilities/Residential Life watch for discoloration or low pressure at Loop properties (Lofts, 560 Music Center) and North Campus; flush if needed. Owner: Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-12-13T09:45:00Z",
       "id": "maw-universitycity-kingslandave-20261212",
-      "last_updated": "2026-12-13T14:45:00Z",
+      "last_updated": "2026-12-13T15:45:00Z",
       "location": "Kingsland Ave, University City, MO (St. Louis County; block and cross street not published)",
       "ring": 1,
       "single_source": true,
@@ -13826,11 +13844,11 @@
       "affected_assets": [
         "Medical Campus"
       ],
-      "assessment": "Updated 8:45 AM CT 12/13 (Lanes 1, 3, 4 opened stlwater.com/outages.php, updated 8:30 AM): S Taylor (Scott-McKinley) still absent from the outage table; 600 S Taylor main-repair work order (opened 8:23 PM 12/12) still listed with no status column. Restoration likely but not confirmed by the city; stays in monitoring. No boil advisory (Current Advisories empty). No WashU Alert, WUSM Facilities or BJC water notice. Action: Medical Campus Ops/Facilities confirm water at 600 and 620 S Taylor and 4522 McKinley; flush lines and check lab/vivarium water before Monday; watch for a precautionary boil advisory. Owner: Medical Campus Ops / Facilities.",
+      "assessment": "Updated 9:45 AM CT 12/13 (Lanes 1 and 3, stlwater.com/outages.php updated 9:30 AM): S Taylor (Scott-McKinley) still absent from the outage table; 600 S Taylor main-repair work order (8:23 PM 12/12) still listed with no closeout. Restoration likely but not confirmed; stays in monitoring. No boil advisory; no WashU Alert, WUSM Facilities or BJC water notice. Action: Medical Campus Ops/Facilities confirm water at 600 and 620 S Taylor and 4522 McKinley; flush lines and check lab/vivarium water before Monday; watch for a precautionary boil advisory. Owner: Medical Campus Ops / Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-12-13T02:45:00Z",
       "id": "stlwater-stlouiscity-taylor-scott-20261212",
-      "last_updated": "2026-12-13T14:45:00Z",
+      "last_updated": "2026-12-13T15:45:00Z",
       "location": "S Taylor Ave between Scott Ave and McKinley Ave, Central West End / Forest Park Southeast, St. Louis City",
       "ring": 1,
       "single_source": false,
