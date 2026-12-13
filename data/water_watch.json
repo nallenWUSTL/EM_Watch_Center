@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "11:45 AM CT 12/13 four-lane run; no new incidents. stlwater.com/outages.php (11:30 AM): Reber, Howard, N Kingshighway, Madison still listed past ETR; Taylor absent; no new work orders since 600 S Taylor; no advisories. MAW: list a 6:34 AM cached copy, highest ID 148555; probes 148556 (PA) and 148559-148565 (empty shells) found no new Missouri alert; 148543 and 148552 unchanged. KFVS: Missouri none; IL Du Quoin Pawnee and Lakeside WD still listed. No news, U City, WashU Alert, WashU Facilities, WUSM Facilities or social water report. WashU Alert: Winter Weather Advisory midnight-6 PM Mon 12/14; Code Blue through 12/17 raises break risk. Not checked: BJC, Cortex/Loop, Forest Park, MoDOT, MO DNR, MSD, Kirkwood, IAW; several primary pages served as cached copies 3-15 hr old.",
+    "note": "12:45 PM CT 12/13 four-lane run; no new or changed incidents. stlwater.com/outages.php (12:30 PM): Reber, Howard, N Kingshighway, Madison still listed past ETR; no work orders newer than 600 S Taylor (8:23 PM 12/12); Current Advisories empty. MAW: list a 6:34 AM cached copy; probes 148566, 148567, 148570 empty. KFVS: Missouri none; IL Du Quoin Pawnee and Lakeside WD still listed. No news, U City, WashU Alert, WashU Facilities, WUSM Facilities or social water report. WashU Alert: Winter Weather Advisory midnight-6 PM Mon 12/14; Code Blue through 12/17. Not checked: BJC, Forest Park, MoDOT, MO DNR, MSD, Kirkwood; several pages served as cached copies.",
     "open_count": 595,
-    "run_at": "2026-12-13T17:45:00Z",
-    "top_incident": "Ring 1: MAW Kingsland Ave U City break 148555 still posted ~7 hr past its repair window, no completion notice; City Water S Taylor Ave (Medical Campus edge) still off the stlwater.com outage table (11:30 AM 12/13), 600 S Taylor repair order still listed. Impact possible. No boil order in St. Louis City or County."
+    "run_at": "2026-12-13T18:45:00Z",
+    "top_incident": "Ring 1: MAW Kingsland Ave U City break 148555 still posted ~8 hr past its repair window, no completion notice; City Water S Taylor Ave (Medical Campus edge) still off the stlwater.com outage table (12:30 PM 12/13), 600 S Taylor repair order still listed with no status. Impact possible. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
