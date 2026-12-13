@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "alert",
-    "note": "2:45 AM CT 12/13 four-lane run. No new Ring 1 or 2 incidents. stlwater.com/outages.php (2:30 AM): Taylor unchanged; Reber Pl, Howard St, N Kingshighway past ETR, Madison St no ETR; no new City work orders; Hampton/Watson appears only in a stale 12/12 copy. MAW alert detail pages unreadable via fetch this run (even known 148465), so 148466+ still unverified; cached MAW list shows nothing for 12/12-12/13 and no boil advisories. New Ring 3: IAW Pekin boil order 148551. News and social lanes: nothing datable to the last 24 hr. Next run: recheck Taylor at the 8:20 AM ETR and retry MAW 148466+.",
-    "open_count": 496,
-    "run_at": "2026-12-13T08:45:00Z",
-    "top_incident": "Ring 1, ongoing: City Water Division outage on S Taylor Ave between Scott and McKinley (Medical Campus). Out since 8:20 PM 12/12, ETR 8:20 AM 12/13, main repair at 600 S Taylor (Taylor Avenue Building), no boil advisory. WashU impact likely (Medium confidence). No boil order in St. Louis City or County."
+    "note": "3:45 AM CT 12/13 four-lane run. stlwater.com/outages.php (3:30 AM) lists 5 rows: Taylor unchanged; Reber Pl, Howard St, N Kingshighway past ETR; Madison St no ETR; no advisories. New Ring 1: MAW U City Kingsland Ave main break 148555 (from 9 PM 12/12, ~6-8 hr) and U City investigation 148552, both verified by supervisor. New Ring 2: MAW Calverton Park 148540, Oakland 148530 (state unconfirmed), St. Louis County investigation 148550. Lakeside (Jackson Co IL) boil order still listed, already tracked, unchanged. Hampton/Watson reported by Lanes 2 and 4 only from a stale 12/12 cache; already tracked, not on live page. MAW 148561+ unchecked. News and social lanes: nothing datable to last 24 hr. Next run: recheck Taylor at 8:20 AM ETR and Kingsland completion.",
+    "open_count": 501,
+    "run_at": "2026-12-13T09:45:00Z",
+    "top_incident": "Ring 1, ongoing: City Water Division outage on S Taylor Ave between Scott and McKinley (Medical Campus). Out since 8:20 PM 12/12, ETR 8:20 AM 12/13, main repair at 600 S Taylor (Taylor Avenue Building), no boil advisory. WashU impact likely (Medium confidence). New Ring 1: MAW main break repair on Kingsland Ave, University City (148555), impact possible. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -3089,6 +3089,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Buchanan County, MO — emergency repairs (alert 144345)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 3:45 AM CT 12/13 (Lane 1 only, ID probe): main break repairs from 11:30 AM 12/12, ~8 hr estimate; no boil advisory. North County, ~10 mi N of Danforth; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-13T09:45:00Z",
+      "id": "maw-calvertonpark-alert148540-20261212",
+      "last_updated": "2026-12-13T09:45:00Z",
+      "location": "Calverton Park, MO (North St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148540"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Calverton Park (alert 148540)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -6747,6 +6765,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 3:45 AM CT 12/13 (Lane 1 only, ID probe): main break from 8:15 AM 12/12, ~8 hr estimate; no boil advisory. If Oakland, MO: ~6 mi SW of Danforth near Kirkwood/Webster; separate pressure area from WashU assets. Impact none. Confirm state; resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-13T09:45:00Z",
+      "id": "maw-oakland-alert148530-20261212",
+      "last_updated": "2026-12-13T09:45:00Z",
+      "location": "Oakland (state not printed; possibly Oakland, St. Louis County, MO; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148530"
+      ],
+      "status": "open",
+      "title": "American Water main break, Oakland (alert 148530)",
+      "utility": "American Water (state not printed; possibly Missouri American Water)",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Updated 10:45 AM CT 12/10 (Lane 1): alert 148171 still posted unchanged (main break from 4:00 PM 12/9, ~6 hr estimate), now well past that window; no completion note or boil order. ~2.5-4 mi NW of Danforth/West Campus. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-09T22:45:00Z",
@@ -8511,6 +8547,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 3:45 AM CT 12/13 (Lane 1 only, ID probe): county-wide investigation wording; no streets, times or boil advisory. Location unknown; may relate to U City alerts 148552/148555. Impact none unless located near a WashU asset. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-13T09:45:00Z",
+      "id": "maw-stlouiscounty-investigation-alert148550-20261212",
+      "last_updated": "2026-12-13T09:45:00Z",
+      "location": "Saint Louis County, MO (no municipality or streets published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148550"
+      ],
+      "status": "open",
+      "title": "Missouri American Water service investigation, Saint Louis County (alert 148550)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 1:50 PM CT 11/19 (Lane 1 only): planned work ~11 AM-4 PM 11/19; no streets or municipality; no boil advisory. Location unknown, so WashU proximity cannot be assessed; no WashU Alert or Facilities notice (Lane 3). Impact none. Escalate if the MAW map shows Clayton, University City or Richmond Heights. Resolve after window if dropped. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-11-19T19:50:00Z",
@@ -9848,6 +9902,50 @@
       ],
       "status": "monitoring",
       "title": "Missouri American Water main break, University City (alert 147596; retitled from investigation)",
+      "utility": "Missouri American Water",
+      "washu_impact": "possible"
+    },
+    {
+      "affected_assets": [
+        "Delmar Loop properties",
+        "North Campus",
+        "Danforth Campus (U City edge)"
+      ],
+      "assessment": "New 3:45 AM CT 12/13 (Lane 1; page re-opened by supervisor): investigation of possible service issue, some customers may have low or no pressure; no street, times or boil advisory. Likely the same event as Kingsland Ave 148555. Impact possible (low). Owner: Facilities.",
+      "confidence": "Low",
+      "first_seen": "2026-12-13T09:45:00Z",
+      "id": "maw-universitycity-investigation-20261212",
+      "last_updated": "2026-12-13T09:45:00Z",
+      "location": "University City, MO (St. Louis County; street not published; likely tied to Kingsland Ave break 148555, not confirmed)",
+      "ring": 1,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148552"
+      ],
+      "status": "open",
+      "title": "Missouri American Water service investigation, University City — possible low/no pressure (alert 148552)",
+      "utility": "Missouri American Water",
+      "washu_impact": "possible"
+    },
+    {
+      "affected_assets": [
+        "Delmar Loop properties",
+        "North Campus",
+        "Danforth Campus (U City edge)"
+      ],
+      "assessment": "New 3:45 AM CT 12/13 (Lane 1; page re-opened by supervisor): urgent emergency main break repair from 9:00 PM 12/12, ~6-8 hr estimate (ends ~3-5 AM 12/13); end and last-updated fields blank; no boil advisory; discolored or cloudy water possible after repair. Kingsland runs N-S through U City near the Delmar Loop; ~0.3-1 mi from Delmar Loop properties and North Campus depending on block (block not published). Investigation alert 148552 (U City, possible low/no pressure) likely related. No news, social or WashU signal (Lanes 2-4). Impact possible. Action: Facilities/Residential Life watch for discoloration or low-pressure reports at Loop properties (Lofts, 560 Music Center) and North Campus; flush if needed. Owner: Facilities.",
+      "confidence": "Medium",
+      "first_seen": "2026-12-13T09:45:00Z",
+      "id": "maw-universitycity-kingslandave-20261212",
+      "last_updated": "2026-12-13T09:45:00Z",
+      "location": "Kingsland Ave, University City, MO (St. Louis County; block and cross street not published)",
+      "ring": 1,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148555"
+      ],
+      "status": "open",
+      "title": "Missouri American Water urgent main break repair, Kingsland Ave, University City (alert 148555)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
     },
@@ -13614,11 +13712,11 @@
       "affected_assets": [
         "Medical Campus"
       ],
-      "assessment": "Updated 2:45 AM CT 12/13 (Lanes 1 and 3 opened stlwater.com/outages.php, updated 2:30 AM): unchanged. Out since 8:20 PM 12/12, ETR 8:20 AM 12/13; main repair at 600 S Taylor Ave (Taylor Avenue Building) open since 8:23 PM; no boil advisory (Current Advisories empty; City Water news newest item 8/25/2026). No WashU Alert, WUSM Facilities, BJC or news notice found (Lanes 2-4). emergency.washu.edu/?p=23396 (620 S Taylor) is a 2017 notice, not current. Winter Weather Advisory to 6 PM 12/14 may delay repair. Action: Medical Campus Ops/Facilities confirm water status at 600 and 620 S Taylor and 4522 McKinley; EH&S and animal care check lab and vivarium water dependencies; recheck at the 8:20 AM ETR and watch for a precautionary boil advisory after repair. Owner: Medical Campus Ops / Facilities.",
+      "assessment": "Updated 3:45 AM CT 12/13 (Lanes 1 and 3 opened stlwater.com/outages.php, updated 3:30 AM): unchanged. Out since 8:20 PM 12/12, ETR 8:20 AM 12/13; main repair at 600 S Taylor Ave (Taylor Avenue Building); no boil advisory (Current Advisories empty). No WashU Alert, WUSM Facilities, BJC or news notice (Lanes 2-4; WUSM outage page copy predates the outage). Winter Weather Advisory midnight Sun-6 PM Mon 12/14 may delay repair. Action: Medical Campus Ops/Facilities confirm water status at 600 and 620 S Taylor and 4522 McKinley; EH&S and animal care check lab and vivarium water dependencies; recheck at the 8:20 AM ETR and watch for a precautionary boil advisory after repair. Owner: Medical Campus Ops / Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-12-13T02:45:00Z",
       "id": "stlwater-stlouiscity-taylor-scott-20261212",
-      "last_updated": "2026-12-13T08:45:00Z",
+      "last_updated": "2026-12-13T09:45:00Z",
       "location": "S Taylor Ave between Scott Ave and McKinley Ave, Central West End / Forest Park Southeast, St. Louis City",
       "ring": 1,
       "single_source": false,
