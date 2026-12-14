@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:45 PM CT 12/13 four-lane run. No new or changed incidents. City outage table (8:30 PM): Reber/Hampton, Howard/N 20th, N Kingshighway/Penrose, Madison/N 20th still listed, all but Madison past ETR; Hampton/Watson no longer listed (restoration likely, not confirmed). MAW U City 148543, 148552, 148605 unchanged; no MAW alerts found above 148605 (probed 148610-148625). KFVS list (12/12): no Missouri boil orders. WashU Alert winter weather advisory only; WUSM Facilities, BJC, Cortex, Loop: no water items. News and social silent; Reddit blocked. MO DNR list did not load; Kirkwood and MSD no alerts. Winter Weather Advisory midnight-6 PM Mon 12/14 and Code Blue through 12/17 raise overnight main-break risk.",
-    "open_count": 599,
-    "run_at": "2026-12-14T02:45:00Z",
-    "top_incident": "Ring 1: MAW Kingsland Ave U City break 148555 still shows repairs in progress with no completion notice ~24 hr after a 9 PM 12/12 start (list shows expired). City Water S Taylor (Medical Campus edge) still absent from outage table; 600 S Taylor main-repair work order (opened 8:23 PM 12/12) still has no status. Impact possible. No boil order in St. Louis City or County."
+    "note": "9:45 PM CT 12/13 four-lane run. New: MAW 148607 U City leak investigation (Lane 1 only). City outage table (9:30 PM): Reber/Hampton, Howard/N 20th, N Kingshighway/Penrose, Madison/N 20th still listed (ETRs past); Hampton/Watson and S Taylor still absent (restoration likely, not confirmed). MAW 148552, 148555, 148605 unchanged; 148606 out of region; 148608-148611 and 148630 empty. KFVS list (12/12): no Missouri boil orders. WashU Alert winter weather advisory only; Facilities, WUSM Facilities, U City: no water items or closeouts. News and social silent; Reddit blocked; MSD, Kirkwood, MO DNR not checked. Several pages returned cached copies 2-11 hr old. Code Blue through 12/17 raises overnight main-break risk.",
+    "open_count": 600,
+    "run_at": "2026-12-14T03:45:00Z",
+    "top_incident": "Ring 1: new MAW U City leak investigation 148607 (no streets, possible low pressure), third U City investigation in ~36 hr; Kingsland Ave break 148555 still shows repairs underway ~25 hr after a 9 PM 12/12 start, no completion notice. City Water 600 S Taylor (Medical Campus edge) work order still has no status; S Taylor outage remains off the table. Impact possible. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -10045,6 +10045,28 @@
       ],
       "status": "open",
       "title": "Missouri American Water service investigation, University City (alert 148605)",
+      "utility": "Missouri American Water",
+      "washu_impact": "possible"
+    },
+    {
+      "affected_assets": [
+        "North Campus",
+        "Delmar Loop properties",
+        "Danforth Campus (University City edge)"
+      ],
+      "assessment": "New 9:45 PM CT 12/13 (Lane 1 only, ID probe): leak investigation, some customers may have low or no pressure; no streets, times or boil advisory. Third U City investigation in ~36 hr while Kingsland Ave 148555 still shows no completion; overnight freeze (Winter Weather Advisory to 6 PM 12/14) raises break risk. U City borders Danforth, North Campus and the Delmar Loop. Impact possible (low). Action: Facilities note any low-pressure or discoloration reports at North Campus and Loop properties. Owner: Facilities.",
+      "confidence": "Low",
+      "first_seen": "2026-12-14T03:45:00Z",
+      "id": "maw-universitycity-alert148607-20261213",
+      "last_updated": "2026-12-14T03:45:00Z",
+      "location": "University City, MO (St. Louis County; streets and start time not published; may relate to Kingsland Ave break 148555 or investigations 148552/148605, not confirmed)",
+      "ring": 1,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148607"
+      ],
+      "status": "open",
+      "title": "Missouri American Water leak investigation, University City (alert 148607)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
     },
