@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "6:45 PM CT 12/13 four-lane run. New: MAW Ballwin 148600 (Ring 2, none), MAW U City investigation 148605 (Ring 1, possible, Low). Updated: Champaign IL 148451 to monitoring after IAW lift 148598; S Taylor recheck (6:30 PM table). Highest MAW ID with content ~148605 (148610/148630 empty). City outage table: Reber/Hampton, Howard/N 20th, N Kingshighway/Penrose, Madison/N 20th unchanged and past ETR; no Current Advisories. KFVS list (12/12): no Missouri boil orders. No news, social, WashU Alert, Facilities or BJC water report. WashU Facilities page no longer lists Danforth chilled-water items (not treated as confirmation). Not checked: MSD, Kirkwood, MO DNR list, BJC/Cortex/Loop pages, MoDOT/city closures; live MAW alert list unavailable (cached 6:34 AM copy). Winter Weather Advisory midnight-6 PM Mon 12/14 and Code Blue through 12/17 raise overnight main-break risk.",
-    "open_count": 597,
-    "run_at": "2026-12-14T00:45:00Z",
-    "top_incident": "Ring 1: MAW Kingsland Ave U City break 148555 still reads emergency repairs ~21.5 hr after a 9 PM 12/12 start, no completion notice; new U City investigation 148605 (possible re-post of 148552). City Water S Taylor (Medical Campus edge) still absent from outage table, restoration not confirmed. Impact possible. No boil order in St. Louis City or County."
+    "note": "7:45 PM CT 12/13 four-lane run. New: MAW Creve Coeur 148592 and Bellefontaine Neighbors 148593 (both Ring 2, 8 AM 12/13 repairs, impact none). Updated: Kingsland 148555 shown expired on MAW list. MAW IDs probed 148606-148610, 148615, 148620: only 148606 (New Cumberland, out of area). City outage table (7:30 PM): Reber/Hampton, Howard/N 20th, N Kingshighway/Penrose, Madison/N 20th unchanged and past ETR; no boil advisories. KFVS list (12/12): no Missouri boil orders. WashU Alert: winter weather advisory only; Danforth and Medical Campus Facilities pages show no water items. No news or social water reports. stlwater ?p=9725 citywide boil page judged an undated archive of the Aug 2026 advisory, not current. Not checked: MSD, Kirkwood, MO DNR list, BJC/Cortex/Loop pages, MoDOT/city closures, Reddit/X. Winter Weather Advisory midnight-6 PM Mon 12/14 and Code Blue through 12/17 raise overnight main-break risk.",
+    "open_count": 599,
+    "run_at": "2026-12-14T01:45:00Z",
+    "top_incident": "Ring 1: MAW Kingsland Ave U City break 148555 still has no completion notice ~22 hr after a 9 PM 12/12 start; MAW list now shows it expired 12/13 (completion likely, not confirmed). City Water S Taylor (Medical Campus edge) still absent from outage table; 600 S Taylor work order has no status. Impact possible. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -2697,6 +2697,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 7:45 PM CT 12/13 (Lane 1 only, MAW alert list): main break, discolored water possible, repairs from 8:00 AM 12/13; no streets, ETR or boil advisory. ~10+ mi NE of Danforth; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-14T01:45:00Z",
+      "id": "maw-bellefontaineneighbors-alert148593-20261213",
+      "last_updated": "2026-12-14T01:45:00Z",
+      "location": "Bellefontaine Neighbors, MO (north St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break with discolored water, Bellefontaine Neighbors (alert 148593)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 7:45 PM CT 11/15 (Lane 1 only, ID probe): MAW alert 145217, investigation of a possible service issue, low or no pressure possible; no street, start time or estimate; no boil advisory mentioned. ~8-9 mi N/NE of North Campus and Danforth (estimate); different pressure zone; no WashU asset; no Ring 1 corridor. Impact none. No news or social corroboration (Lanes 2, 4). Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-11-16T01:45:00Z",
@@ -3585,6 +3603,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Creve Coeur — emergency repairs (alert 148109)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 7:45 PM CT 12/13 (Lane 1 only, MAW alert list): emergency repairs from 8:00 AM 12/13; no streets, ETR or boil advisory. ~6-8 mi W of Danforth; no WashU asset known in Creve Coeur. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-14T01:45:00Z",
+      "id": "maw-crevecoeur-alert148592-20261213",
+      "last_updated": "2026-12-14T01:45:00Z",
+      "location": "Creve Coeur, MO (St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water emergency repairs, Creve Coeur (alert 148592)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -10106,11 +10142,11 @@
         "North Campus",
         "Danforth Campus (U City edge)"
       ],
-      "assessment": "Updated 11:45 AM CT 12/13 (Lanes 1 and 4 re-opened alert 148555): still reads emergency repairs underway, Last Updated and estimated-end blank, now ~7 hr past its 6-8 hr window (from 9:00 PM 12/12); no completion notice, cross street or boil advisory. U City site, local news and social silent (Lanes 2-4). Kingsland crosses Delmar in the Loop, ~0.3-1 mi from Loop properties and North Campus. Impact possible. Action: Facilities/Residential Life watch for discoloration or low pressure at Loop properties (Lofts, 560 Music Center) and North Campus; flush if needed; consider a call to MAW to confirm restoration before Monday's winter weather. Owner: Facilities.",
+      "assessment": "Updated 7:45 PM CT 12/13 (Lanes 1 and 4 re-opened alert 148555): detail page still reads emergency repairs underway, end-time and Last Updated blank, ~22 hr after a 9:00 PM 12/12 start (6-8 hr window); MAW alert list now shows it expired 12/13. No completion notice, cross street or boil advisory; U City site, news and social silent (Lanes 2-4). Expiry suggests completion but is not confirmed, so kept open. Kingsland crosses Delmar in the Loop, ~0.3-1 mi from Loop properties and North Campus. Impact possible. Action: Facilities/Residential Life check for discoloration or low pressure at Loop properties (Lofts, 560 Music Center) and North Campus; consider a call to MAW to confirm restoration before Monday's winter weather. Owner: Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-12-13T09:45:00Z",
       "id": "maw-universitycity-kingslandave-20261212",
-      "last_updated": "2026-12-13T17:45:00Z",
+      "last_updated": "2026-12-14T01:45:00Z",
       "location": "Kingsland Ave, University City, MO (St. Louis County; block and cross street not published)",
       "ring": 1,
       "single_source": true,
