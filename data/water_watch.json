@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "12:45 AM CT 12/14 four-lane run: nothing new, no confirmed changes. City outage table (12:30 AM 12/14): only Reber/Hampton, Howard/N 20th, N Kingshighway/Penrose-Shreve, Madison/N 20th listed (ETRs past or none); no current advisory. MAW list copy ~7:33 PM CT 12/13 shows nothing newer than 148605; probes 148631 and 148640 empty, other IDs blocked by proxy. MAW boil page did not load; KFVS list (12/12) shows no Missouri boil orders; MO DNR list did not load. WashU Alert winter weather advisory only; Facilities and WUSM Facilities: no water notices, no closeout for Danforth chilled-water items. News and social silent (Reddit blocked). MSD, Kirkwood, BJC, Cortex, Loop, MoDOT not checked. Winter weather Monday raises morning main-break risk; recheck City table and MAW list after 6 AM.",
-    "open_count": 600,
-    "run_at": "2026-12-14T06:45:00Z",
-    "top_incident": "Ring 1: MAW Kingsland Ave U City break 148555 still shows emergency repairs underway ~28 hr after a 9 PM 12/12 start, no completion notice; U City alerts 148543/148552/148605/148607 unresolved. City Water 600 S Taylor (Medical Campus edge) work order still listed with no status; S Taylor outage remains off the table. Impact possible. No boil order in St. Louis City or County."
+    "note": "1:45 AM CT 12/14 four-lane run: new Ring 2 MAW Hazelwood main break 148620 (from 1 AM, ~12 hr) and leak investigation 148619, impact none. City outage table (1:30 AM 12/14) unchanged: Reber/Hampton, Howard/N 20th, N Kingshighway/Penrose-Shreve, Madison/N 20th (ETRs past). KFVS list (12/12 1:09 PM) shows no Missouri boil orders; Lakeside Water District, Jackson County IL boil order noted (Ring 3, not recorded). MO DNR data blocked. WashU Alert: winter weather advisory only; Facilities: no water notices or closeouts. News and social silent. MSD, Kirkwood, BJC, Cortex, Loop, MoDOT not checked. MAW IDs 148626, 148628-29, 148636-44 not probed. Snow/freeze through 6 PM Monday raises main-break risk; recheck after 6 AM.",
+    "open_count": 602,
+    "run_at": "2026-12-14T07:45:00Z",
+    "top_incident": "Ring 1: MAW Kingsland Ave U City break 148555 still reads emergency repairs underway ~29 hr after a 9 PM 12/12 start, no completion notice; U City alerts 148543/148552/148605/148607 unresolved. City Water 600 S Taylor (Medical Campus edge) main-repair work order (12/12 8:23 PM) still listed with no status; S Taylor not in outage table. Impact possible. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -5227,6 +5227,42 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Green Park — emergency repairs (alert 146879)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 1:45 AM CT 12/14 (Lane 1 only, ID probe): leak investigation, some customers may have low or no pressure; no boil advisory. Likely precursor to main break 148620. ~10-12 mi N; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-14T07:45:00Z",
+      "id": "maw-hazelwood-alert148619-20261214",
+      "last_updated": "2026-12-14T07:45:00Z",
+      "location": "Hazelwood, MO (St. Louis County; streets and start time not published; probably related to main break 148620)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148619"
+      ],
+      "status": "open",
+      "title": "Missouri American Water leak investigation, Hazelwood (alert 148619)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 1:45 AM CT 12/14 (Lane 1 only, ID probe): main break, emergency repairs from 1:00 AM 12/14, ~12 hr estimate (~1 PM); low pressure or outage possible; no boil advisory. North County, ~10-12 mi N of North Campus/Danforth; separate pressure area; no WashU asset. Impact none. Resolve when completion posted. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-14T07:45:00Z",
+      "id": "maw-hazelwood-alert148620-20261214",
+      "last_updated": "2026-12-14T07:45:00Z",
+      "location": "Hazelwood, MO (St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148620"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Hazelwood (alert 148620)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
