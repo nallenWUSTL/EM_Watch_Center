@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "11:45 PM CT 12/13 four-lane run: nothing new, no confirmed changes. City outage table (11:30 PM): Reber/Hampton, Howard/N 20th, N Kingshighway/Penrose-Shreve, Madison/N 20th still listed (ETRs past); no current advisory. MAW probe IDs 148626/148627/148628/148630 empty; MAW list copy ~7:33 PM CT shows nothing newer than 148605 (Ladue 148541/148448, Manchester 148531, Oakland 148530, County 148542/148532/148442 already tracked). MAW boil page none. stlwater.com/?p=9725 boil-advisory page is the stale Aug 2026 Chain of Rocks advisory, not active. KFVS list unchanged since 12/12 (no Missouri boil orders). WashU Alert winter weather advisory only (through 6 PM 12/14); Facilities: no water items, still no closeout for chilled-water notices. News and social silent. MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT not checked. Snow and freeze Monday raise morning main-break risk.",
+    "note": "12:45 AM CT 12/14 four-lane run: nothing new, no confirmed changes. City outage table (12:30 AM 12/14): only Reber/Hampton, Howard/N 20th, N Kingshighway/Penrose-Shreve, Madison/N 20th listed (ETRs past or none); no current advisory. MAW list copy ~7:33 PM CT 12/13 shows nothing newer than 148605; probes 148631 and 148640 empty, other IDs blocked by proxy. MAW boil page did not load; KFVS list (12/12) shows no Missouri boil orders; MO DNR list did not load. WashU Alert winter weather advisory only; Facilities and WUSM Facilities: no water notices, no closeout for Danforth chilled-water items. News and social silent (Reddit blocked). MSD, Kirkwood, BJC, Cortex, Loop, MoDOT not checked. Winter weather Monday raises morning main-break risk; recheck City table and MAW list after 6 AM.",
     "open_count": 600,
-    "run_at": "2026-12-14T05:45:00Z",
-    "top_incident": "Ring 1: MAW Kingsland Ave U City break 148555 still shows repairs underway ~27 hr after a 9 PM 12/12 start, no completion notice; U City investigations 148552/148605/148607 and break 148543 unresolved. City Water 600 S Taylor (Medical Campus edge) work order still open with no status; S Taylor outage remains off the table. Impact possible. No boil order in St. Louis City or County."
+    "run_at": "2026-12-14T06:45:00Z",
+    "top_incident": "Ring 1: MAW Kingsland Ave U City break 148555 still shows emergency repairs underway ~28 hr after a 9 PM 12/12 start, no completion notice; U City alerts 148543/148552/148605/148607 unresolved. City Water 600 S Taylor (Medical Campus edge) work order still listed with no status; S Taylor outage remains off the table. Impact possible. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
