@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:45 AM CT 12/17 four-lane run: no new incidents. Ladue S McKnight Rd 12-inch main repaired and reopened 12/16 (FOX 2). City outages page (8:30 AM): Gravois/Pennsylvania, Pennsylvania/Pestalozzi, Howard/N 20th still listed past ETR; 600 S Taylor only as a work order. MAW: no alerts for U City, Clayton, Richmond Heights; no ID above 148907; only MAW boil advisory is St. Joseph. N Hanley Rd (Clayton) 20-inch break story still undated, treated as old. Code Blue reportedly extended through Friday (search snippet only), so break risk stays elevated. Not reached: MSD, MO DNR, Kirkwood site, BJC, Cortex, MoDOT, direct social feeds.",
+    "note": "9:45 AM CT 12/17 four-lane run: no new Ring 1 incidents. City Carr Square outage expanded (N 20th/Mullanphy from ~9:16 AM, ETR ~3:16 PM; Ring 2). U City Wilner Dr placed ~2 mi WNW of Danforth, reclassed Ring 2, impact none. Gravois/Pennsylvania still listed past ETR. MAW: no alert ID above 148907 in St. Louis County (148908 is Iowa); only MAW boil advisories are St. Joseph. Unverified: a KSDK 'cold snap breaks Thursday' headline seen in search, page did not open. Not reached: MSD, MO DNR, Kirkwood, BJC, Cortex, MoDOT; social platforms poorly indexed.",
     "open_count": 608,
-    "run_at": "2026-12-17T14:45:00Z",
-    "top_incident": "Medical Campus Taylor Ave (Scott-McKinley): water restored since 12/13; MSD sewer repair and City backfill due to finish today 12/17 (WUSM notice not yet updated to confirm); lane restrictions near TAB, steel plates after. No boil order in St. Louis City or County."
+    "run_at": "2026-12-17T15:45:00Z",
+    "top_incident": "Medical Campus Taylor Ave (Scott-McKinley): water restored since 12/13; MSD sewer repair and City backfill due to finish today 12/17; WUSM notice (dated 12/16) not yet updated to confirm completion; lane restrictions near TAB, steel plates after. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -10599,13 +10599,13 @@
         "Delmar Loop properties",
         "Danforth Campus (U City edge)"
       ],
-      "assessment": "New 7:45 AM CT 12/17 (Lanes 2 and 4, both from the same KMOV/First Alert 4 story posted 5:45 AM 12/16): Wilner Dr named among overnight 12/15-16 cold-snap MAW main breaks; no start time, restoration estimate or boil advisory. Lane 1 found no U City alert on the current MAW list (7:30 AM 12/17), so likely already repaired. U City borders Danforth, North Campus and the Delmar Loop; exact location not placed. Impact possible (low). Action: Facilities note any low-pressure or discoloration reports at North Campus and Loop properties; EM confirm location on MAW map. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 9:45 AM CT 12/17 (Lane 3): Wilner Dr placed in north University City (Evergreen Meadows, 63130), ~2 mi WNW of Danforth and ~2.3 mi from the Delmar Loop and North Campus; not on a Ring 1 corridor, so reclassed Ring 2. No status update; no U City alert on the MAW list (Lanes 1, 4), likely repaired. No boil advisory. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-12-17T13:45:00Z",
       "id": "maw-universitycity-wilnerdr-20261216",
-      "last_updated": "2026-12-17T13:45:00Z",
-      "location": "Wilner Dr, University City, MO (St. Louis County; block and cross street not published; not yet placed relative to campus)",
-      "ring": 1,
+      "last_updated": "2026-12-17T15:45:00Z",
+      "location": "Wilner Dr, Evergreen Meadows subdivision, north University City, MO 63130 (off Blackberry Ave near McKnight Rd; ~2 mi WNW of Danforth, ~2.3 mi from Delmar Loop/North Campus)",
+      "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.firstalert4.com/2026/12/16/st-louis-area-affected-by-water-main-issues/"
@@ -10613,7 +10613,7 @@
       "status": "open",
       "title": "Missouri American Water main break, Wilner Dr, University City (cold-snap cluster, 12/16)",
       "utility": "Missouri American Water",
-      "washu_impact": "possible"
+      "washu_impact": "none"
     },
     {
       "affected_assets": [],
@@ -13188,12 +13188,12 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 8:45 AM CT 12/13 (Lanes 1, 3, 4; stlwater.com outages updated 8:30 AM): Howard St (N 20th-22nd) still listed, out since 11:12 AM 12/11; 11:12 PM 12/11 ETR passed. No boil advisory. ~5 mi from Medical Campus; Ring 2. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 9:45 AM CT 12/17 (Lane 1; stlwater.com outages updated 9:30 AM): outage expanded. New listings for N 20th St (Howard-Mullanphy) from 9:18 AM and N 20th & Mullanphy (Mullanphy 20th-22nd) from 9:16 AM 12/17, ETR ~3:16-3:18 PM today. Original Howard St (20th-22nd) listing from 12/11 still posted. No boil advisory. ~3.5-5 mi NE of Medical Campus; Ring 2; no WashU asset served. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-11T17:45:00Z",
       "id": "stlwater-stlouiscity-n20th-howard-20261211",
-      "last_updated": "2026-12-13T14:45:00Z",
-      "location": "N 20th St between Howard St and Madison St, and Howard St between N 20th St and N 22nd St, St. Louis City (Carr Square / Old North)",
+      "last_updated": "2026-12-17T15:45:00Z",
+      "location": "N 20th St between Howard St and Mullanphy St; Howard St between N 20th St and N 22nd St; Mullanphy St between N 20th and N 22nd, St. Louis City (Carr Square / Old North)",
       "ring": 2,
       "single_source": true,
       "sources": [
