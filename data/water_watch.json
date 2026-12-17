@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "1:45 PM CT 12/17 four-lane run: no new or changed incidents. Lane 1 live City outages page (updated 1:30 PM) lists Mitchell/McCausland (ETR 2:38 PM), N 20th Howard-Mullanphy (ETR 3:18 PM), Mullanphy 20th-22nd (ETR 3:16 PM), plus overdue Gravois/Pennsylvania, Pennsylvania/Pestalozzi and stale Howard St 12/11 rows; Reber Pl, N Kingshighway and Madison St remain off the list (left at monitoring, no lift confirmed). City Water news: Code Blue Level 2 12/16-12/19, no advisories. MAW (cached ~7:30 AM): no St. Louis-area alerts after 12/16; only MO boil advisories St. Joseph. Richmond Heights PD Nextdoor 'Water Main Break' post blocked, undated, still unresolved. Undated KSDK 'precautionary boil advisory lifted' headline could not be opened. Not reached: MSD, MO DNR, Kirkwood, KFVS, BJC, Cortex/Loop, MoDOT; lanes 2-4 saw ~7:30 AM cached copies.",
-    "open_count": 609,
-    "run_at": "2026-12-17T19:45:00Z",
-    "top_incident": "Medical Campus Taylor Ave (Scott-McKinley): water restored since 12/13; MSD sewer repair and backfill due to finish today 12/17, completion not yet confirmed (WUSM Facilities notice still last updated 12/16). City outages page (1:30 PM) lists 600 S Taylor only as a repair work order, not an active outage. Lane restrictions and steel plates until resurfacing. No boil order in St. Louis City or County."
+    "note": "2:45 PM CT 12/17 four-lane run: 2 new (City main repair work order Meramec & Chippewa, Ring 2; Lakeside Water District boil order, Jackson County IL, Ring 3), 1 resolved (MAW Ladue S McKnight 148857, repaired and reopened 12/16 per FOX 2), 2 updated (Mitchell/McCausland at ETR still listed; N 20th/Mullanphy cluster adds N 20th & Cass work order). City outages page (2:30 PM): no advisories; Gravois/Pennsylvania and Pennsylvania/Pestalozzi ~15 h overdue. MAW alerts page served only as a 7:33 AM cached copy. KSDK 'boil advisory lifted' headline traced to an older Tuesday-night City break, not current. Richmond Heights Nextdoor post likely an older Brentwood Blvd/Galleria break (undated). Not reached: MSD, MO DNR, Kirkwood, BJC, Cortex/Loop, MoDOT; KSDK 12/17 cold-snap roundup could not be opened.",
+    "open_count": 610,
+    "run_at": "2026-12-17T20:45:00Z",
+    "top_incident": "Medical Campus Taylor Ave (Scott-McKinley): water restored since 12/13; MSD sewer repair and City backfill due to finish today 12/17, completion still unconfirmed (WUSM Facilities notice last updated 12/16; fetch was a 7:33 AM cached copy). City outages page (2:30 PM) lists 600 S Taylor only as a repair work order. Lane restrictions and steel plates until resurfacing. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -2181,6 +2181,24 @@
       ],
       "status": "resolved",
       "title": "Lakeside Water District boil order, Blakhawk Dr west of Keokuk Dr, Jackson County, IL",
+      "utility": "Lakeside Water District (IL)",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 2:45 PM CT 12/17 (Lane 2 only): KFVS Heartland boil list (cached copy) lists a Lakeside Water District boil order in Jackson County, IL; no streets or dates captured. ~90+ mi SE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-17T20:45:00Z",
+      "id": "lakesidewd-jacksoncountyil-unlocated-20261217",
+      "last_updated": "2026-12-17T20:45:00Z",
+      "location": "Jackson County, IL (Southern Illinois; streets not captured)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://www.kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland/"
+      ],
+      "status": "open",
+      "title": "Lakeside Water District boil order, Jackson County, IL",
       "utility": "Lakeside Water District (IL)",
       "washu_impact": "none"
     },
@@ -6110,20 +6128,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 8:45 AM CT 12/17 (Lane 2): FOX 2 (via Yahoo, 12/16 9:18 AM CT) reports a 12-inch main on S McKnight Rd just south of I-64 repaired and the road reopened the morning of 12/16; other KMOV-listed Ladue streets not confirmed closed. MAW alert 148857 expired 12/16, still shown. No boil advisory. ~2-4 mi W of Danforth/West Campus; separate distribution area. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 2:45 PM CT 12/17 (Lanes 2 and 4, same FOX 2 report via Yahoo, 12/16): 12-inch main on McKnight Rd just south of I-64 broke ~8:15 PM 12/15, was repaired and the road reopened the morning of 12/16. MAW detail page 148857 still shows no completion note. No boil advisory. Ring 2, ~2.5 mi W of West/South Campus; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-12-17T13:45:00Z",
       "id": "maw-ladue-alert148857-20261216",
-      "last_updated": "2026-12-17T14:45:00Z",
+      "last_updated": "2026-12-17T20:45:00Z",
       "location": "Ladue, MO: S McKnight Rd, Lindworth Dr, Meadow Acres Ln, Upper Barnes Rd, Barnes Rd, Deer Creek Woods Dr, York Hills Dr, Whitehall Ct (per KMOV)",
       "ring": 2,
       "single_source": false,
       "sources": [
         "https://alertsdetail.awapps.com/alert/148857",
-        "https://www.firstalert4.com/2026/12/16/st-louis-area-affected-by-water-main-issues/",
         "https://www.yahoo.com/news/articles/stretch-main-st-louis-county-151824352.html"
       ],
-      "status": "open",
+      "status": "resolved",
       "title": "Missouri American Water main breaks, Ladue (S McKnight Rd and others), 12/16 (alert 148857)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -13060,6 +13077,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 2:45 PM CT 12/17 (Lane 2 only; stlwater.com outages page as of 2:30 PM): main repair work order opened 2:10 PM 12/17; no outage row, customer count or ETR; no boil advisory. South City, several miles SE of Medical Campus; no WashU asset. Impact none. Resolve when the work order drops. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-17T20:45:00Z",
+      "id": "stlwater-stlouiscity-meramec-chippewa-20261217",
+      "last_updated": "2026-12-17T20:45:00Z",
+      "location": "Meramec St at Chippewa St, south St. Louis City",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://stlwater.com/outages/"
+      ],
+      "status": "open",
+      "title": "City Water Division main repair work order, Meramec St & Chippewa St (south City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Resolved 7:45 AM CT 12/2 (Lane 1): stlwater.com outages page (updated 7:30 AM 12/2) states no active water main outages; Meramec St outage cleared. South City, Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-12-01T08:40:00Z",
@@ -13096,11 +13131,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 11:45 AM CT 12/17 (Lane 1 only; stlwater.com outages updated 11:30 AM): out of service since 10:38 AM 12/17, ETR 2:38 PM 12/17; no boil advisory. Short residential dead-end segment; borderline Ring 1 (near I-64 corridor and Forest Park), roughly 1-2 mi from South Campus, Danforth and Medical Campus (distances estimated, not geocoded). No WashU asset known on this segment. Impact none. Resolve when it drops from the list. Owner: Emergency Management (track only).",
+      "assessment": "Updated 2:45 PM CT 12/17 (Lanes 1, 2, 3; stlwater.com outages as of 2:30 PM): still listed at its 2:38 PM ETR; restoration not yet confirmed. No boil advisory. Short dead-end residential segment, Dogtown; borderline Ring 1/2, ~1-2 mi from South Campus, Danforth and Medical Campus (estimated). No WashU asset on segment. Impact none. Resolve when it drops from the list. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-17T17:45:00Z",
       "id": "stlwater-stlouiscity-mitchell-mccausland-20261217",
-      "last_updated": "2026-12-17T17:45:00Z",
+      "last_updated": "2026-12-17T20:45:00Z",
       "location": "Mitchell Ave between McCausland Ave and its dead end, St. Louis City (Dogtown / Clayton-Tamm area, south of Forest Park and I-64)",
       "ring": 2,
       "single_source": true,
@@ -13206,16 +13241,17 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 9:45 AM CT 12/17 (Lane 1; stlwater.com outages updated 9:30 AM): outage expanded. New listings for N 20th St (Howard-Mullanphy) from 9:18 AM and N 20th & Mullanphy (Mullanphy 20th-22nd) from 9:16 AM 12/17, ETR ~3:16-3:18 PM today. Original Howard St (20th-22nd) listing from 12/11 still posted. No boil advisory. ~3.5-5 mi NE of Medical Campus; Ring 2; no WashU asset served. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 2:45 PM CT 12/17 (Lanes 1, 2, 3; stlwater.com outages as of 2:30 PM): N 20th (Howard-Mullanphy, out 9:18 AM) and Mullanphy (20th-22nd, out 9:16 AM) still listed, ETR 3:16-3:18 PM today; stale Howard St 12/11 row still posted. New adjacent main-repair work order at N 20th St & Cass Ave opened 12:32 PM 12/17, likely the same cluster. No boil advisory. Ring 2, ~3.5-5 mi NE of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-11T17:45:00Z",
       "id": "stlwater-stlouiscity-n20th-howard-20261211",
-      "last_updated": "2026-12-17T15:45:00Z",
+      "last_updated": "2026-12-17T20:45:00Z",
       "location": "N 20th St between Howard St and Mullanphy St; Howard St between N 20th St and N 22nd St; Mullanphy St between N 20th and N 22nd, St. Louis City (Carr Square / Old North)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages.php",
+        "https://stlwater.com/outages/"
       ],
       "status": "open",
       "title": "City Water Division water service outage, N 20th St (Howard-Madison) and Howard St (20th-22nd), north St. Louis City",
