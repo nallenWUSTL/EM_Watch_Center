@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "3:45 PM CT 12/17 four-lane run: 2 new Ring 3 (Millstone WD, Pope County IL; Carterville IL two areas, both KFVS list 12/17), 2 updated (Lakeside WD Jackson County IL off KFVS list, moved to monitoring; N 20th/Mullanphy cluster ETRs ~3:16-3:18 PM). No new Ring 1 item. City outages page still lists Mitchell/McCausland past its 2:38 PM ETR, Gravois/Pennsylvania and Pennsylvania/Pestalozzi ~16 h overdue. MAW county 12/16 alerts (Ladue, Berkeley, Florissant, Bellefontaine Nbrs, Country Club Hills, Ballwin) already in tracked cluster; MAW alerts page served only as a 7:33 AM cached copy. City and MAW show no boil advisories. Social lane found nothing current. Not reached: MO DNR boil table (did not load), BJC, Cortex/Loop, Forest Park Forever, MoDOT, municipal pages.",
-    "open_count": 612,
-    "run_at": "2026-12-17T21:45:00Z",
-    "top_incident": "Medical Campus S Taylor Ave (Scott-McKinley): water restored since 12/13; MSD sewer repair and City backfill due to finish today 12/17, completion still unposted (WUSM Facilities notice still 'Updated December 16'). City lists 600 S Taylor only as an open repair work order. Lane restrictions and steel plates until resurfacing. No boil order in St. Louis City or County."
+    "note": "4:45 PM CT 12/17 four-lane run: 1 new Ring 3 (MAW St. Joseph, MO boil advisory 148870/148877, expires 12/18). 2 updated: Mitchell Ave (Dogtown) dropped off City outage list at 4:30 PM, moved to monitoring; N 20th/Howard/Mullanphy still listed past 3:16-3:18 PM ETRs. Gravois/Pennsylvania and Pennsylvania/Pestalozzi still listed ~17 h past ETR. Ladue McKnight Rd break (148857) already tracked; MAW county cluster alerts expired 12/16-17. No new Ring 1 item; WashU Alert shows no water alerts. City and MAW show no boil advisories in City/County. Social lane: no Dec 16-17 posts. Caveats: MAW alerts page, WUSM and WashU pages served as ~7:33 AM cached copies. Not reached: MO DNR, MSD, Kirkwood, BJC, Cortex/Loop, Forest Park Forever, MoDOT; FOX 2 and KSDK did not load.",
+    "open_count": 613,
+    "run_at": "2026-12-17T22:45:00Z",
+    "top_incident": "Medical Campus S Taylor Ave (Scott-McKinley): water restored since 12/13; MSD sewer repair and City backfill were due to finish 12/17, completion still unposted (WUSM Facilities notice still 'Updated December 16'; 600 S Taylor work order still on City list at 4:30 PM). Lane restrictions and steel plates until resurfacing. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -8038,6 +8038,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 4:45 PM CT 12/17 (Lane 1 only; MAW Missouri alert list, cached 7:33 AM 12/17): emergency repairs with boil advisory, alerts expire 12/18; streets not captured. ~300 mi WNW; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-17T22:45:00Z",
+      "id": "maw-stjoseph-alert148870-20261216",
+      "last_updated": "2026-12-17T22:45:00Z",
+      "location": "St. Joseph, MO (Buchanan County; streets not captured)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://www.amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water emergency repairs with boil advisory, St. Joseph, MO (alerts 148870, 148877)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 8:45 AM CT 12/13 (Lane 1 only, ID probe): main break from 9:00 PM 12/12, listing expires 12/14; no boil advisory reported. ~300 mi NW; separate system; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-12-13T14:45:00Z",
@@ -13167,18 +13185,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 2:45 PM CT 12/17 (Lanes 1, 2, 3; stlwater.com outages as of 2:30 PM): still listed at its 2:38 PM ETR; restoration not yet confirmed. No boil advisory. Short dead-end residential segment, Dogtown; borderline Ring 1/2, ~1-2 mi from South Campus, Danforth and Medical Campus (estimated). No WashU asset on segment. Impact none. Resolve when it drops from the list. Owner: Emergency Management (track only).",
+      "assessment": "Updated 4:45 PM CT 12/17 (Lanes 1, 3; stlwater.com outages page updated 4:30 PM): no longer on the active outage list; likely restored but not confirmed by the City, so moved to monitoring, not resolved. No boil advisory. Dogtown dead-end residential segment, borderline Ring 1/2, ~1-2 mi from South Campus, Danforth and Medical Campus; no WashU asset on segment. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-17T17:45:00Z",
       "id": "stlwater-stlouiscity-mitchell-mccausland-20261217",
-      "last_updated": "2026-12-17T20:45:00Z",
+      "last_updated": "2026-12-17T22:45:00Z",
       "location": "Mitchell Ave between McCausland Ave and its dead end, St. Louis City (Dogtown / Clayton-Tamm area, south of Forest Park and I-64)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division water service outage, Mitchell Ave between McCausland Ave and dead end",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -13277,11 +13295,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 3:45 PM CT 12/17 (Lane 1; stlwater.com outages page): 20th St (Howard-Mullanphy) and Mullanphy (20th-22nd) now carry ETRs of ~3:16-3:18 PM today; Howard (22nd-20th, from 12/11) still listed long past its ETR, likely stale. Work orders at N 20th & Cass and 1724 N 20th St remain. No boil advisory. North downtown, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 4:45 PM CT 12/17 (Lanes 1, 3; stlwater.com outages page updated 4:30 PM): Howard & 20th (ETR 3:18 PM) and Mullanphy 20th-22nd (ETR 3:16 PM) still listed past ETR; older Howard 22nd-20th entry (from 12/11) still listed, likely stale. N 20th & Cass (12:32 PM 12/17) and 1724 N 20th work orders remain. No boil advisory. North downtown, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-11T17:45:00Z",
       "id": "stlwater-stlouiscity-n20th-howard-20261211",
-      "last_updated": "2026-12-17T21:45:00Z",
+      "last_updated": "2026-12-17T22:45:00Z",
       "location": "N 20th St between Howard St and Mullanphy St; Howard St between N 20th St and N 22nd St; Mullanphy St between N 20th and N 22nd, St. Louis City (Carr Square / Old North)",
       "ring": 2,
       "single_source": true,
