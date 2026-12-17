@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "7:45 AM CT 12/17 four-lane run (first since 12/15 5:45 AM). Cold-snap MAW break cluster 12/15-16 across County (Ladue 148857, U City Wilner Dr, Brentwood, Eureka, Creve Coeur, Chesterfield, Ballwin, Bellefontaine Nbrs, Country Club Hills, Florissant, Berkeley); no boil advisories. City outages page (7:30 AM 12/17): new Gravois/Pennsylvania and Pennsylvania/Pestalozzi outages (past ETR); Reber/Hampton and N Kingshighway/Penrose dropped (monitoring); Howard/N 20th still listed. All U City MAW alerts 148552/148555/148605/148607/148720 dropped (monitoring). Lakeside WD IL lifted 12/15 (4 duplicate records resolved). Code Blue Level 2 12/16-12/19 keeps break risk elevated. Unverified: undated FOX 2 story of a 20-inch N Hanley Rd break in Clayton, likely old. Not reached: MSD, MO DNR, Kirkwood, BJC, Cortex, MoDOT, social feeds (no indexed posts).",
+    "note": "8:45 AM CT 12/17 four-lane run: no new incidents. Ladue S McKnight Rd 12-inch main repaired and reopened 12/16 (FOX 2). City outages page (8:30 AM): Gravois/Pennsylvania, Pennsylvania/Pestalozzi, Howard/N 20th still listed past ETR; 600 S Taylor only as a work order. MAW: no alerts for U City, Clayton, Richmond Heights; no ID above 148907; only MAW boil advisory is St. Joseph. N Hanley Rd (Clayton) 20-inch break story still undated, treated as old. Code Blue reportedly extended through Friday (search snippet only), so break risk stays elevated. Not reached: MSD, MO DNR, Kirkwood site, BJC, Cortex, MoDOT, direct social feeds.",
     "open_count": 608,
-    "run_at": "2026-12-17T13:45:00Z",
-    "top_incident": "Medical Campus Taylor Ave (Scott-McKinley): MSD sewer repair began 12/16, expected done today 12/17; lane restrictions/possible full closure near TAB, steel plates after. New Ring 1: MAW main break on Wilner Dr, University City (KMOV 12/16), unplaced, likely already repaired. No boil order in St. Louis City or County."
+    "run_at": "2026-12-17T14:45:00Z",
+    "top_incident": "Medical Campus Taylor Ave (Scott-McKinley): water restored since 12/13; MSD sewer repair and City backfill due to finish today 12/17 (WUSM notice not yet updated to confirm); lane restrictions near TAB, steel plates after. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -6110,17 +6110,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 7:45 AM CT 12/17 (Lanes 1, 2, 4): MAW alert 148857 emergency repairs from 8:15 AM 12/16, ~8 hr; KMOV lists multiple Ladue streets, McKnight Rd repair finished ~5:30 AM 12/16. No boil advisory. ~2-4 mi W of Danforth/West Campus; separate distribution area. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 AM CT 12/17 (Lane 2): FOX 2 (via Yahoo, 12/16 9:18 AM CT) reports a 12-inch main on S McKnight Rd just south of I-64 repaired and the road reopened the morning of 12/16; other KMOV-listed Ladue streets not confirmed closed. MAW alert 148857 expired 12/16, still shown. No boil advisory. ~2-4 mi W of Danforth/West Campus; separate distribution area. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-17T13:45:00Z",
       "id": "maw-ladue-alert148857-20261216",
-      "last_updated": "2026-12-17T13:45:00Z",
+      "last_updated": "2026-12-17T14:45:00Z",
       "location": "Ladue, MO: S McKnight Rd, Lindworth Dr, Meadow Acres Ln, Upper Barnes Rd, Barnes Rd, Deer Creek Woods Dr, York Hills Dr, Whitehall Ct (per KMOV)",
       "ring": 2,
       "single_source": false,
       "sources": [
         "https://alertsdetail.awapps.com/alert/148857",
-        "https://www.firstalert4.com/2026/12/16/st-louis-area-affected-by-water-main-issues/"
+        "https://www.firstalert4.com/2026/12/16/st-louis-area-affected-by-water-main-issues/",
+        "https://www.yahoo.com/news/articles/stretch-main-st-louis-county-151824352.html"
       ],
       "status": "open",
       "title": "Missouri American Water main breaks, Ladue (S McKnight Rd and others), 12/16 (alert 148857)",
