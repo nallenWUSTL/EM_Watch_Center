@@ -1,0 +1,203 @@
+{
+  "bluf": "First day of winter break; campus is moving to its lowest population of the semester and no reporting threshold is met in any lane. Today's work is closing out before staff leave: confirm break on-call rosters, building walk-throughs and freezer and leak alarm call-trees, and ask IT Security how break monitoring is covered under Missouri's cyber state of emergency. Taylor Avenue sewer repair on the Medical Campus should finish backfill today; wet pavement may refreeze tonight before the Friday commute. Next week turns warm, then a strong cold front is possible around Wed Dec 23 with timing and precipitation type unresolved.",
+  "briefing_url": "https://claude.ai/artifact/6gZtEsz3mikRHmSfHvDVRH",
+  "date": "2026-12-17",
+  "dissents": [
+    {
+      "note": "Red Team scored Severity 4, decide Today. Timing adopted, overruling the Cyber lane's This week; severity kept at 3 because the primary source names only state systems and reports no breach.",
+      "title": "Cyber emergency is underrated",
+      "verdict": "Adopted in part"
+    },
+    {
+      "note": "Red Team scored Severity 3 and warned against reading missing public data as low activity. Severity kept at 2; asking BJC or the Medical Campus directly for census and diversion status would close the gap.",
+      "title": "Respiratory season has a local blind spot",
+      "verdict": "Carried as dissent"
+    },
+    {
+      "note": "Weather lane already rated it Severity 1; kept out of the action table.",
+      "title": "Morning rain and snow mix is overrated",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Policy lane confirms a continuing resolution through March 19, 2027.",
+      "title": "Federal shutdown risk is overrated",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Freeze with wind or wet snow causes outages or frozen pipes in near-empty buildings; water intrusion at West Campus archives or lab freezer loss goes unnoticed. Severity 4, Low likelihood, Low confidence. Mitigation is today's break-posture item.",
+      "title": "Scenario: Dec 23 front on a weakened grid and an empty campus",
+      "verdict": "Carried as dissent"
+    }
+  ],
+  "lanes_quiet": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "lookahead": [
+    {
+      "date": "2026-12-17",
+      "dow": "Thu",
+      "loads": "Winter break begins, South 40 departures; El Monstero at The Pageant 8 PM; Taylor Avenue backfill due; MoDOT daytime lane closures on Route D and S. Brentwood",
+      "stacked": false,
+      "wx": "Rain ends by midday, breezy, low 40s; clear tonight, low 20s, refreeze risk"
+    },
+    {
+      "date": "2026-12-18",
+      "dow": "Fri",
+      "loads": "Slick-spot check before morning shift; El Monstero at The Pageant and Delmar Hall show 8 PM (minor Loop stack); SLSO at Powell; Cirque at the Fox",
+      "stacked": false,
+      "wx": "Dry, partly sunny, low 40s"
+    },
+    {
+      "date": "2026-12-19",
+      "dow": "Sat",
+      "loads": "Fox and Powell matinees and evenings; Sumers Recreation Center reduced hours",
+      "stacked": false,
+      "wx": "Dry, mostly sunny, upper 40s"
+    },
+    {
+      "date": "2026-12-20",
+      "dow": "Sun",
+      "loads": "Braggin' Rights at Enterprise Center 6:30 PM; SLU at Chaifetz 2 PM; Nutcracker at the Fox; SLSO at Powell. Four venues load I-64 and Grand from 2 PM to about 9:30 PM",
+      "stacked": true,
+      "wx": "Dry, sunny, mid 50s"
+    },
+    {
+      "date": "2026-12-21",
+      "dow": "Mon",
+      "loads": "Grades due at noon; FEMA reissued award letters to plaintiff states due about this date; MoDOT daytime lane closures resume",
+      "stacked": false,
+      "wx": "Dry, near 60, about 20 degrees above normal"
+    },
+    {
+      "date": "2026-12-22",
+      "dow": "Tue",
+      "loads": "Fox and Powell evening shows; last full day for break preparations before the front",
+      "stacked": false,
+      "wx": "Mild, low to mid 60s, dry per NWS"
+    },
+    {
+      "date": "2026-12-23",
+      "dow": "Wed",
+      "loads": "Blue Line truncation scheduled to end; Sumers closes after today (Dec 24 to Jan 1); holiday travel",
+      "stacked": false,
+      "wx": "Rain chances rise with a possible strong cold front, then sharply colder; timing uncertain"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "watch",
+      "summary": "No watches, warnings or advisories. Rain ends this morning; refreeze possible tonight. Warm through Tuesday, then a possible strong cold front about Wed Dec 23 with uncertain timing and precipitation type. Rivers low and falling; no M3.0+ quake."
+    },
+    {
+      "name": "Life safety threats",
+      "pir": 2,
+      "status": "quiet",
+      "summary": "Nothing found in Rings 1 and 2: no violent incident, WashU Alert, threat naming WashU or large demonstration. Local police and news sources were thin, so this is nothing found, not confirmed quiet. UMaine bomb threat is sector context."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "watch",
+      "summary": "Early, accelerating H1N1 flu season; Missouri activity Moderate. Danforth risk falls with break while Medical Campus demand rises over two to four weeks. Measles importation risk at the January return (44 Missouri cases, one in St. Louis County). No diversion found; local dashboards did not load."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "active",
+      "summary": "Taylor Avenue sewer repair on the Medical Campus finishing today. Missouri cyber state of emergency through Mar 31, 2027; no breach reported and no university named. MetroLink Blue Line truncated through Dec 23. No CISA emergency directive, no boil advisory, Lambert on time."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "quiet",
+      "summary": "Winter break began today; no WashU home athletics through Dec 23 and no Ring 1 event over 5,000. Braggin' Rights at Enterprise Center Sunday 6:30 PM stacks with three other downtown and Midtown venues."
+    },
+    {
+      "name": "Policy, legal and funding",
+      "pir": 6,
+      "status": "watch",
+      "summary": "No shutdown: continuing resolution through Mar 19, 2027. Dec 14 court ruling strikes FEMA preparedness-grant conditions for 25 plaintiff states; Missouri is not a plaintiff, so confirm subaward terms. Missouri transit-carry bills pre-filed. Oman Level 3 reissued Dec 11."
+    }
+  ],
+  "posture": "Normal",
+  "published_at": "2026-12-17T13:41:06Z",
+  "run_note": "Late run: the scheduled 5:52 AM run failed on a usage limit; rerun at the Emergency Manager's request, published 7:41 AM CT after the 6:45 AM target. All seven lanes reported; charter read in full.",
+  "title": "WashU EM Daily Intelligence Briefing, December 17, 2026",
+  "today_items": [
+    {
+      "action": "Confirm on-call rosters, break-housing head count, walk-through schedules for low-occupancy buildings, freezer and leak alarm call-trees, and generator fuel before staff leave.",
+      "confidence": "High",
+      "likelihood": "Occurring",
+      "owner": "Facilities, Student Affairs, EH&S, EM",
+      "pir": 5,
+      "rank": 1,
+      "severity": 2,
+      "source": "https://reslife.washu.edu/living-at-washu/for-students/academic-break-housing/",
+      "title": "Winter break posture begins (Dec 17 to Jan 8)",
+      "ttd": "Today"
+    },
+    {
+      "action": "Confirm completion and check ambulance, shuttle and delivery routing near the Taylor Avenue Building.",
+      "confidence": "High",
+      "likelihood": "Occurring",
+      "owner": "Facilities, Medical Campus Security",
+      "pir": 4,
+      "rank": 2,
+      "severity": 2,
+      "source": "https://facilities.med.wustl.edu/2026/12/12-14-12-17-medical-campus-temporary-lane-restrictions-on-taylor-avenue/",
+      "title": "Taylor Avenue sewer repair, Medical Campus; backfill due today, steel plates remain",
+      "ttd": "Today"
+    },
+    {
+      "action": "Ask the CISO today whether break monitoring covers direct-deposit and contact-detail changes and bursts of login prompts; verify downtime procedures and that alerting works without single sign-on.",
+      "confidence": "High on posture, Low on WashU targeting",
+      "likelihood": "Medium",
+      "owner": "EM with IT Security; Medical Campus Security",
+      "pir": 4,
+      "rank": 3,
+      "severity": 3,
+      "source": "https://www.kctv5.com/2026/12/15/kehoe-declares-state-emergency-defend-missouri-systems-cyberattacks/",
+      "title": "Missouri cyber state of emergency (EO 26-23, through Mar 31, 2027)",
+      "ttd": "Today"
+    },
+    {
+      "action": "Spot-check and treat shaded walks, stairs, garage ramps and elevated walkways before the Friday morning shift change.",
+      "confidence": "Medium",
+      "likelihood": "Low",
+      "owner": "Facilities; EM monitors",
+      "pir": 1,
+      "rank": 4,
+      "severity": 2,
+      "source": "https://eldoradoweather.com/forecast/united%20states/Missouri/Affton/forecast-discussion.php",
+      "title": "Refreeze tonight into Friday commute (lows low to mid 20s)",
+      "ttd": "Today"
+    },
+    {
+      "action": "Confirm bomb-threat and hoax-call procedures and WashU Alert templates are ready; watch for an all-clear or a multi-campus pattern.",
+      "confidence": "Medium",
+      "likelihood": "Low",
+      "owner": "WUPD, EM",
+      "pir": 2,
+      "rank": 5,
+      "severity": 2,
+      "source": "https://www.centralmaine.com/2026/12/17/bomb-threat-reported-at-umaine-2/",
+      "title": "University of Maine bomb threat; campus closed, no all-clear as of 6:54 AM CT; no WashU link",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "Winter break posture begins: confirm on-call rosters, break-housing head count, low-occupancy building walk-throughs, freezer and leak alarm call-trees and generator fuel before staff leave.",
+  "unreachable": [
+    "NWS alert feed, SPC and WPC outlooks, AirNow, NOAA river forecasts",
+    "WUPD crime alerts and emergency.washu.edu announcements (stale copies)",
+    "SLMPD, Clayton, University City and County police releases; KSDK and FOX 2",
+    "St. Louis City flu reports, Missouri DHSS dashboard, County health, wastewater",
+    "CISA KEV catalog, Ameren and Spire outage maps, Missouri American Water, vendor status pages",
+    "happenings.wustl.edu",
+    "Missouri bill lists, SEMA, Federal Register"
+  ]
+}

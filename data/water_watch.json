@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "7:45 AM CT 12/14 four-lane run: nothing new. City outage table refreshed 7:30 AM 12/14: 4 rows (Reber/Hampton, Howard/N 20th, N Kingshighway/Penrose-Shreve, Madison/N 20th), all tracked and in Ring 2; no S Taylor row. Lane 1 says the 600 S Taylor work order is not on the table. Lane 3 says it is still on the maintenance table with no status. Restoration not confirmed. MAW probes 148621-148625 and 148630: PA or blank. 148593 relabeled Belridge; Ladue 148448 dropped from list (monitoring). MAW alert list copy is from 1:33 AM CT (cached). WashU EM: winter weather advisory extended to 6 PM 12/14 (1-3 in. snow). WashU Facilities pages loaded (cached): no water notices; chilled-water items still without closeout. News, U City, KFVS (MO none), MO DNR, social: nothing new; stale Jan 2026 stories rejected. Not reached: MSD, Kirkwood, Clayton/Ladue/Richmond Heights municipal pages, BJC/Cortex feeds; Reddit blocked.",
-    "open_count": 602,
-    "run_at": "2026-12-14T13:45:00Z",
-    "top_incident": "Ring 1: MAW Kingsland Ave U City main break 148555 still shows repairs underway ~35 hr after a 9 PM 12/12 start (6-8 hr estimate), no completion notice; U City leak investigation 148607 active to 12/15. City Water 600 S Taylor (Medical Campus edge) work order unresolved. Impact possible. No boil order in St. Louis City or County."
+    "note": "7:45 AM CT 12/17 four-lane run (first since 12/15 5:45 AM). Cold-snap MAW break cluster 12/15-16 across County (Ladue 148857, U City Wilner Dr, Brentwood, Eureka, Creve Coeur, Chesterfield, Ballwin, Bellefontaine Nbrs, Country Club Hills, Florissant, Berkeley); no boil advisories. City outages page (7:30 AM 12/17): new Gravois/Pennsylvania and Pennsylvania/Pestalozzi outages (past ETR); Reber/Hampton and N Kingshighway/Penrose dropped (monitoring); Howard/N 20th still listed. All U City MAW alerts 148552/148555/148605/148607/148720 dropped (monitoring). Lakeside WD IL lifted 12/15 (4 duplicate records resolved). Code Blue Level 2 12/16-12/19 keeps break risk elevated. Unverified: undated FOX 2 story of a 20-inch N Hanley Rd break in Clayton, likely old. Not reached: MSD, MO DNR, Kirkwood, BJC, Cortex, MoDOT, social feeds (no indexed posts).",
+    "open_count": 608,
+    "run_at": "2026-12-17T13:45:00Z",
+    "top_incident": "Medical Campus Taylor Ave (Scott-McKinley): MSD sewer repair began 12/16, expected done today 12/17; lane restrictions/possible full closure near TAB, steel plates after. New Ring 1: MAW main break on Wilner Dr, University City (KMOV 12/16), unplaced, likely already repaired. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -515,18 +515,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 2:45 PM CT 12/11 (Lane 1 only, ID probe): emergency repairs from 2:00 PM 12/11, ~5 hr estimate (~7 PM); boil order once service is restored, lifted by later notice. ~15-18 mi E of Medical Campus; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "assessment": "Updated 3:45 PM CT 12/14 (Lane 1, ID probe): IAW alert 148666 posts a Belleville boil order lift (no street). Several Belleville events are open, so the lift cannot be tied with certainty; most likely this newest boil-order event (148433). Moved to monitoring, not resolved. ~15-18 mi E; no WashU asset; impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-11T20:45:00Z",
       "id": "ilaw-belleville-alert148433-20261211",
-      "last_updated": "2026-12-11T20:45:00Z",
+      "last_updated": "2026-12-14T21:45:00Z",
       "location": "Belleville, IL (St. Clair County, Metro East; streets not published)",
       "ring": 3,
       "single_source": true,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/148433"
+        "https://alertsdetail.awapps.com/alert/148433",
+        "https://alertsdetail.awapps.com/alert/148666"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Illinois American Water emergency repairs with boil order on restoration, Belleville, IL (alert 148433)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
@@ -2095,18 +2096,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 7:45 PM CT 12/10 (Lane 2 only): KFVS Heartland boil list (modified 12/10) shows a boil order issued Thu 12/10; no lift listed. ~90-100+ mi SE; separate system; no WashU asset. Impact none. Resolve when lift reported. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 7:45 AM CT 12/17 (Lane 2): KFVS Heartland boil list (updated 9:45 AM CST 12/15) shows the Lakeside WD Blackhawk Dr boil order lifted 12/15. Ring 3; no WashU asset. Owner: Emergency Management (closed).",
       "confidence": "Low",
       "first_seen": "2026-12-11T01:45:00Z",
       "id": "lakeside-jacksoncountyil-blackhawkdr-20261210",
-      "last_updated": "2026-12-11T01:45:00Z",
+      "last_updated": "2026-12-17T13:45:00Z",
       "location": "Blackhawk Dr west of Keokuk Dr, Jackson County, IL (town not named; listed as Blakhawk)",
       "ring": 3,
       "single_source": true,
       "sources": [
         "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
       ],
-      "status": "open",
+      "status": "resolved",
       "title": "Lakeside Water District boil order, Blackhawk Dr west of Keokuk Dr (Jackson County, IL)",
       "utility": "Lakeside Water District (IL)",
       "washu_impact": "none"
@@ -2131,54 +2132,54 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 11:45 PM CT 12/11 (Lane 2 only): KFVS Heartland boil list (modified 3:08 PM CT 12/10) shows a boil order issued Thu 12/10; no restoration time. ~100+ mi S; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 7:45 AM CT 12/17 (Lane 2): KFVS Heartland boil list (updated 9:45 AM CST 12/15) shows the Lakeside WD Blackhawk Dr boil order lifted 12/15 (duplicate record). Ring 3; no WashU asset. Owner: Emergency Management (closed).",
       "confidence": "Low",
       "first_seen": "2026-12-12T05:45:00Z",
       "id": "lakesidewd-jacksoncounty-blakhawkdr-20261210",
-      "last_updated": "2026-12-12T05:45:00Z",
+      "last_updated": "2026-12-17T13:45:00Z",
       "location": "Blakhawk Dr west of Keokuk Dr (spelling as printed by KFVS), Jackson County, IL",
       "ring": 3,
       "single_source": true,
       "sources": [
         "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
       ],
-      "status": "open",
+      "status": "resolved",
       "title": "Lakeside Water District boil order, Blakhawk Dr west of Keokuk Dr (as printed)",
       "utility": "Lakeside Water District (IL)",
       "washu_impact": "none"
     },
     {
       "affected_assets": [],
-      "assessment": "New 10:45 AM CT 12/10 (Lane 2 only): KFVS Heartland boil list (modified 16:02 UTC 12/10) shows a boil order issued 12/10 for all customers on Blackhawk Dr west of Keokuk Dr; no lift time. ~90+ mi SE; separate system; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 7:45 AM CT 12/17 (Lane 2): KFVS Heartland boil list (updated 9:45 AM CST 12/15) shows the Lakeside WD Blackhawk Dr boil order lifted 12/15 (duplicate record). Ring 3; no WashU asset. Owner: Emergency Management (closed).",
       "confidence": "Low",
       "first_seen": "2026-12-10T16:45:00Z",
       "id": "lakesidewd-jacksoncountyil-blackhawkdr-20261210",
-      "last_updated": "2026-12-10T16:45:00Z",
+      "last_updated": "2026-12-17T13:45:00Z",
       "location": "Blackhawk Dr west of Keokuk Dr, Jackson County, IL (as listed on KFVS)",
       "ring": 3,
       "single_source": true,
       "sources": [
         "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
       ],
-      "status": "open",
+      "status": "resolved",
       "title": "Lakeside Water District boil order, Blackhawk Dr west of Keokuk Dr (Jackson County, IL)",
       "utility": "Lakeside Water District (IL)",
       "washu_impact": "none"
     },
     {
       "affected_assets": [],
-      "assessment": "New 7:45 AM CT 12/12 (Lane 2 only): KFVS Heartland boil list (modified 3:08 PM CT 12/10) shows a boil order issued Thu 12/10, no lift posted. ~90+ mi SE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 7:45 AM CT 12/17 (Lane 2): KFVS Heartland boil list (updated 9:45 AM CST 12/15) shows the Lakeside WD Blackhawk Dr boil order lifted 12/15 (duplicate record). Ring 3; no WashU asset. Owner: Emergency Management (closed).",
       "confidence": "Low",
       "first_seen": "2026-12-12T13:45:00Z",
       "id": "lakesidewd-jacksoncountyil-blakhawkdr-20261210",
-      "last_updated": "2026-12-12T13:45:00Z",
+      "last_updated": "2026-12-17T13:45:00Z",
       "location": "Customers on Blakhawk Dr (spelling as listed) west of Keokuk Dr, Jackson County, IL",
       "ring": 3,
       "single_source": true,
       "sources": [
         "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
       ],
-      "status": "open",
+      "status": "resolved",
       "title": "Lakeside Water District boil order, Blakhawk Dr west of Keokuk Dr, Jackson County, IL",
       "utility": "Lakeside Water District (IL)",
       "washu_impact": "none"
@@ -3036,6 +3037,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Brentwood — emergency repairs (alert 146345)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 7:45 AM CT 12/17 (Lanes 2 and 4, same KMOV story 12/16): Brentwood named as affected by overnight breaks; no streets, times or boil advisory; no Brentwood alert seen on the MAW list by Lane 1. Brentwood adjoins Richmond Heights near South Campus/Clayton Rd but no location to place it. Impact none on current information. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-17T13:45:00Z",
+      "id": "maw-brentwood-unlocated-20261216",
+      "last_updated": "2026-12-17T13:45:00Z",
+      "location": "Brentwood, MO (St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.firstalert4.com/2026/12/16/st-louis-area-affected-by-water-main-issues/"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break(s), Brentwood (cold-snap cluster, 12/16)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -3967,6 +3986,24 @@
       "status": "open",
       "title": "American Water service investigation, Eureka — possible low/no pressure (alert 146594)",
       "utility": "Missouri American Water (state not printed; likely)",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 7:45 AM CT 12/17 (Lanes 2 and 4, same KMOV story 12/16): overnight cold-snap breaks; no times or boil advisory. A few miles from Tyson Research Center, which is on its own well. Impact none; possible road-access effects only. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-17T13:45:00Z",
+      "id": "maw-eureka-multistreet-20261216",
+      "last_updated": "2026-12-17T13:45:00Z",
+      "location": "Eureka, MO: E 3rd St, Hickory Hill, Wild Hawk Dr, Forest Run Dr (St. Louis County)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.firstalert4.com/2026/12/16/st-louis-area-affected-by-water-main-issues/"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main breaks, Eureka (E 3rd St, Hickory Hill, Wild Hawk Dr, Forest Run Dr), 12/16",
+      "utility": "Missouri American Water",
       "washu_impact": "none"
     },
     {
@@ -5268,6 +5305,43 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 2:45 PM CT 12/14 (Lane 4 opened the alert via the MAW list cross-check): main break emergency repairs from 9:00 AM 12/14, ~6 hr estimate (~3 PM); low pressure, discoloration or no water possible; no boil advisory. Third Hazelwood event today, separate from 148619/148620. ~10+ mi N of North Campus and Danforth; separate pressure zone from WashU assets. Impact none. Resolve when dropped or completion posted. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-14T20:45:00Z",
+      "id": "maw-hazelwood-alert148662-20261214",
+      "last_updated": "2026-12-14T20:45:00Z",
+      "location": "Hazelwood, MO (north St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148662",
+        "https://www.amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Hazelwood (alert 148662)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 3:45 PM CT 12/14 (Lane 1 only, ID probe): main break, emergency repairs from 2:45 PM 12/14, ~6 hr estimate (~8:45 PM); no streets, no boil advisory. Second Hazelwood alert today after 148662 (9 AM); may be a new break or a re-post. North County, 10+ mi from Danforth; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-14T21:45:00Z",
+      "id": "maw-hazelwood-alert148688-20261214",
+      "last_updated": "2026-12-14T21:45:00Z",
+      "location": "Hazelwood, MO (North St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148688"
+      ],
+      "status": "open",
+      "title": "Missouri American Water emergency main break repairs, Hazelwood (alert 148688)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Resolved 10:40 AM CT 10/22: alert 142176 no longer appears on the MAW active alerts index (Lane 1) and its detail URL returns only the generic welcome page, after showing an empty shell since 10/21 morning. Treated as repair complete / alert expired per utility index. No street ever published, no boil advisory. Hazelwood is north St. Louis County, roughly 15 mi from Danforth and the Medical Campus; no WashU asset; impact none.",
       "confidence": "Medium",
       "first_seen": "2026-10-21T00:40:00Z",
@@ -6031,6 +6105,25 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break emergency repairs, Ladue (alert 148541)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 7:45 AM CT 12/17 (Lanes 1, 2, 4): MAW alert 148857 emergency repairs from 8:15 AM 12/16, ~8 hr; KMOV lists multiple Ladue streets, McKnight Rd repair finished ~5:30 AM 12/16. No boil advisory. ~2-4 mi W of Danforth/West Campus; separate distribution area. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-17T13:45:00Z",
+      "id": "maw-ladue-alert148857-20261216",
+      "last_updated": "2026-12-17T13:45:00Z",
+      "location": "Ladue, MO: S McKnight Rd, Lindworth Dr, Meadow Acres Ln, Upper Barnes Rd, Barnes Rd, Deer Creek Woods Dr, York Hills Dr, Whitehall Ct (per KMOV)",
+      "ring": 2,
+      "single_source": false,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148857",
+        "https://www.firstalert4.com/2026/12/16/st-louis-area-affected-by-water-main-issues/"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main breaks, Ladue (S McKnight Rd and others), 12/16 (alert 148857)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -8220,6 +8313,28 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 7:45 AM CT 12/17 (Lanes 1, 2, 4): MAW list shows 12/16 emergency repairs in Chesterfield 148855, Ballwin 148856, Bellefontaine Neighbors 148858 (plus planned work 148906 through 12/17), Country Club Hills 148859, Florissant 148902, Berkeley 148907 (through 12/17); unlocated County break 148848 from 8:30 PM 12/15 and investigations 148846/148843 (no location; 148843 cannot be ruled out of Ring 1, expired 12/16). KMOV adds Creve Coeur and Chesterfield streets. No boil advisories. All outside WashU-serving mains as far as known. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-17T13:45:00Z",
+      "id": "maw-stlouiscounty-cluster-20261216",
+      "last_updated": "2026-12-17T13:45:00Z",
+      "location": "Creve Coeur (Casa Grande, Cresta Verde, Villa Dorado Drs); Chesterfield near Beaver Creek/Kennebec Rds; Ballwin (Wind Mill Dr); Bellefontaine Neighbors; Country Club Hills; Florissant; Berkeley; one unlocated 'St. Louis County' break",
+      "ring": 2,
+      "single_source": false,
+      "sources": [
+        "https://www.amwater.com/moaw/alerts",
+        "https://alertsdetail.awapps.com/alert/148848",
+        "https://alertsdetail.awapps.com/alert/148846",
+        "https://alertsdetail.awapps.com/alert/148843",
+        "https://www.firstalert4.com/2026/12/16/st-louis-area-affected-by-water-main-issues/"
+      ],
+      "status": "open",
+      "title": "Missouri American Water cold-snap main break cluster, St. Louis County, 12/15-16 (Creve Coeur, Chesterfield, Ballwin, Bellefontaine Neighbors, Country Club Hills, Florissant, Berkeley)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Grouped record for 10/24 MAW alerts (Lanes 1-4): main breaks Northwoods 142663, St. John 142676, Webster Groves 142652, unspecified County 142653 and 142658; investigations 142655, 142679, 142682. 5:40 PM CT 10/26 (Lane 1): 142658 has now also dropped off the MAW index, joining 142652, 142653 and 142655; the index is capped and no completion text is published, so none is treated as resolved yet; 142663, 142676, 142679, 142682 still listed. No streets. Webster Groves (~4-5 mi S of Danforth) is the nearest; no WashU asset; no Ring 1 corridor. Impact none. No boil advisory. No news or social corroboration. Monitor; resolve when all drop from the MAW index. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-10-24T13:00:00Z",
@@ -10068,18 +10183,18 @@
         "North Campus",
         "Danforth Campus (U City edge)"
       ],
-      "assessment": "New 6:45 PM CT 12/13 (Lane 1 only, ID probe): another U City service investigation, no streets, times or boil advisory. Possibly a re-post of 148552 tied to Kingsland Ave 148555. U City borders Danforth, North Campus and the Delmar Loop. Impact possible (low). Action: Facilities note any low-pressure or discoloration reports at Loop properties and North Campus. Owner: Facilities.",
+      "assessment": "Updated 7:45 AM CT 12/17 (Lane 1): alert 148605 no longer on the MAW active alert list; probably closed, not confirmed, so moved to monitoring. Impact possible (low). Owner: Facilities.",
       "confidence": "Low",
       "first_seen": "2026-12-14T00:45:00Z",
       "id": "maw-universitycity-alert148605-20261213",
-      "last_updated": "2026-12-14T00:45:00Z",
+      "last_updated": "2026-12-17T13:45:00Z",
       "location": "University City, MO (St. Louis County; streets and start time not published; may duplicate investigation 148552 / Kingsland Ave break 148555, not confirmed)",
       "ring": 1,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/148605"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water service investigation, University City (alert 148605)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
@@ -10090,21 +10205,39 @@
         "Delmar Loop properties",
         "Danforth Campus (University City edge)"
       ],
-      "assessment": "New 9:45 PM CT 12/13 (Lane 1 only, ID probe): leak investigation, some customers may have low or no pressure; no streets, times or boil advisory. Third U City investigation in ~36 hr while Kingsland Ave 148555 still shows no completion; overnight freeze (Winter Weather Advisory to 6 PM 12/14) raises break risk. U City borders Danforth, North Campus and the Delmar Loop. Impact possible (low). Action: Facilities note any low-pressure or discoloration reports at North Campus and Loop properties. Owner: Facilities.",
+      "assessment": "Updated 7:45 AM CT 12/17 (Lane 1): alert 148607 no longer on the MAW active alert list; probably closed, not confirmed, so moved to monitoring. Impact possible (low). Owner: Facilities.",
       "confidence": "Low",
       "first_seen": "2026-12-14T03:45:00Z",
       "id": "maw-universitycity-alert148607-20261213",
-      "last_updated": "2026-12-14T03:45:00Z",
+      "last_updated": "2026-12-17T13:45:00Z",
       "location": "University City, MO (St. Louis County; streets and start time not published; may relate to Kingsland Ave break 148555 or investigations 148552/148605, not confirmed)",
       "ring": 1,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/148607"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water leak investigation, University City (alert 148607)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "Updated 7:45 AM CT 12/17 (Lane 1): alert 148720 no longer on the MAW active alert list; probably complete, not confirmed, so moved to monitoring. Impact none. Owner: Emergency Management (track) / Facilities.",
+      "confidence": "Low",
+      "first_seen": "2026-12-15T08:45:00Z",
+      "id": "maw-universitycity-alert148720-20261215",
+      "last_updated": "2026-12-17T13:45:00Z",
+      "location": "University City, MO (St. Louis County; no street, cross street or times published; may be follow-up to Kingsland Ave 148555 or 148607, unconfirmed)",
+      "ring": 1,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148720"
+      ],
+      "status": "monitoring",
+      "title": "Missouri American Water scheduled repairs (main break or leak), University City (alert 148720)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
     },
     {
       "affected_assets": [
@@ -10178,18 +10311,18 @@
         "North Campus",
         "Danforth Campus (U City edge)"
       ],
-      "assessment": "New 3:45 AM CT 12/13 (Lane 1; page re-opened by supervisor): investigation of possible service issue, some customers may have low or no pressure; no street, times or boil advisory. Likely the same event as Kingsland Ave 148555. Impact possible (low). Owner: Facilities.",
+      "assessment": "Updated 7:45 AM CT 12/17 (Lane 1): alert 148552 no longer on the MAW active alert list; probably closed, not confirmed, so moved to monitoring. Impact possible (low). Owner: Facilities.",
       "confidence": "Low",
       "first_seen": "2026-12-13T09:45:00Z",
       "id": "maw-universitycity-investigation-20261212",
-      "last_updated": "2026-12-13T09:45:00Z",
+      "last_updated": "2026-12-17T13:45:00Z",
       "location": "University City, MO (St. Louis County; street not published; likely tied to Kingsland Ave break 148555, not confirmed)",
       "ring": 1,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/148552"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water service investigation, University City — possible low/no pressure (alert 148552)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
@@ -10200,11 +10333,11 @@
         "North Campus",
         "Danforth Campus (U City edge)"
       ],
-      "assessment": "Updated 7:45 AM CT 12/14 (Lane 1 re-opened alert 148555; Lanes 2 and 4 saw it on MAW list copy 1:33 AM CT): still reads emergency repairs underway, Last Updated blank, no completion notice, ~35 hr after 9:00 PM 12/12 start against a 6-8 hr estimate; list shows expiry 12/13. No boil advisory (MAW boil page none; MO DNR none in St. Louis City/County). No U City, news, social or WashU Facilities notice. Kingsland Ave lies ~1 mi from Danforth/North Campus/Delmar Loop. Impact possible (low). Owner: Facilities (confirm normal pressure at North Campus and Loop properties if any report); EM track.",
+      "assessment": "Updated 7:45 AM CT 12/17 (Lane 1): alert 148555 no longer on the MAW Missouri active alert list (7:30 AM 12/17); no U City alert listed. Probably complete, not confirmed, so moved to monitoring. Note new KMOV-reported U City break on Wilner Dr 12/16 tracked separately. Impact possible (low). Owner: Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-12-13T09:45:00Z",
       "id": "maw-universitycity-kingslandave-20261212",
-      "last_updated": "2026-12-14T13:45:00Z",
+      "last_updated": "2026-12-17T13:45:00Z",
       "location": "Kingsland Ave, University City, MO (St. Louis County; block and cross street not published)",
       "ring": 1,
       "single_source": true,
@@ -10212,7 +10345,7 @@
         "https://alertsdetail.awapps.com/alert/148555",
         "https://www.amwater.com/moaw/alerts"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water urgent main break repair, Kingsland Ave, University City (alert 148555)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
@@ -10456,6 +10589,28 @@
       ],
       "status": "monitoring",
       "title": "Missouri American Water main break, University City — emergency repairs (alert 146193)",
+      "utility": "Missouri American Water",
+      "washu_impact": "possible"
+    },
+    {
+      "affected_assets": [
+        "North Campus",
+        "Delmar Loop properties",
+        "Danforth Campus (U City edge)"
+      ],
+      "assessment": "New 7:45 AM CT 12/17 (Lanes 2 and 4, both from the same KMOV/First Alert 4 story posted 5:45 AM 12/16): Wilner Dr named among overnight 12/15-16 cold-snap MAW main breaks; no start time, restoration estimate or boil advisory. Lane 1 found no U City alert on the current MAW list (7:30 AM 12/17), so likely already repaired. U City borders Danforth, North Campus and the Delmar Loop; exact location not placed. Impact possible (low). Action: Facilities note any low-pressure or discoloration reports at North Campus and Loop properties; EM confirm location on MAW map. Owner: Facilities / Emergency Management.",
+      "confidence": "Low",
+      "first_seen": "2026-12-17T13:45:00Z",
+      "id": "maw-universitycity-wilnerdr-20261216",
+      "last_updated": "2026-12-17T13:45:00Z",
+      "location": "Wilner Dr, University City, MO (St. Louis County; block and cross street not published; not yet placed relative to campus)",
+      "ring": 1,
+      "single_source": true,
+      "sources": [
+        "https://www.firstalert4.com/2026/12/16/st-louis-area-affected-by-water-main-issues/"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Wilner Dr, University City (cold-snap cluster, 12/16)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
     },
@@ -12342,6 +12497,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 7:45 AM CT 12/17 (Lane 1): City outages page (updated 7:30 AM 12/17) lists out of service since 1:53 PM 12/16; listed restoration 11:53 PM 12/16 has passed but item still posted. ~4-5 mi SE of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-17T13:45:00Z",
+      "id": "stlwater-stlouiscity-gravois-pennsylvania-20261216",
+      "last_updated": "2026-12-17T13:45:00Z",
+      "location": "Gravois Ave between Pennsylvania Ave and Oregon Ave, south St. Louis City",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division outage, Gravois Ave between Pennsylvania Ave and Oregon Ave",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Resolved 4:35 AM CT 11/20 (Lane 1): no longer listed on the City Water outage/repair table stamped 4:30 AM 11/20, which now shows only 7 rows; treated as restored per utility page (restoration not explicitly stated). No City boil advisory posted. Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-11-16T16:40:00Z",
@@ -12791,18 +12964,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 8:45 AM CT 12/13 (Lanes 1, 3, 4; stlwater.com outages updated 8:30 AM): Madison St (N 19th-20th) still listed, out since 11:05 AM 12/7, no ETR; no boil advisory. Ring 2, ~3.5-4 mi ENE of Medical Campus. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:45 AM CT 12/14 (Lanes 1, 2, 4; stlwater.com outages updated 11:30 AM): Madison St (N 19th-20th) no longer in the current-outage table; related main-repair work order at 1724 N 20th St (12/11) still listed with no status. Restoration likely but not confirmed by the City, so moved to monitoring, not resolved. No boil advisory. Ring 2, ~3.5-4 mi ENE of Medical Campus. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-07T17:45:00Z",
       "id": "stlwater-stlouiscity-madison-n20th-20261207",
-      "last_updated": "2026-12-13T14:45:00Z",
+      "last_updated": "2026-12-14T17:45:00Z",
       "location": "Madison St between N 19th St and N 20th St, St. Louis City (Old North / St. Louis Place)",
       "ring": 2,
-      "single_source": true,
+      "single_source": false,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division water service outage, Madison St between N 19th St and N 20th St",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -13244,11 +13417,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 8:45 AM CT 12/13 (Lanes 1, 3, 4; stlwater.com outages updated 8:30 AM): still listed, out since 9:09 AM 12/9, ETR 9:09 PM 12/9 unrevised (~3.5 days overdue); no boil advisory. Ring 2, ~3 mi N of Medical Campus; not the campus stretch of Kingshighway. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 7:45 AM CT 12/17 (Lane 1): no longer listed on the City outages page (updated 7:30 AM 12/17); restoration not explicitly confirmed, so moved to monitoring, not resolved. North City, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-09T16:45:00Z",
       "id": "stlwater-stlouiscity-nkingshighway-penrose-20261209",
-      "last_updated": "2026-12-13T14:45:00Z",
+      "last_updated": "2026-12-17T13:45:00Z",
       "location": "N Kingshighway Blvd between Penrose St and Shreve Ave, St. Louis City",
       "ring": 2,
       "single_source": false,
@@ -13256,7 +13429,7 @@
         "https://www.stlwater.com/outages.php",
         "https://www.stlwater.com/outages/"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division water service outage, N Kingshighway Blvd between Penrose St and Shreve Ave (north City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -13448,6 +13621,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 7:45 AM CT 12/17 (Lane 1): City outages page (updated 7:30 AM 12/17) lists out of service since 10:49 AM 12/16; listed restoration 11:49 PM 12/16 has passed but item still posted. ~4 mi SE of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-17T13:45:00Z",
+      "id": "stlwater-stlouiscity-pennsylvania-pestalozzi-20261216",
+      "last_updated": "2026-12-17T13:45:00Z",
+      "location": "Pennsylvania Ave between Grand Blvd and Pestalozzi St, south St. Louis City",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division outage, Pennsylvania Ave between Grand and Pestalozzi St",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Resolved 4:35 AM CT 11/20 (Lane 1): no longer listed on the City Water outage/repair table stamped 4:30 AM 11/20, which now shows only 7 rows; treated as restored per utility page (restoration not explicitly stated). No City boil advisory posted. Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Low",
       "first_seen": "2026-11-13T20:40:00Z",
@@ -13576,18 +13767,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 7:45 AM CT 12/14 (Lanes 1 and 3; stlwater.com outages refreshed 7:30 AM 12/14): still listed, out since 1:43 AM 12/12, 5:43 PM 12/12 ETR long passed with no new ETR; no boil advisory. SW City, ~2.5 mi S of Forest Park/Danforth; Ring 2. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 7:45 AM CT 12/17 (Lane 1): no longer listed on the City outages page (updated 7:30 AM 12/17); restoration not explicitly confirmed, so moved to monitoring, not resolved. Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-12T08:45:00Z",
       "id": "stlwater-stlouiscity-reber-hampton-20261212",
-      "last_updated": "2026-12-14T13:45:00Z",
+      "last_updated": "2026-12-17T13:45:00Z",
       "location": "Reber Pl between Hampton Ave and 59th St, St. Louis City (The Hill / Clifton Heights area)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division water service outage, Reber Pl between Hampton Ave and 59th St",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -13980,26 +14171,22 @@
       "affected_assets": [
         "Medical Campus"
       ],
-      "assessment": "Updated 6:45 PM CT 12/13 (Lanes 1, 3 and 4, stlwater.com/outages.php updated 6:30 PM): S Taylor (Scott-McKinley) still absent from the outage table; 600 S Taylor main-repair work order (8:23 PM 12/12) still listed with no status. Restoration likely but not confirmed; stays in monitoring. No City boil advisory; no WashU Alert, WUSM Facilities or BJC water notice. Action: Medical Campus Ops/Facilities confirm water at 600 and 620 S Taylor and 4522 McKinley; flush lines and check lab/vivarium water before Monday's winter weather. Owner: Medical Campus Ops / Facilities.",
-      "confidence": "Medium",
+      "assessment": "Updated 7:45 AM CT 12/17 (Lane 3; WUSM Facilities notice updated 12/16): MSD began the sewer repair a day early, 7 AM Wed 12/16; sewer repair and City backfill expected complete today Thu 12/17. Lane restrictions continue near the Taylor Avenue Building with possible intermittent full closure; traffic control on site. Steel plates and lane restrictions likely remain until resurfacing (no date set). Water service restored since 12/13; no boil notice. City outages page (7:30 AM 12/17) still lists the 600 S Taylor work order without status. Action: Medical Campus Ops/Facilities expect Taylor restrictions today and plated lanes afterward (deliveries, shuttles, TAB access); notice contact Ryan Waddington. Owner: Medical Campus Ops / Facilities.",
+      "confidence": "High",
       "first_seen": "2026-12-13T02:45:00Z",
       "id": "stlwater-stlouiscity-taylor-scott-20261212",
-      "last_updated": "2026-12-14T00:45:00Z",
+      "last_updated": "2026-12-17T13:45:00Z",
       "location": "S Taylor Ave between Scott Ave and McKinley Ave, Central West End / Forest Park Southeast, St. Louis City",
       "ring": 1,
       "single_source": false,
       "sources": [
         "https://www.stlwater.com/outages.php",
-        "https://www.stlouis-mo.gov/government/departments/public-utilities/water/news/index.cfm",
-        "https://emergency.washu.edu/",
-        "https://emergency.washu.edu/?p=23396",
-        "https://facilities.med.wustl.edu/category/outages/",
-        "https://universityservices.washu.edu/washu-medical-campus-building-information/"
+        "https://facilities.med.wustl.edu/2026/12/12-14-12-17-medical-campus-temporary-lane-restrictions-on-taylor-avenue/"
       ],
       "status": "monitoring",
       "title": "City Water Division outage, S Taylor Ave between Scott Ave and McKinley Ave (Medical Campus edge)",
       "utility": "City of St. Louis Water Division",
-      "washu_impact": "possible"
+      "washu_impact": "confirmed"
     },
     {
       "affected_assets": [],
