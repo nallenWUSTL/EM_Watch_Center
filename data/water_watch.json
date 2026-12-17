@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "12:45 PM CT 12/17 four-lane run: no new or changed incidents. City outages page (updated 12:30 PM) still lists Mitchell/McCausland (ETR 2:38 PM), N 20th/Mullanphy and N 20th/Howard (ETR ~3:16-3:18 PM), plus overdue Gravois/Pennsylvania, Pennsylvania/Pestalozzi and stale Howard St 12/11 rows; Reber Pl, N Kingshighway and the Taylor outage row remain off the table (left at monitoring, no lift confirmed). MAW: no St. Louis-area alerts after 12/16; IDs 148921-148980 probed are Pennsylvania; Berkeley 148907 already in the cold-snap cluster; only MO boil advisories are St. Joseph. Richmond Heights Nextdoor post still unresolved (only a 2010 MO match). Not reached: MSD, MO DNR, Kirkwood, BJC, Cortex/Loop, MoDOT; several lanes saw ~7:30 AM cached copies.",
+    "note": "1:45 PM CT 12/17 four-lane run: no new or changed incidents. Lane 1 live City outages page (updated 1:30 PM) lists Mitchell/McCausland (ETR 2:38 PM), N 20th Howard-Mullanphy (ETR 3:18 PM), Mullanphy 20th-22nd (ETR 3:16 PM), plus overdue Gravois/Pennsylvania, Pennsylvania/Pestalozzi and stale Howard St 12/11 rows; Reber Pl, N Kingshighway and Madison St remain off the list (left at monitoring, no lift confirmed). City Water news: Code Blue Level 2 12/16-12/19, no advisories. MAW (cached ~7:30 AM): no St. Louis-area alerts after 12/16; only MO boil advisories St. Joseph. Richmond Heights PD Nextdoor 'Water Main Break' post blocked, undated, still unresolved. Undated KSDK 'precautionary boil advisory lifted' headline could not be opened. Not reached: MSD, MO DNR, Kirkwood, KFVS, BJC, Cortex/Loop, MoDOT; lanes 2-4 saw ~7:30 AM cached copies.",
     "open_count": 609,
-    "run_at": "2026-12-17T18:45:00Z",
-    "top_incident": "Medical Campus Taylor Ave (Scott-McKinley): water restored since 12/13; MSD sewer repair and backfill due to finish today 12/17 but not yet confirmed (WUSM Facilities notice still last updated 12/16). City outages page (12:30 PM) lists 600 S Taylor only as a main-repair work order. Lane restrictions and steel plates until resurfacing. No boil order in St. Louis City or County."
+    "run_at": "2026-12-17T19:45:00Z",
+    "top_incident": "Medical Campus Taylor Ave (Scott-McKinley): water restored since 12/13; MSD sewer repair and backfill due to finish today 12/17, completion not yet confirmed (WUSM Facilities notice still last updated 12/16). City outages page (1:30 PM) lists 600 S Taylor only as a repair work order, not an active outage. Lane restrictions and steel plates until resurfacing. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
