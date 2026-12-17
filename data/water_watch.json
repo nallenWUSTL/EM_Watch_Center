@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "10:45 AM CT 12/17 four-lane run: no new incidents in Rings 1-2. City outage page (10:30 AM): Reber Pl and N Kingshighway Penrose-Shreve dropped from active list (unconfirmed restoration, kept monitoring); Carr Square rows unchanged (ETR ~3:16-3:18 PM); Gravois/Pennsylvania and Pennsylvania/Pestalozzi still listed past ETR. Work orders only (no outage) at Burd Ave & Minerva and 5529 Era Ave, North City, not tracked. MAW: alert IDs 148908-148920 all out of state; no new St. Louis County alerts; only MO boil advisories are St. Joseph. Not reached: MSD, MO DNR, Kirkwood, municipal pages beyond U City; social platforms returned nothing current; several lanes saw ~7:30 AM cached copies.",
-    "open_count": 608,
-    "run_at": "2026-12-17T16:45:00Z",
-    "top_incident": "Medical Campus Taylor Ave (Scott-McKinley): water restored since 12/13; MSD sewer repair and backfill due to finish today 12/17; WUSM Facilities notice (updated 12/16) not yet revised to confirm completion; lane restrictions near TAB and steel plates until resurfacing. No boil order in St. Louis City or County."
+    "note": "11:45 AM CT 12/17 four-lane run: one new City outage, Mitchell Ave at McCausland (Dogtown, out since 10:38 AM, ETR 2:38 PM; borderline Ring 1, no WashU asset). City list (11:30 AM) otherwise unchanged: Carr Square N 20th/Mullanphy (ETR ~3:16-3:18 PM), Gravois/Pennsylvania and Pennsylvania/Pestalozzi past ETR, stale Howard St 12/11 row. MAW: no new St. Louis County alerts (IDs above 148920 out of state or blank); cold-snap cluster already tracked; only MO boil advisories are St. Joseph. Not reached: MSD, MO DNR, Kirkwood, BJC/Cortex/Loop/MoDOT; Richmond Heights PD Nextdoor 'water main break' post blocked (date and location unknown). Several lanes saw ~7:30 AM cached copies.",
+    "open_count": 609,
+    "run_at": "2026-12-17T17:45:00Z",
+    "top_incident": "Medical Campus Taylor Ave (Scott-McKinley): water restored since 12/13; MSD sewer repair and backfill due to finish today 12/17; WUSM Facilities notice (last updated 12/16) not yet revised to confirm completion; City outages page now lists 600 S Taylor only as a work order. Lane restrictions and steel plates until resurfacing. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -13091,6 +13091,24 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division main repair, Mitchell Ave & Mitchell Pl",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 11:45 AM CT 12/17 (Lane 1 only; stlwater.com outages updated 11:30 AM): out of service since 10:38 AM 12/17, ETR 2:38 PM 12/17; no boil advisory. Short residential dead-end segment; borderline Ring 1 (near I-64 corridor and Forest Park), roughly 1-2 mi from South Campus, Danforth and Medical Campus (distances estimated, not geocoded). No WashU asset known on this segment. Impact none. Resolve when it drops from the list. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-17T17:45:00Z",
+      "id": "stlwater-stlouiscity-mitchell-mccausland-20261217",
+      "last_updated": "2026-12-17T17:45:00Z",
+      "location": "Mitchell Ave between McCausland Ave and its dead end, St. Louis City (Dogtown / Clayton-Tamm area, south of Forest Park and I-64)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outage, Mitchell Ave between McCausland Ave and dead end",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
