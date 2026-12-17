@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "9:45 AM CT 12/17 four-lane run: no new Ring 1 incidents. City Carr Square outage expanded (N 20th/Mullanphy from ~9:16 AM, ETR ~3:16 PM; Ring 2). U City Wilner Dr placed ~2 mi WNW of Danforth, reclassed Ring 2, impact none. Gravois/Pennsylvania still listed past ETR. MAW: no alert ID above 148907 in St. Louis County (148908 is Iowa); only MAW boil advisories are St. Joseph. Unverified: a KSDK 'cold snap breaks Thursday' headline seen in search, page did not open. Not reached: MSD, MO DNR, Kirkwood, BJC, Cortex, MoDOT; social platforms poorly indexed.",
+    "note": "10:45 AM CT 12/17 four-lane run: no new incidents in Rings 1-2. City outage page (10:30 AM): Reber Pl and N Kingshighway Penrose-Shreve dropped from active list (unconfirmed restoration, kept monitoring); Carr Square rows unchanged (ETR ~3:16-3:18 PM); Gravois/Pennsylvania and Pennsylvania/Pestalozzi still listed past ETR. Work orders only (no outage) at Burd Ave & Minerva and 5529 Era Ave, North City, not tracked. MAW: alert IDs 148908-148920 all out of state; no new St. Louis County alerts; only MO boil advisories are St. Joseph. Not reached: MSD, MO DNR, Kirkwood, municipal pages beyond U City; social platforms returned nothing current; several lanes saw ~7:30 AM cached copies.",
     "open_count": 608,
-    "run_at": "2026-12-17T15:45:00Z",
-    "top_incident": "Medical Campus Taylor Ave (Scott-McKinley): water restored since 12/13; MSD sewer repair and City backfill due to finish today 12/17; WUSM notice (dated 12/16) not yet updated to confirm completion; lane restrictions near TAB, steel plates after. No boil order in St. Louis City or County."
+    "run_at": "2026-12-17T16:45:00Z",
+    "top_incident": "Medical Campus Taylor Ave (Scott-McKinley): water restored since 12/13; MSD sewer repair and backfill due to finish today 12/17; WUSM Facilities notice (updated 12/16) not yet revised to confirm completion; lane restrictions near TAB and steel plates until resurfacing. No boil order in St. Louis City or County."
   },
   "incidents": [
     {
@@ -13418,17 +13418,16 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 7:45 AM CT 12/17 (Lane 1): no longer listed on the City outages page (updated 7:30 AM 12/17); restoration not explicitly confirmed, so moved to monitoring, not resolved. North City, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 10:45 AM CT 12/17 (Lanes 1, 2, 4): no longer on the City active outage list (stlwater.com updated 10:30 AM 12/17); likely restored but the City has not confirmed it, so kept in monitoring, not resolved. North City, Ring 2, ~4+ mi N of Medical Campus; no WashU asset served. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-09T16:45:00Z",
       "id": "stlwater-stlouiscity-nkingshighway-penrose-20261209",
-      "last_updated": "2026-12-17T13:45:00Z",
+      "last_updated": "2026-12-17T16:45:00Z",
       "location": "N Kingshighway Blvd between Penrose St and Shreve Ave, St. Louis City",
       "ring": 2,
       "single_source": false,
       "sources": [
-        "https://www.stlwater.com/outages.php",
-        "https://www.stlwater.com/outages/"
+        "https://www.stlwater.com/outages.php"
       ],
       "status": "monitoring",
       "title": "City Water Division water service outage, N Kingshighway Blvd between Penrose St and Shreve Ave (north City)",
@@ -13768,11 +13767,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 7:45 AM CT 12/17 (Lane 1): no longer listed on the City outages page (updated 7:30 AM 12/17); restoration not explicitly confirmed, so moved to monitoring, not resolved. Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 10:45 AM CT 12/17 (Lanes 1, 2, 4): no longer on the City active outage list (stlwater.com updated 10:30 AM 12/17); likely restored but the City has not confirmed it, so kept in monitoring, not resolved. Ring 2; no WashU asset served. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-12T08:45:00Z",
       "id": "stlwater-stlouiscity-reber-hampton-20261212",
-      "last_updated": "2026-12-17T13:45:00Z",
+      "last_updated": "2026-12-17T16:45:00Z",
       "location": "Reber Pl between Hampton Ave and 59th St, St. Louis City (The Hill / Clifton Heights area)",
       "ring": 2,
       "single_source": true,
