@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "5:45 AM CT 12/18 four-lane run: live stlwater page (5:30 AM) adds S 2nd & Lynch hydrant work order (4:56 AM). Delmar N19th-20th, N 20th Locust-Carr and S Kingshighway Lisette-Macklind outages still listed within ETR; Howard, Mullanphy, Gravois, Pennsylvania entries past ETR. Taylor (Scott-McKinley), Union, Era, Hampton, Reber, Madison, Mitchell, N Kingshighway still off the list (restoration unconfirmed). MAW alerts page only cached (12/17), no County boil advisory; alert IDs 148915 (CA), 148920 (IN) checked, others above 148914 not probed. KFVS list: Missouri none. Unverified: KSDK 'Thursday' cold-snap main-break video and Post-Dispatch County story could not be opened. Social media (Reddit, X) unreachable. MSD, Kirkwood, MO DNR not checked. Code Blue through 12/19 keeps main-break risk elevated.",
-    "open_count": 626,
-    "run_at": "2026-12-18T11:45:00Z",
-    "top_incident": "No new Ring 1 incidents. New Ring 2 hydrant repair work order at S 2nd & Lynch (Soulard), no outage. S Kingshighway Lisette-Macklind outage (ETR 9:37 AM) and downtown Delmar/N 20th outages (ETR ~7:05 AM) still listed. 600 S Taylor main repair work order (Medical Campus edge) still open, lane restrictions continue. No boil advisory in St. Louis City or County."
+    "note": "6:45 AM CT 12/18 four-lane run: live stlwater page (6:30 AM) lists S Kingshighway Lisette-Macklind, Delmar N19th-20th and N 20th Locust-Carr outages (ETR ~7:05-9:37 AM), N 20th/Howard/Mullanphy past ETR; work orders S 2nd & Lynch, Meramec & Chippewa, N 20th & Cass, 600 S Taylor, 1724 N 20th (part of N 20th cluster). Gravois and Pennsylvania outages dropped off (moved to monitoring). New Ring 3: Millstone WD, Pope County IL boil order (KFVS). MAW alerts page cached only (12/17); IDs 148923-148940 empty, 148921 is PA. KSDK and Post-Dispatch cold-snap stories still not located. Reddit and X blocked. MSD, Kirkwood, MO DNR not checked. WashU Alert and Facilities pages served as cached copies. Code Blue through 12/19 keeps main-break risk elevated.",
+    "open_count": 627,
+    "run_at": "2026-12-18T12:45:00Z",
+    "top_incident": "No new Ring 1 incidents. 600 S Taylor main repair work order (Medical Campus edge) still open; WashU Medicine Facilities says service restored 12/13, Taylor lane restrictions continue. S Kingshighway Lisette-Macklind outage (south City, ETR 9:37 AM) still listed. Gravois and Pennsylvania outages dropped off. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
@@ -11795,6 +11795,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 6:45 AM CT 12/18 (Lane 2 only): KFVS Heartland boil list (modified 21:26 UTC 12/17) shows a boil order issued 12/17, until further notice. ~150+ mi SE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-18T12:45:00Z",
+      "id": "millstonewd-popecounty-wwashingtonst-20261217",
+      "last_updated": "2026-12-18T12:45:00Z",
+      "location": "West Washington St and connecting side roads, Pope County, IL (southern Illinois; town not named)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
+      ],
+      "status": "open",
+      "title": "Millstone Water District boil order, West Washington St and connecting side roads, Pope County, IL",
+      "utility": "Millstone Water District (IL)",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 3:45 PM CT 12/17 (Lane 2 only): KFVS Heartland boil list (modified ~21:26 UTC 12/17) shows a boil order issued 12/17; no streets or cause captured. ~140+ mi SE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-12-17T21:45:00Z",
@@ -12756,18 +12774,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 7:45 AM CT 12/17 (Lane 1): City outages page (updated 7:30 AM 12/17) lists out of service since 1:53 PM 12/16; listed restoration 11:53 PM 12/16 has passed but item still posted. ~4-5 mi SE of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 6:45 AM CT 12/18 (Lane 1, live stlwater page stamped 6:30 AM 12/18): Gravois (Pennsylvania-Oregon) no longer listed as an outage; service most likely restored, but no restoration notice, so moved to monitoring, not resolved. ~4-5 mi SE of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-17T13:45:00Z",
       "id": "stlwater-stlouiscity-gravois-pennsylvania-20261216",
-      "last_updated": "2026-12-17T13:45:00Z",
+      "last_updated": "2026-12-18T12:45:00Z",
       "location": "Gravois Ave between Pennsylvania Ave and Oregon Ave, south St. Louis City",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division outage, Gravois Ave between Pennsylvania Ave and Oregon Ave",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -13951,18 +13969,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 7:45 AM CT 12/17 (Lane 1): City outages page (updated 7:30 AM 12/17) lists out of service since 10:49 AM 12/16; listed restoration 11:49 PM 12/16 has passed but item still posted. ~4 mi SE of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 6:45 AM CT 12/18 (Lane 1, live stlwater page stamped 6:30 AM 12/18): Pennsylvania (Grand-Pestalozzi) no longer listed as an outage; service most likely restored, but no restoration notice, so moved to monitoring, not resolved. ~4 mi SE of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-17T13:45:00Z",
       "id": "stlwater-stlouiscity-pennsylvania-pestalozzi-20261216",
-      "last_updated": "2026-12-17T13:45:00Z",
+      "last_updated": "2026-12-18T12:45:00Z",
       "location": "Pennsylvania Ave between Grand Blvd and Pestalozzi St, south St. Louis City",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division outage, Pennsylvania Ave between Grand and Pestalozzi St",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
