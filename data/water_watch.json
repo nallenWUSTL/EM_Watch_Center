@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "1:45 AM CT 12/18 four-lane run: no Ring 1 incidents. Live stlwater page (1:30 AM) no longer lists S Taylor, Hampton, Reber, Madison, Mitchell, N Kingshighway or Era (already in monitoring); Gravois, Pennsylvania and N 20th/Howard/Mullanphy still listed past ETR. MAW St. Joseph boil advisory lifted (149025). MAW ID probe 149021-149050 found only Pennsylvania American Water alerts plus the St. Joseph lift; 149037+ empty. stlwater.com/?p=9725 'boil advisory in effect' page judged stale (matches 8/17/2026 event). Gaps: MAW alert list cached 12/17 7:33 AM; WashU/Facilities pages cached 12/17; MSD, Kirkwood, MO DNR, social not reachable; FOX 2 county road-closure story unreadable.",
+    "note": "2:45 AM CT 12/18 four-lane run: nothing new. Every primary source returned only cached copies from 12/17 (stlwater outages 7:30 AM 12/17; MAW alerts 7:33 AM 12/17; IAW 12/17; WashU Facilities 12/17), older than the 1:45 AM run's state, so no status changes recorded. Ladue 12/16 McKnight cluster (148857) re-reported but already tracked/resolved. MAW IDs 149051/149060/149070 empty templates. Unreachable: MO DNR (server error), Reddit, X, Nextdoor/Facebook; Kirkwood stale; MSD not checked. Code Blue cold alert through 12/19 keeps main-break risk elevated.",
     "open_count": 624,
-    "run_at": "2026-12-18T07:45:00Z",
-    "top_incident": "Ring 2: two new City Water Division outages downtown (N 20th St Locust-Carr; Delmar Blvd N 19th-N 20th, not the Loop), from ~1:05 AM 12/18, ETR ~7 AM; WashU impact none. No boil advisory in St. Louis City or County."
+    "run_at": "2026-12-18T08:45:00Z",
+    "top_incident": "No new or changed incidents. Ring 1: 600 S Taylor Ave main repair (Medical Campus edge) still shown only as a work order, restoration unconfirmed (monitoring). No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
