@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "11:45 AM CT 12/18 four-lane run: stlwater (11:30 AM, cache-busted) lists only Kingshighway/Lisette as an outage; 6 work orders unchanged plus 1724 N 20th St. MAW: Fenton 148989 dropped off (monitoring); new planned project Saint Ann 149114 (Jan 4-Apr 5 2027); IDs 149102-149120 swept, nothing else regional; 149121+ blank, start there next run. IAW 149111 lifted East St. Louis boil order (resolved). KFVS list: Missouri none; Carterville Carter St order lifted, Mulberry order active. WashU Alert no active alerts; Facilities news no new water notices. MSD, Kirkwood, MO DNR, BJC, Cortex, Forest Park, MoDOT not opened. Social searches returned only stale items; several KSDK/FOX 2 undated videos could not be dated.",
-    "open_count": 640,
-    "run_at": "2026-12-18T17:45:00Z",
-    "top_incident": "No new Ring 1 incidents and no boil advisory in St. Louis City or County. City outage S Kingshighway Lisette-Macklind (Ring 2) still active at 11:30 AM, ~2 hr past its 9:37 AM ETR. 600 S Taylor (Medical Campus) work order still open; service restored 12/13, lane restrictions remain."
+    "note": "12:45 PM CT 12/18 four-lane run: MAW IDs 149121-149126 swept; new regional 149125 (St. Louis County) and 149124 (Saint Charles); 149121-149123 and 149126 out of area; 149127-149131 blank, start at 149127 next run. stlwater and amwater pages returned cached copies (~8:30 AM), older than the 11:45 AM run's view, so no City status changes recorded. KFVS list: Missouri none. KSDK undated story on an Eureka precautionary boil advisory (Thu 7:45 PM to Sat) could not be dated and is absent from MAW alerts; treated as unconfirmed/likely stale, not recorded. Ladue McKnight Rd 12-inch break 12/15 repaired 12/16 (outside 24 h, not recorded). WashU Emergency no active alerts; Facilities and Medical Campus facilities posts show no water items. MSD, Kirkwood, MO DNR, BJC, Cortex, Forest Park, MoDOT not opened. Social lane found nothing datable to the last 24 h.",
+    "open_count": 642,
+    "run_at": "2026-12-18T18:45:00Z",
+    "top_incident": "No new Ring 1 incidents and no confirmed boil advisory in St. Louis City or County. New MAW main break 149125 (St. Louis County, unlocated, 1-9 PM). City outage S Kingshighway Lisette-Macklind (Ring 2) last shown active, past 9:37 AM ETR. 600 S Taylor (Medical Campus) work order still listed."
   },
   "incidents": [
     {
@@ -8061,6 +8061,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 12:45 PM CT 12/18 (Lane 1 only, ID probe): emergency main-break repairs from 12:00 PM 12/18, ~7 hr estimate; no streets or boil order. ~20+ mi NW of Danforth; separate system; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-18T18:45:00Z",
+      "id": "maw-stcharles-alert149124-20261218",
+      "last_updated": "2026-12-18T18:45:00Z",
+      "location": "Saint Charles, MO (St. Charles County; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149124"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Saint Charles (alert 149124)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Resolved 9:45 AM CT 11/30 (Lane 1): MAW alert 146874 posts the St. Charles precautionary boil advisory lifted as of 5:15 AM 11/30; 146740 is the only tracked St. Charles boil advisory, so treated as its lift. Ring 3; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-11-28T17:45:00Z",
@@ -8738,6 +8756,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, St. Louis County (alert 149090)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 12:45 PM CT 12/18 (Lane 1 only, ID probe): emergency main-break repairs from 1:00 PM 12/18, ~8 hr estimate (~9 PM); no streets, municipality or boil order. Part of the continuing post-cold-snap County cluster. Location unknown, so carried as Ring 2; no WashU asset identified. Impact none pending location. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-18T18:45:00Z",
+      "id": "maw-stlouiscounty-alert149125-20261218",
+      "last_updated": "2026-12-18T18:45:00Z",
+      "location": "St. Louis County, MO (no municipality or street published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149125"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, St. Louis County (alert 149125)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
