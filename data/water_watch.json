@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "9:45 AM CT 12/18 four-lane run: stlwater outages (9:30 AM) list one outage (S Kingshighway Lisette-Macklind) and five work orders incl. 600 S Taylor (still listed; WashU Medicine Facilities notice unchanged since 12/14, lane restrictions remain). MAW highest ID 149096; IDs above 149093 out of state; no Missouri boil advisories. KFVS list: Missouri none. Added McKnight Rd S of I-64 12/16 break (already repaired) as resolved. WashU Alert no active alerts. BJC, Cortex, Delmar Loop, Forest Park, MoDOT, MSD, MO DNR and most municipal pages not checked; social searches returned only stale items. Code Blue through 12/19.",
-    "open_count": 638,
-    "run_at": "2026-12-18T15:45:00Z",
-    "top_incident": "No new Ring 1 incidents and no boil advisory in St. Louis City or County. City outage list (9:30 AM) shows only S Kingshighway Lisette-Macklind, past its 9:37 AM ETR. MAW County breaks from 8 AM 12/18 (Frontenac 149092, Country Club Hills 149093, 149089, 149090) ETR ~2-4 PM, no boil advisory."
+    "note": "10:45 AM CT 12/18 four-lane run: stlwater (10:30 AM) lists only Kingshighway/Lisette as an active outage; other City outages off the list (not confirmed restored). Work orders unchanged incl. 600 S Taylor (WashU Medicine Facilities notice last updated 12/16; plates and lane restrictions until resurfacing). MAW IDs 149097-149110 swept: only 149101 Breckenridge Hills in Missouri; 149089-149093 still listed, ETR ~2-4 PM. KFVS list: Missouri none. WashU Alert no active alerts; no new Facilities water notices. MO DNR list did not load; MSD, Kirkwood, BJC, Cortex, Forest Park, MoDOT not opened. Stale stlwater page (?p=9725) on Aug 2026 Chain of Rocks advisory disregarded as not current. Social searches returned only stale items.",
+    "open_count": 640,
+    "run_at": "2026-12-18T16:45:00Z",
+    "top_incident": "No new Ring 1 incidents and no boil advisory in St. Louis City or County. City outage S Kingshighway Lisette-Macklind (Ring 2) still active at 10:30 AM, past 9:37 AM ETR. New Ring 2: MAW Breckenridge Hills break 149101 (ETR ~4:30 PM) and City work order Carter Ave & Red Bud Ave."
   },
   "incidents": [
     {
@@ -3020,6 +3020,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Black Jack — possible low/no pressure (alert 144809)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 10:45 AM CT 12/18 (Lane 1 only, ID probe): main break, emergency repairs from 8:30 AM 12/18, ~8 hr estimate (ETR ~4:30 PM); no streets; no boil advisory. ~4-5 mi NW of Danforth/North Campus; not a WashU-serving main. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-18T16:45:00Z",
+      "id": "maw-breckenridgehills-alert149101-20261218",
+      "last_updated": "2026-12-18T16:45:00Z",
+      "location": "Breckenridge Hills, MO (St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149101"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Breckenridge Hills (alert 149101)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -12605,6 +12623,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 10:45 AM CT 12/18 (Lane 1 only; stlwater page stamped 10:30 AM): main repair work order logged 9:33 AM 12/18; not on the outage list; no ETR; no boil order. ~4 mi NE of the Medical Campus; not a WashU-serving segment. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-18T16:45:00Z",
+      "id": "stlwater-stlouiscity-carter-redbud-20261218",
+      "last_updated": "2026-12-18T16:45:00Z",
+      "location": "Carter Ave & Red Bud Ave, north St. Louis City",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division main repair work order, Carter Ave & Red Bud Ave (north City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Resolved 4:35 AM CT 11/20 (Lane 1): no longer listed on the City Water outage/repair table stamped 4:30 AM 11/20, which now shows only 7 rows; treated as restored per utility page (restoration not explicitly stated). No City boil advisory posted. Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-11-17T15:40:00Z",
@@ -14624,11 +14660,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 9:45 AM CT 12/18 (Lanes 1-4, stlwater outage page stamped 9:30 AM): still the only active City outage; out of service from 3:37 AM, crews on site, ETR 9:37 AM not yet confirmed met. No boil order. ~4 mi S of the Medical Campus, outside the Ring 1 Kingshighway corridor; not a WashU-serving segment. Impact none. Resolve when dropped from the outage list. Owner: Emergency Management (track only).",
+      "assessment": "Updated 10:45 AM CT 12/18 (Lanes 1-4; stlwater outage page stamped 10:30 AM): still the only active City outage, out since 3:37 AM; 9:37 AM ETR passed, crews still working, no new ETR. No boil order. ~2-4 mi S of the Medical Campus, outside the Ring 1 Kingshighway corridor; not a WashU-serving segment. Impact none. Resolve when dropped from the outage list. Owner: Emergency Management (track only).",
       "confidence": "High",
       "first_seen": "2026-12-18T10:45:00Z",
       "id": "stlwater-stlouiscity-skingshighway-lisette-20261218",
-      "last_updated": "2026-12-18T15:45:00Z",
+      "last_updated": "2026-12-18T16:45:00Z",
       "location": "S Kingshighway Blvd between Lisette Ave and Macklind Ave, south St. Louis City (Southampton / Bevo area)",
       "ring": 2,
       "single_source": false,
