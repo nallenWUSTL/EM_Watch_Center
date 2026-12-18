@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "3:45 PM CT 12/18 four-lane run: stlwater outage page 3:30 PM stamp; one outage (S Kingshighway), six work orders (Pitzman/N Broadway, Carter/Red Bud, S 2nd/Lynch, Meramec/Chippewa, N 20th/Cass, 600 S Taylor). Union Blvd Kingsbury-Pershing, Delmar/N 19th, N 20th Locust-Carr, Gravois/Pennsylvania no longer listed (left at monitoring/open, not confirmed). MAW IDs: 149141 St. Joseph MO (recorded, Ring 3); 149142-149147 blank; start at 149142 next run. MAW alerts list again cached 8:33 AM copy. KFVS list (17:19 UTC): Missouri none. KSDK Brentwood Blvd Darst-Antler and S Hanley Bonhomme-Forsyth items still undated, judged archival; not recorded. WashU Emergency: no active alerts; WashU Facilities and Medical Campus outages: no water items (Biotech Center power outage 12/19 7-11 AM, non-water). Not opened: MSD, Kirkwood, MO DNR, IAW Metro East, BJC, Cortex, Forest Park, MoDOT. Social lane: nothing datable to last 24 hr; Richmond Heights PD Nextdoor water-main post unreadable.",
-    "open_count": 645,
-    "run_at": "2026-12-18T21:45:00Z",
-    "top_incident": "No new Ring 1 incidents and no boil advisory in St. Louis City or County. City outage S Kingshighway Lisette-Macklind (Ring 2) still active at 3:30 PM, ~6 hr past its 9:37 AM ETR. 600 S Taylor (Medical Campus) work order still listed; potable service restored."
+    "note": "4:45 PM CT 12/18 four-lane run: stlwater outage page 4:30 PM stamp; one outage (S Kingshighway), six work orders unchanged (Pitzman/N Broadway, Carter/Red Bud, S 2nd/Lynch, Meramec/Chippewa, N 20th/Cass, 600 S Taylor). New: MAW 149145 St. Ann main break (Ring 2, recorded). MAW 149142-149144 Indiana boil lifts (out of area, not recorded); 149146-149150 blank; start at 149146 next run. MAW index still cached 14:33 UTC copy. KFVS list (17:19 UTC): Missouri none; Carterville and Millstone already tracked. stlwater.com ?p=9725 undated boil-advisory page matches the 8/17/2026 advisory, judged stale. FOX 2 (12/16): McKnight Rd 12-inch main near I-64 repaired, road reopened 12/16 (not separately tracked). WashU Emergency: no active alerts; Medical Campus Facilities: no new Taylor Ave update. MO DNR boil list did not load. Social lane: nothing datable; Richmond Heights PD Nextdoor post still unreadable. Not opened: BJC, Cortex, Forest Park, MoDOT, Clayton/Ladue/Maplewood municipal pages.",
+    "open_count": 646,
+    "run_at": "2026-12-18T22:45:00Z",
+    "top_incident": "No new Ring 1 incidents and no boil advisory in St. Louis City or County. City outage S Kingshighway Lisette-Macklind (Ring 2) still active at 4:30 PM, ~7 hr past its 9:37 AM ETR. 600 S Taylor (Medical Campus) work order still listed; potable restored; MSD sewer/lane-restriction completion not yet posted."
   },
   "incidents": [
     {
@@ -7914,6 +7914,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 4:45 PM CT 12/18 (Lane 1 only, ID probe): main-break emergency repairs from 4:45 PM 12/18, ~6 hr estimate (~10:45 PM); discolored water and low pressure possible; no boil advisory. Part of the post-cold-snap County cluster. ~8-9 mi NW of Danforth; not a WashU-serving segment. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-18T22:45:00Z",
+      "id": "maw-saintann-alert149145-20261218",
+      "last_updated": "2026-12-18T22:45:00Z",
+      "location": "Saint Ann, MO (north St. Louis County near I-70/Lambert; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149145"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Saint Ann (alert 149145)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 11:45 AM CT 12/18 (Lane 1 only, ID probe): planned improvement project, about 1/4/2027 to 4/5/2027, weather permitting; no streets; not an outage notice; no boil advisory. ~7-8 mi NW of North Campus; not a WashU-serving main. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-18T17:45:00Z",
@@ -14770,11 +14788,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 3:45 PM CT 12/18 (Lane 1; stlwater.com outage page stamped 3:30 PM): still the only current City outage, out of service since 3:37 AM, crews working; 9:37 AM ETR now ~6 hr overdue. Ring 2, ~2 mi S of Medical Campus; separate from Medical Campus mains; no WashU asset affected. Impact none. Resolve when dropped from the outage list. Owner: Emergency Management (track only).",
+      "assessment": "Updated 4:45 PM CT 12/18 (Lanes 1, 3; stlwater.com outage page stamped 4:30 PM): still the only current City outage, out of service since 3:37 AM, crews working; 9:37 AM ETR now ~7 hr overdue. Ring 2, ~2-2.5 mi S of Medical Campus; separate from Medical Campus mains; no WashU asset affected. Impact none. Resolve when dropped from the outage list. Owner: Emergency Management (track only).",
       "confidence": "High",
       "first_seen": "2026-12-18T10:45:00Z",
       "id": "stlwater-stlouiscity-skingshighway-lisette-20261218",
-      "last_updated": "2026-12-18T21:45:00Z",
+      "last_updated": "2026-12-18T22:45:00Z",
       "location": "S Kingshighway Blvd between Lisette Ave and Macklind Ave, south St. Louis City (Southampton / Bevo area)",
       "ring": 2,
       "single_source": false,
