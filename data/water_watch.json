@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "9:45 PM CT 12/17 four-lane run: live stlwater outage page (9:30 PM) reached by Lane 1; Lanes 2-4 got cached 7:30 AM copies. No new incidents in St. Louis City or County; no boil advisory in City or County (Heartland list: Missouri none; MAW lists only St. Joseph). Updates: Union Blvd still out; Ladue McKnight Rd break resolved (repaired, road reopened 12/16). North City N 20th/Mullanphy/Howard and south City Gravois/Pennsylvania outages still listed past ETR (likely stale). City Code Blue Level 2 cold alert through 12/19 raises main-break risk. Gaps: MAW alerts page only cached (7:33 AM); KSDK cold-snap story failed to load; no current social posts; MSD, Kirkwood, MO DNR not reached; Danforth Facilities, BJC, Cortex not opened.",
-    "open_count": 622,
-    "run_at": "2026-12-18T03:45:00Z",
-    "top_incident": "Ring 1: City outage on Union Blvd between Kingsbury and Pershing (Skinker-DeBaliviere) still listed on live stlwater page at 9:30 PM, out since 5:00 PM 12/17, ETR 11:00 PM; no boil advisory; WashU impact possible (off-campus housing, Loop properties). Medical Campus: 600 S Taylor work order remains; WashU Medicine Facilities still reports service restored 12/13 with Taylor lane restrictions."
+    "note": "10:45 PM CT 12/17 four-lane run: all lanes got only cached ~7:30 AM 12/17 copies of stlwater.com and MAW alerts; live status unavailable. No new Ring 1 incident; no boil advisory in St. Louis City or County (KFVS Heartland list 3:26 PM: Missouri none). New: MAW Ballwin Wind Mill Dr break (12/16, Ring 2, impact none, likely repaired). Unconfirmed lead: KSDK story 'cold snap causes multiple water main breaks Thursday' (12/17) failed to load; locations unknown. City Code Blue cold alert through 12/19 keeps main-break risk elevated. Gaps: live stlwater page, KSDK article, social posts, MSD, Kirkwood, MO DNR, BJC, Cortex not reached.",
+    "open_count": 623,
+    "run_at": "2026-12-18T04:45:00Z",
+    "top_incident": "Ring 1: City outage on Union Blvd between Kingsbury and Pershing (Skinker-DeBaliviere), out since 5:00 PM 12/17, ETR 11:00 PM; this run could not confirm restoration (only cached 7:30 AM stlwater copy reachable); no boil advisory; WashU impact possible (off-campus housing, Loop properties)."
   },
   "incidents": [
     {
@@ -2695,6 +2695,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Ballwin — emergency repairs (alert 147937)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 10:45 PM CT 12/17 (Lanes 1, 2, 4 from MAW alerts page, stored copy ~7:30 AM 12/17): main break posted 8:15 AM 12/16, alert set to expire 12/16; no boil advisory. Likely repaired but not confirmed. ~12 mi W of Danforth; ~10 mi from Tyson (own well); separate pressure zone from WashU-serving mains. Impact none. Resolve when confirmed. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-18T04:45:00Z",
+      "id": "maw-ballwin-winmilldr-20261216",
+      "last_updated": "2026-12-18T04:45:00Z",
+      "location": "Wind Mill Dr, Ballwin, MO (west St. Louis County; cross street not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://amwater.com/moaw/alerts"
+      ],
+      "status": "monitoring",
+      "title": "Missouri American Water main break, Wind Mill Dr, Ballwin (alert 148856, cold-snap cluster 12/16)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
