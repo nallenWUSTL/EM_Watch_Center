@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "6:45 AM CT 12/18 four-lane run: live stlwater page (6:30 AM) lists S Kingshighway Lisette-Macklind, Delmar N19th-20th and N 20th Locust-Carr outages (ETR ~7:05-9:37 AM), N 20th/Howard/Mullanphy past ETR; work orders S 2nd & Lynch, Meramec & Chippewa, N 20th & Cass, 600 S Taylor, 1724 N 20th (part of N 20th cluster). Gravois and Pennsylvania outages dropped off (moved to monitoring). New Ring 3: Millstone WD, Pope County IL boil order (KFVS). MAW alerts page cached only (12/17); IDs 148923-148940 empty, 148921 is PA. KSDK and Post-Dispatch cold-snap stories still not located. Reddit and X blocked. MSD, Kirkwood, MO DNR not checked. WashU Alert and Facilities pages served as cached copies. Code Blue through 12/19 keeps main-break risk elevated.",
-    "open_count": 627,
-    "run_at": "2026-12-18T12:45:00Z",
-    "top_incident": "No new Ring 1 incidents. 600 S Taylor main repair work order (Medical Campus edge) still open; WashU Medicine Facilities says service restored 12/13, Taylor lane restrictions continue. S Kingshighway Lisette-Macklind outage (south City, ETR 9:37 AM) still listed. Gravois and Pennsylvania outages dropped off. No boil advisory in St. Louis City or County."
+    "note": "7:45 AM CT 12/18 four-lane run: live stlwater page (7:30 AM) lists only S Kingshighway Lisette-Macklind outage (ETR 9:37 AM); Delmar N19th-20th, N 20th Locust-Carr and N 20th/Howard cleared (moved to monitoring); work orders S 2nd & Lynch, Meramec & Chippewa, N 20th & Cass, 1724 N 20th, 600 S Taylor. New MAW alerts: County 149090 (12/18), Manchester 149031, Hazelwood 149007, Town and Country 148984, County 148985/149005/149011, Country Club Hills 149029, Fenton 148989 and Florissant 149009 investigations; S McKnight Rd 12/15 break added as resolved. KSDK cold-snap story found but unreadable; Post-Dispatch paywalled; Reddit, X and Facebook blocked. MSD, Kirkwood, MO DNR not checked. WashU Facilities pages cached (12/17-12/18). Code Blue through 12/19.",
+    "open_count": 635,
+    "run_at": "2026-12-18T13:45:00Z",
+    "top_incident": "No new Ring 1 incidents and no boil advisory in St. Louis City or County. 600 S Taylor (Medical Campus edge): MSD sewer repair followed the 12/13 main repair; lane restrictions and steel plates remain until resurfacing. New unlocated MAW County main break 149090 (start 8 AM 12/18, ETR ~2-4 PM)."
   },
   "incidents": [
     {
@@ -3665,6 +3665,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 7:45 AM CT 12/18 (Lanes 1, 4): emergency main-break repairs from 4:30 PM 12/17, ~6 hr estimate, alert expires 12/18; separate from tracked 12/16 break 148859; no boil advisory. ~6 mi N; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-18T13:45:00Z",
+      "id": "maw-countryclubhills-alert149029-20261217",
+      "last_updated": "2026-12-18T13:45:00Z",
+      "location": "Country Club Hills, MO (north St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149029"
+      ],
+      "status": "open",
+      "title": "Missouri American Water second main break, Country Club Hills (alert 149029)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 10:45 AM CT 12/9 (Lane 1 only, ID probe): main-break emergency repairs from 8:30 AM 12/9, ~8 hr estimate; no streets or boil order. ~7 mi SW of South Campus; no WashU asset served. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-12-09T16:45:00Z",
@@ -4375,6 +4393,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 7:45 AM CT 12/18 (Lanes 1, 4): investigation of possible service issue, no times; expires 12/17; no boil advisory. ~15 mi SW of Danforth, ~10 mi E of Tyson (own well). Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-18T13:45:00Z",
+      "id": "maw-fenton-investigation-alert148989-20261217",
+      "last_updated": "2026-12-18T13:45:00Z",
+      "location": "Fenton, MO (south St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148989"
+      ],
+      "status": "open",
+      "title": "Missouri American Water service investigation, Fenton — possible low/no pressure (alert 148989)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 9:40 AM CT 11/5 (Lane 1 only): MAW alert 144085, main-break repairs began 9:30 AM CT 11/5, ~6-8 hr estimate (~3:30-5:30 PM); no street; no boil advisory (MO DNR none in St. Louis City/County). ~14-16 mi SW of South Campus (estimate); different pressure zone; no WashU asset; no Ring 1 corridor. Impact none. No news or social corroboration (Lanes 2, 4). Monitor; resolve when dropped from MAW index. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-05T15:40:00Z",
@@ -4663,6 +4699,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water service investigation, Florissant (alert 146285)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 7:45 AM CT 12/18 (Lanes 1, 4): investigation of possible low/no pressure, no times; expires 12/17; may relate to tracked 12/16 Florissant break 148902. ~9 mi N; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-18T13:45:00Z",
+      "id": "maw-florissant-investigation-alert149009-20261217",
+      "last_updated": "2026-12-18T13:45:00Z",
+      "location": "Florissant, MO (north St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149009"
+      ],
+      "status": "open",
+      "title": "Missouri American Water service investigation, Florissant — possible low/no pressure (alert 149009)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -5502,6 +5556,25 @@
       ],
       "status": "open",
       "title": "Missouri American Water emergency main break repairs, Hazelwood (alert 148688)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 7:45 AM CT 12/18 (Lanes 1, 4): emergency repairs from 1:30 PM 12/17, ~8 hr estimate; alert expired 12/17; no boil advisory. Likely restored. ~10 mi N; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-18T13:45:00Z",
+      "id": "maw-hazelwood-alert149007-20261217",
+      "last_updated": "2026-12-18T13:45:00Z",
+      "location": "Hazelwood, MO (north St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149007",
+        "https://amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Hazelwood (alert 149007)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -6352,6 +6425,25 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New and resolved 7:45 AM CT 12/18 (Lanes 2, 4; FOX 2 via Yahoo and KMOV 12/16): 12-inch main broke ~8:15 PM 12/15, road closed overnight, repaired ~5:30 AM and reopened morning of 12/16; no boil order. ~2 mi W of Danforth/West Campus, off the I-64 corridor. Impact none. Owner: Emergency Management (closed).",
+      "confidence": "High",
+      "first_seen": "2026-12-18T13:45:00Z",
+      "id": "maw-ladue-smcknightrd-20261215",
+      "last_updated": "2026-12-18T13:45:00Z",
+      "location": "S McKnight Rd just south of I-64/US-40, Ladue / Richmond Heights edge, St. Louis County",
+      "ring": 2,
+      "single_source": false,
+      "sources": [
+        "https://www.yahoo.com/news/articles/stretch-main-st-louis-county-151824352.html",
+        "https://www.firstalert4.com/2026/12/16/st-louis-area-affected-by-water-main-issues/"
+      ],
+      "status": "resolved",
+      "title": "Missouri American Water 12-inch main break, S McKnight Rd just south of I-64 (repaired)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 4:40 PM CT 11/17 (Lane 1 only, ID probe): MAW alert 145479, main-break emergency repairs 11/17, restoration ~9:45 PM (wording ambiguous); no street, no start time; no boil advisory (MO DNR none in St. Louis City/County). Ladue borders Clayton; ~1-3 mi W of West Campus, Danforth and South Campus depending on location; pressure zone unknown; no WashU asset; not on a Ring 1 corridor as far as known. Impact none. Escalate if a street east of Lindbergh near Clayton Rd, Litzsinger, Warson or Brentwood Blvd is published, or a boil advisory is posted. No news or social corroboration (Lanes 2, 4). Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-17T22:40:00Z",
@@ -6509,6 +6601,25 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Manchester (alert 148531)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 7:45 AM CT 12/18 (Lanes 1, 4): emergency main-break repairs from 4:30 PM 12/17, ~6 hr estimate, alert expires 12/18; no boil advisory. Likely restored. ~12 mi W of Danforth; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-18T13:45:00Z",
+      "id": "maw-manchester-alert149031-20261217",
+      "last_updated": "2026-12-18T13:45:00Z",
+      "location": "Manchester, MO (west St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149031",
+        "https://amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Manchester (alert 149031)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -8500,6 +8611,45 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 7:45 AM CT 12/18 (Lanes 1, 2, 4 saw it on the MAW alert list; Lane 1 opened the alert): main break, event start 8:00 AM 12/18, 6-8 hr repair estimate (restoration ~2-4 PM); no boil advisory. Unlocated, so cannot be placed against WashU assets; Ring 2 by default. Impact none on current information. Locate if a street posts. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-18T13:45:00Z",
+      "id": "maw-stlouiscounty-alert149090-20261218",
+      "last_updated": "2026-12-18T13:45:00Z",
+      "location": "St. Louis County, MO (no municipality or street published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149090",
+        "https://amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, St. Louis County (alert 149090)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 7:45 AM CT 12/18 (Lanes 1, 2, 4): three County main-break repairs from 11:30 AM, 1:00 PM and 1:30 PM 12/17, each ~8 hr; no boil advisory. Cold-snap cluster; likely restored. Unlocated; cannot be placed against WashU assets. Impact none on current information. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-18T13:45:00Z",
+      "id": "maw-stlouiscounty-alerts148985-149005-149011-20261217",
+      "last_updated": "2026-12-18T13:45:00Z",
+      "location": "St. Louis County, MO (no municipality or streets published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148985",
+        "https://alertsdetail.awapps.com/alert/149005",
+        "https://alertsdetail.awapps.com/alert/149011"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main breaks, unlocated St. Louis County (alerts 148985, 149005, 149011)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 5:45 PM CT 11/22 (Lane 1; page re-opened by supervisor): MAW alert 146084, urgent main break on Burbeck Dr; crews locating the break, no start or end times; low pressure, discoloration or no water possible; no boil order. If 63125, ~9 mi SE of Danforth; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-22T23:45:00Z",
@@ -10212,6 +10362,25 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Sunset Hills — emergency repairs (alert 146949)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 7:45 AM CT 12/18 (Lanes 1, 4): emergency repairs from 11:30 AM 12/17, ~8 hr estimate; alert expired 12/17; no boil advisory. Likely restored. ~8-9 mi W of Danforth; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-18T13:45:00Z",
+      "id": "maw-townandcountry-alert148984-20261217",
+      "last_updated": "2026-12-18T13:45:00Z",
+      "location": "Town and Country, MO (west St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148984",
+        "https://amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Town and Country (alert 148984)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -12511,18 +12680,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 1:45 AM CT 12/18 (Lane 1 only, live stlwater outage page updated 1:30 AM): outage from 1:07 AM 12/18, ETR 7:07 AM. Adjacent to the tracked N 20th/Howard/Mullanphy cluster and a new N 20th (Locust-Carr) outage, likely the same work area. ~4 mi E of Medical Campus; separate from Ring 1 mains; no WashU asset. No boil advisory. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 7:45 AM CT 12/18 (Lane 1, live stlwater page 7:30 AM): Delmar (N19th-N20th) no longer listed as an outage; most likely restored, no restoration notice, so moved to monitoring. ~4 mi E of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-18T07:45:00Z",
       "id": "stlwater-stlouiscity-delmar-n19th-20261218",
-      "last_updated": "2026-12-18T07:45:00Z",
+      "last_updated": "2026-12-18T13:45:00Z",
       "location": "Delmar Blvd between N 19th St and N 20th St, downtown/Downtown West, St. Louis City (not the Delmar Loop)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division water service outage, Delmar Blvd between N 19th St and N 20th St (downtown)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -13518,36 +13687,36 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 1:45 AM CT 12/18 (Lane 1, live stlwater page 1:30 AM): Howard (20th-22nd, since 12/11) and N 20th/Mullanphy entries (12/17 9:16 and 9:18 AM) still listed past ETR; two new adjacent outages posted 12/18 ~1:05 AM (N 20th Locust-Carr; Delmar 19th-20th), tracked separately. ~4-5 mi from Medical Campus, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 7:45 AM CT 12/18 (Lane 1, live stlwater page 7:30 AM): Howard and N 20th/Mullanphy no longer listed as outages; a main-repair work order at 1724 N 20th St (opened 12/11) remains, probably the same site. Moved to monitoring. Ring 2, ~4-5 mi from Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-11T17:45:00Z",
       "id": "stlwater-stlouiscity-n20th-howard-20261211",
-      "last_updated": "2026-12-18T07:45:00Z",
+      "last_updated": "2026-12-18T13:45:00Z",
       "location": "N 20th St between Howard St and Mullanphy St; Howard St between N 20th St and N 22nd St; Mullanphy St between N 20th and N 22nd, St. Louis City (Carr Square / Old North)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division water service outage, N 20th St (Howard-Madison) and Howard St (20th-22nd), north St. Louis City",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
     {
       "affected_assets": [],
-      "assessment": "New 1:45 AM CT 12/18 (Lane 1 only, live stlwater outage page updated 1:30 AM): outage from 1:05 AM 12/18, ETR 7:05 AM. Same corridor as the tracked N 20th/Howard/Mullanphy outages and the new Delmar (19th-20th) outage; probably related shutdowns. ~4 mi E of Medical Campus; no WashU asset. No boil advisory. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 7:45 AM CT 12/18 (Lane 1, live stlwater page 7:30 AM): N 20th (Locust-Carr) no longer listed as an outage; most likely restored, no restoration notice, so moved to monitoring. ~4 mi E of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-18T07:45:00Z",
       "id": "stlwater-stlouiscity-n20th-locust-carr-20261218",
-      "last_updated": "2026-12-18T07:45:00Z",
+      "last_updated": "2026-12-18T13:45:00Z",
       "location": "N 20th St between Locust St and Carr St, downtown/Downtown West, St. Louis City",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division water service outage, N 20th St between Locust St and Carr St (downtown)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -14555,11 +14724,11 @@
       "affected_assets": [
         "Medical Campus"
       ],
-      "assessment": "Updated 8:45 PM CT 12/17 (Lane 1, live stlwater page 8:30 PM): S Taylor (Scott-McKinley) no longer appears in the outage table; only a main-repair work order at 600 S Taylor Ave (started 12/12 8:23 PM, no ETR) remains. Lane 3: WashU Medicine Facilities 12/14 notice says the Taylor/Scott break was repaired 12/13 and Taylor lane restrictions continue. Service likely restored; not confirmed, so kept monitoring. Action: Medical Campus Ops confirm normal service and expect Taylor lane restrictions during repair restoration.",
+      "assessment": "Updated 7:45 AM CT 12/18 (Lanes 1, 3): stlwater still lists the 600 S Taylor main-repair work order (no outage). WashU Medicine Facilities 12/14 notice adds that the 12/13 city main repair damaged a sewer line; MSD sewer repair began 7 AM 12/16 with possible closure of both lanes; backfill and sewer work expected done 12/17; steel plates and lane restrictions stay until resurfacing (no date). No post confirms completion. Potable service restored. Action: Medical Campus Ops / Facilities Engineering (contact on notice) confirm MSD work closed out and access to Taylor Ave Building; expect continued lane restrictions. Impact confirmed (access only).",
       "confidence": "High",
       "first_seen": "2026-12-13T02:45:00Z",
       "id": "stlwater-stlouiscity-taylor-scott-20261212",
-      "last_updated": "2026-12-18T02:45:00Z",
+      "last_updated": "2026-12-18T13:45:00Z",
       "location": "S Taylor Ave between Scott Ave and McKinley Ave, Central West End / Forest Park Southeast, St. Louis City",
       "ring": 1,
       "single_source": false,
