@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "6:45 PM CT 12/17 four-lane run: no new Ring 1 incidents; no tracked status changes. City outage page (6:30 PM): 6 outages (Union, N 20th/Howard/Mullanphy, Gravois, Pennsylvania, stale Howard 22nd-20th) and 4 work orders, all tracked. New: MAW Ladue cold-snap breaks (148857, 12/16, repaired/expired; Ring 2) and Millstone Water District, Pope County IL boil order (Ring 3). No boil advisory in St. Louis City or County. Gaps: MAW list only a ~7:33 AM cached copy; WashU Alert/Facilities and WUSM pages cached ~7:30 AM; Reddit and X blocked; KSDK/FOX 2 cold-snap stories failed to load; MO DNR, MSD, Kirkwood, BJC, Cortex, Forest Park Forever, MoDOT not reached.",
-    "open_count": 621,
-    "run_at": "2026-12-18T00:45:00Z",
-    "top_incident": "Ring 1: City outage on Union Blvd between Kingsbury and Pershing (Skinker-DeBaliviere) still listed at 6:30 PM, out since 5:00 PM 12/17, ETR 11:00 PM; no boil advisory; ~1 mi E of Danforth. WashU impact possible (off-campus housing). Medical Campus: 600 S Taylor work order still listed; MSD/backfill completion unposted."
+    "note": "7:45 PM CT 12/17 four-lane run: no new Ring 1 or St. Louis City/County incidents; no tracked status changes confirmed. All utility pages returned morning cached copies (stlwater outages 7:30 AM; MAW alerts ~7:33 AM), so Union Blvd and S Taylor could not be re-checked live. MAW alert IDs 148910-148922 all outside Missouri; series appears to end ~148922. New: IAW Harbortown Cir, Champaign boil order (148913, Ring 3). No boil advisory in St. Louis City or County; Heartland list shows Missouri none. Undated stlwater boil page (Chain of Rocks) judged a stale Aug 2026 page. Gaps: KSDK and FOX 2 cold-snap stories failed to load; no current social posts surfaced; Kirkwood boil-advisory headline undated and unverified; BJC, Cortex, MoDOT not reached.",
+    "open_count": 622,
+    "run_at": "2026-12-18T01:45:00Z",
+    "top_incident": "Ring 1: City outage on Union Blvd between Kingsbury and Pershing (Skinker-DeBaliviere), out since 5:00 PM 12/17, ETR 11:00 PM; status not re-verifiable this run; no boil advisory; ~1 mi E of Danforth. WashU impact possible (off-campus housing). Medical Campus: 600 S Taylor work order still listed (7:30 AM copy); completion unposted."
   },
   "incidents": [
     {
@@ -865,6 +865,24 @@
       ],
       "status": "open",
       "title": "Illinois American Water service-line repair with boil order, Greencroft Dr, Champaign, IL (alert 145305)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 7:45 PM CT 12/17 (Lane 1 only, ID probe): main break from 6:15 PM 12/16, boil order once service is restored; no lift posted. ~170 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-18T01:45:00Z",
+      "id": "ilaw-champaign-harbortowncir-20261216",
+      "last_updated": "2026-12-18T01:45:00Z",
+      "location": "Harbortown Cir, Champaign, IL (Champaign County; cross street not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148913"
+      ],
+      "status": "open",
+      "title": "Illinois American Water main break with boil order on restoration, Harbortown Cir, Champaign, IL (alert 148913)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
     },
