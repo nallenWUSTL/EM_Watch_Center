@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:45 PM CT 12/17 four-lane run: live stlwater outage page (8:30 PM) reached. No new Ring 1 incidents; no boil advisory in St. Louis City or County (Heartland list: Missouri none). Updates: Union Blvd still out; S Taylor, Mitchell, N Kingshighway/Penrose, Reber Pl, Madison, Hampton/Watson and Era Ave dropped off the outage table (likely restored, kept monitoring); Meramec/Chippewa now a work order only; north City Howard/20th/Mullanphy outages still listed past ETR. New: City work order N 20th & Cass (Ring 2). Millstone (Pope County IL) boil order unchanged. Kirkwood boil-advisory headline verified as May 2025 (stale). MAW alert IDs 148923-148930 empty; MAW alerts page failed to load. Gaps: WashU Alert and stlwater news returned cached copies; no current social posts surfaced; KSDK cold-snap story failed to load; IAW, MSD, MO DNR not reached.",
-    "open_count": 623,
-    "run_at": "2026-12-18T02:45:00Z",
-    "top_incident": "Ring 1: City outage on Union Blvd between Kingsbury and Pershing (Skinker-DeBaliviere) still listed on live stlwater page at 8:30 PM, out since 5:00 PM 12/17, ETR 11:00 PM; no boil advisory; WashU impact possible (off-campus housing, Loop properties). Medical Campus: S Taylor (Scott-McKinley) outage has dropped off the table; 600 S Taylor work order remains."
+    "note": "9:45 PM CT 12/17 four-lane run: live stlwater outage page (9:30 PM) reached by Lane 1; Lanes 2-4 got cached 7:30 AM copies. No new incidents in St. Louis City or County; no boil advisory in City or County (Heartland list: Missouri none; MAW lists only St. Joseph). Updates: Union Blvd still out; Ladue McKnight Rd break resolved (repaired, road reopened 12/16). North City N 20th/Mullanphy/Howard and south City Gravois/Pennsylvania outages still listed past ETR (likely stale). City Code Blue Level 2 cold alert through 12/19 raises main-break risk. Gaps: MAW alerts page only cached (7:33 AM); KSDK cold-snap story failed to load; no current social posts; MSD, Kirkwood, MO DNR not reached; Danforth Facilities, BJC, Cortex not opened.",
+    "open_count": 622,
+    "run_at": "2026-12-18T03:45:00Z",
+    "top_incident": "Ring 1: City outage on Union Blvd between Kingsbury and Pershing (Skinker-DeBaliviere) still listed on live stlwater page at 9:30 PM, out since 5:00 PM 12/17, ETR 11:00 PM; no boil advisory; WashU impact possible (off-campus housing, Loop properties). Medical Campus: 600 S Taylor work order remains; WashU Medicine Facilities still reports service restored 12/13 with Taylor lane restrictions."
   },
   "incidents": [
     {
@@ -6294,20 +6294,21 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 6:45 PM CT 12/17 (Lanes 1, 2, 4; first tracked this run, event dates to 12/16): KMOV reports Ladue breaks; McKnight Rd repair reported complete ~5:30 AM 12/16. MAW alert 148857 lists Ladue emergency repairs from 8:15 AM 12/16, ~8 hr estimate, expired 12/16. No boil advisory. ~1.5-3 mi W of West Campus/Danforth; not a WashU-serving main as far as known. Impact none. Monitoring; resolve when a source confirms completion. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 9:45 PM CT 12/17 (Lane 4): FOX 2 (via Yahoo, 12/16) reports the 12-inch McKnight Rd main break south of I-64 (began evening 12/15) was repaired and the road reopened the morning of 12/16, with salting for refreeze. MAW alert 148857 expired 12/16. No boil advisory. ~1.5-3 mi W of West Campus/Danforth; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-12-18T00:45:00Z",
       "id": "maw-ladue-mcknightrd-20261216",
-      "last_updated": "2026-12-18T00:45:00Z",
+      "last_updated": "2026-12-18T03:45:00Z",
       "location": "S McKnight Rd at Lindworth Dr / Meadow Acres Ln, plus Upper Barnes Rd, Barnes Rd, Deer Creek Woods Dr, York Hills Dr, Whitehall Ct, Ladue, MO (St. Louis County)",
       "ring": 2,
       "single_source": false,
       "sources": [
         "https://www.firstalert4.com/2026/12/16/st-louis-area-affected-by-water-main-issues/",
         "https://alertsdetail.awapps.com/alert/148857",
-        "https://www.amwater.com/moaw/alerts"
+        "https://www.amwater.com/moaw/alerts",
+        "https://www.yahoo.com/news/articles/stretch-main-st-louis-county-151824352.html"
       ],
-      "status": "monitoring",
+      "status": "resolved",
       "title": "Missouri American Water cold-snap main breaks, Ladue (S McKnight Rd / Lindworth Dr area; alert 148857)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -14561,11 +14562,11 @@
       "affected_assets": [
         "Skinker-DeBaliviere off-campus housing (WashU-owned units, if any, unconfirmed)"
       ],
-      "assessment": "Updated 8:45 PM CT 12/17 (Lane 1, live stlwater outage page stamped 8:30 PM): still listed as a current outage, out since 5:00 PM 12/17, ETR 11:00 PM unchanged; no boil advisory. Skinker-DeBaliviere, ~0.5-1 mi from North Campus, Delmar Loop properties and Danforth. WashU impact possible (off-campus student housing, Loop-area properties); no campus building known to be on this main. Action: Facilities/Residential Life confirm no WashU-leased units on Union between Kingsbury and Pershing; EM re-check after 11 PM ETR. Not corroborated by news or social lanes.",
+      "assessment": "Updated 9:45 PM CT 12/17 (Lane 1, live stlwater outage page stamped 9:30 PM): still listed as a current outage, out since 5:00 PM 12/17, ETR 11:00 PM unchanged; no boil advisory. Lanes 2-4 got only 7:30 AM cached copies and could not corroborate. Skinker-DeBaliviere, ~0.5-1 mi from North Campus, Delmar Loop properties and Danforth. WashU impact possible (off-campus student housing, Loop-area properties); no campus building known to be on this main. Action: Facilities/Residential Life confirm no WashU-leased units on Union between Kingsbury and Pershing; EM re-check after 11 PM ETR.",
       "confidence": "Medium",
       "first_seen": "2026-12-17T23:45:00Z",
       "id": "stlwater-stlouiscity-union-kingsbury-20261217",
-      "last_updated": "2026-12-18T02:45:00Z",
+      "last_updated": "2026-12-18T03:45:00Z",
       "location": "Union Blvd between Kingsbury Ave and Pershing Ave, St. Louis City (Skinker-DeBaliviere / DeBaliviere Place edge, north of Forest Park)",
       "ring": 1,
       "single_source": true,
