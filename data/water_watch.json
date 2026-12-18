@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "2:45 AM CT 12/18 four-lane run: nothing new. Every primary source returned only cached copies from 12/17 (stlwater outages 7:30 AM 12/17; MAW alerts 7:33 AM 12/17; IAW 12/17; WashU Facilities 12/17), older than the 1:45 AM run's state, so no status changes recorded. Ladue 12/16 McKnight cluster (148857) re-reported but already tracked/resolved. MAW IDs 149051/149060/149070 empty templates. Unreachable: MO DNR (server error), Reddit, X, Nextdoor/Facebook; Kirkwood stale; MSD not checked. Code Blue cold alert through 12/19 keeps main-break risk elevated.",
+    "note": "3:45 AM CT 12/18 four-lane run: nothing new in the last 2 hours. Live stlwater outage page (3:30 AM): Union, N Kingshighway, Era, Hampton, Reber, Mitchell and Madison no longer listed (already monitoring, restoration unconfirmed); Delmar N 19th-20th and N 20th Locust-Carr still active, ETR ~7 AM; Howard/N 20th, Gravois and Pennsylvania entries past ETR. Updated Carterville IL 12/17 orders with streets (Carter St). Ladue McKnight/148857 and Millstone W Washington St already tracked. MAW alerts page and WashU/med facilities pages only reachable as cached copies from 12/17; Reddit, Nextdoor, X, fox2now, KSDK unreachable; MSD, Kirkwood, MO DNR not checked. Code Blue cold alert through 12/19 keeps main-break risk elevated.",
     "open_count": 624,
-    "run_at": "2026-12-18T08:45:00Z",
-    "top_incident": "No new or changed incidents. Ring 1: 600 S Taylor Ave main repair (Medical Campus edge) still shown only as a work order, restoration unconfirmed (monitoring). No boil advisory in St. Louis City or County."
+    "run_at": "2026-12-18T09:45:00Z",
+    "top_incident": "No new Ring 1 incidents. 600 S Taylor Ave main repair (Medical Campus edge) still listed only as a 12/12 work order; Union Blvd (Kingsbury-Pershing) still off the live City outage list. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
@@ -194,12 +194,12 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 3:45 PM CT 12/17 (Lane 2 only): KFVS Heartland boil list (modified ~21:26 UTC 12/17) shows two Carterville boil orders issued 12/17; streets not captured. ~100+ mi SE; separate system; no WashU asset. Impact none. Resolve when lifts posted. Owner: Emergency Management (track only).",
+      "assessment": "Updated 3:45 AM CT 12/18 (Lane 2): KFVS Heartland boil list names the second 12/17 Carterville order as 105 and 203 Carter St (new waterline connection), alongside the Mulberry/Vine/Grand/Division area order. Both still active. ~100+ mi SE; separate system; no WashU asset. Impact none. Resolve when lifts posted. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-12-17T21:45:00Z",
       "id": "carterville-carterville-unlocated-20261217",
-      "last_updated": "2026-12-17T21:45:00Z",
-      "location": "Carterville, IL (Williamson County; two areas, streets not captured)",
+      "last_updated": "2026-12-18T09:45:00Z",
+      "location": "Carterville, IL (Williamson County): 105 and 203 Carter St; Mulberry/Vine/Grand/Division area",
       "ring": 3,
       "single_source": true,
       "sources": [
