@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "5:45 PM CT 12/17 four-lane run: 1 new Ring 1 (Union & Kingsbury City outage). 5 new outside Ring 1: MAW Berkeley 148907, Florissant 148902, Bellefontaine Neighbors 148858, Country Club Hills 148859 (all 12/16 cold-snap breaks, no boil advisory); IAW East St. Louis boil order on restoration (148882/148889/148891). City list at 5:30 PM: 6 outages (N 20th/Howard/Mullanphy, Gravois, Pennsylvania still past ETR), work orders Meramec/Chippewa, N 20th & Cass, 600 S Taylor, 1724 N 20th. No boil advisory in St. Louis City or County. Lane 3: WashU Alert, WashU and WUSM Facilities no new water notices (cached ~7:35 AM). Lane 4: no social posts 12/16-17. Gaps: MAW and WUSM pages served as ~7:33 AM cached copies; MAW alert-ID scan blocked; MO DNR, MSD, Kirkwood, BJC, Cortex, Forest Park Forever, MoDOT not reached; KSDK/FOX 2 did not load.",
-    "open_count": 619,
-    "run_at": "2026-12-17T23:45:00Z",
-    "top_incident": "NEW Ring 1: City outage on Union Blvd between Kingsbury and Pershing (Skinker-DeBaliviere), out 5:00 PM 12/17, ETR 11:00 PM; no boil advisory; ~1 mi E of Danforth. WashU impact possible (off-campus housing). Medical Campus S Taylor: 600 S Taylor work order still listed at 5:30 PM; MSD/backfill completion unposted."
+    "note": "6:45 PM CT 12/17 four-lane run: no new Ring 1 incidents; no tracked status changes. City outage page (6:30 PM): 6 outages (Union, N 20th/Howard/Mullanphy, Gravois, Pennsylvania, stale Howard 22nd-20th) and 4 work orders, all tracked. New: MAW Ladue cold-snap breaks (148857, 12/16, repaired/expired; Ring 2) and Millstone Water District, Pope County IL boil order (Ring 3). No boil advisory in St. Louis City or County. Gaps: MAW list only a ~7:33 AM cached copy; WashU Alert/Facilities and WUSM pages cached ~7:30 AM; Reddit and X blocked; KSDK/FOX 2 cold-snap stories failed to load; MO DNR, MSD, Kirkwood, BJC, Cortex, Forest Park Forever, MoDOT not reached.",
+    "open_count": 621,
+    "run_at": "2026-12-18T00:45:00Z",
+    "top_incident": "Ring 1: City outage on Union Blvd between Kingsbury and Pershing (Skinker-DeBaliviere) still listed at 6:30 PM, out since 5:00 PM 12/17, ETR 11:00 PM; no boil advisory; ~1 mi E of Danforth. WashU impact possible (off-campus housing). Medical Campus: 600 S Taylor work order still listed; MSD/backfill completion unposted."
   },
   "incidents": [
     {
@@ -6276,6 +6276,26 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 6:45 PM CT 12/17 (Lanes 1, 2, 4; first tracked this run, event dates to 12/16): KMOV reports Ladue breaks; McKnight Rd repair reported complete ~5:30 AM 12/16. MAW alert 148857 lists Ladue emergency repairs from 8:15 AM 12/16, ~8 hr estimate, expired 12/16. No boil advisory. ~1.5-3 mi W of West Campus/Danforth; not a WashU-serving main as far as known. Impact none. Monitoring; resolve when a source confirms completion. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-18T00:45:00Z",
+      "id": "maw-ladue-mcknightrd-20261216",
+      "last_updated": "2026-12-18T00:45:00Z",
+      "location": "S McKnight Rd at Lindworth Dr / Meadow Acres Ln, plus Upper Barnes Rd, Barnes Rd, Deer Creek Woods Dr, York Hills Dr, Whitehall Ct, Ladue, MO (St. Louis County)",
+      "ring": 2,
+      "single_source": false,
+      "sources": [
+        "https://www.firstalert4.com/2026/12/16/st-louis-area-affected-by-water-main-issues/",
+        "https://alertsdetail.awapps.com/alert/148857",
+        "https://www.amwater.com/moaw/alerts"
+      ],
+      "status": "monitoring",
+      "title": "Missouri American Water cold-snap main breaks, Ladue (S McKnight Rd / Lindworth Dr area; alert 148857)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Updated 4:45 PM CT 12/10 (Lane 1): Ladue planned work 147975/148006 no longer on the MAW Missouri active alert list (copy 3:34 PM CT); window 9 AM-3 PM 12/10. Probably complete, not confirmed, so moved to monitoring. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-08T18:45:00Z",
@@ -11588,6 +11608,24 @@
       ],
       "status": "open",
       "title": "Millstone Water District boil order, Dixon Springs pump station along Route 146 to Homberg Rd",
+      "utility": "Millstone Water District (IL)",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 6:45 PM CT 12/17 (Lane 2 only): KFVS Heartland boil list (modified 21:26 UTC 12/17) shows a boil order issued 12/17. ~140+ mi SE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-18T00:45:00Z",
+      "id": "millstone-popecounty-wwashingtonst-20261217",
+      "last_updated": "2026-12-18T00:45:00Z",
+      "location": "West Washington St and connected side roads, Pope County, IL",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
+      ],
+      "status": "open",
+      "title": "Millstone Water District boil order, West Washington St and side roads, Pope County, IL",
       "utility": "Millstone Water District (IL)",
       "washu_impact": "none"
     },
