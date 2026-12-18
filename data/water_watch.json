@@ -1,10 +1,10 @@
 {
   "latest": {
-    "alert_level": "watch",
-    "note": "11:45 PM CT 12/17 four-lane run: no new incidents in Rings 1-2; all leads (McKnight Rd/Ladue 148857, Millstone WD IL, City N 20th/Mullanphy, MAW cold-snap cluster) already tracked. Only change: Union Blvd outage still listed past ETR. No boil advisory in St. Louis City or County (KFVS list: Missouri none). MAW alert list copy still stale (7:33 AM 12/17), no MAW IDs above 148907 seen; ILAW fetch failed. KSDK 12/17 cold-snap breaks article still would not load; locations unknown. Social lane blind (no posts openable). Gaps: live MAW/ILAW pages, KSDK article, MSD, MO DNR, BJC/Cortex own pages.",
+    "alert_level": "normal",
+    "note": "12:45 AM CT 12/18 four-lane run: no new incidents in Rings 1-2. Union Blvd delisted (live page re-checked by supervisor). 600 S Taylor remains a work order only (no outage). City outage list still shows stale rows (Howard/N 20th/Mullanphy, Gravois, Pennsylvania) past ETR. MAW alert pages and news copies were cached from ~7:30 AM 12/17; MAW ID probe 148914-149020 (sampled) found no Missouri alerts, ~90 IDs unchecked. KSDK cold-snap article still unreadable. Social lane found no posts. Gaps: live MAW/ILAW lists, MSD, Kirkwood, MO DNR, BJC/Cortex own pages, MoDOT closures.",
     "open_count": 623,
-    "run_at": "2026-12-18T05:45:00Z",
-    "top_incident": "Ring 1: City outage on Union Blvd between Kingsbury and Pershing (Skinker-DeBaliviere), out since 5:00 PM 12/17; still listed on the live stlwater page at 11:30 PM, past its 11:00 PM ETR; no boil advisory; WashU impact possible (off-campus housing, Loop properties)."
+    "run_at": "2026-12-18T06:45:00Z",
+    "top_incident": "Ring 1: City outage on Union Blvd (Kingsbury-Pershing) dropped off the live stlwater outage page (12:30 AM 12/18), likely restored; moved to monitoring, WashU impact none. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
@@ -14580,21 +14580,21 @@
       "affected_assets": [
         "Skinker-DeBaliviere off-campus housing (WashU-owned units, if any, unconfirmed)"
       ],
-      "assessment": "Updated 11:45 PM CT 12/17 (Lanes 1 and 3, live stlwater outage page stamped 11:30 PM): still listed as a current outage, out since 5:00 PM 12/17, ETR 11:00 PM now passed with no revised time; no boil advisory. The page also keeps stale rows (Howard St from 12/11), so this may be listing lag rather than a real overrun. No news, social or WashU Alert corroboration. Skinker-DeBaliviere, ~0.5-1 mi from North Campus, Delmar Loop properties and Danforth. WashU impact possible (off-campus student housing, Loop-area properties); no campus building known on this main. Action: Facilities/Residential Life confirm no WashU-leased units on Union between Kingsbury and Pershing and check for resident reports in the morning; EM re-check next cycle.",
+      "assessment": "Updated 12:45 AM CT 12/18 (Lane 1, re-opened by supervisor: live stlwater outage page stamped 12:30 AM 12/18): Union Blvd (Kingsbury-Pershing) no longer listed as a current outage or work order; service most likely restored, but no restoration notice, so moved to monitoring, not resolved. No boil advisory; no news, social or WashU Alert reports (Lanes 2-4). Impact lowered to none. Action: Facilities/Residential Life note any resident reports of low pressure or discoloration Friday morning. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-17T23:45:00Z",
       "id": "stlwater-stlouiscity-union-kingsbury-20261217",
-      "last_updated": "2026-12-18T05:45:00Z",
+      "last_updated": "2026-12-18T06:45:00Z",
       "location": "Union Blvd between Kingsbury Ave and Pershing Ave, St. Louis City (Skinker-DeBaliviere / DeBaliviere Place edge, north of Forest Park)",
       "ring": 1,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division water service outage, Union Blvd between Kingsbury Ave and Pershing Ave (Skinker-DeBaliviere / DeBaliviere Place)",
       "utility": "City of St. Louis Water Division",
-      "washu_impact": "possible"
+      "washu_impact": "none"
     },
     {
       "affected_assets": [],
