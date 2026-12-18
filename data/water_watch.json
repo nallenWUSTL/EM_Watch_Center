@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "1:45 PM CT 12/18 four-lane run: stlwater outage page live (1:30 PM stamp). MAW IDs 149132-149136 blank (149127-149131 blank last run); start at 149137 next run. MAW alerts list returned a cached 8:33 AM copy; it also lists Mexico, MO (12/18 9 AM) and Warren County (12/17) main breaks, Ring 3, not recorded (no alert IDs captured). KFVS list: Missouri none; Millstone Water District (Pope Co IL) W Washington St boil order 12/17 not recorded (year not shown). Eureka KSDK boil-advisory story confirmed as April 2024; dropped. Undated FOX2 N Hanley (Clayton) 20-inch break and KTRS Pevely Farms boil advisory could not be dated; not recorded. Union Blvd and other City items remain off the outage list (already monitoring). WashU Emergency: no active alerts. City Code Blue Level 2 cold alert 12/16-19; stlwater site maintenance 6 PM tonight may affect the next run. MSD, Kirkwood, MO DNR, BJC, Cortex, Forest Park, MoDOT not opened. Social lane: nothing datable to last 24 h.",
-    "open_count": 643,
-    "run_at": "2026-12-18T19:45:00Z",
-    "top_incident": "No new Ring 1 incidents and no boil advisory in St. Louis City or County. City outage S Kingshighway Lisette-Macklind (Ring 2) still active, ~4 hr past its 9:37 AM ETR. New City hydrant WO Pitzman & N Broadway (Ring 2). 600 S Taylor (Medical Campus) work order still listed, potable service restored."
+    "note": "2:45 PM CT 12/18 four-lane run: stlwater outage page 2:30 PM stamp; one outage, six work orders (Pitzman/N Broadway, Carter/Red Bud, S 2nd/Lynch, Meramec/Chippewa, N 20th/Cass, 600 S Taylor); Mitchell/McCausland and other older WOs no longer listed (left at monitoring). MAW IDs: 149137 Winfield IL (recorded, Ring 3); 149138-149140 blank; start at 149141 next run. MAW alerts list returned cached 8:33 AM copy. KFVS list (17:19 UTC): Missouri none; Millstone Water District (Pope Co IL) not recorded (year not shown). Undated KSDK Brentwood Blvd Darst-Antler (Richmond Heights, Galleria) main-break closure not recorded; recheck next run. Pevely Farms KTRS likely Jan 2020; S Hanley Bonhomme-Forsyth KSDK undated, latest Monday 12/14; neither recorded. WashU Emergency: no active alerts. Not opened: MSD, Kirkwood, MO DNR, BJC, Cortex, Forest Park, MoDOT, KMOV, STLPR, Post-Dispatch, municipal pages. Social lane: Reddit blocked; nothing datable.",
+    "open_count": 644,
+    "run_at": "2026-12-18T20:45:00Z",
+    "top_incident": "No new Ring 1 incidents and no boil advisory in St. Louis City or County. City outage S Kingshighway Lisette-Macklind (Ring 2) still active, ~5 hr past its 9:37 AM ETR. 600 S Taylor (Medical Campus) work order still listed, potable service restored, lane restrictions continue. MAW 149125 County main break (no location) repairs to ~9 PM."
   },
   "incidents": [
     {
@@ -2110,6 +2110,24 @@
       ],
       "status": "open",
       "title": "Illinois American Water main break with boil order on restoration, Cherry Lane, Villa Grove, IL (alert 147453)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 2:45 PM CT 12/18 (Lane 1 only, ID probe): main break from 2:30 PM 12/18, ~3.5 hr repair estimate, boil order once service is restored. ~280 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-18T20:45:00Z",
+      "id": "ilaw-winfield-alert149137-20261218",
+      "last_updated": "2026-12-18T20:45:00Z",
+      "location": "Winfield, IL (DuPage County, Chicago area; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149137"
+      ],
+      "status": "open",
+      "title": "Illinois American Water main break with boil order on restoration, Winfield, IL (alert 149137)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
     },
@@ -14734,16 +14752,17 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 1:45 PM CT 12/18 (Lanes 1, 3; stlwater outage page stamped 1:30 PM): still the only active City outage, out since 3:37 AM; 9:37 AM ETR unchanged and now ~4 hr past; no new ETR. No boil order. ~2-4 mi S of the Medical Campus, outside the Ring 1 Kingshighway corridor; not a WashU-serving segment. Impact none. Resolve when dropped from the outage list. Owner: Emergency Management (track only).",
+      "assessment": "Updated 2:45 PM CT 12/18 (Lanes 1, 3, 4; stlwater outage page stamped 2:30 PM): still the only active City outage, out since 3:37 AM; 9:37 AM ETR still posted, now ~5 hr overdue with no revised ETR. No boil order. ~2-4 mi S of the Medical Campus, outside the Ring 1 Kingshighway corridor; not a WashU-serving segment. Impact none. Resolve when dropped from the outage list. Owner: Emergency Management (track only).",
       "confidence": "High",
       "first_seen": "2026-12-18T10:45:00Z",
       "id": "stlwater-stlouiscity-skingshighway-lisette-20261218",
-      "last_updated": "2026-12-18T19:45:00Z",
+      "last_updated": "2026-12-18T20:45:00Z",
       "location": "S Kingshighway Blvd between Lisette Ave and Macklind Ave, south St. Louis City (Southampton / Bevo area)",
       "ring": 2,
       "single_source": false,
       "sources": [
-        "https://www.stlwater.com/outages/"
+        "https://www.stlwater.com/outages/",
+        "https://www.stlwater.com/outages.php"
       ],
       "status": "open",
       "title": "City Water Division water service outage, S Kingshighway Blvd between Lisette Ave and Macklind Ave (south City)",
