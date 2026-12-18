@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "7:45 PM CT 12/17 four-lane run: no new Ring 1 or St. Louis City/County incidents; no tracked status changes confirmed. All utility pages returned morning cached copies (stlwater outages 7:30 AM; MAW alerts ~7:33 AM), so Union Blvd and S Taylor could not be re-checked live. MAW alert IDs 148910-148922 all outside Missouri; series appears to end ~148922. New: IAW Harbortown Cir, Champaign boil order (148913, Ring 3). No boil advisory in St. Louis City or County; Heartland list shows Missouri none. Undated stlwater boil page (Chain of Rocks) judged a stale Aug 2026 page. Gaps: KSDK and FOX 2 cold-snap stories failed to load; no current social posts surfaced; Kirkwood boil-advisory headline undated and unverified; BJC, Cortex, MoDOT not reached.",
-    "open_count": 622,
-    "run_at": "2026-12-18T01:45:00Z",
-    "top_incident": "Ring 1: City outage on Union Blvd between Kingsbury and Pershing (Skinker-DeBaliviere), out since 5:00 PM 12/17, ETR 11:00 PM; status not re-verifiable this run; no boil advisory; ~1 mi E of Danforth. WashU impact possible (off-campus housing). Medical Campus: 600 S Taylor work order still listed (7:30 AM copy); completion unposted."
+    "note": "8:45 PM CT 12/17 four-lane run: live stlwater outage page (8:30 PM) reached. No new Ring 1 incidents; no boil advisory in St. Louis City or County (Heartland list: Missouri none). Updates: Union Blvd still out; S Taylor, Mitchell, N Kingshighway/Penrose, Reber Pl, Madison, Hampton/Watson and Era Ave dropped off the outage table (likely restored, kept monitoring); Meramec/Chippewa now a work order only; north City Howard/20th/Mullanphy outages still listed past ETR. New: City work order N 20th & Cass (Ring 2). Millstone (Pope County IL) boil order unchanged. Kirkwood boil-advisory headline verified as May 2025 (stale). MAW alert IDs 148923-148930 empty; MAW alerts page failed to load. Gaps: WashU Alert and stlwater news returned cached copies; no current social posts surfaced; KSDK cold-snap story failed to load; IAW, MSD, MO DNR not reached.",
+    "open_count": 623,
+    "run_at": "2026-12-18T02:45:00Z",
+    "top_incident": "Ring 1: City outage on Union Blvd between Kingsbury and Pershing (Skinker-DeBaliviere) still listed on live stlwater page at 8:30 PM, out since 5:00 PM 12/17, ETR 11:00 PM; no boil advisory; WashU impact possible (off-campus housing, Loop properties). Medical Campus: S Taylor (Scott-McKinley) outage has dropped off the table; 600 S Taylor work order remains."
   },
   "incidents": [
     {
@@ -12607,11 +12607,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 10:45 PM CT 12/10 (Lane 1): stlwater.com outages page (updated 10:30 PM) no longer lists Era Ave (Leonora-Emma) as out of service; the 5529 Era Ave main-repair work order remains on the repair list. Restoration likely but not confirmed, so moved to monitoring, not resolved. No boil advisory. North City; not a Ring 1 corridor; no WashU asset served. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 PM CT 12/17 (Lane 1): no longer on the live stlwater outage table (8:30 PM); likely restored, not confirmed. North City, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-10T19:45:00Z",
       "id": "stlwater-stlouiscity-eraave-20261210",
-      "last_updated": "2026-12-11T04:45:00Z",
+      "last_updated": "2026-12-18T02:45:00Z",
       "location": "Era Ave between Leonora Ave and Emma Ave (work order at 5529 Era Ave), north St. Louis City",
       "ring": 2,
       "single_source": true,
@@ -12808,11 +12808,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 11:45 AM CT 12/12 (Lanes 1 and 3): Hampton Ave (Watson Rd to Southwest Ave) is gone from the stlwater.com outage list as of 11:30 AM; it was listed at 9:30 AM. Restoration likely but not stated, so moved to monitoring, not resolved. ~2.5-3 mi from South Campus; Ring 2; separate from WashU-serving mains. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 PM CT 12/17 (Lane 1): Hampton/Watson no longer on the live stlwater outage table (8:30 PM); likely restored, not confirmed. Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-12T08:45:00Z",
       "id": "stlwater-stlouiscity-hampton-watson-20261212",
-      "last_updated": "2026-12-12T17:45:00Z",
+      "last_updated": "2026-12-18T02:45:00Z",
       "location": "Hampton Ave between Watson Rd and Southwest Ave, St. Louis City (Lindenwood Park / I-44 area)",
       "ring": 2,
       "single_source": true,
@@ -13185,11 +13185,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 11:45 AM CT 12/14 (Lanes 1, 2, 4; stlwater.com outages updated 11:30 AM): Madison St (N 19th-20th) no longer in the current-outage table; related main-repair work order at 1724 N 20th St (12/11) still listed with no status. Restoration likely but not confirmed by the City, so moved to monitoring, not resolved. No boil advisory. Ring 2, ~3.5-4 mi ENE of Medical Campus. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 PM CT 12/17 (Lane 1): no longer on the live stlwater outage table (8:30 PM); likely restored, not confirmed. Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-07T17:45:00Z",
       "id": "stlwater-stlouiscity-madison-n20th-20261207",
-      "last_updated": "2026-12-14T17:45:00Z",
+      "last_updated": "2026-12-18T02:45:00Z",
       "location": "Madison St between N 19th St and N 20th St, St. Louis City (Old North / St. Louis Place)",
       "ring": 2,
       "single_source": false,
@@ -13280,18 +13280,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 2:45 PM CT 12/17 (Lane 2 only; stlwater.com outages page as of 2:30 PM): main repair work order opened 2:10 PM 12/17; no outage row, customer count or ETR; no boil advisory. South City, several miles SE of Medical Campus; no WashU asset. Impact none. Resolve when the work order drops. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 PM CT 12/17 (Lane 1): no longer listed as an outage on the live stlwater page (8:30 PM); now shown only as a main-repair work order started 2:10 PM 12/17. South City, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-12-17T20:45:00Z",
       "id": "stlwater-stlouiscity-meramec-chippewa-20261217",
-      "last_updated": "2026-12-17T20:45:00Z",
+      "last_updated": "2026-12-18T02:45:00Z",
       "location": "Meramec St at Chippewa St, south St. Louis City",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://stlwater.com/outages/"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division main repair work order, Meramec St & Chippewa St (south City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -13334,11 +13334,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 4:45 PM CT 12/17 (Lanes 1, 3; stlwater.com outages page updated 4:30 PM): no longer on the active outage list; likely restored but not confirmed by the City, so moved to monitoring, not resolved. No boil advisory. Dogtown dead-end residential segment, borderline Ring 1/2, ~1-2 mi from South Campus, Danforth and Medical Campus; no WashU asset on segment. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 PM CT 12/17 (Lane 1): no longer on the live stlwater outage table (8:30 PM); likely restored, not confirmed. Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-17T17:45:00Z",
       "id": "stlwater-stlouiscity-mitchell-mccausland-20261217",
-      "last_updated": "2026-12-17T22:45:00Z",
+      "last_updated": "2026-12-18T02:45:00Z",
       "location": "Mitchell Ave between McCausland Ave and its dead end, St. Louis City (Dogtown / Clayton-Tamm area, south of Forest Park and I-64)",
       "ring": 2,
       "single_source": true,
@@ -13444,11 +13444,29 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 4:45 PM CT 12/17 (Lanes 1, 3; stlwater.com outages page updated 4:30 PM): Howard & 20th (ETR 3:18 PM) and Mullanphy 20th-22nd (ETR 3:16 PM) still listed past ETR; older Howard 22nd-20th entry (from 12/11) still listed, likely stale. N 20th & Cass (12:32 PM 12/17) and 1724 N 20th work orders remain. No boil advisory. North downtown, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "New 8:45 PM CT 12/17 (Lane 1 only): main-repair work order started 12:32 PM 12/17, no ETR, no outage or boil advisory listed. ~5 mi from Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-18T02:45:00Z",
+      "id": "stlwater-stlouiscity-n20th-cass-20261217",
+      "last_updated": "2026-12-18T02:45:00Z",
+      "location": "N 20th St at Cass Ave, north St. Louis City",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division main repair work order, N 20th St & Cass Ave (north City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "Updated 8:45 PM CT 12/17 (Lane 1, live stlwater page 8:30 PM): Howard (22nd-20th, ETR 12/11 11:12 PM) and 20th (Howard-Mullanphy, ETR 12/17 3:18 PM) still listed; also Mullanphy St between N 20th and 22nd out since 9:16 AM 12/17, ETR 3:16 PM (passed, still listed). ETRs overrun or entries stale. ~5 mi from Medical Campus, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-11T17:45:00Z",
       "id": "stlwater-stlouiscity-n20th-howard-20261211",
-      "last_updated": "2026-12-17T22:45:00Z",
+      "last_updated": "2026-12-18T02:45:00Z",
       "location": "N 20th St between Howard St and Mullanphy St; Howard St between N 20th St and N 22nd St; Mullanphy St between N 20th and N 22nd, St. Louis City (Carr Square / Old North)",
       "ring": 2,
       "single_source": true,
@@ -13674,11 +13692,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 10:45 AM CT 12/17 (Lanes 1, 2, 4): no longer on the City active outage list (stlwater.com updated 10:30 AM 12/17); likely restored but the City has not confirmed it, so kept in monitoring, not resolved. North City, Ring 2, ~4+ mi N of Medical Campus; no WashU asset served. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 PM CT 12/17 (Lane 1): no longer on the live stlwater outage table (8:30 PM); likely restored, not confirmed. North City, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-09T16:45:00Z",
       "id": "stlwater-stlouiscity-nkingshighway-penrose-20261209",
-      "last_updated": "2026-12-17T16:45:00Z",
+      "last_updated": "2026-12-18T02:45:00Z",
       "location": "N Kingshighway Blvd between Penrose St and Shreve Ave, St. Louis City",
       "ring": 2,
       "single_source": false,
@@ -14023,11 +14041,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 10:45 AM CT 12/17 (Lanes 1, 2, 4): no longer on the City active outage list (stlwater.com updated 10:30 AM 12/17); likely restored but the City has not confirmed it, so kept in monitoring, not resolved. Ring 2; no WashU asset served. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 PM CT 12/17 (Lane 1): no longer on the live stlwater outage table (8:30 PM); likely restored, not confirmed. Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-12T08:45:00Z",
       "id": "stlwater-stlouiscity-reber-hampton-20261212",
-      "last_updated": "2026-12-17T16:45:00Z",
+      "last_updated": "2026-12-18T02:45:00Z",
       "location": "Reber Pl between Hampton Ave and 59th St, St. Louis City (The Hill / Clifton Heights area)",
       "ring": 2,
       "single_source": true,
@@ -14427,17 +14445,17 @@
       "affected_assets": [
         "Medical Campus"
       ],
-      "assessment": "Updated 7:45 AM CT 12/17 (Lane 3; WUSM Facilities notice updated 12/16): MSD began the sewer repair a day early, 7 AM Wed 12/16; sewer repair and City backfill expected complete today Thu 12/17. Lane restrictions continue near the Taylor Avenue Building with possible intermittent full closure; traffic control on site. Steel plates and lane restrictions likely remain until resurfacing (no date set). Water service restored since 12/13; no boil notice. City outages page (7:30 AM 12/17) still lists the 600 S Taylor work order without status. Action: Medical Campus Ops/Facilities expect Taylor restrictions today and plated lanes afterward (deliveries, shuttles, TAB access); notice contact Ryan Waddington. Owner: Medical Campus Ops / Facilities.",
+      "assessment": "Updated 8:45 PM CT 12/17 (Lane 1, live stlwater page 8:30 PM): S Taylor (Scott-McKinley) no longer appears in the outage table; only a main-repair work order at 600 S Taylor Ave (started 12/12 8:23 PM, no ETR) remains. Lane 3: WashU Medicine Facilities 12/14 notice says the Taylor/Scott break was repaired 12/13 and Taylor lane restrictions continue. Service likely restored; not confirmed, so kept monitoring. Action: Medical Campus Ops confirm normal service and expect Taylor lane restrictions during repair restoration.",
       "confidence": "High",
       "first_seen": "2026-12-13T02:45:00Z",
       "id": "stlwater-stlouiscity-taylor-scott-20261212",
-      "last_updated": "2026-12-17T13:45:00Z",
+      "last_updated": "2026-12-18T02:45:00Z",
       "location": "S Taylor Ave between Scott Ave and McKinley Ave, Central West End / Forest Park Southeast, St. Louis City",
       "ring": 1,
       "single_source": false,
       "sources": [
         "https://www.stlwater.com/outages.php",
-        "https://facilities.med.wustl.edu/2026/12/12-14-12-17-medical-campus-temporary-lane-restrictions-on-taylor-avenue/"
+        "https://facilities.med.wustl.edu/news-announcements/"
       ],
       "status": "monitoring",
       "title": "City Water Division outage, S Taylor Ave between Scott Ave and McKinley Ave (Medical Campus edge)",
@@ -14543,11 +14561,11 @@
       "affected_assets": [
         "Skinker-DeBaliviere off-campus housing (WashU-owned units, if any, unconfirmed)"
       ],
-      "assessment": "New 5:45 PM CT 12/17 (Lane 1; page re-opened by supervisor, updated 5:30 PM): City outage, out of service 5:00 PM 12/17, ETR 11:00 PM 12/17; no boil advisory. ~0.8-1 mi E of Danforth's Skinker edge and ~1 mi from North Campus/Delmar Loop, inside the Skinker-DeBaliviere Ring 1 neighborhood where many students and staff live off campus. Not a WashU-served main as far as known; campus buildings not expected to lose water. Consequences: residents without water overnight, possible lane closures on Union/Pershing near the DeBaliviere MetroLink area. Action: Emergency Management confirm with Facilities/Residential Life whether any WashU-owned or -leased apartments sit on Union between Kingsbury and Pershing; recheck after 11 PM ETR. Owner: Emergency Management / Residential Life.",
+      "assessment": "Updated 8:45 PM CT 12/17 (Lane 1, live stlwater outage page stamped 8:30 PM): still listed as a current outage, out since 5:00 PM 12/17, ETR 11:00 PM unchanged; no boil advisory. Skinker-DeBaliviere, ~0.5-1 mi from North Campus, Delmar Loop properties and Danforth. WashU impact possible (off-campus student housing, Loop-area properties); no campus building known to be on this main. Action: Facilities/Residential Life confirm no WashU-leased units on Union between Kingsbury and Pershing; EM re-check after 11 PM ETR. Not corroborated by news or social lanes.",
       "confidence": "Medium",
       "first_seen": "2026-12-17T23:45:00Z",
       "id": "stlwater-stlouiscity-union-kingsbury-20261217",
-      "last_updated": "2026-12-17T23:45:00Z",
+      "last_updated": "2026-12-18T02:45:00Z",
       "location": "Union Blvd between Kingsbury Ave and Pershing Ave, St. Louis City (Skinker-DeBaliviere / DeBaliviere Place edge, north of Forest Park)",
       "ring": 1,
       "single_source": true,
