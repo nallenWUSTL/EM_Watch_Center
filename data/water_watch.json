@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "12:45 AM CT 12/18 four-lane run: no new incidents in Rings 1-2. Union Blvd delisted (live page re-checked by supervisor). 600 S Taylor remains a work order only (no outage). City outage list still shows stale rows (Howard/N 20th/Mullanphy, Gravois, Pennsylvania) past ETR. MAW alert pages and news copies were cached from ~7:30 AM 12/17; MAW ID probe 148914-149020 (sampled) found no Missouri alerts, ~90 IDs unchecked. KSDK cold-snap article still unreadable. Social lane found no posts. Gaps: live MAW/ILAW lists, MSD, Kirkwood, MO DNR, BJC/Cortex own pages, MoDOT closures.",
-    "open_count": 623,
-    "run_at": "2026-12-18T06:45:00Z",
-    "top_incident": "Ring 1: City outage on Union Blvd (Kingsbury-Pershing) dropped off the live stlwater outage page (12:30 AM 12/18), likely restored; moved to monitoring, WashU impact none. No boil advisory in St. Louis City or County."
+    "note": "1:45 AM CT 12/18 four-lane run: no Ring 1 incidents. Live stlwater page (1:30 AM) no longer lists S Taylor, Hampton, Reber, Madison, Mitchell, N Kingshighway or Era (already in monitoring); Gravois, Pennsylvania and N 20th/Howard/Mullanphy still listed past ETR. MAW St. Joseph boil advisory lifted (149025). MAW ID probe 149021-149050 found only Pennsylvania American Water alerts plus the St. Joseph lift; 149037+ empty. stlwater.com/?p=9725 'boil advisory in effect' page judged stale (matches 8/17/2026 event). Gaps: MAW alert list cached 12/17 7:33 AM; WashU/Facilities pages cached 12/17; MSD, Kirkwood, MO DNR, social not reachable; FOX 2 county road-closure story unreadable.",
+    "open_count": 624,
+    "run_at": "2026-12-18T07:45:00Z",
+    "top_incident": "Ring 2: two new City Water Division outages downtown (N 20th St Locust-Carr; Delmar Blvd N 19th-N 20th, not the Loop), from ~1:05 AM 12/18, ETR ~7 AM; WashU impact none. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
@@ -8188,18 +8188,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 4:45 PM CT 12/17 (Lane 1 only; MAW Missouri alert list, cached 7:33 AM 12/17): emergency repairs with boil advisory, alerts expire 12/18; streets not captured. ~300 mi WNW; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 1:45 AM CT 12/18 (Lane 1, ID probe): MAW alert 149025 posts the boil advisory lift for St. Joseph, Faucett, Willow Brook and Buchanan County at 2:30 PM 12/17; this is the only tracked St. Joseph boil-advisory event, so treated as its lift. ~300 mi WNW; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Low",
       "first_seen": "2026-12-17T22:45:00Z",
       "id": "maw-stjoseph-alert148870-20261216",
-      "last_updated": "2026-12-17T22:45:00Z",
+      "last_updated": "2026-12-18T07:45:00Z",
       "location": "St. Joseph, MO (Buchanan County; streets not captured)",
       "ring": 3,
       "single_source": true,
       "sources": [
-        "https://www.amwater.com/moaw/alerts"
+        "https://amwater.com/moaw/alerts",
+        "https://alertsdetail.awapps.com/alert/149025"
       ],
-      "status": "open",
+      "status": "resolved",
       "title": "Missouri American Water emergency repairs with boil advisory, St. Joseph, MO (alerts 148870, 148877)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -12492,6 +12493,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 1:45 AM CT 12/18 (Lane 1 only, live stlwater outage page updated 1:30 AM): outage from 1:07 AM 12/18, ETR 7:07 AM. Adjacent to the tracked N 20th/Howard/Mullanphy cluster and a new N 20th (Locust-Carr) outage, likely the same work area. ~4 mi E of Medical Campus; separate from Ring 1 mains; no WashU asset. No boil advisory. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-18T07:45:00Z",
+      "id": "stlwater-stlouiscity-delmar-n19th-20261218",
+      "last_updated": "2026-12-18T07:45:00Z",
+      "location": "Delmar Blvd between N 19th St and N 20th St, downtown/Downtown West, St. Louis City (not the Delmar Loop)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outage, Delmar Blvd between N 19th St and N 20th St (downtown)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Resolved 12:40 AM CT 12/5 (Lane 1): no longer listed on the City outages page (updated 12:30 AM 12/5) or the work-order list; treated as service restored. Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-12-04T14:45:00Z",
@@ -13481,11 +13500,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 8:45 PM CT 12/17 (Lane 1, live stlwater page 8:30 PM): Howard (22nd-20th, ETR 12/11 11:12 PM) and 20th (Howard-Mullanphy, ETR 12/17 3:18 PM) still listed; also Mullanphy St between N 20th and 22nd out since 9:16 AM 12/17, ETR 3:16 PM (passed, still listed). ETRs overrun or entries stale. ~5 mi from Medical Campus, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 1:45 AM CT 12/18 (Lane 1, live stlwater page 1:30 AM): Howard (20th-22nd, since 12/11) and N 20th/Mullanphy entries (12/17 9:16 and 9:18 AM) still listed past ETR; two new adjacent outages posted 12/18 ~1:05 AM (N 20th Locust-Carr; Delmar 19th-20th), tracked separately. ~4-5 mi from Medical Campus, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-11T17:45:00Z",
       "id": "stlwater-stlouiscity-n20th-howard-20261211",
-      "last_updated": "2026-12-18T02:45:00Z",
+      "last_updated": "2026-12-18T07:45:00Z",
       "location": "N 20th St between Howard St and Mullanphy St; Howard St between N 20th St and N 22nd St; Mullanphy St between N 20th and N 22nd, St. Louis City (Carr Square / Old North)",
       "ring": 2,
       "single_source": true,
@@ -13494,6 +13513,24 @@
       ],
       "status": "open",
       "title": "City Water Division water service outage, N 20th St (Howard-Madison) and Howard St (20th-22nd), north St. Louis City",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 1:45 AM CT 12/18 (Lane 1 only, live stlwater outage page updated 1:30 AM): outage from 1:05 AM 12/18, ETR 7:05 AM. Same corridor as the tracked N 20th/Howard/Mullanphy outages and the new Delmar (19th-20th) outage; probably related shutdowns. ~4 mi E of Medical Campus; no WashU asset. No boil advisory. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-18T07:45:00Z",
+      "id": "stlwater-stlouiscity-n20th-locust-carr-20261218",
+      "last_updated": "2026-12-18T07:45:00Z",
+      "location": "N 20th St between Locust St and Carr St, downtown/Downtown West, St. Louis City",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outage, N 20th St between Locust St and Carr St (downtown)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
