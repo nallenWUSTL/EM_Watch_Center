@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "4:45 AM CT 12/18 four-lane run: live stlwater outage page (4:30 AM) adds S Kingshighway Lisette-Macklind outage (3:37 AM, ETR 9:37 AM). Mullanphy 20th-22nd outage listed, already within tracked N 20th/Howard incident. Delmar N19th-20th and N 20th Locust-Carr outages restarted ~1:05 AM, ETR ~7:05 AM; Howard, Gravois, Pennsylvania entries past ETR. Union, Reber, Hampton, Era, N Kingshighway, Mitchell, Madison still off the list (restoration unconfirmed). MAW alerts page only cached (12/17); alert IDs above 148914 not probed (148914 is WV). KFVS list: Missouri none; Du Quoin, Millstone, Carterville still active. KSDK cold-snap roundup and Post-Dispatch unreachable; MSD, Kirkwood, MO DNR not checked. WashU Medicine: Biotechnology Center electric outage 12/19 7-11 AM (not water). Code Blue through 12/19 keeps main-break risk elevated.",
-    "open_count": 625,
-    "run_at": "2026-12-18T10:45:00Z",
-    "top_incident": "No new Ring 1 incidents. New Ring 2 City outage on S Kingshighway (Lisette-Macklind), ~4 mi S of Medical Campus, ETR 9:37 AM. 600 S Taylor Ave main repair (Medical Campus edge) still listed only as a 12/12 work order, no outage. No boil advisory in St. Louis City or County."
+    "note": "5:45 AM CT 12/18 four-lane run: live stlwater page (5:30 AM) adds S 2nd & Lynch hydrant work order (4:56 AM). Delmar N19th-20th, N 20th Locust-Carr and S Kingshighway Lisette-Macklind outages still listed within ETR; Howard, Mullanphy, Gravois, Pennsylvania entries past ETR. Taylor (Scott-McKinley), Union, Era, Hampton, Reber, Madison, Mitchell, N Kingshighway still off the list (restoration unconfirmed). MAW alerts page only cached (12/17), no County boil advisory; alert IDs 148915 (CA), 148920 (IN) checked, others above 148914 not probed. KFVS list: Missouri none. Unverified: KSDK 'Thursday' cold-snap main-break video and Post-Dispatch County story could not be opened. Social media (Reddit, X) unreachable. MSD, Kirkwood, MO DNR not checked. Code Blue through 12/19 keeps main-break risk elevated.",
+    "open_count": 626,
+    "run_at": "2026-12-18T11:45:00Z",
+    "top_incident": "No new Ring 1 incidents. New Ring 2 hydrant repair work order at S 2nd & Lynch (Soulard), no outage. S Kingshighway Lisette-Macklind outage (ETR 9:37 AM) and downtown Delmar/N 20th outages (ETR ~7:05 AM) still listed. 600 S Taylor main repair work order (Medical Campus edge) still open, lane restrictions continue. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
@@ -14302,6 +14302,24 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division service outage, Rosalie St & Pope Ave (Rosalie between Polk and Flores, north City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 5:45 AM CT 12/18 (Lane 1 only, live stlwater page updated 5:30 AM): hydrant repair work order initiated 4:56 AM 12/18; not listed as an outage; no ETR; no boil order. ~5-6 mi E of Medical Campus; separate from Ring 1 mains; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-18T11:45:00Z",
+      "id": "stlwater-stlouiscity-s2nd-lynch-20261218",
+      "last_updated": "2026-12-18T11:45:00Z",
+      "location": "S 2nd St & Lynch St, Soulard / south riverfront, St. Louis City",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division fire hydrant repair work order, S 2nd St & Lynch St (Soulard / south riverfront)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
