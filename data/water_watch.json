@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "7:45 AM CT 12/18 four-lane run: live stlwater page (7:30 AM) lists only S Kingshighway Lisette-Macklind outage (ETR 9:37 AM); Delmar N19th-20th, N 20th Locust-Carr and N 20th/Howard cleared (moved to monitoring); work orders S 2nd & Lynch, Meramec & Chippewa, N 20th & Cass, 1724 N 20th, 600 S Taylor. New MAW alerts: County 149090 (12/18), Manchester 149031, Hazelwood 149007, Town and Country 148984, County 148985/149005/149011, Country Club Hills 149029, Fenton 148989 and Florissant 149009 investigations; S McKnight Rd 12/15 break added as resolved. KSDK cold-snap story found but unreadable; Post-Dispatch paywalled; Reddit, X and Facebook blocked. MSD, Kirkwood, MO DNR not checked. WashU Facilities pages cached (12/17-12/18). Code Blue through 12/19.",
-    "open_count": 635,
-    "run_at": "2026-12-18T13:45:00Z",
-    "top_incident": "No new Ring 1 incidents and no boil advisory in St. Louis City or County. 600 S Taylor (Medical Campus edge): MSD sewer repair followed the 12/13 main repair; lane restrictions and steel plates remain until resurfacing. New unlocated MAW County main break 149090 (start 8 AM 12/18, ETR ~2-4 PM)."
+    "note": "8:45 AM CT 12/18 four-lane run: stlwater outages (8:30 AM) list only S Kingshighway Lisette-Macklind; Union Blvd Kingsbury-Pershing and other City outages no longer listed (left at monitoring, no closure notice). Work orders unchanged incl. 600 S Taylor. MAW alerts page lists no University City, Clayton or Richmond Heights alerts. KFVS list, MO DNR report, FOX 2, WashU Facilities outages and Clayton notice failed to load; Reddit/X blocked, Post-Dispatch paywalled. MSD, Kirkwood, BJC, Cortex not checked. Code Blue through 12/19.",
+    "open_count": 638,
+    "run_at": "2026-12-18T14:45:00Z",
+    "top_incident": "No new Ring 1 incidents and no boil advisory in St. Louis City or County. Three new MAW County main breaks from 8 AM 12/18 (Frontenac 149092, Country Club Hills 149093, unlocated 149089), ETR ~2-4 PM. City outage list shows only S Kingshighway Lisette-Macklind (ETR 9:37 AM)."
   },
   "incidents": [
     {
@@ -3683,6 +3683,25 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 8:45 AM CT 12/18 (Lanes 1, 2, 4; MAW alert pages): main break from 8:00 AM 12/18, ~6-8 hr repair estimate; no boil advisory. Separate ID from tracked 148859 and 149029. ~6-7 mi N of North Campus. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-18T14:45:00Z",
+      "id": "maw-countryclubhills-alert149093-20261218",
+      "last_updated": "2026-12-18T14:45:00Z",
+      "location": "Country Club Hills, MO (north St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149093",
+        "https://amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water third main break, Country Club Hills (alert 149093)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 10:45 AM CT 12/9 (Lane 1 only, ID probe): main-break emergency repairs from 8:30 AM 12/9, ~8 hr estimate; no streets or boil order. ~7 mi SW of South Campus; no WashU asset served. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-12-09T16:45:00Z",
@@ -5374,6 +5393,25 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Frontenac — emergency repairs (alert 148088)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 8:45 AM CT 12/18 (Lanes 1, 2, 4; all from the MAW alert pages): emergency main-break repairs from 8:00 AM 12/18, ~6-8 hr estimate (restoration ~2-4 PM); no boil advisory. ~5-6 mi W of West Campus/Clayton; not a WashU-serving main as far as known. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-18T14:45:00Z",
+      "id": "maw-frontenac-alert149092-20261218",
+      "last_updated": "2026-12-18T14:45:00Z",
+      "location": "Frontenac, MO (west-central St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149092",
+        "https://amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Frontenac (alert 149092)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -8606,6 +8644,25 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break emergency repairs, St. Louis County (alert 148542)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 8:45 AM CT 12/18 (Lanes 1, 2, 4; MAW alert pages): main break from 8:00 AM 12/18, ~6-8 hr repair estimate; no boil advisory. Separate ID from tracked 149090. Location unknown, so Ring 2 by default. Impact none unless located in Clayton, U City or Richmond Heights. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-18T14:45:00Z",
+      "id": "maw-stlouiscounty-alert149089-20261218",
+      "last_updated": "2026-12-18T14:45:00Z",
+      "location": "St. Louis County, MO (no municipality or street published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149089",
+        "https://amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, St. Louis County (alert 149089)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
