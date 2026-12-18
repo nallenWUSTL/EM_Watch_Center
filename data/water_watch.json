@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "8:45 AM CT 12/18 four-lane run: stlwater outages (8:30 AM) list only S Kingshighway Lisette-Macklind; Union Blvd Kingsbury-Pershing and other City outages no longer listed (left at monitoring, no closure notice). Work orders unchanged incl. 600 S Taylor. MAW alerts page lists no University City, Clayton or Richmond Heights alerts. KFVS list, MO DNR report, FOX 2, WashU Facilities outages and Clayton notice failed to load; Reddit/X blocked, Post-Dispatch paywalled. MSD, Kirkwood, BJC, Cortex not checked. Code Blue through 12/19.",
+    "note": "9:45 AM CT 12/18 four-lane run: stlwater outages (9:30 AM) list one outage (S Kingshighway Lisette-Macklind) and five work orders incl. 600 S Taylor (still listed; WashU Medicine Facilities notice unchanged since 12/14, lane restrictions remain). MAW highest ID 149096; IDs above 149093 out of state; no Missouri boil advisories. KFVS list: Missouri none. Added McKnight Rd S of I-64 12/16 break (already repaired) as resolved. WashU Alert no active alerts. BJC, Cortex, Delmar Loop, Forest Park, MoDOT, MSD, MO DNR and most municipal pages not checked; social searches returned only stale items. Code Blue through 12/19.",
     "open_count": 638,
-    "run_at": "2026-12-18T14:45:00Z",
-    "top_incident": "No new Ring 1 incidents and no boil advisory in St. Louis City or County. Three new MAW County main breaks from 8 AM 12/18 (Frontenac 149092, Country Club Hills 149093, unlocated 149089), ETR ~2-4 PM. City outage list shows only S Kingshighway Lisette-Macklind (ETR 9:37 AM)."
+    "run_at": "2026-12-18T15:45:00Z",
+    "top_incident": "No new Ring 1 incidents and no boil advisory in St. Louis City or County. City outage list (9:30 AM) shows only S Kingshighway Lisette-Macklind, past its 9:37 AM ETR. MAW County breaks from 8 AM 12/18 (Frontenac 149092, Country Club Hills 149093, 149089, 149090) ETR ~2-4 PM, no boil advisory."
   },
   "incidents": [
     {
@@ -7785,6 +7785,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New and resolved 9:45 AM CT 12/18 (Lane 2 only, FOX 2 via Yahoo, published 12/16): road closed overnight, main repaired, road salted and reopened Wed morning 12/16. No boil advisory. ~2-3 mi W of Danforth/South Campus (estimate); not a Ring 1 corridor; no WashU-serving main known. Impact none. Owner: Emergency Management (closed).",
+      "confidence": "Low",
+      "first_seen": "2026-12-18T15:45:00Z",
+      "id": "maw-rockhill-mcknightrd-20261216",
+      "last_updated": "2026-12-18T15:45:00Z",
+      "location": "McKnight Rd just south of I-64, St. Louis County (Ladue / Rock Hill / Richmond Heights area; cross street not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.yahoo.com/news/articles/stretch-main-st-louis-county-151824352.html"
+      ],
+      "status": "resolved",
+      "title": "Missouri American Water 12-inch main break, McKnight Rd just south of I-64 (cold-snap cluster, 12/16)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Resolved 11:40 PM CT 10/22: service investigation alert 142351 no longer appears on the MAW active alerts index (Lanes 1, 2, 3 and 4, confirmed by supervisor), roughly 28 hours after first posting; only the planned-improvements notice 142422 (general, expires 10/23) remains for Rock Hill. Never escalated to a main-break alert; no street ever published, no boil advisory. Rock Hill is Manchester Rd / McKnight Rd area; no WashU asset; impact none.",
       "confidence": "Medium",
       "first_seen": "2026-10-22T00:40:00Z",
@@ -14606,14 +14624,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 4:45 AM CT 12/18 (Lane 1 only, live stlwater outage page updated 4:30 AM): out of service from 3:37 AM 12/18, ETR 9:37 AM 12/18; no boil order. On S Kingshighway ~4 mi south of the Medical Campus, outside the Ring 1 Kingshighway corridor; not a WashU-serving segment. Possible minor traffic on S Kingshighway during repair. Impact none. Resolve when dropped from the outage list. Owner: Emergency Management (track only).",
-      "confidence": "Medium",
+      "assessment": "Updated 9:45 AM CT 12/18 (Lanes 1-4, stlwater outage page stamped 9:30 AM): still the only active City outage; out of service from 3:37 AM, crews on site, ETR 9:37 AM not yet confirmed met. No boil order. ~4 mi S of the Medical Campus, outside the Ring 1 Kingshighway corridor; not a WashU-serving segment. Impact none. Resolve when dropped from the outage list. Owner: Emergency Management (track only).",
+      "confidence": "High",
       "first_seen": "2026-12-18T10:45:00Z",
       "id": "stlwater-stlouiscity-skingshighway-lisette-20261218",
-      "last_updated": "2026-12-18T10:45:00Z",
+      "last_updated": "2026-12-18T15:45:00Z",
       "location": "S Kingshighway Blvd between Lisette Ave and Macklind Ave, south St. Louis City (Southampton / Bevo area)",
       "ring": 2,
-      "single_source": true,
+      "single_source": false,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
