@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "10:45 AM CT 12/18 four-lane run: stlwater (10:30 AM) lists only Kingshighway/Lisette as an active outage; other City outages off the list (not confirmed restored). Work orders unchanged incl. 600 S Taylor (WashU Medicine Facilities notice last updated 12/16; plates and lane restrictions until resurfacing). MAW IDs 149097-149110 swept: only 149101 Breckenridge Hills in Missouri; 149089-149093 still listed, ETR ~2-4 PM. KFVS list: Missouri none. WashU Alert no active alerts; no new Facilities water notices. MO DNR list did not load; MSD, Kirkwood, BJC, Cortex, Forest Park, MoDOT not opened. Stale stlwater page (?p=9725) on Aug 2026 Chain of Rocks advisory disregarded as not current. Social searches returned only stale items.",
+    "note": "11:45 AM CT 12/18 four-lane run: stlwater (11:30 AM, cache-busted) lists only Kingshighway/Lisette as an outage; 6 work orders unchanged plus 1724 N 20th St. MAW: Fenton 148989 dropped off (monitoring); new planned project Saint Ann 149114 (Jan 4-Apr 5 2027); IDs 149102-149120 swept, nothing else regional; 149121+ blank, start there next run. IAW 149111 lifted East St. Louis boil order (resolved). KFVS list: Missouri none; Carterville Carter St order lifted, Mulberry order active. WashU Alert no active alerts; Facilities news no new water notices. MSD, Kirkwood, MO DNR, BJC, Cortex, Forest Park, MoDOT not opened. Social searches returned only stale items; several KSDK/FOX 2 undated videos could not be dated.",
     "open_count": 640,
-    "run_at": "2026-12-18T16:45:00Z",
-    "top_incident": "No new Ring 1 incidents and no boil advisory in St. Louis City or County. City outage S Kingshighway Lisette-Macklind (Ring 2) still active at 10:30 AM, past 9:37 AM ETR. New Ring 2: MAW Breckenridge Hills break 149101 (ETR ~4:30 PM) and City work order Carter Ave & Red Bud Ave."
+    "run_at": "2026-12-18T17:45:00Z",
+    "top_incident": "No new Ring 1 incidents and no boil advisory in St. Louis City or County. City outage S Kingshighway Lisette-Macklind (Ring 2) still active at 11:30 AM, ~2 hr past its 9:37 AM ETR. 600 S Taylor (Medical Campus) work order still open; service restored 12/13, lane restrictions remain."
   },
   "incidents": [
     {
@@ -194,12 +194,12 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 3:45 AM CT 12/18 (Lane 2): KFVS Heartland boil list names the second 12/17 Carterville order as 105 and 203 Carter St (new waterline connection), alongside the Mulberry/Vine/Grand/Division area order. Both still active. ~100+ mi SE; separate system; no WashU asset. Impact none. Resolve when lifts posted. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:45 AM CT 12/18 (Lane 2): KFVS Heartland boil list (modified 17:19 UTC 12/18) shows the 105/203 Carter St order lifted 12/17; the Mulberry/Vine Alley/W Grand/S Division order (hydrant replacement) still active. ~100+ mi SE; separate system; no WashU asset. Impact none. Resolve when remaining lift posted. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-12-17T21:45:00Z",
       "id": "carterville-carterville-unlocated-20261217",
-      "last_updated": "2026-12-18T09:45:00Z",
-      "location": "Carterville, IL (Williamson County): 105 and 203 Carter St; Mulberry/Vine/Grand/Division area",
+      "last_updated": "2026-12-18T17:45:00Z",
+      "location": "Carterville, IL (Williamson County): 504 Mulberry, Vine Alley Apartments, 117 W Grand Ave, 303 S Division (active); 105 and 203 Carter St (lifted)",
       "ring": 3,
       "single_source": true,
       "sources": [
@@ -1073,20 +1073,21 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 5:45 PM CT 12/17 (Lane 1 only): main-break repairs from noon 12/16, ~8 hr estimate; boil order once service is restored, no lift posted (148891 listed to 1/4/2027). Metro East, separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 11:45 AM CT 12/18 (Lane 1): IAW alert 149111 posts the East St. Louis boil order lift (testing met standards); this is the only open tracked East St. Louis event, so treated as its lift. Metro East; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-12-17T23:45:00Z",
       "id": "ilaw-eaststlouis-alert148882-20261216",
-      "last_updated": "2026-12-17T23:45:00Z",
+      "last_updated": "2026-12-18T17:45:00Z",
       "location": "East St. Louis, IL (St. Clair County, Metro East; streets not published)",
       "ring": 3,
       "single_source": true,
       "sources": [
         "https://amwater.com/ilaw/alerts",
         "https://alertsdetail.awapps.com/alert/148891",
-        "https://alertsdetail.awapps.com/alert/148889"
+        "https://alertsdetail.awapps.com/alert/148889",
+        "https://alertsdetail.awapps.com/alert/149111"
       ],
-      "status": "open",
+      "status": "resolved",
       "title": "Illinois American Water main break with boil order on restoration, East St. Louis, IL (alerts 148882, 148889, 148891)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
@@ -4430,18 +4431,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 7:45 AM CT 12/18 (Lanes 1, 4): investigation of possible service issue, no times; expires 12/17; no boil advisory. ~15 mi SW of Danforth, ~10 mi E of Tyson (own well). Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:45 AM CT 12/18 (Lane 1): alert 148989 no longer on the MAW Missouri active alert list; probably closed, not confirmed, so moved to monitoring, not resolved. Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-12-18T13:45:00Z",
       "id": "maw-fenton-investigation-alert148989-20261217",
-      "last_updated": "2026-12-18T13:45:00Z",
+      "last_updated": "2026-12-18T17:45:00Z",
       "location": "Fenton, MO (south St. Louis County; streets not published)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/148989"
+        "https://alertsdetail.awapps.com/alert/148989",
+        "https://amwater.com/moaw/alerts"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water service investigation, Fenton — possible low/no pressure (alert 148989)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -7889,6 +7891,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Rock Hill — emergency repairs (alert 147447)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 11:45 AM CT 12/18 (Lane 1 only, ID probe): planned improvement project, about 1/4/2027 to 4/5/2027, weather permitting; no streets; not an outage notice; no boil advisory. ~7-8 mi NW of North Campus; not a WashU-serving main. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-18T17:45:00Z",
+      "id": "maw-saintann-planned149114-20270104",
+      "last_updated": "2026-12-18T17:45:00Z",
+      "location": "Saint Ann, MO (St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149114"
+      ],
+      "status": "open",
+      "title": "Missouri American Water planned water system improvements, Saint Ann (alert 149114)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -14660,16 +14680,16 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 10:45 AM CT 12/18 (Lanes 1-4; stlwater outage page stamped 10:30 AM): still the only active City outage, out since 3:37 AM; 9:37 AM ETR passed, crews still working, no new ETR. No boil order. ~2-4 mi S of the Medical Campus, outside the Ring 1 Kingshighway corridor; not a WashU-serving segment. Impact none. Resolve when dropped from the outage list. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:45 AM CT 12/18 (Lane 1; stlwater outage page stamped 11:30 AM): still the only active City outage, out since 3:37 AM; 9:37 AM ETR unchanged and ~2 hr past; crews working. No boil order. ~2-4 mi S of the Medical Campus, outside the Ring 1 Kingshighway corridor; not a WashU-serving segment. Impact none. Resolve when dropped from the outage list. Owner: Emergency Management (track only).",
       "confidence": "High",
       "first_seen": "2026-12-18T10:45:00Z",
       "id": "stlwater-stlouiscity-skingshighway-lisette-20261218",
-      "last_updated": "2026-12-18T16:45:00Z",
+      "last_updated": "2026-12-18T17:45:00Z",
       "location": "S Kingshighway Blvd between Lisette Ave and Macklind Ave, south St. Louis City (Southampton / Bevo area)",
       "ring": 2,
       "single_source": false,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages/"
       ],
       "status": "open",
       "title": "City Water Division water service outage, S Kingshighway Blvd between Lisette Ave and Macklind Ave (south City)",
