@@ -1,0 +1,208 @@
+{
+  "bluf": "Quiet day: no NWS products for St. Louis City/County, no Ring 1 violence or threat naming WashU, no threshold events; winter break population is low. This week: Missouri flu ~4x last year (H1N1, possible vaccine mismatch) pressing the Medical Campus into the holidays, and Dec 22-23 warm rain then hard freeze into Christmas Eve against emptied buildings. Today: BJC capacity check, confirm vCenter patch, check Taylor Ave water main repair, suspicious-package reminder after UMaine bomb threat.",
+  "briefing_url": "https://claude.ai/artifact/3sXZ9iWkTRfEpW9XDGSi71",
+  "date": "2026-12-18",
+  "dissents": [
+    {
+      "note": "Severity raised 2 to 3, overruling Weather analyst.",
+      "title": "Freeze in emptied buildings underrated",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Time to decision moved to Today, overruling Public Health analyst; Red Team data from KC/statewide.",
+      "title": "Flu and COVID together underrated",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Demoted to a single line.",
+      "title": "Today's fog overrated",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "No generic ransomware item; Grove shooting outside horizon; vCenter KEV kept at Today as specific and actionable.",
+      "title": "Generic holiday ransomware and Dec 5 Grove shooting overrated",
+      "verdict": "Partly adopted"
+    },
+    {
+      "note": "Sev 5, Low likelihood, Low confidence; confirm downtime procedures and holiday contact tree this week.",
+      "title": "LPHC: BJC/WashU Medicine IT outage during respiratory peak, or hoax threat naming WashU",
+      "verdict": "Carried as dissent"
+    }
+  ],
+  "lanes_quiet": [
+    1,
+    2,
+    5,
+    6
+  ],
+  "lookahead": [
+    {
+      "date": "2026-12-18",
+      "dow": "Fri",
+      "loads": "Break departures tapering; Wild Lights, Garden Glow",
+      "stacked": false,
+      "wx": "Morning fog, low 40s; low mid 20s"
+    },
+    {
+      "date": "2026-12-19",
+      "dow": "Sat",
+      "loads": "Wild Lights, North Entrance closed; Forest Park parking spillover",
+      "stacked": false,
+      "wx": "Sunny, near 50, S wind 10-15"
+    },
+    {
+      "date": "2026-12-20",
+      "dow": "Sun",
+      "loads": "SLU basketball at Chaifetz 2 PM (Ring 2)",
+      "stacked": false,
+      "wx": "Sunny, mid 50s"
+    },
+    {
+      "date": "2026-12-21",
+      "dow": "Mon",
+      "loads": "WashU men's basketball in Las Vegas; low",
+      "stacked": false,
+      "wx": "Sunny, near 60"
+    },
+    {
+      "date": "2026-12-22",
+      "dow": "Tue",
+      "loads": "Freeze-prep decision deadline; low event load",
+      "stacked": false,
+      "wx": "Low 60s, 50% rain; 90% overnight"
+    },
+    {
+      "date": "2026-12-23",
+      "dow": "Wed",
+      "loads": "Rain to hard freeze, pre-holiday travel peak, last Wild Lights Santa night, Blue Line work ends, thin break staffing",
+      "stacked": true,
+      "wx": "Low 50s, 40% rain, slight rain/snow evening; low in low 20s"
+    },
+    {
+      "date": "2026-12-24",
+      "dow": "Thu",
+      "loads": "Holiday closure expected (unconfirmed); Garden Glow closed; refreeze on wet surfaces",
+      "stacked": false,
+      "wx": "Mostly sunny, low 30s"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "watch",
+      "summary": "No NWS products; fog ends mid-morning; dry and warming to ~60 Mon. This week: rain Dec 22-23 then hard freeze (low 20s) into Christmas Eve; Sev 3 given empty buildings; decide freeze prep by Tue Dec 22."
+    },
+    {
+      "name": "Life safety",
+      "pir": 2,
+      "status": "watch",
+      "summary": "No Ring 1 violence or threat naming WashU in sources reached; UMaine bomb threat is the peer item. Public crime logs lag 5-9 days."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "active",
+      "summary": "Flu surge ~4x last year, H1N1 dominant. Monitor measles (MO 58 cases, none new in St. Louis) and Gateway Regional (bypass, Chapter 11)."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "watch",
+      "summary": "No CISA emergency directive; vCenter KEV and Taylor Ave water main at Today. Blue Line cut back at Forest Park-DeBaliviere through Dec 23. Nurse call device advisory to check this week."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "quiet",
+      "summary": "Winter break Dec 17-Jan 8; Blues away until Dec 27; no Ring 1 event over 5,000; no corridor closures found. Sat: Zoo Wild Lights North Entrance closed."
+    },
+    {
+      "name": "Policy and funding",
+      "pir": 6,
+      "status": "quiet",
+      "summary": "No change to BRIC/HMGP/NSGP/HSGP/UASI. Stopgap funds government to Mar 19, 2027. Missouri pre-filed gun bills (HB 426, SB 288) to track; Oman Level 3 (Dec 11)."
+    }
+  ],
+  "posture": "Normal",
+  "published_at": "2026-12-18T11:57:05Z",
+  "run_note": "All seven lanes reported; charter read (rev 10); run started 05:52 CT, page created 05:57 CT. Severity-4 measles conditional and flu figures re-verified. Several primary sources unreachable or stale (SPC, NWS alerts API, BJC diversion, Ameren map, suburban PDs).",
+  "title": "WashU EM Daily Intelligence Briefing, December 18, 2026",
+  "today_items": [
+    {
+      "action": "BJC liaison checks EMResource/diversion; pre-break flu messaging; confirm Student/Occupational Health holiday coverage.",
+      "confidence": "Medium",
+      "likelihood": "Occurring",
+      "owner": "EM; Medical Campus; Student Health",
+      "pir": 3,
+      "rank": 1,
+      "severity": 3,
+      "source": "https://www.stlpr.org/health-science-environment/2026-12-18/st-louis-flu-experts-urge-testing",
+      "title": "Flu surge, H1N1 dominant",
+      "ttd": "Today"
+    },
+    {
+      "action": "Confirm vCenter patched or mitigated; also check ONLYOFFICE CVE-2026-142119.",
+      "confidence": "Medium",
+      "likelihood": "Medium",
+      "owner": "WashU IT / Information Security",
+      "pir": 4,
+      "rank": 2,
+      "severity": 3,
+      "source": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/4367536",
+      "title": "CISA KEV: actively exploited VMware vCenter flaw (CVE-2026-123903)",
+      "ttd": "Today"
+    },
+    {
+      "action": "Confirm lane/road status on Taylor (Clayton to Scott) and any building water-service notes; Metro 8/59/95 detoured.",
+      "confidence": "High",
+      "likelihood": "Occurring",
+      "owner": "Facilities (Medicine); Medical Campus Protective Services",
+      "pir": 4,
+      "rank": 3,
+      "severity": 2,
+      "source": "https://www.stlwater.com/outages/",
+      "title": "Water main repair, 600 S Taylor Ave (Medical Campus edge)",
+      "ttd": "Today"
+    },
+    {
+      "action": "Suspicious-package reporting reminder to WUPD and building managers; watch for multi-campus emailed threats.",
+      "confidence": "Medium",
+      "likelihood": "Low",
+      "owner": "WUPD; EM",
+      "pir": 2,
+      "rank": 4,
+      "severity": 2,
+      "source": "https://www.bangordailynews.com/2026/12/17/bangor/bangor-police-courts/orono-maine-umaine-bomb-threat-alert/",
+      "title": "University of Maine bomb threat; campus closed, finals postponed",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "Flu surge (H1N1, ~4x last year in Missouri): check BJC capacity/diversion, send pre-break flu messaging, confirm Student and Occupational Health holiday coverage.",
+  "unreachable": [
+    "SPC outlooks (stale)",
+    "NWS alerts API/CAP",
+    "Current LSX AFD",
+    "River gauges",
+    "AirNow",
+    "Clayton PD",
+    "University City PD",
+    "St. Louis County PD",
+    "emergency.washu.edu",
+    "mainepublic.org",
+    "BJC diversion status",
+    "CDC wastewater MO/IL",
+    "City flu reports",
+    "Ameren outage map",
+    "Spire",
+    "Missouri American Water",
+    "REN-ISAC",
+    "Health-ISAC",
+    "Lambert",
+    "Vendor status pages",
+    "MoDOT official bulletin",
+    "WashU events calendar",
+    "Athletics master schedule",
+    "NPR (blocked)"
+  ]
+}
