@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "7:45 PM CT 12/18 four-lane run: nothing new. stlwater outages.php 7:30 PM stamp: S Kingshighway Lisette-Macklind still only outage (~10 hr past ETR); same six work orders incl. 600 S Taylor; Union Blvd still not listed. MAW 149147 unchanged. MAW alert IDs 149166-149178, 149180, 149190 blank; 149179, 149181-149189, 149191+ not probed. MAW index still cached 8:33 AM copy. KFVS (17:19 UTC): Missouri none; Du Quoin Pawnee, Millstone, Carterville tracked. Undated KSDK lead: MAW 20-inch break Olive Blvd between Fee Fee Rd and Mason (Creve Coeur), 'Friday' wording, no date; not logged. KSDK S Hanley/Bonhomme Clayton break ruled out as Mon-Tue event. Facebook/Nextdoor/YouTube blocked. WashU Emergency no alerts; Med Facilities newest 12/14. MO DNR, MSD, Kirkwood, BJC, Cortex, MoDOT not checked or nothing found.",
-    "open_count": 648,
-    "run_at": "2026-12-19T01:45:00Z",
-    "top_incident": "MAW main break, Richmond Heights (alert 149147), from 4:00 PM, ETR ~10:45 PM, no streets published (unconfirmed social lead: Dale Ave west of Big Bend, possibly an earlier event), no boil advisory; borders South and West Campus, impact possible. No boil advisory in St. Louis City or County."
+    "note": "8:45 PM CT 12/18 four-lane run: one new item, MAW 149148 unlocated St. Louis County investigation (Ring 2, impact none). MAW 149147 unchanged. stlwater outages.php 8:30 PM: S Kingshighway Lisette-Macklind still only outage (~11 hr past ETR); work orders now five plus 600 S Taylor; 1724 N 20th dropped; advisories empty. MAW IDs 149149-149152, 149155, 149160, 149179, 149181, 149185, 149191, 149195, 149200, 149210 blank; others to ~149211 not probed. MAW alerts index still a cached morning copy. KFVS (12/18): Missouri none; Carterville, Du Quoin, Millstone tracked. WashU Emergency no alerts; Med Facilities newest 12/14; Facilities newest 12/17 (unrelated Bryan Hall work). Facebook/Nextdoor blocked; Dale Ave lead undated. MSD, Kirkwood, MO DNR not opened.",
+    "open_count": 649,
+    "run_at": "2026-12-19T02:45:00Z",
+    "top_incident": "MAW main break, Richmond Heights (alert 149147), from 4:00 PM 12/18, ETR ~10:45 PM, still no streets (unconfirmed lead: Dale Ave west of Big Bend), no boil advisory; borders South and West Campus, impact possible. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
@@ -8872,6 +8872,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 8:45 PM CT 12/18 (Lane 1 only, ID probe): investigation of a possible service issue; some customers may see low or no pressure; no municipality, streets, start time, ETR or boil advisory. Unlocated, so treated as Ring 2; no WashU asset known affected. Impact none. Watch for a follow-on main-break alert naming a Ring 1 municipality. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-19T02:45:00Z",
+      "id": "maw-stlouiscounty-alert149148-20261218",
+      "last_updated": "2026-12-19T02:45:00Z",
+      "location": "St. Louis County, MO (municipality and streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149148"
+      ],
+      "status": "open",
+      "title": "Missouri American Water service investigation, St. Louis County — possible low/no pressure (alert 149148)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 7:45 AM CT 12/18 (Lanes 1, 2, 4): three County main-break repairs from 11:30 AM, 1:00 PM and 1:30 PM 12/17, each ~8 hr; no boil advisory. Cold-snap cluster; likely restored. Unlocated; cannot be placed against WashU assets. Impact none on current information. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-18T13:45:00Z",
@@ -13947,11 +13965,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 7:45 AM CT 12/18 (Lane 1, live stlwater page 7:30 AM): Howard and N 20th/Mullanphy no longer listed as outages; a main-repair work order at 1724 N 20th St (opened 12/11) remains, probably the same site. Moved to monitoring. Ring 2, ~4-5 mi from Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 PM CT 12/18 (Lane 1; stlwater outages.php stamped 8:30 PM): the 1724 N 20th St main-repair work order is no longer listed; outages were already gone. Repair most likely complete; no closure notice, so kept in monitoring. Ring 2, ~4-5 mi from Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-11T17:45:00Z",
       "id": "stlwater-stlouiscity-n20th-howard-20261211",
-      "last_updated": "2026-12-18T13:45:00Z",
+      "last_updated": "2026-12-19T02:45:00Z",
       "location": "N 20th St between Howard St and Mullanphy St; Howard St between N 20th St and N 22nd St; Mullanphy St between N 20th and N 22nd, St. Louis City (Carr Square / Old North)",
       "ring": 2,
       "single_source": true,
@@ -14827,11 +14845,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 6:45 PM CT 12/18 (Lanes 1, 3; stlwater outages.php stamped 6:30 PM): still the only current City outage, out of service since 3:37 AM; 9:37 AM ETR now ~9 hr overdue, no new estimate; crews on site. No boil advisory. Ring 2, ~2.5 mi S of Medical Campus; separate from Medical Campus mains; no WashU asset affected. Impact none. Resolve when dropped from the outage list. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 PM CT 12/18 (Lane 1; stlwater outages.php stamped 8:30 PM): still the only current City outage, out of service since 3:37 AM; 9:37 AM ETR now ~11 hr overdue, no new estimate. Advisories section empty (no boil advisory). Ring 2, ~2.5 mi S of Medical Campus; separate from Medical Campus mains; no WashU asset affected. Impact none. Resolve when dropped from the outage list. Owner: Emergency Management (track only).",
       "confidence": "High",
       "first_seen": "2026-12-18T10:45:00Z",
       "id": "stlwater-stlouiscity-skingshighway-lisette-20261218",
-      "last_updated": "2026-12-19T00:45:00Z",
+      "last_updated": "2026-12-19T02:45:00Z",
       "location": "S Kingshighway Blvd between Lisette Ave and Macklind Ave, south St. Louis City (Southampton / Bevo area)",
       "ring": 2,
       "single_source": false,
