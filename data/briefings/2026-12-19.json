@@ -1,0 +1,167 @@
+{
+  "bluf": "Posture Normal. No NWS products for St. Louis, no Ring 1 violent incident or credible threat, no threshold events this week; Danforth near-empty for break. Two checks today: 600 S Taylor water-main repair at the Medical Campus, and patching of CISA's Dec 16 KEV batch before holiday staffing. This week's decision: the Dec 22-24 front (record warmth, heavy rain, then lows near 20F Wed night) onto vacant, set-back buildings and peak holiday travel; order freeze-protection walkthroughs by Monday.",
+  "briefing_url": "https://claude.ai/artifact/2cjrdA36Re3vrwENoGD5mv",
+  "date": "2026-12-19",
+  "dissents": [
+    {
+      "note": "Raised Weather lane Sev 2 to Sev 3.",
+      "title": "Freeze over the holiday closure is underrated",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Urgency Today adopted; Sev held at 3, Sev 4 carried as dissent.",
+      "title": "Holiday cyber window underrated (Red Team Sev 4)",
+      "verdict": "partly adopted"
+    },
+    {
+      "note": "Finals over, population gone; Monitor.",
+      "title": "Peer-campus copycat violence overrated",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Rain on bare trees, not wet snow on leaves.",
+      "title": "Ameren Thanksgiving repeat overrated",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Sev 4, Low likelihood, Low confidence; folded into freeze action.",
+      "title": "Scenario: unnoticed pipe failure in West Campus below-grade archives",
+      "verdict": "carried"
+    }
+  ],
+  "lanes_quiet": [
+    2,
+    3,
+    6
+  ],
+  "lookahead": [
+    {
+      "date": "2026-12-19",
+      "dow": "Sat",
+      "loads": "Zoo Wild Lights (Kiener Gate entry); Pageant 8 PM",
+      "stacked": false,
+      "wx": "51/35, sunny, gusty"
+    },
+    {
+      "date": "2026-12-20",
+      "dow": "Sun",
+      "loads": "SLU at Chaifetz 2 PM; Braggin' Rights at Enterprise Center 6:30 PM",
+      "stacked": true,
+      "wx": "58/34, sunny"
+    },
+    {
+      "date": "2026-12-21",
+      "dow": "Mon",
+      "loads": "Pageant 8 PM; freeze walkthrough deadline",
+      "stacked": false,
+      "wx": "60/48, sunny"
+    },
+    {
+      "date": "2026-12-22",
+      "dow": "Tue",
+      "loads": "Pageant 8 PM; Fox run opens",
+      "stacked": false,
+      "wx": "63/44, record warmth, rain overnight"
+    },
+    {
+      "date": "2026-12-23",
+      "dow": "Wed",
+      "loads": "Pageant 8 PM; pre-holiday travel peak; refreeze",
+      "stacked": true,
+      "wx": "54/20, rain ending, refreeze overnight"
+    },
+    {
+      "date": "2026-12-24",
+      "dow": "Thu",
+      "loads": "University closed; thin staffing; hard freeze",
+      "stacked": false,
+      "wx": "34/21, cold"
+    },
+    {
+      "date": "2026-12-25",
+      "dow": "Fri",
+      "loads": "University closed",
+      "stacked": false,
+      "wx": "39, sunny"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "watch",
+      "summary": "Clear 72 h. Dec 22-24 front: rain Tue night, lows ~20F Wed night; 20-30% black-ice case Wed night-Thu AM over the holiday closure. Sev 3, This week: freeze walkthroughs, salt, low-temp alarm routing."
+    },
+    {
+      "name": "Life-safety threats",
+      "pir": 2,
+      "status": "quiet",
+      "summary": "Nothing reportable in Rings 1-2. Monitor UMaine bomb-threat evacuation (Dec 17) for copycat risk; Low."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "watch",
+      "summary": "No local advisory, college outbreak or diversion. CDC measles HAN (Sev 3, This week); flu H1N1 and COVID wastewater rising; expect early-January ED load."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "active",
+      "summary": "600 S Taylor water-main repair ongoing; CISA KEV batch of 22. Blue Line truncated through Dec 27. No emergency directive, no boil advisory."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "watch",
+      "summary": "Low-load week; no Ring 1 event over 5,000. Sun Dec 20 stacks regionally (Chaifetz 2 PM, Enterprise Center 6:30 PM). Offices closed Dec 24-25."
+    },
+    {
+      "name": "Policy, legal and funding",
+      "pir": 6,
+      "status": "quiet",
+      "summary": "No program change. FY27 stopgap through Mar 19, 2027; Missouri firearms pre-filing (SB 541) to monitor."
+    }
+  ],
+  "posture": "Normal",
+  "published_at": "2026-12-19T11:57:40Z",
+  "run_note": "Charter read OK at 05:53 CT; all 7 lanes reported by 05:56 CT; page created ~06:05 CT. Severity 4 items (Red Team) re-verified: CISA KEV bulletin confirmed; West Campus scenario is judgment only.",
+  "title": "WashU EM Daily Intelligence Briefing, December 19, 2026",
+  "today_items": [
+    {
+      "action": "Confirm with Medical Campus Facilities whether Taylor buildings have reduced pressure or planned shutoff; confirm ambulance and delivery routing.",
+      "confidence": "Medium",
+      "likelihood": "Occurring",
+      "owner": "Medical Campus Facilities / BJC Facilities; EM",
+      "pir": 4,
+      "rank": 1,
+      "severity": 2,
+      "source": "https://www.stlwater.com/outages/",
+      "title": "City water-main repair, 600 S Taylor Ave (Medical Campus core); Metro 8/59/95 detoured",
+      "ttd": "Today"
+    },
+    {
+      "action": "Confirm with WashU IT Security and BJC IS that exposed VPN, firewall, load-balancer and backup consoles are patched or isolated, and that on-call monitoring covers Dec 24-Jan 1.",
+      "confidence": "High",
+      "likelihood": "Medium",
+      "owner": "WashU IT Security (CISO)",
+      "pir": 4,
+      "rank": 2,
+      "severity": 3,
+      "source": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/436ab52",
+      "title": "CISA adds 22 actively exploited flaws (Cisco ASA/FTD, F5 BIG-IP, FortiWeb, Veeam, SAP, Windows) ahead of holiday staffing",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "Medical Campus water-main repair at 600 S Taylor (since Dec 12): confirm building water and ambulance routing; and confirm patching of CISA's 22 new exploited flaws before holiday staffing thins.",
+  "unreachable": [
+    "api.weather.gov (blocked); weather.gov/lsx and point forecast stale cache",
+    "SPC (stale); WPC not checked",
+    "AirNow; NWS river data stale (Dec 10)",
+    "stltoday.com paywall; mainepublic.org",
+    "Clayton/UCity/County PD not checked live; WUPD Danforth log stale",
+    "City flu report none posted; DHSS flu dashboard; County DPH; EMResource",
+    "REN-ISAC, Health-ISAC, DataBreaches.net; Ameren/Spire live maps; 2026 MoDOT work zones",
+    "Federal Register, DHS, ED not queried"
+  ]
+}
