@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "7:45 AM CT 12/19 four-lane run: nothing new, no records changed. stlwater outages.php (live, 7:30 AM 12/19) lists only S Kingshighway Lisette-Macklind as a current outage (~22 hr past ETR); 600 S Taylor and other work orders (Pitzman/N Broadway, Carter/Red Bud, S 2nd/Lynch, Meramec/Chippewa, N 20th/Cass) still on recent-repairs list; City advisories empty. MAW alerts page only a cached 12/18 copy and alert-detail pages returned no content, so 149147 and IDs above 149150 unverified this run. WashU Medicine Facilities: S Taylor lane restrictions continue, nothing new. emergency.washu.edu (cached 12/18): no alerts. Local news and social: nothing dated 12/18-19; undated KSDK north City main-break video not logged. MO DNR list did not load; KFVS, MSD, Kirkwood, BJC, Cortex, MoDOT not checked.",
-    "open_count": 652,
-    "run_at": "2026-12-19T13:45:00Z",
-    "top_incident": "MAW main break, Richmond Heights (alert 149147), from 4:00 PM 12/18, still posted ~9 hr past implied ETR, no streets, no boil advisory; possible Dale Ave west of Big Bend (still unconfirmed); borders South and West Campus, impact possible. No boil advisory in St. Louis City or County."
+    "note": "8:45 AM CT 12/19 four-lane run: 5 new (MAW Ladue 149217, County 149216, unlocated 149131/149132, planned Florissant 149134 and Town and Country 148992), 2 updated (Richmond Heights 149147 still posted; Redman Ave 149149 repair under way). stlwater outages.php (8:30 AM 12/19): only S Kingshighway Lisette-Macklind current outage; Current Advisories empty; Union Blvd, Delmar/N 19th, N 20th Locust-Carr, Mitchell, Hampton, Reber, Gravois, N Kingshighway, Era no longer listed (kept monitoring; not resolved without confirmation). MAW lists no boil advisory. emergency.washu.edu no alerts. Local news and social: nothing dated 12/18-19; Reddit blocked. MO DNR, MSD, Kirkwood, BJC, Cortex, MoDOT not checked.",
+    "open_count": 657,
+    "run_at": "2026-12-19T14:45:00Z",
+    "top_incident": "MAW main break, Richmond Heights (alert 149147), from 4:00 PM 12/18, still posted ~10 hr past implied ETR, no streets, no boil advisory; possible Dale Ave west of Big Bend (unconfirmed); borders South and West Campus, impact possible. New MAW main break in Ladue (149217) from 8 AM 12/19, ~8 hr, no streets, Ring 2. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
@@ -4851,6 +4851,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 8:45 AM CT 12/19 (Lane 2, MAW alert list only): planned work listed through 12/22; no streets or boil advisory. ~12 mi N of Danforth; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-19T14:45:00Z",
+      "id": "maw-florissant-planned149134-20261218",
+      "last_updated": "2026-12-19T14:45:00Z",
+      "location": "Florissant, MO (north St. Louis County; streets not shown)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water planned work, Florissant (alert 149134), through 12/22",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Resolved 9:40 AM CT 10/26: alert 142475 no longer appears on the MAW active alerts index (Lanes 1 and 3, all 12 previously tracked MAW IDs gone; Lanes 2 and 4 consistent). Treated as repair complete / alert expired per utility index. No street change, no boil advisory (MAW boil page none; MO DNR none in St. Louis City/County). No WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-10-23T05:35:00Z",
@@ -6479,6 +6497,25 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 8:45 AM CT 12/19 (Lanes 1, 2, 4 all opened the alert): main break, repairs from 8:00 AM 12/19, ~8 hr estimate (~4 PM); low/no pressure or discoloration possible; no streets; no boil advisory. Ladue borders Clayton and Richmond Heights west of South and West Campus; without a street treated as Ring 2, not a known WashU-serving main. Impact none unless the location proves to be east Ladue near Clayton Rd / Hanley. Action: EM watch for street detail; Facilities note any low-pressure reports at South/West Campus. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-19T14:45:00Z",
+      "id": "maw-ladue-alert149217-20261219",
+      "last_updated": "2026-12-19T14:45:00Z",
+      "location": "Ladue, MO (St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149217",
+        "https://amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Ladue (alert 149217)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 12:40 PM CT 11/28 (Lane 1 only, ID probe): MAW alert 146744, investigation of a possible service issue, low or no pressure possible; no street, start or end time; no boil advisory. Ladue borders Clayton; ~1.5-3 mi W of Danforth/West Campus, exact location unknown; different municipality from WashU assets; no Ring 1 corridor named. Impact none. No news or social corroboration (Lanes 2, 4). Escalate if a street near Clayton Rd, Big Bend or Forsyth is published. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-11-28T18:40:00Z",
@@ -7766,11 +7803,11 @@
         "South Campus",
         "West Campus"
       ],
-      "assessment": "Updated 5:45 AM CT 12/19 (Lanes 1, 2 re-opened alert; Lanes 3, 4 searched): still posted as emergency repairs, no closed marker, Last Updated blank, no streets, no boil advisory; ~7 hr past implied ~10:45 PM ETR, so likely repaired but unconfirmed. Dale Ave west of Big Bend lead still unconfirmed (Richmond Heights Public Works page shows only June/July Dale slab work; city Facebook not reachable; searches return Richmond Heights, OH). If Dale/Big Bend, Ring 1 near South Campus and ~1 mi S of West Campus/6200 Forsyth. Impact possible. Action: Facilities (South/West Campus) note any low-pressure or discoloration reports; EM confirm street/closure with Richmond Heights or MAW. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 8:45 AM CT 12/19 (Lanes 1, 2, 4 re-opened alert; Lane 3 checked Richmond Heights Street Projects page): still posted, expires 12/19, no streets, no boil advisory; ~10 hr past implied ~10:45 PM ETR, so likely repaired but unconfirmed. Dale Ave west of Big Bend still unconfirmed; no news coverage found. If Dale/Big Bend, Ring 1 near South Campus and ~1 mi S of West Campus/6200 Forsyth. Impact possible. Action: Facilities (South/West Campus) note any low-pressure or discoloration reports; EM confirm street/closure with Richmond Heights or MAW. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-12-18T23:45:00Z",
       "id": "maw-richmondheights-alert149147-20261218",
-      "last_updated": "2026-12-19T11:45:00Z",
+      "last_updated": "2026-12-19T14:45:00Z",
       "location": "Richmond Heights, MO (St. Louis County; streets not published)",
       "ring": 1,
       "single_source": true,
@@ -8671,11 +8708,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 9:45 PM CT 12/18 (Lane 1 only, ID probe): alert body gives emergency repairs on Redman Ave starting 8:00 AM 12/19, ~4-6 hr estimate; structured start/end fields blank; no boil advisory. Location placed in north County by analyst knowledge, not by the page, so Ring 2 by default; 10+ mi from Danforth and North Campus; not a WashU-serving main as far as known. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 AM CT 12/19 (Lanes 1, 2): leaking-valve repair under way from 8:00 AM 12/19, ~4-6 hr estimate (~noon-2 PM); no boil advisory. Location probably north County, not confirmed; Ring 2; not a WashU-serving main as far as known. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-12-19T03:45:00Z",
       "id": "maw-stlouis-redmanave-20261219",
-      "last_updated": "2026-12-19T03:45:00Z",
+      "last_updated": "2026-12-19T14:45:00Z",
       "location": "Redman Ave, 'St Louis' per alert (cross street and municipality not printed; probably north St. Louis County, not confirmed)",
       "ring": 2,
       "single_source": true,
@@ -8928,6 +8965,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 8:45 AM CT 12/19 (Lanes 1, 2, 4): main break, repairs from 8:00 AM 12/19, ~8 hr estimate; no municipality, streets or boil advisory. Unlocated, so Ring 2; no WashU asset known affected. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-19T14:45:00Z",
+      "id": "maw-stlouiscounty-alert149216-20261219",
+      "last_updated": "2026-12-19T14:45:00Z",
+      "location": "St. Louis County, MO (no municipality or streets published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149216"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, St. Louis County (alert 149216)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 7:45 AM CT 12/18 (Lanes 1, 2, 4): three County main-break repairs from 11:30 AM, 1:00 PM and 1:30 PM 12/17, each ~8 hr; no boil advisory. Cold-snap cluster; likely restored. Unlocated; cannot be placed against WashU assets. Impact none on current information. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-18T13:45:00Z",
@@ -8943,6 +8998,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main breaks, unlocated St. Louis County (alerts 148985, 149005, 149011)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 8:45 AM CT 12/19 (Lanes 2, 4, MAW alert list only; detail pages not opened): emergency repairs from 2:30 PM (149131) and 1:45 PM (149132) 12/18; no locations; no boil advisory. Likely part of the cold-snap cluster. Ring 2; no WashU asset known affected. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-19T14:45:00Z",
+      "id": "maw-stlouiscounty-alerts149131-149132-20261218",
+      "last_updated": "2026-12-19T14:45:00Z",
+      "location": "St. Louis County, MO (no municipality or streets shown on alert list)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water emergency repairs, unlocated St. Louis County (alerts 149131, 149132)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -10715,6 +10788,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water service investigation, Town and Country — possible low/no pressure (alert 146966)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 8:45 AM CT 12/19 (Lane 2, MAW alert list only): planned work listed through 12/21; no streets or boil advisory. ~10 mi W of Danforth; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-19T14:45:00Z",
+      "id": "maw-townandcountry-planned148992-20261218",
+      "last_updated": "2026-12-19T14:45:00Z",
+      "location": "Town and Country, MO (west St. Louis County; streets not shown)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water planned work, Town and Country (alert 148992), through 12/21",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
