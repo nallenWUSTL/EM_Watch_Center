@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "10:45 PM CT 12/18 four-lane run: one new item, MAW 149150 Jefferson Ave, Vinita Park main break from 10 PM (Ring 2, impact none). MAW 149147 still active past ETR; 149148 unchanged; 149151-149156, 149160, 149170 blank; others not probed. stlwater outages.php 10:30 PM: S Kingshighway Lisette-Macklind still only outage (~13 hr past ETR); same six work orders. City: no boil advisories (stale Aug/Mar advisory pages ignored). WashU Emergency: winter weather banner only. KFVS list (11:19 AM 12/18): Carterville, Du Quoin, Millstone unchanged. MO DNR table did not load. Facebook/Nextdoor/KSDK/FOX 2 blocked. MSD, Kirkwood, MoDOT, Cortex not checked.",
+    "note": "11:45 PM CT 12/18 four-lane run: nothing new. MAW 149151-149166, 149168, 149170, 149175, 149180, 149185 blank; 149147 still active past ETR; 149150 Vinita Park active (ETR 2-4 AM); 149149 Redman Ave valve repair 8 AM 12/19. stlwater 11:30 PM: S Kingshighway Lisette-Macklind still only outage (~14 hr past ETR); Mitchell/McCausland, Delmar N19-20, N 20th Locust-Carr dropped (kept in monitoring); 600 S Taylor work order still listed. KFVS (17:19 UTC 12/18): Missouri none; Carterville, Du Quoin, Millstone unchanged. WashU Emergency: banner only. Facebook/Nextdoor/Reddit blocked; MSD, Kirkwood, MO DNR, Cortex, MoDOT not checked.",
     "open_count": 651,
-    "run_at": "2026-12-19T04:45:00Z",
-    "top_incident": "MAW main break, Richmond Heights (alert 149147), from 4:00 PM 12/18, still posted past ~10:45 PM ETR, no streets (Dale Ave west of Big Bend lead unconfirmed), no boil advisory; borders South and West Campus, impact possible. No boil advisory in St. Louis City or County."
+    "run_at": "2026-12-19T05:45:00Z",
+    "top_incident": "MAW main break, Richmond Heights (alert 149147), from 4:00 PM 12/18, still active ~1 hr past ~10:45 PM ETR, no streets (Dale Ave west of Big Bend lead unconfirmed), no boil advisory; borders South and West Campus, impact possible. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
@@ -7748,11 +7748,11 @@
         "South Campus",
         "West Campus"
       ],
-      "assessment": "Updated 10:45 PM CT 12/18 (Lanes 1, 2 re-opened alert live ~10:35 PM): still posted, no closed marker, Last Updated blank, no streets, no boil advisory; implied ETR ~10:45 PM now reached. Dale Ave just west of Big Bend lead still unconfirmed: Richmond Heights city Facebook video and a Richmond Heights PD Nextdoor 'Water Main Break' post both blocked to automated access; snippet of MAW on scene ~3:20 PM fits a 4 PM alert start (inference only). If Dale/Big Bend, Ring 1 ~0.5-1 mi S of Danforth near West Campus/6200 Forsyth and South Campus. Impact possible. Action: Facilities (South/West Campus) watch for low pressure or discoloration overnight; EM confirm street with Richmond Heights PD/city in the morning. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 11:45 PM CT 12/18 (Lanes 1, 2 re-opened alert ~11:40 PM; Lane 4 search): still active, no closed marker, Last Updated blank, no streets, no boil advisory; ~1 hr past implied ETR (~10:45 PM). Dale Ave just west of Big Bend lead still unconfirmed: Richmond Heights city Facebook video (post date not visible) and RHPD Nextdoor post both blocked; no news coverage. If Dale/Big Bend, Ring 1 ~1 mi S of West Campus/6200 Forsyth and near South Campus. Impact possible. Action: Facilities (South/West Campus) watch for low pressure or discoloration overnight; EM confirm street and restoration with Richmond Heights PD/city or MAW in the morning. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-12-18T23:45:00Z",
       "id": "maw-richmondheights-alert149147-20261218",
-      "last_updated": "2026-12-19T04:45:00Z",
+      "last_updated": "2026-12-19T05:45:00Z",
       "location": "Richmond Heights, MO (St. Louis County; streets not published)",
       "ring": 1,
       "single_source": true,
@@ -12995,11 +12995,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 7:45 AM CT 12/18 (Lane 1, live stlwater page 7:30 AM): Delmar (N19th-N20th) no longer listed as an outage; most likely restored, no restoration notice, so moved to monitoring. ~4 mi E of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:45 PM CT 12/18 (Lane 1; stlwater outages.php stamped 11:30 PM): no longer listed as an outage or work order. Service most likely restored; no closure notice, so kept in monitoring, not resolved. Downtown, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-18T07:45:00Z",
       "id": "stlwater-stlouiscity-delmar-n19th-20261218",
-      "last_updated": "2026-12-18T13:45:00Z",
+      "last_updated": "2026-12-19T05:45:00Z",
       "location": "Delmar Blvd between N 19th St and N 20th St, downtown/Downtown West, St. Louis City (not the Delmar Loop)",
       "ring": 2,
       "single_source": true,
@@ -13874,11 +13874,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 8:45 PM CT 12/17 (Lane 1): no longer on the live stlwater outage table (8:30 PM); likely restored, not confirmed. Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:45 PM CT 12/18 (Lane 1; stlwater outages.php stamped 11:30 PM): no longer listed as an outage or work order. Service most likely restored; no closure notice, so kept in monitoring, not resolved. Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-17T17:45:00Z",
       "id": "stlwater-stlouiscity-mitchell-mccausland-20261217",
-      "last_updated": "2026-12-18T02:45:00Z",
+      "last_updated": "2026-12-19T05:45:00Z",
       "location": "Mitchell Ave between McCausland Ave and its dead end, St. Louis City (Dogtown / Clayton-Tamm area, south of Forest Park and I-64)",
       "ring": 2,
       "single_source": true,
@@ -14020,11 +14020,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 7:45 AM CT 12/18 (Lane 1, live stlwater page 7:30 AM): N 20th (Locust-Carr) no longer listed as an outage; most likely restored, no restoration notice, so moved to monitoring. ~4 mi E of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:45 PM CT 12/18 (Lane 1; stlwater outages.php stamped 11:30 PM): no longer listed as an outage or work order. Service most likely restored; no closure notice, so kept in monitoring, not resolved. Downtown, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-18T07:45:00Z",
       "id": "stlwater-stlouiscity-n20th-locust-carr-20261218",
-      "last_updated": "2026-12-18T13:45:00Z",
+      "last_updated": "2026-12-19T05:45:00Z",
       "location": "N 20th St between Locust St and Carr St, downtown/Downtown West, St. Louis City",
       "ring": 2,
       "single_source": true,
@@ -14882,11 +14882,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 10:45 PM CT 12/18 (Lane 1): stlwater outages page updated 10:30 PM still lists this as the only active City outage; out since 3:37 AM 12/18, ETR 9:37 AM long past (~13 hr), crews still working; no boil advisory. Ring 2 southwest City, ~2 mi S of Danforth/Forest Park edge; not a WashU-serving main as far as known. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:45 PM CT 12/18 (Lanes 1, 3): stlwater outages page updated 11:30 PM still lists this as the only active City outage; out since 3:37 AM 12/18, ETR 9:37 AM now ~14 hr past; no boil advisory; nothing on City Water news page. Ring 2 southwest City, ~2-3 mi S of Danforth/Medical Campus; not a WashU-serving main as far as known. Impact none. Owner: Emergency Management (track only).",
       "confidence": "High",
       "first_seen": "2026-12-18T10:45:00Z",
       "id": "stlwater-stlouiscity-skingshighway-lisette-20261218",
-      "last_updated": "2026-12-19T04:45:00Z",
+      "last_updated": "2026-12-19T05:45:00Z",
       "location": "S Kingshighway Blvd between Lisette Ave and Macklind Ave, south St. Louis City (Southampton / Bevo area)",
       "ring": 2,
       "single_source": false,
