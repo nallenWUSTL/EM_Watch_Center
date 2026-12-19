@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "3:45 PM CT 12/19 four-lane run: no new St. Louis-area incidents. MAW ID probe 149241-149248 found only out-of-state alerts. Updates: ILAW Belleville 148977 boil order expiry moved to 12/20; City S Kingshighway (Lisette-Macklind) outage still listed at 3:30 PM. stlwater work orders also show 12/17 Meramec & Chippewa and N 20th & Cass main repairs (no outage, not added) and the 12/12 600 S Taylor order already reviewed. No news or social coverage of today's U City break. MAW list was a cached 10:33 AM copy; not reached: MO DNR table, MSD, Kirkwood, Clayton/Ladue municipal pages, BJC, Cortex, MoDOT, MAW map (JavaScript).",
+    "note": "4:45 PM CT 12/19 four-lane run: no new St. Louis-area incidents; all items surfaced (MAW 149216, 149240, 149149 Redman Ave, 149150 Vinita Park, 149145 St. Ann, 149131/149132, Millstone WD Pope Co. IL) were already tracked. MAW ID probe to 149255: no newer regional alerts (149230/149241/149243/149245/149247 out of region). City S Kingshighway (Lisette-Macklind) outage still listed on stlwater page updated 4:30 PM. ILAW Belleville 148977 boil order still in effect (expiry 12/20). WashU Facilities and emergency.washu.edu: no water notices. No news or social coverage of today's U City, Richmond Heights or Ladue breaks. MAW list was a cached 10:33 AM copy; not reached: MO DNR table, MSD, Kirkwood, BJC, Cortex, MoDOT, MAW map (JavaScript).",
     "open_count": 659,
-    "run_at": "2026-12-19T21:45:00Z",
-    "top_incident": "No change: MAW main break, University City (alert 149225; investigation 149224), repairs from 10:15 AM 12/19, ETR ~6:15 PM, still no streets, no boil advisory; impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 still posted ~17 hr past ETR (Dale Ave lead unconfirmed). Ladue 149217 at its ~4 PM ETR. No boil advisory in St. Louis City or County."
+    "run_at": "2026-12-19T22:45:00Z",
+    "top_incident": "No change: MAW main break, University City (alert 149225; investigation 149224), repairs from 10:15 AM 12/19, ETR ~6:15 PM, still no streets, no boil advisory; impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 still posted ~18 hr past ETR (Dale Ave lead unconfirmed). Ladue 149217 still posted just past its ~4 PM ETR. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
