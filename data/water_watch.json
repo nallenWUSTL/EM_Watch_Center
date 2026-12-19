@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:45 PM CT 12/18 four-lane run: one new item, MAW 149148 unlocated St. Louis County investigation (Ring 2, impact none). MAW 149147 unchanged. stlwater outages.php 8:30 PM: S Kingshighway Lisette-Macklind still only outage (~11 hr past ETR); work orders now five plus 600 S Taylor; 1724 N 20th dropped; advisories empty. MAW IDs 149149-149152, 149155, 149160, 149179, 149181, 149185, 149191, 149195, 149200, 149210 blank; others to ~149211 not probed. MAW alerts index still a cached morning copy. KFVS (12/18): Missouri none; Carterville, Du Quoin, Millstone tracked. WashU Emergency no alerts; Med Facilities newest 12/14; Facilities newest 12/17 (unrelated Bryan Hall work). Facebook/Nextdoor blocked; Dale Ave lead undated. MSD, Kirkwood, MO DNR not opened.",
-    "open_count": 649,
-    "run_at": "2026-12-19T02:45:00Z",
-    "top_incident": "MAW main break, Richmond Heights (alert 149147), from 4:00 PM 12/18, ETR ~10:45 PM, still no streets (unconfirmed lead: Dale Ave west of Big Bend), no boil advisory; borders South and West Campus, impact possible. No boil advisory in St. Louis City or County."
+    "note": "9:45 PM CT 12/18 four-lane run: one new item, MAW 149149 Redman Ave emergency repairs planned 8 AM 12/19 (Ring 2, impact none). MAW 149147 and 149148 unchanged. stlwater outages.php 9:30 PM: S Kingshighway Lisette-Macklind still only outage (~12 hr past ETR); work orders 600 S Taylor (tracked), Pitzman/N Broadway, Carter/Red Bud, N 20th/Cass, S 2nd/Lynch, Meramec/Chippewa. MAW 149150-149154 and 149212 blank; 149155-149211 not probed. City Water news: no boil advisories. WashU Emergency no alerts (cached 10:33 AM). KFVS list unreachable. Facebook/Nextdoor blocked. MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT not checked.",
+    "open_count": 650,
+    "run_at": "2026-12-19T03:45:00Z",
+    "top_incident": "MAW main break, Richmond Heights (alert 149147), from 4:00 PM 12/18, ETR ~10:45 PM, still no streets (Dale Ave west of Big Bend lead undated), no boil advisory; borders South and West Campus, impact possible. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
@@ -7748,11 +7748,11 @@
         "South Campus",
         "West Campus"
       ],
-      "assessment": "Updated 6:45 PM CT 12/18 (Lanes 1, 4; alert page re-opened): unchanged — repairs from 4:00 PM, ETR ~10:45 PM, Last Updated blank, no streets, no boil advisory. Unconfirmed lead (Lane 4): search results show a City of Richmond Heights Facebook video and a Richmond Heights PD Nextdoor post about a main break on Dale Ave just west of Big Bend Blvd; neither page could be opened or dated, so not tied to this alert. If current, Dale/Big Bend is ~1.5-2 mi S of Danforth on the Big Bend corridor, near West Campus/6200 Forsyth. Impact possible. Action: Facilities (South/West Campus) watch for low pressure or discoloration overnight; EM check the Richmond Heights Facebook page to confirm street. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 9:45 PM CT 12/18 (Lanes 1-4; alert page re-opened ~9:40 PM): still active, repairs from 4:00 PM, ETR ~10:45 PM, Last Updated blank, no streets, no boil advisory. No news, city or WashU source locates it. Dale Ave lead (just west of Big Bend) still undated: Facebook/Nextdoor pages blocked; a search snippet says MAW was on scene ~3:20 PM, which may fit today's event or an older one. If current, Dale/Big Bend is on the Big Bend corridor ~1 mi S of Danforth near West Campus/6200 Forsyth. Impact possible. Action: Facilities (South/West Campus) watch for low pressure or discoloration overnight; EM check Richmond Heights PD/city for the street. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-12-18T23:45:00Z",
       "id": "maw-richmondheights-alert149147-20261218",
-      "last_updated": "2026-12-19T00:45:00Z",
+      "last_updated": "2026-12-19T03:45:00Z",
       "location": "Richmond Heights, MO (St. Louis County; streets not published)",
       "ring": 1,
       "single_source": true,
@@ -8646,6 +8646,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water service investigation, Marlowe Ave, 'St. Louis' — possible low/no pressure (alert 145971)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 9:45 PM CT 12/18 (Lane 1 only, ID probe): alert body gives emergency repairs on Redman Ave starting 8:00 AM 12/19, ~4-6 hr estimate; structured start/end fields blank; no boil advisory. Location placed in north County by analyst knowledge, not by the page, so Ring 2 by default; 10+ mi from Danforth and North Campus; not a WashU-serving main as far as known. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-19T03:45:00Z",
+      "id": "maw-stlouis-redmanave-20261219",
+      "last_updated": "2026-12-19T03:45:00Z",
+      "location": "Redman Ave, 'St Louis' per alert (cross street and municipality not printed; probably north St. Louis County, not confirmed)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149149"
+      ],
+      "status": "open",
+      "title": "Missouri American Water emergency repairs, Redman Ave (alert 149149), planned start 8:00 AM 12/19",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
