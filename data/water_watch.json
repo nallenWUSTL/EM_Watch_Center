@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "6:45 AM CT 12/19 four-lane run: nothing new, no records changed. stlwater outages.php (6:30 AM 12/19) lists only S Kingshighway Lisette-Macklind as a current outage (~21 hr past ETR); 600 S Taylor and other work orders under recent repairs; Union Blvd, Delmar/N 19th, N 20th Locust-Carr, Mitchell, Hampton/Watson, Reber, Era, Gravois/Pennsylvania, N Kingshighway Penrose no longer listed (left in monitoring; disappearance is not a confirmed close-out). Advisories empty. MAW 149147, 149149 (Redman Ave valve, 8 AM-2 PM 12/19), 149150 (Vinita Park, Jefferson Ave) still posted unchanged; 149151-149160 blank. KFVS: Missouri none; Carterville and Du Quoin IL unchanged; Millstone Water District (Pope County IL) boil order 12/17 seen, Ring 3, not recorded. WashU emergency site and WashU Medicine Facilities: no water notices (Biotechnology Center planned electrical outage 7-11 AM 12/19, not water). Local news and social: nothing current; many pages cached from 12/18. MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT not checked.",
+    "note": "7:45 AM CT 12/19 four-lane run: nothing new, no records changed. stlwater outages.php (live, 7:30 AM 12/19) lists only S Kingshighway Lisette-Macklind as a current outage (~22 hr past ETR); 600 S Taylor and other work orders (Pitzman/N Broadway, Carter/Red Bud, S 2nd/Lynch, Meramec/Chippewa, N 20th/Cass) still on recent-repairs list; City advisories empty. MAW alerts page only a cached 12/18 copy and alert-detail pages returned no content, so 149147 and IDs above 149150 unverified this run. WashU Medicine Facilities: S Taylor lane restrictions continue, nothing new. emergency.washu.edu (cached 12/18): no alerts. Local news and social: nothing dated 12/18-19; undated KSDK north City main-break video not logged. MO DNR list did not load; KFVS, MSD, Kirkwood, BJC, Cortex, MoDOT not checked.",
     "open_count": 652,
-    "run_at": "2026-12-19T12:45:00Z",
-    "top_incident": "MAW main break, Richmond Heights (alert 149147), from 4:00 PM 12/18, still posted ~8 hr past implied ETR, no streets, no boil advisory; possible Dale Ave west of Big Bend (still unconfirmed); borders South and West Campus, impact possible. No boil advisory in St. Louis City or County."
+    "run_at": "2026-12-19T13:45:00Z",
+    "top_incident": "MAW main break, Richmond Heights (alert 149147), from 4:00 PM 12/18, still posted ~9 hr past implied ETR, no streets, no boil advisory; possible Dale Ave west of Big Bend (still unconfirmed); borders South and West Campus, impact possible. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
