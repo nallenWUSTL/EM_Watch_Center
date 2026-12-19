@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "5:45 PM CT 12/18 four-lane run: stlwater outages.php 5:30 PM stamp; S Kingshighway Lisette-Macklind still the only outage (~8 hr past ETR); same six work orders (Pitzman/N Broadway, Carter/Red Bud, S 2nd/Lynch, Meramec/Chippewa, N 20th/Cass, 600 S Taylor). New: MAW 149147 Richmond Heights (Ring 1, possible), 149146 Florissant (Ring 2). Blank IDs 149148-149156, 149158, 149160, 149165; not probed 149157, 149159, 149161-149164, 149166+ (start at 149157 next run). St. Ann 149145, County 149125, Frontenac 149092 still posted. MAW index and /outages/ served 8:30 AM cached copies. KFVS (17:19 UTC): Missouri none; Du Quoin Pawnee, Millstone, Carterville tracked. KMOV 12/16 roundup names Ladue/Creve Coeur/Chesterfield streets from the cold-snap cluster (not new). Undated KSDK S Hanley/Bonhomme-Forsyth 20-inch break in Clayton not logged (no date). WashU Emergency no alerts; Medical Campus Facilities no Taylor update (cached). MO DNR, MSD, Kirkwood not checked.",
+    "note": "6:45 PM CT 12/18 four-lane run: nothing new. stlwater outages.php 6:30 PM stamp: S Kingshighway Lisette-Macklind still only outage (~9 hr past ETR); same six work orders incl. 600 S Taylor; Union Blvd not listed. MAW 149147 unchanged. MAW alert IDs 149148-149166, 149170, 149175 blank; 149167-149169, 149171-149174, 149176+ not probed (proxy blocked scripted scan; start at 149167 next run). MAW index and stlwater /outages/ still cached ~8:30 AM copies. KFVS (17:19 UTC): Missouri none; Du Quoin Pawnee, Millstone, Carterville tracked. KSDK S Hanley/Bonhomme Clayton break still undated (Mon/Tue wording; not logged). Facebook/Nextdoor blocked. WashU Emergency no alerts; Med Facilities newest 12/14. MO DNR, MSD, Kirkwood, BJC, Cortex, MoDOT not checked.",
     "open_count": 648,
-    "run_at": "2026-12-18T23:45:00Z",
-    "top_incident": "New MAW main break, Richmond Heights (alert 149147), from 4:00 PM, ETR ~10:45 PM, no streets published, no boil advisory; borders South and West Campus, impact possible. No boil advisory in St. Louis City or County."
+    "run_at": "2026-12-19T00:45:00Z",
+    "top_incident": "MAW main break, Richmond Heights (alert 149147), from 4:00 PM, ETR ~10:45 PM, no streets published (unconfirmed social lead: Dale Ave west of Big Bend), no boil advisory; borders South and West Campus, impact possible. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
@@ -7748,11 +7748,11 @@
         "South Campus",
         "West Campus"
       ],
-      "assessment": "New 5:45 PM CT 12/18 (Lane 1; page re-opened by supervisor): emergency main-break repairs from 4:00 PM 12/18, ~6 hr 45 min estimate (~10:45 PM); discolored/cloudy water, low pressure or no water possible; no boil advisory. Part of the post-cold-snap County cluster. Richmond Heights borders South Campus (Clayton Rd) and West Campus/Clayton; street unknown, so whether a WashU-served main is involved cannot be ruled out. Impact possible. Action: Facilities (South/West Campus) watch for pressure or discoloration reports overnight; flush per MAW guidance after restoration. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 6:45 PM CT 12/18 (Lanes 1, 4; alert page re-opened): unchanged — repairs from 4:00 PM, ETR ~10:45 PM, Last Updated blank, no streets, no boil advisory. Unconfirmed lead (Lane 4): search results show a City of Richmond Heights Facebook video and a Richmond Heights PD Nextdoor post about a main break on Dale Ave just west of Big Bend Blvd; neither page could be opened or dated, so not tied to this alert. If current, Dale/Big Bend is ~1.5-2 mi S of Danforth on the Big Bend corridor, near West Campus/6200 Forsyth. Impact possible. Action: Facilities (South/West Campus) watch for low pressure or discoloration overnight; EM check the Richmond Heights Facebook page to confirm street. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-12-18T23:45:00Z",
       "id": "maw-richmondheights-alert149147-20261218",
-      "last_updated": "2026-12-18T23:45:00Z",
+      "last_updated": "2026-12-19T00:45:00Z",
       "location": "Richmond Heights, MO (St. Louis County; streets not published)",
       "ring": 1,
       "single_source": true,
@@ -14827,11 +14827,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 5:45 PM CT 12/18 (Lanes 1, 3; stlwater.com outage page stamped 5:30 PM): still the only current City outage, out of service since 3:37 AM; 9:37 AM ETR now ~8 hr overdue, no new estimate. No boil advisory. Ring 2, ~1.5-2.5 mi S/SW of Medical Campus; separate from Medical Campus mains; no WashU asset affected. Impact none. Resolve when dropped from the outage list. Owner: Emergency Management (track only).",
+      "assessment": "Updated 6:45 PM CT 12/18 (Lanes 1, 3; stlwater outages.php stamped 6:30 PM): still the only current City outage, out of service since 3:37 AM; 9:37 AM ETR now ~9 hr overdue, no new estimate; crews on site. No boil advisory. Ring 2, ~2.5 mi S of Medical Campus; separate from Medical Campus mains; no WashU asset affected. Impact none. Resolve when dropped from the outage list. Owner: Emergency Management (track only).",
       "confidence": "High",
       "first_seen": "2026-12-18T10:45:00Z",
       "id": "stlwater-stlouiscity-skingshighway-lisette-20261218",
-      "last_updated": "2026-12-18T23:45:00Z",
+      "last_updated": "2026-12-19T00:45:00Z",
       "location": "S Kingshighway Blvd between Lisette Ave and Macklind Ave, south St. Louis City (Southampton / Bevo area)",
       "ring": 2,
       "single_source": false,
