@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "11:45 AM CT 12/19 four-lane run: nothing new; no MAW alert above 149225 (Lanes 1, 2, 4). stlwater.com (9:30 AM page) still lists S Kingshighway Lisette-Macklind (~26 hr overdue); Delmar N 19th-20th, N 20th Locust-Carr, Mitchell Ave and Union Blvd Kingsbury-Pershing dropped off the outage list, closure not confirmed, left at monitoring. WashU Alert: no active alerts. WashU Medicine Facilities: no new posts since 12/14. KFVS: Missouri none. No news or social coverage of today's breaks. Not checked: MO DNR (site error), MSD and Kirkwood primary pages, BJC, Cortex, MoDOT, MAW Customer Advisory Map. Several fetches were cached copies.",
-    "open_count": 657,
-    "run_at": "2026-12-19T17:45:00Z",
-    "top_incident": "No change: MAW main break, University City (alert 149225; investigation 149224), repairs from 10:15 AM 12/19, ETR ~6:15 PM, still no streets, no boil advisory; impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 still posted (~13 hr overdue, Dale Ave unconfirmed); Ladue 149217 ETR ~4 PM. No boil advisory in St. Louis City or County."
+    "note": "12:45 PM CT 12/19 four-lane run: one new Ring 2 item, MAW investigation Bellefontaine Rd (149228). MAW IDs 149226-149233 otherwise out of state; 149089/149090 dropped off MAW list (10:33 AM copy), moved to monitoring. stlwater.com (12:30 PM) still lists S Kingshighway Lisette-Macklind as the only City outage (ETR long passed). 600 S Taylor work order still listed but tied to resolved 12/13 repair. WashU Alert: no active alerts. U City CivicAlerts: nothing. No news or social coverage of today's breaks. KFVS: Missouri none. Not checked: MO DNR, MSD, Kirkwood, Clayton/Ladue/Brentwood municipal pages; KSDK and FOX 2 fetches failed; MAW list was a cached copy.",
+    "open_count": 658,
+    "run_at": "2026-12-19T18:45:00Z",
+    "top_incident": "No change: MAW main break, University City (alert 149225; investigation 149224), repairs from 10:15 AM 12/19, ETR ~6:15 PM, still no streets, no boil advisory; impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 still posted (overdue); Ladue 149217 ETR ~4 PM. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
@@ -8891,38 +8891,38 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 8:45 AM CT 12/18 (Lanes 1, 2, 4; MAW alert pages): main break from 8:00 AM 12/18, ~6-8 hr repair estimate; no boil advisory. Separate ID from tracked 149090. Location unknown, so Ring 2 by default. Impact none unless located in Clayton, U City or Richmond Heights. Owner: Emergency Management (track only).",
+      "assessment": "Updated 12:45 PM CT 12/19 (Lane 1): alert 149089 no longer on the MAW Missouri alert list (copy 10:33 AM CT 12/19); probably closed, not confirmed, so moved to monitoring, not resolved. Unlocated, Ring 2. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-18T14:45:00Z",
       "id": "maw-stlouiscounty-alert149089-20261218",
-      "last_updated": "2026-12-18T14:45:00Z",
+      "last_updated": "2026-12-19T18:45:00Z",
       "location": "St. Louis County, MO (no municipality or street published)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/149089",
-        "https://amwater.com/moaw/alerts"
+        "https://www.amwater.com/moaw/alerts"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break, St. Louis County (alert 149089)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
     {
       "affected_assets": [],
-      "assessment": "New 7:45 AM CT 12/18 (Lanes 1, 2, 4 saw it on the MAW alert list; Lane 1 opened the alert): main break, event start 8:00 AM 12/18, 6-8 hr repair estimate (restoration ~2-4 PM); no boil advisory. Unlocated, so cannot be placed against WashU assets; Ring 2 by default. Impact none on current information. Locate if a street posts. Owner: Emergency Management (track only).",
+      "assessment": "Updated 12:45 PM CT 12/19 (Lane 1): alert 149090 no longer on the MAW Missouri alert list (copy 10:33 AM CT 12/19); probably closed, not confirmed, so moved to monitoring, not resolved. Unlocated, Ring 2. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-18T13:45:00Z",
       "id": "maw-stlouiscounty-alert149090-20261218",
-      "last_updated": "2026-12-18T13:45:00Z",
+      "last_updated": "2026-12-19T18:45:00Z",
       "location": "St. Louis County, MO (no municipality or street published)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/149090",
-        "https://amwater.com/moaw/alerts"
+        "https://www.amwater.com/moaw/alerts"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break, St. Louis County (alert 149090)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -9016,6 +9016,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water emergency repairs, unlocated St. Louis County (alerts 149131, 149132)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 12:45 PM CT 12/19 (Lane 1 only, ID probe): investigation of a possible service issue, low or no pressure possible; no times, ETR or boil advisory. North County, ~8+ mi from Danforth/North Campus; not a WashU-serving main. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-19T18:45:00Z",
+      "id": "maw-stlouiscounty-bellefontainerd-20261219",
+      "last_updated": "2026-12-19T18:45:00Z",
+      "location": "Bellefontaine Rd, 'St. Louis' per alert (block, cross street and municipality not printed; north St. Louis County)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149228"
+      ],
+      "status": "open",
+      "title": "Missouri American Water service investigation, Bellefontaine Rd — possible low/no pressure (alert 149228)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
