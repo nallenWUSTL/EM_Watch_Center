@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "9:45 AM CT 12/19 four-lane run: 0 new, 2 updated (S Taylor likely restored, kept monitoring; S Kingshighway Lisette-Macklind still the only current City outage, ~24 hr overdue). MAW 149147 Richmond Heights and 149217 Ladue (ETR ~4 PM) still posted, no streets. MAW IDs 149218-149223 out of state; 149224-149225 unpublished. KSDK: MAW down to ~7 active breaks from cold-snap peak. WashU Medical Campus facilities notices: electrical/elevator only. No Ring 1 street closures for water work. stlouis-mo.gov outages.php failed to load (stlwater.com/outages used). Social: nothing surfaced. MSD, Kirkwood, MO DNR not checked.",
+    "note": "10:45 AM CT 12/19 four-lane run: 1 new (U City 149225/149224, Lanes 1, 2, 4), 1 resolved (S Taylor, Lane 3 WashU Medicine Facilities notice). S Kingshighway Lisette-Macklind still the only current City outage (~25 hr overdue). Other MAW alerts unchanged: 149216, 149150 Vinita Park Jefferson Ave, 149149 Redman Ave, 149148, 149146, 149145, 149134, 148992. KFVS: Missouri none to report. WashU Alert: no active alerts. Social: nothing indexed; Nextdoor blocked. KSDK and FOX 2 blocked. MSD, Kirkwood, MO DNR not checked. MAW Customer Advisory Map not opened.",
     "open_count": 657,
-    "run_at": "2026-12-19T15:45:00Z",
-    "top_incident": "MAW main break, Richmond Heights (alert 149147), from 4:00 PM 12/18, still posted ~11 hr past its ~6.75 hr estimate, no streets, no boil advisory; borders South and West Campus, impact possible. S Taylor Ave outage (Medical Campus edge) no longer listed by City Water Division, likely restored. No boil advisory in St. Louis City or County."
+    "run_at": "2026-12-19T16:45:00Z",
+    "top_incident": "NEW: MAW main break, University City (alert 149225), repairs from 10:15 AM 12/19, ETR ~6:15 PM, no streets, no boil advisory; U City borders Danforth, North Campus and the Loop, impact possible. Richmond Heights 149147 still posted (~12 hr overdue); Ladue 149217 ETR ~4 PM. S Taylor (Medical Campus edge) resolved: repair complete 12/13 per WashU Medicine Facilities. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
@@ -11004,6 +11004,30 @@
     },
     {
       "affected_assets": [
+        "North Campus",
+        "Delmar Loop properties",
+        "Danforth Campus (University City side)"
+      ],
+      "assessment": "New 10:45 AM CT 12/19 (Lanes 1, 2, 4 independently opened the alert; no news or social coverage yet): main break emergency repairs from 10:15 AM 12/19, ~8 hr estimate (ETR ~6:15 PM); discolored water, low pressure or no water possible; no boil advisory. Investigation 149224 (possible low/no pressure, no streets) likely its precursor. Location unplaced; U City borders Danforth, North Campus and the Delmar Loop (560 Music Center, Lofts), so Ring 1 by municipality. Not confirmed same as Wilner Dr break (12/16). Impact possible. Action: Facilities place the break on the MAW Customer Advisory Map and confirm pressure at North Campus, Loop properties and U City-side Danforth buildings; Residential Life alerted if Loop housing reports low pressure or discoloration. Owner: Facilities.",
+      "confidence": "Medium",
+      "first_seen": "2026-12-19T16:45:00Z",
+      "id": "maw-universitycity-alert149225-20261219",
+      "last_updated": "2026-12-19T16:45:00Z",
+      "location": "University City, MO (St. Louis County; streets not published; MAW Customer Advisory Map not opened)",
+      "ring": 1,
+      "single_source": false,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149225",
+        "https://alertsdetail.awapps.com/alert/149224",
+        "https://www.amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, University City (alert 149225; investigation 149224)",
+      "utility": "Missouri American Water",
+      "washu_impact": "possible"
+    },
+    {
+      "affected_assets": [
         "Delmar Loop properties",
         "North Campus",
         "Danforth Campus (U City edge)"
@@ -15167,18 +15191,19 @@
       "affected_assets": [
         "Medical Campus"
       ],
-      "assessment": "Updated 9:45 AM CT 12/19 (Lanes 2, 3, 4 converge): S Taylor no longer among current outages on stlwater.com/outages (9:30 AM 12/19 update); repair list still shows a 600 S Taylor Ave main repair work order from 12/12. Service likely restored, but no restoration notice, so kept in monitoring, not resolved. Medical Campus Ops: confirm water service at buildings on S Taylor. Impact confirmed earlier; now likely ended.",
+      "assessment": "Resolved 10:45 AM CT 12/19 (Lane 3): WashU Medicine Facilities notice states the City Water Division completed the Taylor Ave main repair near Scott Ave (by the Taylor Avenue Building) on 12/13 and restored water; consistent with removal from stlwater.com/outages. Residual: repair damaged a sewer line; MSD sewer repair from 12/16, expected done 12/17 (unconfirmed); steel plates and lane restrictions on Taylor until resurfacing (no date). No remaining water-service impact. Owner: Medical Campus Ops (street restriction only).",
       "confidence": "High",
       "first_seen": "2026-12-13T02:45:00Z",
       "id": "stlwater-stlouiscity-taylor-scott-20261212",
-      "last_updated": "2026-12-19T15:45:00Z",
+      "last_updated": "2026-12-19T16:45:00Z",
       "location": "S Taylor Ave between Scott Ave and McKinley Ave, Central West End / Forest Park Southeast, St. Louis City",
       "ring": 1,
       "single_source": false,
       "sources": [
-        "https://www.stlwater.com/outages/"
+        "https://www.stlwater.com/outages/",
+        "https://facilities.med.wustl.edu/2026/12/12-14-12-17-medical-campus-temporary-lane-restrictions-on-taylor-avenue/"
       ],
-      "status": "monitoring",
+      "status": "resolved",
       "title": "City Water Division outage, S Taylor Ave between Scott Ave and McKinley Ave (Medical Campus edge)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "confirmed"
