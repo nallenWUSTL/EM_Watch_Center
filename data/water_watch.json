@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "12:45 AM CT 12/19 four-lane run: nothing new or changed. MAW IDs 149151-149230 sampled, all blank; 149147 and 149150 Vinita Park still active; 149149 Redman Ave planned 8 AM 12/19. stlwater 12:30 AM: S Kingshighway Lisette-Macklind still only City outage (~15 hr past ETR); same six work orders incl. 600 S Taylor; no City boil advisory. Med Facilities: Taylor Ave lane restrictions still posted, no close-out. KFVS (17:19 UTC 12/18) unchanged: Missouri none. Richmond Heights street projects page: no closure posted. Facebook/Nextdoor/Reddit blocked; MAW list page stale cache; MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT not checked.",
+    "note": "1:45 AM CT 12/19 four-lane run: nothing new or changed. MAW IDs 149151-149153, 149155, 149160, 149170, 149260 blank; 149147 Richmond Heights and 149150 Vinita Park still active (149150 ETR ~2-4 AM); 149149 Redman Ave leaking-valve repair planned 8 AM 12/19. stlwater 1:30 AM: S Kingshighway Lisette-Macklind still only City outage (~16 hr past ETR); same work orders incl. 600 S Taylor and Meramec/Chippewa; no City boil advisory. Med Facilities: Taylor Ave lane restrictions post still up, no close-out. KFVS (17:19 UTC 12/18) unchanged: Missouri none. WashU Alert: no active alerts. Facebook/Reddit blocked; MAW alerts list and stlwater /outages/ served stale caches (outages.php live); MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT not checked.",
     "open_count": 651,
-    "run_at": "2026-12-19T06:45:00Z",
-    "top_incident": "MAW main break, Richmond Heights (alert 149147), from 4:00 PM 12/18, still listed active ~2 hr past ~10:45 PM ETR, no streets (Dale Ave west of Big Bend lead from city Facebook video, unconfirmed), no boil advisory; borders South and West Campus, impact possible. No boil advisory in St. Louis City or County."
+    "run_at": "2026-12-19T07:45:00Z",
+    "top_incident": "MAW main break, Richmond Heights (alert 149147), from 4:00 PM 12/18, still listed active ~3 hr past ~10:45 PM ETR, no streets (Dale Ave just west of Big Bend lead from undated city Facebook video, unconfirmed), no boil advisory; borders South and West Campus, impact possible. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
