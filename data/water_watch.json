@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "1:45 PM CT 12/19 four-lane run: nothing new or changed. All lanes got cached copies only (MAW list ~10:33 AM, stlwater.com ~9:30 AM, WashU Alert site 12/15), so the last ~3 hours are not covered. stlwater still lists S Kingshighway Lisette-Macklind (ETR long passed); Union Blvd not listed (stays monitoring); Carter/Red Bud, Meramec/Chippewa, N 20th/Cass work orders already tracked. MAW 149141 St. Joseph and 149124 St. Charles already tracked. No news or social coverage of today's breaks; Richmond Heights PD Nextdoor 'water main break' post found but not openable. Not reached: MO DNR table (empty), KFVS list (error), MSD, Kirkwood, municipal pages for Clayton/Richmond Heights/Ladue/Brentwood/Maplewood/Eureka, BJC, Cortex, MoDOT.",
-    "open_count": 658,
-    "run_at": "2026-12-19T19:45:00Z",
-    "top_incident": "No change: MAW main break, University City (alert 149225; investigation 149224), repairs from 10:15 AM 12/19, ETR ~6:15 PM, still no streets, no boil advisory; impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 still posted (overdue; Dale Ave lead unconfirmed); Ladue 149217 ETR ~4 PM. No boil advisory in St. Louis City or County."
+    "note": "2:45 PM CT 12/19 four-lane run: one new item, MAW 149240 (St. Louis County, unlocated, from 2:00 PM, ETR ~10 PM, no boil advisory). Probe of 149229-149247 found no other Missouri alerts (Bolingbrook IL 149231/149237 boil orders, Indiana and other out-of-state alerts not added). stlwater.com 600 S Taylor work order (12/12) is the already-resolved Taylor/Scott repair. No street detail yet for U City 149225, Richmond Heights 149147 or Ladue 149217; no social or news coverage. MAW list and stlwater pages were cached copies from ~9:30-10:33 AM. Not reached: MO DNR, MSD, Kirkwood, Clayton/Richmond Heights/Ladue municipal pages, Cortex, MoDOT; Richmond Heights PD Nextdoor post blocked.",
+    "open_count": 659,
+    "run_at": "2026-12-19T20:45:00Z",
+    "top_incident": "No change: MAW main break, University City (alert 149225; investigation 149224), repairs from 10:15 AM 12/19, ETR ~6:15 PM, still no streets, no boil advisory; impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 still posted (Dale Ave lead unconfirmed). New MAW 149240 unlocated County break from 2 PM. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
@@ -8978,6 +8978,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, St. Louis County (alert 149216)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 2:45 PM CT 12/19 (Lane 1 only, ID probe): main break emergency repairs from 2:00 PM 12/19, ~8 hr estimate (ETR ~10 PM); no municipality, streets or boil advisory. Unlocated, so Ring 2; no WashU asset known affected. Impact none unless placed near Clayton, University City or Richmond Heights. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-19T20:45:00Z",
+      "id": "maw-stlouiscounty-alert149240-20261219",
+      "last_updated": "2026-12-19T20:45:00Z",
+      "location": "St. Louis County, MO (no municipality or streets published; alert points to the MAW map)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149240"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, St. Louis County (alert 149240)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
