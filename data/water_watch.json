@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "2:45 PM CT 12/19 four-lane run: one new item, MAW 149240 (St. Louis County, unlocated, from 2:00 PM, ETR ~10 PM, no boil advisory). Probe of 149229-149247 found no other Missouri alerts (Bolingbrook IL 149231/149237 boil orders, Indiana and other out-of-state alerts not added). stlwater.com 600 S Taylor work order (12/12) is the already-resolved Taylor/Scott repair. No street detail yet for U City 149225, Richmond Heights 149147 or Ladue 149217; no social or news coverage. MAW list and stlwater pages were cached copies from ~9:30-10:33 AM. Not reached: MO DNR, MSD, Kirkwood, Clayton/Richmond Heights/Ladue municipal pages, Cortex, MoDOT; Richmond Heights PD Nextdoor post blocked.",
+    "note": "3:45 PM CT 12/19 four-lane run: no new St. Louis-area incidents. MAW ID probe 149241-149248 found only out-of-state alerts. Updates: ILAW Belleville 148977 boil order expiry moved to 12/20; City S Kingshighway (Lisette-Macklind) outage still listed at 3:30 PM. stlwater work orders also show 12/17 Meramec & Chippewa and N 20th & Cass main repairs (no outage, not added) and the 12/12 600 S Taylor order already reviewed. No news or social coverage of today's U City break. MAW list was a cached 10:33 AM copy; not reached: MO DNR table, MSD, Kirkwood, Clayton/Ladue municipal pages, BJC, Cortex, MoDOT, MAW map (JavaScript).",
     "open_count": 659,
-    "run_at": "2026-12-19T20:45:00Z",
-    "top_incident": "No change: MAW main break, University City (alert 149225; investigation 149224), repairs from 10:15 AM 12/19, ETR ~6:15 PM, still no streets, no boil advisory; impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 still posted (Dale Ave lead unconfirmed). New MAW 149240 unlocated County break from 2 PM. No boil advisory in St. Louis City or County."
+    "run_at": "2026-12-19T21:45:00Z",
+    "top_incident": "No change: MAW main break, University City (alert 149225; investigation 149224), repairs from 10:15 AM 12/19, ETR ~6:15 PM, still no streets, no boil advisory; impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 still posted ~17 hr past ETR (Dale Ave lead unconfirmed). Ladue 149217 at its ~4 PM ETR. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
@@ -552,16 +552,17 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 5:45 AM CT 12/19 (Lane 1 only, cached ILAW list from 18:03 UTC 12/18): emergency repairs with boil order posted 12/17, listed expiry 12/19; alert page not opened. ~15-18 mi E; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "assessment": "Updated 3:45 PM CT 12/19 (Lane 1, alert page and ILAW list opened): boil order not lifted; listed expiry moved from 12/19 to 12/20. ~15-18 mi E; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-12-19T11:45:00Z",
       "id": "ilaw-belleville-alert148977-20261217",
-      "last_updated": "2026-12-19T11:45:00Z",
+      "last_updated": "2026-12-19T21:45:00Z",
       "location": "Belleville, IL (St. Clair County, Metro East; streets not published)",
       "ring": 3,
       "single_source": true,
       "sources": [
-        "https://amwater.com/ilaw/alerts"
+        "https://amwater.com/ilaw/alerts",
+        "https://alertsdetail.awapps.com/alert/148977"
       ],
       "status": "open",
       "title": "Illinois American Water emergency repairs with boil order, Belleville, IL (alert 148977)",
@@ -15052,11 +15053,11 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 9:45 AM CT 12/19 (Lanes 2, 3, 4): still the only current outage on stlwater.com/outages (9:30 AM 12/19 update), started 3:37 AM 12/18; listed restoration time of 9:37 AM 12/18 has passed by about 24 hours; no boil order. South City, several miles south of the Medical Campus, Ring 2. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 3:45 PM CT 12/19 (Lanes 1, 2, 3): still listed as the only current City outage on stlwater.com (page updated 3:30 PM 12/19); out since 3:37 AM 12/18, listed 9:37 AM 12/18 ETR long past; no City boil advisory. South City, several miles south of the Medical Campus, Ring 2. Impact none. Owner: Emergency Management (track only).",
       "confidence": "High",
       "first_seen": "2026-12-18T10:45:00Z",
       "id": "stlwater-stlouiscity-skingshighway-lisette-20261218",
-      "last_updated": "2026-12-19T15:45:00Z",
+      "last_updated": "2026-12-19T21:45:00Z",
       "location": "S Kingshighway Blvd between Lisette Ave and Macklind Ave, south St. Louis City (Southampton / Bevo area)",
       "ring": 2,
       "single_source": false,
