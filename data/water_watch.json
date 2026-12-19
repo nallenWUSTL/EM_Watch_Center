@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "11:45 PM CT 12/18 four-lane run: nothing new. MAW 149151-149166, 149168, 149170, 149175, 149180, 149185 blank; 149147 still active past ETR; 149150 Vinita Park active (ETR 2-4 AM); 149149 Redman Ave valve repair 8 AM 12/19. stlwater 11:30 PM: S Kingshighway Lisette-Macklind still only outage (~14 hr past ETR); Mitchell/McCausland, Delmar N19-20, N 20th Locust-Carr dropped (kept in monitoring); 600 S Taylor work order still listed. KFVS (17:19 UTC 12/18): Missouri none; Carterville, Du Quoin, Millstone unchanged. WashU Emergency: banner only. Facebook/Nextdoor/Reddit blocked; MSD, Kirkwood, MO DNR, Cortex, MoDOT not checked.",
+    "note": "12:45 AM CT 12/19 four-lane run: nothing new or changed. MAW IDs 149151-149230 sampled, all blank; 149147 and 149150 Vinita Park still active; 149149 Redman Ave planned 8 AM 12/19. stlwater 12:30 AM: S Kingshighway Lisette-Macklind still only City outage (~15 hr past ETR); same six work orders incl. 600 S Taylor; no City boil advisory. Med Facilities: Taylor Ave lane restrictions still posted, no close-out. KFVS (17:19 UTC 12/18) unchanged: Missouri none. Richmond Heights street projects page: no closure posted. Facebook/Nextdoor/Reddit blocked; MAW list page stale cache; MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT not checked.",
     "open_count": 651,
-    "run_at": "2026-12-19T05:45:00Z",
-    "top_incident": "MAW main break, Richmond Heights (alert 149147), from 4:00 PM 12/18, still active ~1 hr past ~10:45 PM ETR, no streets (Dale Ave west of Big Bend lead unconfirmed), no boil advisory; borders South and West Campus, impact possible. No boil advisory in St. Louis City or County."
+    "run_at": "2026-12-19T06:45:00Z",
+    "top_incident": "MAW main break, Richmond Heights (alert 149147), from 4:00 PM 12/18, still listed active ~2 hr past ~10:45 PM ETR, no streets (Dale Ave west of Big Bend lead from city Facebook video, unconfirmed), no boil advisory; borders South and West Campus, impact possible. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
