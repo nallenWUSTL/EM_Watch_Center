@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:45 AM CT 12/19 four-lane run: 5 new (MAW Ladue 149217, County 149216, unlocated 149131/149132, planned Florissant 149134 and Town and Country 148992), 2 updated (Richmond Heights 149147 still posted; Redman Ave 149149 repair under way). stlwater outages.php (8:30 AM 12/19): only S Kingshighway Lisette-Macklind current outage; Current Advisories empty; Union Blvd, Delmar/N 19th, N 20th Locust-Carr, Mitchell, Hampton, Reber, Gravois, N Kingshighway, Era no longer listed (kept monitoring; not resolved without confirmation). MAW lists no boil advisory. emergency.washu.edu no alerts. Local news and social: nothing dated 12/18-19; Reddit blocked. MO DNR, MSD, Kirkwood, BJC, Cortex, MoDOT not checked.",
+    "note": "9:45 AM CT 12/19 four-lane run: 0 new, 2 updated (S Taylor likely restored, kept monitoring; S Kingshighway Lisette-Macklind still the only current City outage, ~24 hr overdue). MAW 149147 Richmond Heights and 149217 Ladue (ETR ~4 PM) still posted, no streets. MAW IDs 149218-149223 out of state; 149224-149225 unpublished. KSDK: MAW down to ~7 active breaks from cold-snap peak. WashU Medical Campus facilities notices: electrical/elevator only. No Ring 1 street closures for water work. stlouis-mo.gov outages.php failed to load (stlwater.com/outages used). Social: nothing surfaced. MSD, Kirkwood, MO DNR not checked.",
     "open_count": 657,
-    "run_at": "2026-12-19T14:45:00Z",
-    "top_incident": "MAW main break, Richmond Heights (alert 149147), from 4:00 PM 12/18, still posted ~10 hr past implied ETR, no streets, no boil advisory; possible Dale Ave west of Big Bend (unconfirmed); borders South and West Campus, impact possible. New MAW main break in Ladue (149217) from 8 AM 12/19, ~8 hr, no streets, Ring 2. No boil advisory in St. Louis City or County."
+    "run_at": "2026-12-19T15:45:00Z",
+    "top_incident": "MAW main break, Richmond Heights (alert 149147), from 4:00 PM 12/18, still posted ~11 hr past its ~6.75 hr estimate, no streets, no boil advisory; borders South and West Campus, impact possible. S Taylor Ave outage (Medical Campus edge) no longer listed by City Water Division, likely restored. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
@@ -14992,17 +14992,16 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 5:45 AM CT 12/19 (Lanes 1, 3): live stlwater outages page (updated 5:30 AM 12/19) still lists this outage, crews working; out since 3:37 AM 12/18, ETR 9:37 AM 12/18 now ~20 hr past, no new ETR; no boil advisory. Ring 2 south City; not a WashU-serving main as far as known. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 9:45 AM CT 12/19 (Lanes 2, 3, 4): still the only current outage on stlwater.com/outages (9:30 AM 12/19 update), started 3:37 AM 12/18; listed restoration time of 9:37 AM 12/18 has passed by about 24 hours; no boil order. South City, several miles south of the Medical Campus, Ring 2. Impact none. Owner: Emergency Management (track only).",
       "confidence": "High",
       "first_seen": "2026-12-18T10:45:00Z",
       "id": "stlwater-stlouiscity-skingshighway-lisette-20261218",
-      "last_updated": "2026-12-19T11:45:00Z",
+      "last_updated": "2026-12-19T15:45:00Z",
       "location": "S Kingshighway Blvd between Lisette Ave and Macklind Ave, south St. Louis City (Southampton / Bevo area)",
       "ring": 2,
       "single_source": false,
       "sources": [
-        "https://www.stlwater.com/outages/",
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages/"
       ],
       "status": "open",
       "title": "City Water Division water service outage, S Kingshighway Blvd between Lisette Ave and Macklind Ave (south City)",
@@ -15168,17 +15167,16 @@
       "affected_assets": [
         "Medical Campus"
       ],
-      "assessment": "Updated 7:45 AM CT 12/18 (Lanes 1, 3): stlwater still lists the 600 S Taylor main-repair work order (no outage). WashU Medicine Facilities 12/14 notice adds that the 12/13 city main repair damaged a sewer line; MSD sewer repair began 7 AM 12/16 with possible closure of both lanes; backfill and sewer work expected done 12/17; steel plates and lane restrictions stay until resurfacing (no date). No post confirms completion. Potable service restored. Action: Medical Campus Ops / Facilities Engineering (contact on notice) confirm MSD work closed out and access to Taylor Ave Building; expect continued lane restrictions. Impact confirmed (access only).",
+      "assessment": "Updated 9:45 AM CT 12/19 (Lanes 2, 3, 4 converge): S Taylor no longer among current outages on stlwater.com/outages (9:30 AM 12/19 update); repair list still shows a 600 S Taylor Ave main repair work order from 12/12. Service likely restored, but no restoration notice, so kept in monitoring, not resolved. Medical Campus Ops: confirm water service at buildings on S Taylor. Impact confirmed earlier; now likely ended.",
       "confidence": "High",
       "first_seen": "2026-12-13T02:45:00Z",
       "id": "stlwater-stlouiscity-taylor-scott-20261212",
-      "last_updated": "2026-12-18T13:45:00Z",
+      "last_updated": "2026-12-19T15:45:00Z",
       "location": "S Taylor Ave between Scott Ave and McKinley Ave, Central West End / Forest Park Southeast, St. Louis City",
       "ring": 1,
       "single_source": false,
       "sources": [
-        "https://www.stlwater.com/outages.php",
-        "https://facilities.med.wustl.edu/news-announcements/"
+        "https://www.stlwater.com/outages/"
       ],
       "status": "monitoring",
       "title": "City Water Division outage, S Taylor Ave between Scott Ave and McKinley Ave (Medical Campus edge)",
