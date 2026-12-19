@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "6:45 PM CT 12/18 four-lane run: nothing new. stlwater outages.php 6:30 PM stamp: S Kingshighway Lisette-Macklind still only outage (~9 hr past ETR); same six work orders incl. 600 S Taylor; Union Blvd not listed. MAW 149147 unchanged. MAW alert IDs 149148-149166, 149170, 149175 blank; 149167-149169, 149171-149174, 149176+ not probed (proxy blocked scripted scan; start at 149167 next run). MAW index and stlwater /outages/ still cached ~8:30 AM copies. KFVS (17:19 UTC): Missouri none; Du Quoin Pawnee, Millstone, Carterville tracked. KSDK S Hanley/Bonhomme Clayton break still undated (Mon/Tue wording; not logged). Facebook/Nextdoor blocked. WashU Emergency no alerts; Med Facilities newest 12/14. MO DNR, MSD, Kirkwood, BJC, Cortex, MoDOT not checked.",
+    "note": "7:45 PM CT 12/18 four-lane run: nothing new. stlwater outages.php 7:30 PM stamp: S Kingshighway Lisette-Macklind still only outage (~10 hr past ETR); same six work orders incl. 600 S Taylor; Union Blvd still not listed. MAW 149147 unchanged. MAW alert IDs 149166-149178, 149180, 149190 blank; 149179, 149181-149189, 149191+ not probed. MAW index still cached 8:33 AM copy. KFVS (17:19 UTC): Missouri none; Du Quoin Pawnee, Millstone, Carterville tracked. Undated KSDK lead: MAW 20-inch break Olive Blvd between Fee Fee Rd and Mason (Creve Coeur), 'Friday' wording, no date; not logged. KSDK S Hanley/Bonhomme Clayton break ruled out as Mon-Tue event. Facebook/Nextdoor/YouTube blocked. WashU Emergency no alerts; Med Facilities newest 12/14. MO DNR, MSD, Kirkwood, BJC, Cortex, MoDOT not checked or nothing found.",
     "open_count": 648,
-    "run_at": "2026-12-19T00:45:00Z",
-    "top_incident": "MAW main break, Richmond Heights (alert 149147), from 4:00 PM, ETR ~10:45 PM, no streets published (unconfirmed social lead: Dale Ave west of Big Bend), no boil advisory; borders South and West Campus, impact possible. No boil advisory in St. Louis City or County."
+    "run_at": "2026-12-19T01:45:00Z",
+    "top_incident": "MAW main break, Richmond Heights (alert 149147), from 4:00 PM, ETR ~10:45 PM, no streets published (unconfirmed social lead: Dale Ave west of Big Bend, possibly an earlier event), no boil advisory; borders South and West Campus, impact possible. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
