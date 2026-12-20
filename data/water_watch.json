@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "3:45 AM CT 12/20 four-lane run: nothing new and no confirmed status changes. Primary pages again cached (stlwater.com outages 9:30 AM 12/19; MAW list 16:33 UTC 12/19; ILAW 21:33 UTC 12/19); direct fetch blocked. MAW ID probes 149245-149350 all out of state or empty. Items lanes flagged as new were already tracked (Meramec/Chippewa, Florissant 149146, 149216, 149224). Union Blvd Kingsbury-Pershing and Morganford/Connecticut no longer on stlwater list (cached copy), not resolved without confirmation. S Kingshighway Lisette-Macklind still listed. KFVS list unchanged since 12/18. WashU emergency site: winter weather banner only; Facilities: no water notices (Bryan Hall compressed-air shutdown 12/21 noted, not water). Social: no posts. Not reached: MSD, Kirkwood, MO DNR.",
-    "open_count": 661,
-    "run_at": "2026-12-20T09:45:00Z",
-    "top_incident": "No change: MAW main break, University City (alert 149225; investigation 149224), repairs from 10:15 AM 12/19, ~8 hr ETR passed; still posted with no streets or completion note; no boil advisory; impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 also still posted, no completion. No boil advisory in St. Louis City or County."
+    "note": "4:45 AM CT 12/20 four-lane run: nothing new in Ring 1 or 2. stlwater.com outages reached live (updated 4:30 AM 12/20): no boil advisory; S Kingshighway Lisette-Macklind still listed; work orders now Morganford/Connecticut, Pitzman/N Broadway, Carter/Red Bud, S 2nd/Lynch, Meramec/Chippewa, N 20th/Cass; Delmar N19th, N 20th Locust-Carr, Mitchell/McCausland, Hampton-Watson, Reber Pl, Gravois-Pennsylvania no longer listed (not resolved without confirmation). MAW and ILAW lists cached only (12/19). Lane-flagged 'new' items (Vinita Park 149150, Ladue 149217, 149216, 149224, Millstone) already tracked. Winfield IL 149137 resolved via lift 149241. ID probes 149352-149365 empty. WashU emergency site winter-weather banner only; Med Campus Facilities no water notices. Social: no posts. Not reached: MSD, Kirkwood, MO DNR, MAW live map.",
+    "open_count": 660,
+    "run_at": "2026-12-20T10:45:00Z",
+    "top_incident": "No change: MAW main break, University City (alert 149225; investigation 149224), repairs from 10:15 AM 12/19, ~8 hr ETR long passed; still posted with no streets or completion note; no boil advisory; impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 also still posted, no completion. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
@@ -2153,18 +2153,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 2:45 PM CT 12/18 (Lane 1 only, ID probe): main break from 2:30 PM 12/18, ~3.5 hr repair estimate, boil order once service is restored. ~280 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 4:45 AM CT 12/20 (Lane 1, ID probe): American Water alert 149241 posts a Winfield (IL per page) boil order lift; 149137 is the only tracked Winfield event, so treated as its lift. Ring 3; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-12-18T20:45:00Z",
       "id": "ilaw-winfield-alert149137-20261218",
-      "last_updated": "2026-12-18T20:45:00Z",
+      "last_updated": "2026-12-20T10:45:00Z",
       "location": "Winfield, IL (DuPage County, Chicago area; streets not published)",
       "ring": 3,
       "single_source": true,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/149137"
+        "https://alertsdetail.awapps.com/alert/149137",
+        "https://alertsdetail.awapps.com/alert/149241"
       ],
-      "status": "open",
+      "status": "resolved",
       "title": "Illinois American Water main break with boil order on restoration, Winfield, IL (alert 149137)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
