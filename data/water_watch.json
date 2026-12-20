@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:45 PM CT 12/19 four-lane run: no new or changed St. Louis-area incidents. MAW ID probe 149241-149259 all out of state; 149260+ empty. Live alert pages re-opened: 149225, 149224, 149147, 149217, 149240 still posted, no streets, Last Updated blank. City Water outage page (cached 9:30 AM 12/19) lists only S Kingshighway Lisette-Macklind (Ring 2); Union Blvd Kingsbury-Pershing not listed but no restoration notice, kept monitoring. stlwater boil-advisory page empty. ILAW Belleville boil order 148977 still listed (expires 12/20). WashU emergency site no active alerts; Danforth and Med Campus Facilities no water notices. No news or social posts dated 12/19 placing U City, Richmond Heights or Ladue breaks on a street. Unopened leads: KSDK Hanley Rd Clayton break story and Richmond Heights PD Nextdoor post (dates unknown). Not reached: live (uncached) MAW list and City outage page, MSD, Kirkwood, MO DNR (load error), Cortex, Loop, Forest Park Forever, MoDOT.",
-    "open_count": 659,
-    "run_at": "2026-12-20T02:45:00Z",
-    "top_incident": "No change: MAW main break, University City (alert 149225), repairs from 10:15 AM 12/19; alert page still live at ~8:35 PM with no streets, no completion note, ETR ~6:15 PM passed; investigation 149224 also live; no boil advisory; impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147, Ladue 149217 and St. Louis County 149240 (ETR ~10 PM) still posted. No boil advisory in St. Louis City or County."
+    "note": "9:45 PM CT 12/19 four-lane run: no new or changed St. Louis-area incidents. MAW ID probe 149260 = Butler, PA; 149261-149280 sampled, empty. City Water outage page (cached 9:30 AM 12/19) lists only S Kingshighway Lisette-Macklind (Ring 2, ETR passed); Union Blvd Kingsbury-Pershing still absent, no restoration notice, kept monitoring. 600 S Taylor work order is the already-resolved Taylor/Scott item. stlwater boil-advisory page empty; undated ?p=9725 'in effect' post matches the Aug 2026 advisory, treated as stale. New Ring 3 only: ILAW Forest Homes/Cottage Hills boil order 148999 (impact none). ILAW Belleville 148977 still active (expires 12/20). KSDK Hanley Rd Clayton break story undated, judged historical; Richmond Heights PD Nextdoor post unreachable. WashU emergency site no active alerts; Med Campus Facilities no water notices. Not reached: live MAW map, MSD, Kirkwood, MO DNR, FOX 2 closures, social platforms directly.",
+    "open_count": 660,
+    "run_at": "2026-12-20T03:45:00Z",
+    "top_incident": "No change: MAW main break, University City (alert 149225; investigation 149224), repairs from 10:15 AM 12/19, ~8 hr ETR (~6:15 PM) passed; alert still posted with no streets or completion note; no boil advisory; impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147, Ladue 149217, St. Louis County 149240 still posted. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
@@ -1129,6 +1129,25 @@
       ],
       "status": "resolved",
       "title": "Illinois American Water planned valve replacement with boil order on restoration, East St. Louis, IL (alert 144868)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 9:45 PM CT 12/19 (Lane 1, alert page opened by supervisor): main break, emergency repairs from 12:15 PM (date not printed; alert ID places it ~12/17-18), ~4 hr estimate, boil order once service is restored; still listed active on ILAW list. ~20 mi N; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-20T03:45:00Z",
+      "id": "ilaw-foresthomes-cottagehills-alert148999-20261217",
+      "last_updated": "2026-12-20T03:45:00Z",
+      "location": "Forest Homes / Cottage Hills, IL (Madison County, Metro East near Alton/Wood River; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/148999",
+        "https://amwater.com/ilaw/alerts"
+      ],
+      "status": "open",
+      "title": "Illinois American Water main break with boil order on restoration, Forest Homes / Cottage Hills, IL (alert 148999)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
     },
