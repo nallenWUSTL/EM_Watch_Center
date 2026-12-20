@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:45 AM CT 12/20 four-lane run: two new Ring 2 MAW main breaks this morning (149288 unlocated St. Louis County, 149286 Manchester), impact none. stlwater.com (8:30 AM 12/20): only S Kingshighway/Lisette outage active (ETR stale). ID probe hits to 149291; next probe from 149292. WashU emergency, Facilities and Med Campus facilities pages: no water notices. News and social: nothing dated 12/19-20. MAW/ILAW list pages still cached 12/19. Stale Aug 2026 City boil-advisory page (stlwater ?p=9725) noted by Lane 4; not current. Not reached: MSD, Kirkwood, MO DNR, MAW live map.",
-    "open_count": 662,
-    "run_at": "2026-12-20T14:45:00Z",
-    "top_incident": "No change: MAW main break, University City (alert 149225; investigation 149224), repairs from 10:15 AM 12/19, ETR long passed, no streets, no completion; impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 and Ladue 149217 likewise still posted without completion. No boil advisory in St. Louis City or County."
+    "note": "9:45 AM CT 12/20 four-lane run: two new Ring 2 items, impact none: MAW 149296 unlocated St. Louis County main break (from 9:15 AM, ~8 hr) and City main repair at Acme Ave & W Florissant Ave (from 8:30 AM). stlwater.com (9:30 AM 12/20): S Kingshighway/Lisette still the only active outage (ETR stale); no City boil advisory. ID probe hits to 149298 (149299-149304 empty); next probe from 149299. ILAW Belleville 148977 boil order not lifted. KFVS list (12/18 update) unchanged for tracked IL orders; Missouri none. WashU emergency page and Med Campus notices: no water items. News and social: nothing dated 12/19-20. Not reached: MSD, Kirkwood, MO DNR, MAW live map, facilities.wustl.edu, BJC, Cortex/Loop.",
+    "open_count": 664,
+    "run_at": "2026-12-20T15:45:00Z",
+    "top_incident": "No change: MAW main break, University City (alert 149225; investigation 149224), repairs from 10:15 AM 12/19, ETR long passed, no streets, no completion posted; impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 and Ladue 149217 likewise still posted without completion. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
@@ -9058,6 +9058,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 9:45 AM CT 12/20 (Lane 1 only, ID probe): main break emergency repairs from 9:15 AM 12/20, ~8 hr estimate (~5:15 PM); discolored water, low or no pressure possible; no municipality, streets or boil advisory. Unlocated, so Ring 2; no WashU asset known affected. Impact none unless placed in Clayton, University City or Richmond Heights. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-20T15:45:00Z",
+      "id": "maw-stlouiscounty-alert149296-20261220",
+      "last_updated": "2026-12-20T15:45:00Z",
+      "location": "St. Louis County, MO (no municipality or streets published; alert points to the MAW map)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149296"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, St. Louis County (alert 149296)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 7:45 AM CT 12/18 (Lanes 1, 2, 4): three County main-break repairs from 11:30 AM, 1:00 PM and 1:30 PM 12/17, each ~8 hr; no boil advisory. Cold-snap cluster; likely restored. Unlocated; cannot be placed against WashU assets. Impact none on current information. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-18T13:45:00Z",
@@ -12825,6 +12843,24 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division hydrant repair, \"41 Dock\" (location as published)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 9:45 AM CT 12/20 (Lane 1 only; stlwater outages.php updated 9:30 AM 12/20): main repair work order opened 8:30 AM 12/20; listed as repair, not an outage; no ETR; no boil advisory. North City, ~5+ mi from Danforth and Medical Campus; not a WashU-serving segment. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-20T15:45:00Z",
+      "id": "stlwater-stlouiscity-acme-wflorissant-20261220",
+      "last_updated": "2026-12-20T15:45:00Z",
+      "location": "Acme Ave & W Florissant Ave, north St. Louis City",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division main repair work order, Acme Ave & W Florissant Ave (north St. Louis City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
