@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "12:45 AM CT 12/20 four-lane run: no new or changed incidents. Millstone Water District (Pope County, IL) boil order still listed (already tracked). MAW ID probe 149242-149262 all out of state; 149263-149300 empty. City Water outage page (cached 9:30 AM 12/19) still lists only S Kingshighway Lisette-Macklind. ILAW Belleville 148977 and Forest Homes/Cottage Hills 148999 boil orders still active. I-64/Tamm KSDK lead appears to be an older (likely May 2023) event, not current. WashU emergency site no active alerts. Most pages cached 8-15 hr old, so the last 2 hours are thinly covered. Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex/Loop, MoDOT, Facilities pages, social platforms directly.",
-    "open_count": 660,
-    "run_at": "2026-12-20T06:45:00Z",
-    "top_incident": "No change: MAW main break, University City (alert 149225; investigation 149224), repairs from 10:15 AM 12/19, ~8 hr ETR passed; still posted, no streets or completion note; no boil advisory; impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 also still posted. No boil advisory in St. Louis City or County."
+    "note": "1:45 AM CT 12/20 four-lane run: one new Ring 2 item, City valve repair work order at Morganford & Connecticut (12/19 8:25 PM, no outage). S Kingshighway Lisette-Macklind outage still listed on stlwater.com (fresh 1:30 AM 12/20). MAW alert list is a cached copy ~15 hr old; ID probe 149263-149330 (sampled) empty. MAW 149225, 149224, 149147 pages unchanged. ILAW Belleville 148977 and Forest Homes/Cottage Hills 148999 boil orders still shown, no lift. WashU emergency site no active alerts; no Facilities water notices. Taylor Ave (Medical Campus) item already resolved. Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex/Loop, Forest Park Forever, U City public works, social platforms directly.",
+    "open_count": 661,
+    "run_at": "2026-12-20T07:45:00Z",
+    "top_incident": "No change: MAW main break, University City (alert 149225; investigation 149224), repairs from 10:15 AM 12/19, ~8 hr ETR passed; still posted with no streets or completion note; no boil advisory; impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 also still posted. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
@@ -14138,6 +14138,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 1:45 AM CT 12/20 (Lanes 1 and 4; stlwater outages.php stamped 1:30 AM 12/20): valve repair work order opened 8:25 PM 12/19; not listed as an outage; no ETR; no boil advisory. ~3.5 mi SE of the Medical Campus; not a WashU-serving segment. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-20T07:45:00Z",
+      "id": "stlwater-stlouiscity-morganford-connecticut-20261219",
+      "last_updated": "2026-12-20T07:45:00Z",
+      "location": "Morganford Rd & Connecticut St, Tower Grove South, St. Louis City",
+      "ring": 2,
+      "single_source": false,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division valve repair work order, Morganford Rd & Connecticut St (Tower Grove South)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Resolved 10:10 AM CT 11/13 (Lanes 1 and 4, City outages page stamped 9:45 AM): Morganford Rd & Humphrey St main repair absent from the work-order table on consecutive reads (1:30 AM and 9:45 AM 11/13), meeting the second-consistent-read rule. No outage or boil advisory ever posted. Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-11-05T20:50:00Z",
@@ -15072,16 +15090,17 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 3:45 PM CT 12/19 (Lanes 1, 2, 3): still listed as the only current City outage on stlwater.com (page updated 3:30 PM 12/19); out since 3:37 AM 12/18, listed 9:37 AM 12/18 ETR long past; no City boil advisory. South City, several miles south of the Medical Campus, Ring 2. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 1:45 AM CT 12/20 (Lanes 1, 2, 4): still listed as active on stlwater.com (page updated 1:30 AM 12/20); out since 3:37 AM 12/18; the 9:37 AM 12/18 ETR has not been revised; no City boil advisory. South City, ~3 mi S of the Medical Campus, Ring 2. Impact none. Owner: Emergency Management (track only).",
       "confidence": "High",
       "first_seen": "2026-12-18T10:45:00Z",
       "id": "stlwater-stlouiscity-skingshighway-lisette-20261218",
-      "last_updated": "2026-12-19T21:45:00Z",
+      "last_updated": "2026-12-20T07:45:00Z",
       "location": "S Kingshighway Blvd between Lisette Ave and Macklind Ave, south St. Louis City (Southampton / Bevo area)",
       "ring": 2,
       "single_source": false,
       "sources": [
-        "https://www.stlwater.com/outages/"
+        "https://www.stlwater.com/outages/",
+        "https://www.stlwater.com/outages.php"
       ],
       "status": "open",
       "title": "City Water Division water service outage, S Kingshighway Blvd between Lisette Ave and Macklind Ave (south City)",
