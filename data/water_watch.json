@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "11:45 PM CT 12/19 four-lane run: no new or changed incidents. Items lanes flagged as new were already tracked: 600 S Taylor Ave work order (tracked as Taylor/Scott, resolved 12/19 per WashU Medicine Facilities; still lingers on stlwater work-order list), Carter & Red Bud, Meramec & Chippewa, MAW St. Charles 149124. MAW ID probe 149241-149266 all out of state (ILAW 149241 = Winfield IL lift, untracked, out of region); 149263+ empty templates. City Water outage page (cached 9:30 AM 12/19) still lists only S Kingshighway Lisette-Macklind (ETR passed); Union Blvd still absent. No lift for ILAW Belleville 148977 or Forest Homes/Cottage Hills 148999. WashU emergency site no active alerts; Facilities no new water notices. Unverified lead: KSDK video on an I-64 at Tamm overpass break could not be opened or dated. Most pages cached 7-14 hr old, so the last 2 hours are thinly covered. Not reached: MSD, Kirkwood, MO DNR, KFVS list, BJC, Cortex/Loop, MoDOT, social platforms directly.",
+    "note": "12:45 AM CT 12/20 four-lane run: no new or changed incidents. Millstone Water District (Pope County, IL) boil order still listed (already tracked). MAW ID probe 149242-149262 all out of state; 149263-149300 empty. City Water outage page (cached 9:30 AM 12/19) still lists only S Kingshighway Lisette-Macklind. ILAW Belleville 148977 and Forest Homes/Cottage Hills 148999 boil orders still active. I-64/Tamm KSDK lead appears to be an older (likely May 2023) event, not current. WashU emergency site no active alerts. Most pages cached 8-15 hr old, so the last 2 hours are thinly covered. Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex/Loop, MoDOT, Facilities pages, social platforms directly.",
     "open_count": 660,
-    "run_at": "2026-12-20T05:45:00Z",
-    "top_incident": "No change: MAW main break, University City (alert 149225; investigation 149224), repairs from 10:15 AM 12/19, ~8 hr ETR passed; still posted, no streets or completion note; no boil advisory; impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147, Ladue 149217, St. Louis County 149240 still posted. No boil advisory in St. Louis City or County."
+    "run_at": "2026-12-20T06:45:00Z",
+    "top_incident": "No change: MAW main break, University City (alert 149225; investigation 149224), repairs from 10:15 AM 12/19, ~8 hr ETR passed; still posted, no streets or completion note; no boil advisory; impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 also still posted. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
