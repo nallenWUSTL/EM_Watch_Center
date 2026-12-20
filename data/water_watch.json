@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "9:45 AM CT 12/20 four-lane run: two new Ring 2 items, impact none: MAW 149296 unlocated St. Louis County main break (from 9:15 AM, ~8 hr) and City main repair at Acme Ave & W Florissant Ave (from 8:30 AM). stlwater.com (9:30 AM 12/20): S Kingshighway/Lisette still the only active outage (ETR stale); no City boil advisory. ID probe hits to 149298 (149299-149304 empty); next probe from 149299. ILAW Belleville 148977 boil order not lifted. KFVS list (12/18 update) unchanged for tracked IL orders; Missouri none. WashU emergency page and Med Campus notices: no water items. News and social: nothing dated 12/19-20. Not reached: MSD, Kirkwood, MO DNR, MAW live map, facilities.wustl.edu, BJC, Cortex/Loop.",
+    "note": "10:45 AM CT 12/20 four-lane run: nothing new in St. Louis City or County. ID probe 149299-149301 all out of area (Bolingbrook IL lift, Scranton, Pleasant Hills); 149302-149310 empty; next probe from 149302. stlwater.com (10:30 AM): S Kingshighway/Lisette still the only active outage (ETR stale); Union Blvd still absent (monitoring). MAW County 149288/149296 and Manchester 149286 under repair (~8 hr). ILAW Belleville 148977 and Forest Homes 148999 boil orders not lifted. KFVS list: Carterville, Du Quoin Pawnee, Millstone W Washington St still active; Missouri none. WashU emergency page and Med Campus outages: no water items. News and social: nothing dated 12/19-20. Not reached: MSD, Kirkwood, MO DNR, MAW live map, BJC, Cortex/Loop, Clayton public works; MAW and ILAW lists were cached copies.",
     "open_count": 664,
-    "run_at": "2026-12-20T15:45:00Z",
-    "top_incident": "No change: MAW main break, University City (alert 149225; investigation 149224), repairs from 10:15 AM 12/19, ETR long passed, no streets, no completion posted; impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 and Ladue 149217 likewise still posted without completion. No boil advisory in St. Louis City or County."
+    "run_at": "2026-12-20T16:45:00Z",
+    "top_incident": "No change: MAW main break, University City (alert 149225), repairs from 10:15 AM 12/19, ETR long passed, still no streets or completion; impact possible (borders Danforth, North Campus, Loop). Unverified, undated lead: U City Nextdoor post on a main break at Olive and Eastover. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
@@ -11119,11 +11119,11 @@
         "Delmar Loop properties",
         "Danforth Campus (University City side)"
       ],
-      "assessment": "New 10:45 AM CT 12/19 (Lanes 1, 2, 4 independently opened the alert; no news or social coverage yet): main break emergency repairs from 10:15 AM 12/19, ~8 hr estimate (ETR ~6:15 PM); discolored water, low pressure or no water possible; no boil advisory. Investigation 149224 (possible low/no pressure, no streets) likely its precursor. Location unplaced; U City borders Danforth, North Campus and the Delmar Loop (560 Music Center, Lofts), so Ring 1 by municipality. Not confirmed same as Wilner Dr break (12/16). Impact possible. Action: Facilities place the break on the MAW Customer Advisory Map and confirm pressure at North Campus, Loop properties and U City-side Danforth buildings; Residential Life alerted if Loop housing reports low pressure or discoloration. Owner: Facilities.",
+      "assessment": "Updated 10:45 AM CT 12/20 (Lanes 1-3 re-opened the alert): still posted, no streets, no completion notice; ~8 hr ETR (~6:15 PM 12/19) long passed, so repair most likely done but unconfirmed. Lane 4 search surfaced an undated University City Nextdoor agency post titled water main break at Olive and Eastover (~1 mi N of Danforth/North Campus); fetch blocked, date unknown, so it is an unverified lead, not tied to this alert. No boil advisory. Impact possible (U City borders Danforth, North Campus, Loop). Action: Facilities check the MAW Customer Advisory Map and confirm normal pressure at North Campus, Loop properties and U City-side Danforth buildings. Owner: Facilities.",
       "confidence": "Medium",
       "first_seen": "2026-12-19T16:45:00Z",
       "id": "maw-universitycity-alert149225-20261219",
-      "last_updated": "2026-12-19T16:45:00Z",
+      "last_updated": "2026-12-20T16:45:00Z",
       "location": "University City, MO (St. Louis County; streets not published; MAW Customer Advisory Map not opened)",
       "ring": 1,
       "single_source": false,
