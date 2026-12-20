@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "5:45 AM CT 12/20 four-lane run: nothing new in Ring 1 or 2; no boil advisory in St. Louis City or County. All lanes got only cached copies of stlwater.com/outages (9:30 AM 12/19) and amwater.com/moaw/alerts (12/19 16:33 UTC); live pages not reached, so no status changes recorded. 600 S Taylor Ave work order on the City list is the tracked Taylor/Scott repair (resolved; restored 12/13). Frontenac 149092, 149216, 149224, Millstone W Washington St already tracked. MAW ID probe 149242-149262 all out of state; 149263+ empty. WashU emergency site and Med Campus Facilities: no water notices. Social: no St. Louis posts. Not reached: MSD, Kirkwood, MO DNR, MAW live map, BJC, Cortex, Richmond Heights.",
+    "note": "6:45 AM CT 12/20 four-lane run: nothing new in Ring 1 or 2; no boil advisory in St. Louis City or County. MAW live detail pages 149225, 149224, 149147 loaded, unchanged; ID probe 149262 out of state (Scranton), 149263-149270 empty. stlwater.com/outages and amwater.com/moaw/alerts again served only as 12/19 cached copies (Delmar 19th-20th, N 20th St and Union Blvd outages absent there, but not confirmed restored, so no status changes). stlwater.com/?p=9725 advisory text is the stale Aug 2026 Chain of Rocks event, not current. WashU emergency site and Facilities home page: no water notices. Social: no St. Louis posts. Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex, MAW live map, FOX 2 and KSDK pages.",
     "open_count": 660,
-    "run_at": "2026-12-20T11:45:00Z",
-    "top_incident": "No change: MAW main break, University City (alert 149225; investigation 149224), repairs from 10:15 AM 12/19, ~8 hr ETR long passed; still posted with no streets or completion note; no boil advisory; impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 also still posted, no completion. No boil advisory in St. Louis City or County."
+    "run_at": "2026-12-20T12:45:00Z",
+    "top_incident": "No change: MAW main break, University City (alert 149225; investigation 149224), repairs from 10:15 AM 12/19, ~8 hr ETR long passed; live page re-opened 6:35 AM 12/20 still shows no streets, no update and no completion; no boil advisory; impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 live page also still posted with no completion. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
