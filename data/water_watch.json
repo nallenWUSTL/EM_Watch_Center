@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "3:45 PM CT 12/20 four-lane run: nothing new in Ring 1 or with WashU impact. Added MAW 149310 (County scheduled leak repair, no location, impact none). stlwater outages.php (3:30 PM): Acme Ave out since 1:18 PM (ETR 1:18 AM 12/21), S Kingshighway Lisette-Macklind still listed (ETR stale); all five work orders still listed; Union Blvd Kingsbury-Pershing no longer listed, left at monitoring pending confirmation. ID probe 149297-149311 out of region except 149310; 149312+ empty; next probe from 149312. KSDK Lansdowne/Chippewa 20-inch break judged March 2026 (stale). Medical Campus Taylor/Scott break (12/12) already resolved in tracking. Millstone (Pope County IL) already tracked. ILAW Belleville 148977 boil order still active (exp 12/20). No social reports dated 12/19-20. Not reached: MSD, Kirkwood, MO DNR, MAW advisory map, Forest Park Forever, MoDOT, Richmond Heights news.",
-    "open_count": 665,
-    "run_at": "2026-12-20T21:45:00Z",
-    "top_incident": "No change: MAW main break, University City (alert 149225, with investigation 149224), repairs from 10:15 AM 12/19, ETR long passed; page re-opened 3:40 PM, still no streets or completion; impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 likewise unchanged. No boil advisory in St. Louis City or County."
+    "note": "4:45 PM CT 12/20 four-lane run: nothing new in Ring 1 or with WashU impact. stlwater outages.php (4:30 PM): Acme Ave dropped from outage list (repair order remains) -> monitoring; S Kingshighway Lisette-Macklind still the only listed outage (ETR stale); Morganford/Connecticut and other work orders unchanged; Union Blvd still absent. Added ILAW Streator 149312 (boil on restoration, Ring 3) and MAW Buchanan County boil advisory 149290 (Ring 3, through 12/23). ID probe 149312-149320: 149313 Punxsutawney PA (ignored), 149314+ empty; next probe from 149314. stlwater ?p=9725 citywide advisory page judged the old Aug 2026 advisory, not current. No social or local-news items dated 12/19-20. WashU Alert: no active alerts. Not reached: MO DNR, MAW advisory map, BJC, Cortex, Forest Park Forever, MoDOT.",
+    "open_count": 667,
+    "run_at": "2026-12-20T22:45:00Z",
+    "top_incident": "No change: MAW main break, University City (alert 149225), repairs from 10:15 AM 12/19, still no streets or completion posted (re-opened 4:40 PM); impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 likewise unchanged. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
@@ -1968,6 +1968,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 4:45 PM CT 12/20 (Lane 1 only, ID probe): main break, emergency repairs from 3:30 PM 12/20, ~6.5 hr estimate, boil order once service is restored. ~200 mi NNE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-20T22:45:00Z",
+      "id": "ilaw-streator-alert149312-20261220",
+      "last_updated": "2026-12-20T22:45:00Z",
+      "location": "Streator, IL (LaSalle County; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149312"
+      ],
+      "status": "open",
+      "title": "Illinois American Water main break with boil order on restoration, Streator, IL (alert 149312)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 3:40 PM CT 11/16 (Lane 1 only, ID probe): IAW alert 145339, main break from 3:00 PM 11/16, ~7 hr repair estimate, boil order once service is restored. ~200 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-16T21:40:00Z",
@@ -3332,6 +3350,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Bridgeton — emergency repairs (alert 147602)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 4:45 PM CT 12/20 (Lane 1 only, MAW Missouri alerts list): the only Missouri boil advisory listed, active through 12/23; alert detail not opened, so streets and cause not captured. ~250 mi NW; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-20T22:45:00Z",
+      "id": "maw-buchanancounty-alert149290-20261220",
+      "last_updated": "2026-12-20T22:45:00Z",
+      "location": "Buchanan County, MO (St. Joseph area; streets not captured)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water boil advisory, Buchanan County, MO (alert 149290), through 12/23",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -12867,18 +12903,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 1:45 PM CT 12/20 (Lane 1; stlwater outages.php updated 1:30 PM 12/20, corroborated by Lane 4 on the 10:30 AM copy): main repair work order (8:30 AM) became a listed service outage at 1:18 PM 12/20; ETR 1:18 AM 12/21; crews on site; no boil advisory. North City, ~6 mi from Danforth and Medical Campus; not a WashU-serving segment. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 4:45 PM CT 12/20 (Lane 1, stlwater outages.php updated 4:30 PM; Lanes 2 and 4 agree on earlier copy): Acme Ave no longer on the current-outage list; only the main-repair work order (from 8:30 AM 12/20) remains. Service likely restored, not confirmed; moved to monitoring. North City, ~6 mi from Danforth and Medical Campus. Impact none. Resolve when the work order drops. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-20T15:45:00Z",
       "id": "stlwater-stlouiscity-acme-wflorissant-20261220",
-      "last_updated": "2026-12-20T19:45:00Z",
+      "last_updated": "2026-12-20T22:45:00Z",
       "location": "Acme Ave between Johanna Ave and W Florissant Ave, north St. Louis City",
       "ring": 2,
       "single_source": false,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division water service outage and main repair, Acme Ave (Johanna Ave to W Florissant Ave), north St. Louis City",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
