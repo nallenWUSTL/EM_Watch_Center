@@ -1,0 +1,181 @@
+{
+  "bluf": "Quiet winter-break week with no warnings, threats or Ring 1 violent incidents. Today's decision: order a freeze-and-drain check of vacant Danforth and West Campus buildings before a near-record warm Tuesday turns to overnight rain and a 30-degree drop into the low 20s by Wednesday night. IT should confirm patching of actively exploited Microsoft IIS flaws before holiday staffing thins. Early H1N1 flu surge is the main Medical Campus pressure; Braggin' Rights loads I-64 westbound about 9 PM tonight.",
+  "briefing_url": "https://claude.ai/artifact/6GhTHWPtKKK1o5NBboBEsE",
+  "date": "2026-12-20",
+  "dissents": [
+    {
+      "note": "Converges with Public Health lane; top This-week item.",
+      "title": "Underrated: flu surge at Medical Campus during holiday staffing",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Overrules Weather lane: Sev 2 to 3, This week to Today.",
+      "title": "Underrated: rain-then-freeze into vacant buildings",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Procurement-focused; carried at Monitor.",
+      "title": "Overrated: Missouri cyber state of emergency",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Consistent with NWS (<20% for 0.1 in).",
+      "title": "Overrated: Christmas Eve snow",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Sev 4, Low. UNM Health Oct 26 precedent verified; confirm downtime procedures and contact trees.",
+      "title": "Scenario: regional health-system ransomware during flu surge",
+      "verdict": "Carried as dissent"
+    }
+  ],
+  "lanes_quiet": [
+    2,
+    6
+  ],
+  "lookahead": [
+    {
+      "date": "2026-12-20",
+      "dow": "Sun",
+      "loads": "Braggin' Rights 6:30 PM; Fox Nutcracker 2:00 and 6:30 PM; Wild Lights and The Glade",
+      "stacked": true,
+      "wx": "Sunny, upper 50s"
+    },
+    {
+      "date": "2026-12-21",
+      "dow": "Mon",
+      "loads": "Grades due noon; Fox 2:00 PM",
+      "stacked": false,
+      "wx": "Sunny, near 60"
+    },
+    {
+      "date": "2026-12-22",
+      "dow": "Tue",
+      "loads": "Fox 7:30 PM; Wild Lights possible",
+      "stacked": false,
+      "wx": "Near-record 66; rain PM, near-certain overnight"
+    },
+    {
+      "date": "2026-12-23",
+      "dow": "Wed",
+      "loads": "Cold front plus peak holiday travel; Fox 7:30 PM; black ice risk overnight",
+      "stacked": true,
+      "wx": "Rain early, falling to upper 30s; low ~20s"
+    },
+    {
+      "date": "2026-12-24",
+      "dow": "Thu",
+      "loads": "Christmas Eve; Fox 1:00 PM; likely university holiday",
+      "stacked": false,
+      "wx": "Mid 30s; ice on untreated surfaces early"
+    },
+    {
+      "date": "2026-12-25",
+      "dow": "Fri",
+      "loads": "Christmas; Medical Campus only",
+      "stacked": false,
+      "wx": "Sunny, 40s"
+    },
+    {
+      "date": "2026-12-26",
+      "dow": "Sat",
+      "loads": "Fox 2:00 and 7:30 PM; Wild Lights possible",
+      "stacked": false,
+      "wx": "Partly sunny, near 50"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "watch",
+      "summary": "No NWS products for St. Louis. Cold front Tue night-Wed: rain, highs falling 30+ degrees, lows near 20; snow chance under 20%. No notable New Madrid activity."
+    },
+    {
+      "name": "Life-safety threats",
+      "pir": 2,
+      "status": "quiet",
+      "summary": "No Ring 1 violent incidents, WashU Alerts or threats Dec 19-20. Peer bomb-threat pattern (UMaine Dec 17); review protocol before Jan 19 return."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "watch",
+      "summary": "Early H1N1 flu surge (Missouri ~4x last year) and national measles HAN; no local advisory, college outbreak or diversion confirmed."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "watch",
+      "summary": "IIS exploitation; Taylor Ave at Scott still plated after Dec 12 main break; Blue Line cut through Dec 27. No university/hospital ransomware in 24 h."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "quiet",
+      "summary": "Winter-break population low; only stacked day is Sun 12/20 (Braggin' Rights, Fox, Wild Lights). Grades due Dec 21; spring classes Jan 19."
+    },
+    {
+      "name": "Policy, legal, funding",
+      "pir": 6,
+      "status": "quiet",
+      "summary": "CR holds DHS/FEMA to Mar 19, 2027. Missouri pre-filed transit-carry bills; no campus-carry bill confirmed. Oman, Guatemala Level 3."
+    }
+  ],
+  "posture": "Normal",
+  "published_at": "2026-12-20T11:57:02Z",
+  "run_note": "All seven lanes reported; charter read OK; run 5:52-6:05 AM CT. Several live feeds stale or unreachable (NWS alert API, SPC Day 3, river gauge, SLMPD, Ameren/Spire maps).",
+  "title": "WashU EM Daily Intelligence Briefing, December 20, 2026",
+  "today_items": [
+    {
+      "action": "Pre-Tuesday walk of vacant buildings: heat setpoints, roof drains, West Campus sumps and archives; secure 6200 Forsyth crane; pre-stage de-icing for Wed night.",
+      "confidence": "Medium",
+      "likelihood": "Medium",
+      "owner": "Facilities; construction PM; EM",
+      "pir": 1,
+      "rank": 1,
+      "severity": 3,
+      "source": "https://tgftp.ncep.noaa.gov/data/forecasts/discussion/st_louis.txt",
+      "title": "Rain, then hard freeze, into empty buildings (Tue 22 PM - Thu 24 AM)",
+      "ttd": "Today"
+    },
+    {
+      "action": "Confirm patch, ASP.NET key rotation and web-shell hunt with WashU IT security and WUSM/BJC IT; confirm holiday on-call.",
+      "confidence": "Medium-High",
+      "likelihood": "Medium",
+      "owner": "Office of Information Security",
+      "pir": 4,
+      "rank": 2,
+      "severity": 3,
+      "source": "https://www.aha.org/system/files/media/file/2026/12/Actively-Exploited-Microsoft-IIS-and-HTTP-sys-Flaws-CVE-2026-105519-CVE-2026-145705.pdf",
+      "title": "Microsoft IIS / HTTP.sys flaws under active exploitation",
+      "ttd": "Today"
+    },
+    {
+      "action": "Advise evening Danforth and Medical Campus shifts of heavier I-64/US-40 traffic after the game.",
+      "confidence": "Medium",
+      "likelihood": "Occurring",
+      "owner": "WUPD; Parking & Transportation",
+      "pir": 5,
+      "rank": 3,
+      "severity": 2,
+      "source": "https://www.ticketnews.com/2026/11/missouri-tigers-basketball-st-louis-tickets-2026/",
+      "title": "Braggin' Rights, Enterprise Center, 6:30 PM; I-64 westbound surge ~9 PM",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "Rain-then-hard-freeze Tue 22 to Thu 24 into vacant buildings: order a Facilities walk (setpoints, roof drains, West Campus sumps and archives, 6200 Forsyth crane) before Tuesday.",
+  "unreachable": [
+    "NWS alert API (api.weather.gov)",
+    "weather.gov/lsx point forecast (stale)",
+    "SPC Day 3 outlook (stale)",
+    "NOAA Mississippi gauge",
+    "SLMPD news page (stale)",
+    "KSDK crime page (undated)",
+    "Missouri DHSS flu dashboard",
+    "City of St. Louis weekly flu report",
+    "St. Louis County health advisories",
+    "Ameren and Spire outage maps",
+    "MoDOT current work zones"
+  ]
+}
