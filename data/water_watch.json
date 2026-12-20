@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "4:45 PM CT 12/20 four-lane run: nothing new in Ring 1 or with WashU impact. stlwater outages.php (4:30 PM): Acme Ave dropped from outage list (repair order remains) -> monitoring; S Kingshighway Lisette-Macklind still the only listed outage (ETR stale); Morganford/Connecticut and other work orders unchanged; Union Blvd still absent. Added ILAW Streator 149312 (boil on restoration, Ring 3) and MAW Buchanan County boil advisory 149290 (Ring 3, through 12/23). ID probe 149312-149320: 149313 Punxsutawney PA (ignored), 149314+ empty; next probe from 149314. stlwater ?p=9725 citywide advisory page judged the old Aug 2026 advisory, not current. No social or local-news items dated 12/19-20. WashU Alert: no active alerts. Not reached: MO DNR, MAW advisory map, BJC, Cortex, Forest Park Forever, MoDOT.",
-    "open_count": 667,
-    "run_at": "2026-12-20T22:45:00Z",
-    "top_incident": "No change: MAW main break, University City (alert 149225), repairs from 10:15 AM 12/19, still no streets or completion posted (re-opened 4:40 PM); impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 likewise unchanged. No boil advisory in St. Louis City or County."
+    "note": "5:45 PM CT 12/20 four-lane run: nothing new in Ring 1 or with WashU impact. Added MAW Wellston investigation 149315 (Ring 2, low/no pressure possible, no streets). stlwater outages.php (5:30 PM): S Kingshighway Lisette-Macklind still the only listed outage (ETR stale); work orders unchanged; Union Blvd still absent. ID probe 149313-149321: 149313-149314 Punxsutawney, 149316 Jamesburg (ignored), 149317+ empty; next probe from 149317. ILAW list shows Streator lift 149302 (predates tracked 149312; not tied). Lane 4 lead: undated Clayton PD Nextdoor 'Water Main Break UPDATE' post (blocked; not tracked; verify manually). No local-news or social items dated 12/19-20. WashU Alert: no active alerts. Not reached: MO DNR boil report (did not render), MSD, Kirkwood, BJC, Cortex, Forest Park Forever, MoDOT; several pages were cached copies.",
+    "open_count": 668,
+    "run_at": "2026-12-20T23:45:00Z",
+    "top_incident": "No change: MAW main break, University City (alert 149225), repairs from 10:15 AM 12/19, still posted with no streets or completion (re-opened 5:35 PM); impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 likewise unchanged. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
@@ -12004,6 +12004,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water emergency shutdown for main break, W Kirkham Ave between N Rock Hill Rd and Slocum (alert 148406)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 5:45 PM CT 12/20 (Lane 1 only, ID probe): investigation of a possible service issue, low or no pressure possible; no streets, times or boil advisory; not yet on MAW list page. Wellston borders University City to the north, ~1-2 mi from North Campus and Delmar Loop properties; not known to share a WashU-serving main. Impact none. Watch for upgrade to a main-break alert naming streets near Delmar/Skinker. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-20T23:45:00Z",
+      "id": "maw-wellston-alert149315-20261220",
+      "last_updated": "2026-12-20T23:45:00Z",
+      "location": "Wellston, MO (St. Louis County; streets, start time and ETR not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149315"
+      ],
+      "status": "open",
+      "title": "Missouri American Water service investigation, Wellston — possible low/no pressure (alert 149315)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
