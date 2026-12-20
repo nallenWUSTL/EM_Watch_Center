@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "12:45 PM CT 12/20 four-lane run: nothing new in St. Louis City or County. ID probe: 149312-149314, 149316-149318, 149320 empty; next probe from 149319/149321. MAW list (cached 16:33 UTC) still shows 149296, 149288, 149286, 149240, 149228, 149225, 149224, 149217, 149216, 149150 (Vinita Park, tracked), 149149, 149148, 149147, 149146, 149145, 149134, 149132; 149131, 149125, 149101, 149114, 149092 no longer listed (not confirmed complete, left as is). MAW 149290 Buchanan County boil advisory is out of region. stlwater.com (12:30 PM): S Kingshighway/Lisette still the only listed outage (ETR stale); Acme/W Florissant, Morganford/Connecticut, Pitzman/N Broadway, Carter/Red Bud, S 2nd/Lynch, Meramec/Chippewa, N 20th/Cass listed; Union/Kingsbury, Delmar/N 19th, N 20th Locust-Carr, Mitchell/McCausland off the page (left in monitoring). KFVS list (12/18): Missouri none. WashU emergency page (last mod 12/15) and Med Campus facilities: no new water items. News and social: nothing dated 12/19-20. Not reached: KSDK, fox2now (fetch refused), Richmond Heights Facebook (blocked), MSD, Kirkwood, MO DNR, MAW advisory map, ILAW Belleville 148977 and Forest Homes 148999 not rechecked.",
+    "note": "1:45 PM CT 12/20 four-lane run: nothing new in Ring 1 or with WashU impact. ID probe 149319, 149321-149340 empty; next probe from 149341. MAW list (cached 16:33 UTC) still shows 149296, 149288, 149286, 149240, 149228, 149225, 149224, 149217, 149216, 149150, 149149, 149148, 149147, 149146, 149145, 149134, 149132; 149131 and 148992 (Town and Country, moved to monitoring) dropped. stlwater (1:30 PM): Acme Ave Johanna-W Florissant now an outage (ETR 1:18 AM 12/21, Ring 2); S Kingshighway/Lisette still listed, ETR stale; other work orders unchanged. KFVS list (12/18): Missouri none. WashU emergency page (12/15), Danforth and Med Campus facilities: no new water items. News and social: nothing dated 12/19-20. Not reached: live MAW list, ILAW live list (12/19 copy), MSD, Kirkwood, MO DNR, MAW advisory map, Reddit, BJC/Cortex/Loop/MoDOT feeds.",
     "open_count": 664,
-    "run_at": "2026-12-20T18:45:00Z",
-    "top_incident": "No change: MAW main break, University City (alert 149225, with investigation 149224), repairs from 10:15 AM 12/19, ETR long passed, still posted with no streets or completion; impact possible (borders Danforth, North Campus, Loop). Olive/Eastover lead still undated. No boil advisory in St. Louis City or County."
+    "run_at": "2026-12-20T19:45:00Z",
+    "top_incident": "No change: MAW main break, University City (alert 149225, with investigation 149224), repairs from 10:15 AM 12/19, ETR long passed, still posted with no streets or completion; impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 likewise stale. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
@@ -10904,18 +10904,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 8:45 AM CT 12/19 (Lane 2, MAW alert list only): planned work listed through 12/21; no streets or boil advisory. ~10 mi W of Danforth; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 1:45 PM CT 12/20 (Lane 1): alert 148992 no longer on the MAW Missouri alert list (copy 10:33 AM CT 12/20), before its listed 12/21 end; no completion note. Probably complete, not confirmed, so moved to monitoring. ~10 mi W of Danforth; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-12-19T14:45:00Z",
       "id": "maw-townandcountry-planned148992-20261218",
-      "last_updated": "2026-12-19T14:45:00Z",
+      "last_updated": "2026-12-20T19:45:00Z",
       "location": "Town and Country, MO (west St. Louis County; streets not shown)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://amwater.com/moaw/alerts"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water planned work, Town and Country (alert 148992), through 12/21",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -12849,19 +12849,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 9:45 AM CT 12/20 (Lane 1 only; stlwater outages.php updated 9:30 AM 12/20): main repair work order opened 8:30 AM 12/20; listed as repair, not an outage; no ETR; no boil advisory. North City, ~5+ mi from Danforth and Medical Campus; not a WashU-serving segment. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 1:45 PM CT 12/20 (Lane 1; stlwater outages.php updated 1:30 PM 12/20, corroborated by Lane 4 on the 10:30 AM copy): main repair work order (8:30 AM) became a listed service outage at 1:18 PM 12/20; ETR 1:18 AM 12/21; crews on site; no boil advisory. North City, ~6 mi from Danforth and Medical Campus; not a WashU-serving segment. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-20T15:45:00Z",
       "id": "stlwater-stlouiscity-acme-wflorissant-20261220",
-      "last_updated": "2026-12-20T15:45:00Z",
-      "location": "Acme Ave & W Florissant Ave, north St. Louis City",
+      "last_updated": "2026-12-20T19:45:00Z",
+      "location": "Acme Ave between Johanna Ave and W Florissant Ave, north St. Louis City",
       "ring": 2,
-      "single_source": true,
+      "single_source": false,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
       "status": "open",
-      "title": "City Water Division main repair work order, Acme Ave & W Florissant Ave (north St. Louis City)",
+      "title": "City Water Division water service outage and main repair, Acme Ave (Johanna Ave to W Florissant Ave), north St. Louis City",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
