@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "11:45 AM CT 12/21 four-lane run. New: MAW 149445 Florissant planned main replacement Jan-Apr 2027 (Ring 2, awareness). Updated: 149225 and 149147 -> monitoring (not confirmed complete). City stlwater outages page (10:30 AM): no active outages, no boil advisory; Delmar N19th-20th, Mitchell/McCausland, N 20th Locust-Carr and N 20th/Howard dropped off work-order list (left as monitoring). Untracked Ring 2 city work orders 12/17-12/18 (Carter/Red Bud, Meramec/Chippewa, N 20th/Cass mains; Pitzman/N Broadway, S 2nd/Lynch hydrants) not recorded. MAW 149420 may duplicate 149427 (same start/ETR). ILAW 148999 past expiry, no lift. Only MO boil order: Buchanan County (Ring 3). Medical Campus Facilities: Taylor Ave lane restrictions from 12/12 break, no newer notice. Probe: 149441-149450 out of region except 149445; resume at 149451. Not reached: MSD, Kirkwood, MO DNR, several KSDK/FOX 2 articles (server errors), BJC, Cortex/Loop, MoDOT; social lane thin.",
-    "open_count": 672,
-    "run_at": "2026-12-21T17:45:00Z",
-    "top_incident": "No new incidents affecting WashU. MAW 149427 (heading Richmond Heights, body Hazelwood; 8:30 AM 12/21, ETR ~4 PM, no boil advisory) still open, location unresolved; impact possible (low). UCity 149225 and Richmond Heights 149147 dropped/expired on MAW list -> monitoring. No boil advisory in St. Louis City or County."
+    "note": "12:45 PM CT 12/21 four-lane run. New: MAW 149459 Wellston, 149462 unlocated County (Ring 2); MAW 149460 Saint Peters (Ring 3). Updated: 149427 (likely duplicate of 149420), 149225 (stale 12/19 relisting). City stlwater outages page (10:30 AM): no active outages, no boil advisory; S Kingshighway Lisette-Macklind and Union Blvd Kingsbury-Pershing no longer shown (left as monitoring pending confirmation). Millstone WD Pope County IL boil order still on KFVS list (already tracked). Not recorded: MAW 149453 St. Joseph planned 12/22, 149452 Ironton investigation, ILAW 149458 Bolingbrook. Probe: 149451-149462; resume at 149463. Not reached: MSD, Kirkwood, MO DNR list (did not load), ILAW 149412, MoDOT/city closures, BJC/Cortex/Loop, Reddit (blocked), X/Facebook.",
+    "open_count": 675,
+    "run_at": "2026-12-21T18:45:00Z",
+    "top_incident": "No new Ring 1 incidents or boil orders in St. Louis City/County. MAW 149427 (heading Richmond Heights, body Hazelwood; ETR ~4 PM, no boil advisory) still listed, probable duplicate of 149420, leaning Hazelwood; impact possible (low). New Ring 2: MAW 149459 Wellston main break (ETR ~6:30 PM), 149462 unlocated County."
   },
   "incidents": [
     {
@@ -7955,11 +7955,11 @@
         "South Campus",
         "West Campus"
       ],
-      "assessment": "New 9:45 AM CT 12/21 (Lane 1; page re-opened by supervisor): main break, emergency repairs from 8:30 AM 12/21, ~7.5 hr estimate (~4 PM); discolored water, low or no pressure possible; no streets; no boil advisory. Heading says Richmond Heights but body says Hazelwood; likely a template error tied to Hazelwood 149426 (same start and estimate), not confirmed. If Richmond Heights: Ring 1, ~1-2 mi from South/West Campus and the Clayton Rd/Big Bend corridor. Impact possible (low) until location confirmed. Action: EM confirm location on MAW map; Facilities note any low-pressure or discoloration reports at South/West Campus. Owner: Emergency Management / Facilities.",
+      "assessment": "Updated 12:45 PM CT 12/21 (Lane 1): 149427 and 149420 both still listed, same start (8:30 AM) and ETR (~4 PM); probable duplicates. Heading says Richmond Heights, body says Hazelwood; no streets. No other lane found a Richmond Heights break (news, Facilities, social all quiet). Leaning Hazelwood (Ring 2). No boil advisory. Impact possible (low) until location resolved; if Richmond Heights, check West Campus/South Campus pressure. Owner: Emergency Management (track); Facilities if confirmed near campus.",
       "confidence": "Low",
       "first_seen": "2026-12-21T15:45:00Z",
       "id": "maw-richmondheights-alert149427-20261221",
-      "last_updated": "2026-12-21T15:45:00Z",
+      "last_updated": "2026-12-21T18:45:00Z",
       "location": "Richmond Heights, MO per alert heading; alert body places repairs in Hazelwood (north St. Louis County); streets not published",
       "ring": 1,
       "single_source": true,
@@ -8191,6 +8191,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water planned water system improvements, Saint Ann (alert 149114)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 12:45 PM CT 12/21 (Lane 1 only): main break from 12:15 PM 12/21, ~6.5 hr estimate; no boil advisory. ~25 mi NW; separate system; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-21T18:45:00Z",
+      "id": "maw-saintpeters-alert149460-20261221",
+      "last_updated": "2026-12-21T18:45:00Z",
+      "location": "Saint Peters, MO (St. Charles County; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149460"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Saint Peters (alert 149460)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -9218,6 +9236,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water emergency repairs, St. Louis County, municipality not named (alert 149420)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 12:45 PM CT 12/21 (Lane 1 only): main break, repairs from 12:30 PM 12/21, ETR ~6:30 PM; no boil advisory; no location beyond the county. Same start/ETR as Wellston 149459, possibly a duplicate. Impact none pending location. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-21T18:45:00Z",
+      "id": "maw-stlouiscounty-alert149462-20261221",
+      "last_updated": "2026-12-21T18:45:00Z",
+      "location": "St. Louis County, MO (municipality and streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149462"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, St. Louis County, municipality not named (alert 149462)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -11266,11 +11302,11 @@
         "Delmar Loop properties",
         "Danforth Campus (University City side)"
       ],
-      "assessment": "Updated 11:45 AM CT 12/21 (Lanes 1 and 3): MAW alerts list shows 149225 expired 12/19; alert page not marked complete; related investigation notice 149224 still listed. No streets published; no boil advisory. Completion not confirmed by the utility, so moved to monitoring, not resolved. University City borders Danforth/North Campus (Ring 1). Impact possible (low). Action: Facilities confirm no pressure or discoloration reports at Danforth/North Campus. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 12:45 PM CT 12/21 (Lane 1): 149225 reappears on the MAW alerts list with 149224 (investigation) and 149217 (Ladue), all still dated 12/19; looks like stale listing, not a new event. No streets, no boil advisory; no Facilities or news report of University City impacts. Kept monitoring. Impact possible (low). Owner: Emergency Management / Facilities (Danforth).",
       "confidence": "Medium",
       "first_seen": "2026-12-19T16:45:00Z",
       "id": "maw-universitycity-alert149225-20261219",
-      "last_updated": "2026-12-21T17:45:00Z",
+      "last_updated": "2026-12-21T18:45:00Z",
       "location": "University City, MO (St. Louis County; streets not published; MAW Customer Advisory Map not opened)",
       "ring": 1,
       "single_source": false,
@@ -12113,6 +12149,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water service investigation, Wellston — possible low/no pressure (alert 149315)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 12:45 PM CT 12/21 (Lane 1 only): main break, repairs from 12:30 PM 12/21, ~6 hr estimate (ETR ~6:30 PM); no boil advisory. Separate from tracked 149315 investigation. ~1.5-2 mi N of North Campus / Delmar Loop; MAW County system, not known to feed a WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-21T18:45:00Z",
+      "id": "maw-wellston-alert149459-20261221",
+      "last_updated": "2026-12-21T18:45:00Z",
+      "location": "Wellston, MO (St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149459"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Wellston (alert 149459)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
