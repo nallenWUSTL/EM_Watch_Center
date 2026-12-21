@@ -22,6 +22,8 @@
   if (!el) return;
 
   let data = null, lastChecked = null, lastError = null, noneYet = false, timer = null;
+  // Groups and rows the desk has opened, so the five-minute repaint keeps them open.
+  const openKeys = new Set();
 
   const bust = u => u + (u.includes("?") ? "&" : "?") + "t=" + Date.now();
   const lower = v => String(v == null ? "" : v).toLowerCase();
@@ -31,9 +33,10 @@
     const k = lower(lvl);
     return html`<span class="bw-chip ${k === "alert" ? "bw-chip--high" : k === "watch" ? "bw-chip--watch" : "bw-chip--normal"}"><span class="bw-chip-dot"></span>${lvl || "normal"}</span>`;
   };
-  const statusChip = s => chip(lower(s) === "resolved" ? "bw-chip--quiet" : "bw-chip--watch", s || "open");
+  // Colour is kept for WashU impact alone. Status is plain text, because every
+  // open report once carried an amber chip and nothing stood out.
   const impactChip = v => { const k = lower(v); return chip(k === "likely" || k === "confirmed" ? "bw-chip--high" : k === "possible" ? "bw-chip--watch" : "bw-chip--quiet", "Impact " + (v || "none")); };
-  const levelMeaning = { normal: "Nothing affecting WashU", watch: "Possible impact or Ring 1 item", alert: "Likely or confirmed impact, or a boil order touching an asset" };
+  const levelMeaning = { normal: "Nothing affecting WashU", watch: "Possible impact, or something near a campus", alert: "Likely or confirmed impact, or a boil order touching an asset" };
 
   const firstSentence = s => { const m = String(s || "").match(/^.*?[.!?](\s|$)/); return m ? m[0].trim() : String(s || ""); };
 
@@ -153,6 +156,67 @@
     || (!isPriority(r) && hoursSince(r.first_seen) > MAX_AGE_H);
   const visibleIncidents = rows => rows.filter(r => isOpen(r) && !isExpired(r));
 
+  /* Layout. Most of what the watch tracks is routine: main breaks somewhere in
+     the County with no street named, rated no WashU impact. Shown in one list
+     they buried the few that matter, so the strip is split in two:
+       Could affect WashU   rated possible impact or higher, within about a mile
+                            of a campus, or a boil order in the City or County.
+                            Shown in full, most serious first.
+       Routine              everything else, folded into two groups by distance
+                            (City and County, beyond the County). Closed until
+                            the desk opens them; each row opens on its own. */
+  const IMPACT_RANK = { confirmed: 3, likely: 2, possible: 1 };
+  const impactRank = r => IMPACT_RANK[lower(r.washu_impact)] || 0;
+  const needsLook = r => isPriority(r) || (hasBoilOrder(r) && isLocal(r));
+  // The watch's ring number in plain words.
+  const ringPlace = r => { const n = Number(r.ring); return n === 1 ? "within about 1 mile of a campus" : n === 2 ? "St. Louis City or County" : n >= 3 ? "beyond St. Louis County" : ""; };
+  const utilityName = r => String(r.utility || "Utility not named").replace(/\s*\(.*$/, "");
+  const tally = (rows, key) => { const m = new Map(); rows.forEach(r => { const k = key(r); m.set(k, (m.get(k) || 0) + 1); }); return Array.from(m).sort((a, b) => b[1] - a[1]); };
+  const byNewest = (a, b) => String(b.last_updated || "").localeCompare(String(a.last_updated || "")) || String(b.id || "").localeCompare(String(a.id || ""));
+  const openAttr = k => openKeys.has(k) ? raw(" open") : "";
+  const sourceLink = r => Array.isArray(r.sources) && safeUrl(r.sources[0]) !== "#" ? html`<a class="sec-link" href="${safeUrl(r.sources[0])}" target="_blank" rel="noopener noreferrer">${hostOf(r.sources[0]) || "Source"} ↗</a>` : "";
+  // Red only for a boil order in the City or County; one farther away is noted quietly.
+  const boilChip = r => hasBoilOrder(r) ? chip(isLocal(r) ? "bw-chip--high" : "bw-chip--quiet", "Boil order") : "";
+  const statusText = r => [r.status || "open", r.confidence ? "confidence " + r.confidence : "", r.single_source ? "single source" : ""].filter(Boolean).join(" · ");
+
+  const card = r => {
+    const rank = impactRank(r);
+    const assets = Array.isArray(r.affected_assets) ? r.affected_assets.filter(Boolean) : [];
+    return html`
+          <div class="ww-card ${rank >= 2 || (hasBoilOrder(r) && isLocal(r)) ? "ww-card--high" : rank === 1 ? "ww-card--possible" : ""}">
+            <span class="ww-meta">${impactChip(r.washu_impact)}${boilChip(r)}<span class="caps-sm">${statusText(r)}</span></span>
+            <span class="ww-card-title">${r.title || r.id}</span>
+            ${assets.length ? html`<span class="ww-assets">WashU assets named: ${assets.join(", ")}</span>` : ""}
+            ${r.assessment ? html`<span class="item-desc">${firstSentence(r.assessment)}</span>` : ""}
+            <span class="sub">${[r.location, ringPlace(r), r.first_seen ? "first seen " + fmtDay(r.first_seen) : "", r.last_updated ? "updated " + fmtDay(r.last_updated) : ""].filter(Boolean).join(" · ")}</span>
+            ${sourceLink(r)}
+          </div>`;
+  };
+  const row = r => {
+    const k = "r:" + (r.id || r.title);
+    return html`
+            <details class="ww-row" data-k="${k}"${openAttr(k)}>
+              <summary><span class="caps-sm">${r.status || "open"}</span><span class="ww-row-title">${r.title || r.id}${hasBoilOrder(r) ? html` ${boilChip(r)}` : ""}</span><span class="sub tnum">${r.last_updated ? fmtDay(r.last_updated) : ""}</span></summary>
+              <div class="ww-row-body">
+                ${r.assessment ? html`<span class="item-desc">${firstSentence(r.assessment)}</span>` : ""}
+                <span class="sub">${[r.location, r.confidence ? "confidence " + r.confidence : "", r.single_source ? "single source" : "", r.first_seen ? "first seen " + fmtDay(r.first_seen) : ""].filter(Boolean).join(" · ")}</span>
+                ${sourceLink(r)}
+              </div>
+            </details>`;
+  };
+  // rows arrive newest first
+  const group = (k, name, rows) => {
+    if (!rows.length) return "";
+    const boils = rows.filter(hasBoilOrder).length;
+    const who = tally(rows, utilityName).slice(0, 3).map(([n, c]) => n + " " + c).join(" · ");
+    const line = ["Rated no WashU impact", boils ? boils + " with a boil order" : "", who, rows[0].last_updated ? "latest update " + fmtDay(rows[0].last_updated) : ""].filter(Boolean).join(" · ");
+    return html`
+          <details class="ww-group" data-k="${k}"${openAttr(k)}>
+            <summary><span class="ww-group-name">${name} · ${String(rows.length)}</span><span class="ww-group-toggle sec-link"></span><span class="sub ww-group-sub">${line}</span></summary>
+            ${rows.map(row)}
+          </details>`;
+  };
+
   async function fetchJson(path) {
     const r = await fetch(bust(path), { cache: "no-store" });
     if (!r.ok) { const e = new Error(path + " answered HTTP " + r.status); e.status = r.status; throw e; }
@@ -177,10 +241,10 @@
   function render() {
     const latest = data && data.latest;
     const rows = data ? data.incidents.slice() : [];
-    const active = visibleIncidents(rows)
-      .sort((a, b) => String(b.last_updated || "").localeCompare(String(a.last_updated || "")) || String(b.id || "").localeCompare(String(a.id || "")));
+    const active = visibleIncidents(rows).sort(byNewest);
     const aged = rows.filter(r => isOpen(r) && isExpired(r)).length;
-    const ring1 = active.filter(r => Number(r.ring) === 1 || /^(possible|likely|confirmed)$/.test(lower(r.washu_impact))).length;
+    const look = active.filter(needsLook).sort((a, b) => impactRank(b) - impactRank(a) || (hasBoilOrder(b) ? 1 : 0) - (hasBoilOrder(a) ? 1 : 0) || byNewest(a, b));
+    const routine = active.filter(r => !needsLook(r));
     const boilRows = active.filter(hasBoilOrder);
     const boil = boilRows.filter(isLocal).length;
     const boilFar = boilRows.length - boil;
@@ -202,39 +266,39 @@
           <span class="sub">${levelMeaning[lower(latest.alert_level)] || "From the latest run"}</span>
         </div>
         <div class="metric">
-          <span class="meta-caps">Open incidents</span>
-          <span class="metric-value">${String(active.length)}</span>
-          <span class="sub">${aged ? "Open or monitoring · " + aged + " older than " + MAX_AGE_H + " h hidden" : "Open or monitoring"}</span>
-        </div>
-        <div class="metric">
-          <span class="meta-caps">Ring 1 / possible+</span>
-          <span class="metric-value">${String(ring1)}</span>
-          <span class="sub">Could touch a WashU asset</span>
+          <span class="meta-caps">Could affect WashU</span>
+          <span class="metric-value" style="color: ${look.some(r => impactRank(r) >= 2) ? "#ec3013" : "#201e1d"};">${String(look.length)}</span>
+          <span class="sub">Possible impact, near a campus, or a local boil order</span>
         </div>
         <div class="metric">
           <span class="meta-caps">Boil orders</span>
           <span class="metric-value" style="color: ${boil ? "#ec3013" : "#201e1d"};">${String(boil)}</span>
           <span class="sub">${"St. Louis City and County" + (boilFar ? " · " + boilFar + " more elsewhere" : "")}</span>
         </div>
+        <div class="metric">
+          <span class="meta-caps">Routine</span>
+          <span class="metric-value ww-muted-value">${String(routine.length)}</span>
+          <span class="sub">${"Rated no WashU impact" + (aged ? " · " + aged + " older than " + MAX_AGE_H + " h hidden" : "")}</span>
+        </div>
       </div>
       <div class="two-col two-col--power">
         <div class="col">
-          <div class="list-head">Tracked incidents</div>
-          ${aged ? html`<div class="sub" style="padding-bottom: 8px;">Reports not re-confirmed by the watch in ${String(MAX_AGE_H)} hours are dropped from this list (${String(aged)} today). They stay in the archive file.</div>` : ""}
-          ${active.length ? active.map(r => html`
-          <div class="item">
-            <span class="item-title">${r.title || r.id}</span>
-            <span class="sub">${[r.location, r.ring ? "Ring " + r.ring : "", r.first_seen ? "first seen " + fmtDay(r.first_seen) : ""].filter(Boolean).join(" · ")}</span>
-            <span class="ww-meta">${statusChip(r.status)}${impactChip(r.washu_impact)}<span class="caps-sm">${[r.confidence ? "Confidence " + r.confidence : "", r.single_source ? "single-source" : ""].filter(Boolean).join(" · ")}</span></span>
-            ${r.assessment ? html`<span class="item-desc">${firstSentence(r.assessment)}</span>` : ""}
-            ${Array.isArray(r.affected_assets) && r.affected_assets.length ? html`<span class="caps-sm">Assets: ${r.affected_assets.join(", ")}</span>` : ""}
-            ${Array.isArray(r.sources) && safeUrl(r.sources[0]) !== "#" ? html`<a class="sec-link" href="${safeUrl(r.sources[0])}" target="_blank" rel="noopener noreferrer">${hostOf(r.sources[0]) || "Source"} ↗</a>` : ""}
-          </div>`) : html`<div class="quiet" style="padding-top: 12px;">No water utility incidents being tracked. Last run ${fmtZoned(latest.run_at)}.</div>`}
+          <div class="list-head">Could affect WashU · ${String(look.length)}</div>
+          <div class="sub ww-crit">Rated possible impact or higher, within about 1 mile of a campus, or a boil order in St. Louis City or County. Most serious first.</div>
+          ${look.length ? look.map(card) : html`<div class="quiet ww-none">${active.length ? "Nothing in this group." : "No water utility incidents being tracked."} Last run ${fmtZoned(latest.run_at)}.</div>`}
+          ${routine.length ? html`<div class="list-head ww-routine-head">Routine · ${String(routine.length)}</div>` : ""}
+          ${group("g:local", "Elsewhere in St. Louis City and County", routine.filter(isLocal))}
+          ${group("g:far", "Beyond St. Louis County", routine.filter(r => !isLocal(r)))}
+          ${aged ? html`<div class="sub ww-aged">Reports the watch has not re-confirmed in ${String(MAX_AGE_H)} hours drop off this page (${String(aged)} today). They stay in the archive file.</div>` : ""}
         </div>
         <div class="col">
-          <div class="list-head">Run note</div>
+          <div class="list-head">Latest run · ${fmtZoned(latest.run_at)}</div>
           ${latest.top_incident ? html`<div class="item"><span class="item-title">${latest.top_incident}</span></div>` : ""}
-          ${latest.note ? html`<div class="item"><span class="ww-note">${latest.note}</span></div>` : ""}
+          ${latest.note ? html`
+          <details class="ww-group" data-k="run"${openAttr("run")}>
+            <summary><span class="ww-group-name">Run details</span><span class="ww-group-toggle sec-link"></span><span class="sub ww-group-sub">What this run added, changed and could not reach</span></summary>
+            <div class="ww-note ww-note--details">${latest.note}</div>
+          </details>` : ""}
           ${unreachable.length ? html`<div class="item"><span class="caps-sm">Unreachable this run</span><span class="sub">${unreachable.join(" · ")}</span></div>` : ""}
         </div>
       </div>` : ""}
@@ -262,6 +326,14 @@
   document.addEventListener("visibilitychange", () => {
     if (document.visibilityState === "visible" && lastChecked && Date.now() - lastChecked.getTime() > POLL_MS) check();
   });
+
+  // The strip is rebuilt on every check, so note what the desk opens or closes.
+  // "toggle" does not bubble; capture it on the section, which is never rebuilt.
+  el.addEventListener("toggle", e => {
+    const k = e.target && e.target.getAttribute ? e.target.getAttribute("data-k") : null;
+    if (!k) return;
+    if (e.target.open) openKeys.add(k); else openKeys.delete(k);
+  }, true);
 
   render();
   check();

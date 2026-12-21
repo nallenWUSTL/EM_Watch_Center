@@ -266,6 +266,36 @@ a:hover { color: #dd2b0f; text-decoration: underline; }
 .ww-tile-chip .bw-chip { font-size: 12px; padding: 7px 12px; }
 .ww-meta { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; }
 .ww-note { font-size: 12px; line-height: 1.5; }
+.ww-note--details { padding: 0 0 14px; color: var(--muted); }
+.ww-muted-value { color: var(--muted); }
+.ww-crit { padding: 9px 0 3px; max-width: 78ch; line-height: 1.45; }
+.ww-none { padding: 14px 0 4px; }
+.ww-aged { padding-top: 12px; }
+/* reports that could affect WashU: full cards, a coloured edge for the rating */
+.ww-card { display: flex; flex-direction: column; gap: 6px; padding: 14px 0 14px 14px; border-left: 4px solid var(--hair); border-bottom: 1px solid var(--hair); margin-top: 10px; }
+.ww-card--possible { border-left-color: var(--amber); }
+.ww-card--high { border-left-color: var(--red); }
+.ww-card-title { font-size: 15px; font-weight: 700; line-height: 1.3; text-wrap: pretty; }
+.ww-assets { font-size: 12px; font-weight: 700; }
+/* routine reports: folded groups of one-line rows */
+.ww-routine-head { margin-top: 28px; }
+.ww-group { border-bottom: 1px solid var(--hair); }
+.ww-group > summary, .ww-row > summary { list-style: none; cursor: pointer; }
+.ww-group > summary::-webkit-details-marker, .ww-row > summary::-webkit-details-marker { display: none; }
+.ww-group > summary { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 3px 16px; align-items: baseline; padding: 12px 0; }
+.ww-group > summary:hover .ww-group-name, .ww-row > summary:hover .ww-row-title { text-decoration: underline; }
+.ww-group-name { font-size: 12px; font-weight: 700; }
+.ww-group-sub { grid-column: 1 / -1; }
+.ww-group-toggle { color: var(--deep-red); }
+.ww-group-toggle::before { content: "Show +"; }
+.ww-group[open] > summary .ww-group-toggle::before { content: "Hide −"; }
+.ww-group[open] > summary { border-bottom: 1px solid var(--hair); }
+.ww-row + .ww-row { border-top: 1px solid var(--hair); }
+.ww-row > summary { display: grid; grid-template-columns: 78px minmax(0, 1fr) auto; gap: 12px; align-items: baseline; padding: 7px 0; }
+.ww-row-title { font-size: 12px; line-height: 1.35; }
+.ww-row-title .bw-chip { margin-left: 6px; vertical-align: 1px; }
+.ww-row[open] > summary .ww-row-title { font-weight: 700; }
+.ww-row-body { display: flex; flex-direction: column; gap: 5px; padding: 0 0 11px 90px; }
 .app code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; background: var(--surface); padding: 1px 4px; }
 
 /* — footer — */
