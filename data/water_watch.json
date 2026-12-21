@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "3:45 PM CT 12/21 four-lane run. New: City outages Alaska/Eichelberger (Ring 2); Millstone WD Pope County IL boil order (Ring 3, from KFVS list, unchanged since 12/18). City outages page (3:30 PM): no boil advisory. MAW list read only as 11:34 AM cached copy; 149420/149425/149426/149427 and 149459/149473 not marked complete. WashU Alert, Danforth and Medical Campus Facilities (cached copies): no water notices. Social: nothing reachable. Probe: 149480-149482 out of region; 149483-149490 empty; resume at 149483. Not reached: MSD, Kirkwood, MO DNR, MoDOT, KSDK/FOX 2 (blocked), Reddit/X/Facebook/Nextdoor.",
+    "note": "4:45 PM CT 12/21 four-lane run. No new incidents. City outages page live (4:30 PM): Alaska/Eichelberger active, S Kingshighway gone, no boil advisories; work orders Acme, Morganford, Carter/Red Bud, Meramec/Chippewa, N 20th/Cass still listed (already tracked). MAW 149420/149427 past ~4 PM ETR, not marked complete; 149459/149462/149473 in progress; 149225 still not closed. MAW boil page: none. KFVS Heartland list unchanged since 12/18. WashU Alert and Facilities (stale copies): no water notices. Probe: 149491/149493/149495/149500/149505 empty; others in 149483-149505 unchecked. Not reached: MSD, MO DNR, Reddit (blocked), X/Facebook/Nextdoor, BJC/Cortex/MoDOT.",
     "open_count": 680,
-    "run_at": "2026-12-21T21:45:00Z",
-    "top_incident": "No new Ring 1 incidents or boil orders in St. Louis City/County. New: City Water outages on Alaska Ave and Eichelberger St, south City (from ~2 PM, ETR ~2 AM 12/22; Ring 2, impact none). MAW 149427 (heading Richmond Heights, body Hazelwood) still uncorroborated; impact possible (low)."
+    "run_at": "2026-12-21T22:45:00Z",
+    "top_incident": "No new Ring 1 incidents or boil orders in St. Louis City/County. City outages on Alaska Ave and Eichelberger St (south City, ETR ~2 AM 12/22) still active, Ring 2, impact none. MAW 149427 (heading Richmond Heights, body Hazelwood) past ETR, still uncorroborated; impact possible (low)."
   },
   "incidents": [
     {
@@ -7986,12 +7986,12 @@
         "South Campus",
         "West Campus"
       ],
-      "assessment": "Updated 12:45 PM CT 12/21 (Lane 1): 149427 and 149420 both still listed, same start (8:30 AM) and ETR (~4 PM); probable duplicates. Heading says Richmond Heights, body says Hazelwood; no streets. No other lane found a Richmond Heights break (news, Facilities, social all quiet). Leaning Hazelwood (Ring 2). No boil advisory. Impact possible (low) until location resolved; if Richmond Heights, check West Campus/South Campus pressure. Owner: Emergency Management (track); Facilities if confirmed near campus.",
+      "assessment": "Updated 4:45 PM CT 12/21 (Lane 1 re-opened alert): still reads repairs in progress, now past its ~4 PM ETR; no completion, streets or boil advisory. Heading Richmond Heights, body Hazelwood; no news, Facilities, WashU Alert or social report of a Richmond Heights break (Lanes 2-4). Leaning Hazelwood (Ring 2). Impact possible (low) until location resolved; if Richmond Heights, check West/South Campus pressure. Owner: Emergency Management (track); Facilities if confirmed near campus.",
       "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-21T15:45:00Z",
       "id": "maw-richmondheights-alert149427-20261221",
-      "last_updated": "2026-12-21T18:45:00Z",
+      "last_updated": "2026-12-21T22:45:00Z",
       "location": "Richmond Heights, MO per alert heading; alert body places repairs in Hazelwood (north St. Louis County); streets not published",
       "ring": 1,
       "single_source": true,
@@ -9267,12 +9267,12 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 9:45 AM CT 12/21 (Lane 1 only, ID probe): emergency repairs from 8:30 AM 12/21, ~7.5 hr estimate; no location or boil advisory. Same start and estimate as 149425-149427, possibly a county-level duplicate. Ring unknown, carried as Ring 2. Impact none on current information. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 4:45 PM CT 12/21 (Lanes 1, 4 opened alert): still reads repairs in progress, past its ~4 PM ETR; no completion, municipality, streets or boil advisory. Possibly a county-level duplicate of 149425-149427. Ring 2 by default. Impact none on current information. Resolve when dropped. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-21T15:45:00Z",
       "id": "maw-stlouiscounty-alert149420-20261221",
-      "last_updated": "2026-12-21T15:45:00Z",
+      "last_updated": "2026-12-21T22:45:00Z",
       "location": "St. Louis County, MO (municipality and streets not published)",
       "ring": 2,
       "single_source": true,
