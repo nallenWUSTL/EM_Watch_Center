@@ -102,9 +102,28 @@
 
   const EVENT_PRIORITY = { "Tornado Warning": 1, "Severe Thunderstorm Warning": 2, "Tornado Watch": 3, "Severe Thunderstorm Watch": 4, "Flash Flood Warning": 5, "Flood Warning": 6 };
 
-  const INK = "#201e1d", RULE = "rgba(32,30,29,0.4)", MUTED = "#605d5d", HAIR = "#d7d3d3", GROUND = "#f3f2f2", SURFACE = "#eae9e9", RED = "#ec3013", DEEPRED = "#ae1800";
+  const INK = "#201e1d", RULE = "rgba(32,30,29,0.4)", MUTED = "#605d5d", HAIR = "#d7d3d3", GROUND = "#f3f2f2", SURFACE = "#eae9e9", RED = "#ec3013", DEEPRED = "#ae1800", GREEN = "#1f7a4d";
 
   const label = (extra) => "font-size:10px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:" + MUTED + ";" + (extra || "");
+
+  /* What the ticker shows when it has nothing to scroll: one still line, set
+     larger than a ticker item, with a status square in front. The scroll moves
+     the track by its own width, so a short message spent half of every pass cut
+     off at the left edge.
+
+     The line is built from pieces (lead, rest, note) on a wrapping row that is
+     one line tall. On a narrow window the pieces that do not fit drop to a
+     second line that is clipped, last piece first, so the lead always shows
+     whole instead of being cut mid-word. */
+  const quietLine = (square, lead, rest, note) => {
+    const big = "flex:none;font-size:15px;font-weight:700;color:" + INK + ";";
+    return '<span style="display:flex;flex-wrap:wrap;align-items:center;min-width:0;height:24px;line-height:24px;overflow:hidden;padding:0 24px;">'
+      + '<span style="flex:none;width:10px;height:10px;margin-right:12px;background:' + square + ';"></span>'
+      + '<span style="' + big + '">' + lead + '</span>'
+      + (rest ? '<span style="' + big + 'white-space:pre;"> ' + rest + '</span>' : "")
+      + (note ? '<span style="flex:none;margin-left:14px;padding-left:14px;border-left:2px solid ' + HAIR + ';font-size:10px;line-height:14px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:' + MUTED + ';">' + note + '</span>' : "")
+      + '</span>';
+  };
 
   const TEMPLATE = `
     <div data-emergency style="display:none;position:fixed;inset:0;z-index:9999;align-items:center;justify-content:center;padding:48px;background:rgba(32,30,29,0.86);">
@@ -126,12 +145,12 @@
     </div>
 
     <div style="display:flex;align-items:stretch;border-bottom:2px solid ${RULE};background:${SURFACE};">
-      <div style="display:flex;align-items:center;gap:8px;padding:10px 20px;background:${RED};color:${GROUND};font-size:10px;font-weight:800;letter-spacing:0.16em;text-transform:uppercase;white-space:nowrap;">
-        <span style="width:7px;height:7px;background:${GROUND};animation:wmPulse 1.4s infinite;"></span>Critical alerts · within ${TICKER_RADIUS_MI} mi · campus time
+      <div data-ticker-tag style="display:flex;align-items:center;gap:8px;padding:10px 20px;border-right:2px solid ${RULE};color:${INK};font-size:10px;font-weight:800;letter-spacing:0.16em;text-transform:uppercase;white-space:nowrap;">
+        <span data-ticker-dot style="width:7px;height:7px;background:${MUTED};"></span>Critical alerts · within ${TICKER_RADIUS_MI} mi · campus time
       </div>
-      <div style="flex:1;overflow:hidden;position:relative;height:38px;">
-        <div data-ticker style="position:absolute;top:0;bottom:0;display:flex;align-items:center;white-space:nowrap;animation:wmTicker 40s linear infinite;">
-          <span style="font-size:11px;font-weight:600;color:${MUTED};padding:0 24px;">Connecting to NWS alert feed…</span>
+      <div style="flex:1;overflow:hidden;position:relative;min-height:38px;">
+        <div data-ticker style="position:absolute;top:0;bottom:0;left:0;right:0;display:flex;align-items:center;white-space:nowrap;">
+          ${quietLine(MUTED, "Connecting to the NWS alert feed…")}
         </div>
       </div>
       <div style="display:flex;align-items:center;gap:14px;padding:10px 24px;border-left:2px solid ${RULE};">
@@ -901,19 +920,35 @@
       const track = this.q("[data-ticker]");
       const seen = new Set();
       const items = [];
+      let far = 0;
       this.raw.forEach(a => {
         const p = a.properties;
         if (this.activeFilters.size > 0 && !this.activeFilters.has(p.event)) return;
         if (!PULSE_EVENTS.includes(p.event)) return;
-        if (!this.nearCampus(a, TICKER_RADIUS_MI)) return;
+        if (!this.nearCampus(a, TICKER_RADIUS_MI)) { far++; return; }
         const key = p.event + "|" + (p.areaDesc || "").split(";").map(s => s.trim()).sort().join("|");
         if (seen.has(key)) return;
         seen.add(key);
         items.push(a);
       });
 
-      if (!items.length) {
-        track.innerHTML = '<span style="font-size:11px;font-weight:600;color:' + MUTED + ';padding:0 24px;">No critical alerts within ' + TICKER_RADIUS_MI + ' miles of Brookings Hall</span>';
+      // The tag is red, and its square pulses, only while an alert is showing.
+      const tag = this.q("[data-ticker-tag]"), dot = this.q("[data-ticker-dot]");
+      const live = items.length > 0;
+      if (tag && dot) {
+        tag.style.background = live ? RED : "transparent";
+        tag.style.color = live ? GROUND : INK;
+        tag.style.borderRightColor = live ? RED : RULE;
+        dot.style.background = live ? GROUND : MUTED;
+        dot.style.animation = live ? "wmPulse 1.4s infinite" : "none";
+      }
+
+      if (!live) {
+        // Still, and as wide as the ticker window, so the line can fit itself to it.
+        track.style.animation = "none";
+        track.style.right = "0";
+        track.innerHTML = quietLine(GREEN, "No critical alerts within " + TICKER_RADIUS_MI + " miles", "of Brookings Hall",
+          far ? far + " farther away not shown" : "");
         return;
       }
 
@@ -921,11 +956,13 @@
         const p = a.properties;
         const time = p.sent ? fmtCampus(p.sent) : "--:--";
         return '<span data-alert-id="' + esc(p.id) + '" style="display:inline-flex;align-items:center;gap:8px;padding:0 20px;border-right:1px solid ' + HAIR + ';cursor:pointer;">'
-          + '<b style="font-size:12px;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;color:' + DEEPRED + ';">' + esc(p.event) + '</b>'
-          + '<span style="font-size:12px;">' + esc(p.areaDesc) + '</span>'
+          + '<b style="font-size:13px;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;color:' + DEEPRED + ';">' + esc(p.event) + '</b>'
+          + '<span style="font-size:13px;">' + esc(p.areaDesc) + '</span>'
           + '<span style="font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:' + MUTED + ';">Issued ' + esc(time) + '</span></span>';
       }).join("");
-      track.style.animationDuration = Math.max(30, items.length * 10) + "s";
+      // The scroll travels the track's own width, so let the track be as long as its items.
+      track.style.right = "auto";
+      track.style.animation = "wmTicker " + Math.max(30, items.length * 10) + "s linear infinite";
     }
 
     focusOnAlert(id) {
