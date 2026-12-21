@@ -76,7 +76,21 @@ Incident fields: `id`, `title`, `utility`, `location`, `ring` (1–3), `status`
 (`open` \| `monitoring` \| `resolved`), `first_seen`, `last_updated` (ISO 8601
 UTC), `assessment`, `washu_impact` (`none` \| `possible` \| `likely` \|
 `confirmed`), `confidence` (`Low` \| `Medium` \| `High`), `single_source`
-(bool), `affected_assets[]`, `sources[]`.
+(bool), `affected_assets[]`, `sources[]`, `boil_order` (bool).
+
+`boil_order` is `true` while a boil-water order, advisory or precautionary boil
+notice is in effect for the incident's area, or the utility has said one will
+apply once service is restored. It is `false` when none has been issued, when
+it has been lifted or cancelled, or when the only boil order mentioned is
+somewhere else. An incident that covers more than one order stays `true` until
+the last is lifted. The task writes the field on every incident it creates or
+updates, from the 2:32 PM Central run on Dec 21, 2026; documents written before
+then have no such field until the task next touches them.
+
+The strip's **Boil orders** tile counts incidents it shows whose `boil_order`
+is `true`, and for a document with no `boil_order` it reads the title and
+assessment instead (`js/water-watch.js`). The headline number is rings 1 and 2,
+St. Louis City and County; ring 3 is shown beside it as "N more elsewhere".
 
 The strip shows incidents whose status is not `resolved`, newest
 `last_updated` first; resolved rows stay in the file so the archive is

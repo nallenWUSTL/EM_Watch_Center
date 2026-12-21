@@ -37,9 +37,14 @@
 
   const firstSentence = s => { const m = String(s || "").match(/^.*?[.!?](\s|$)/); return m ? m[0].trim() : String(s || ""); };
 
-  /* Boil orders. The watch writes free text, and nearly every report says
-     something like "no streets or boil advisory", so matching the phrase alone
-     counts the denials. Each mention is read inside its own clause instead:
+  /* Boil orders. The watch task writes boil_order (true or false) on every
+     report it creates or updates, and hasBoilOrder below uses that answer as
+     given. Reports written before the field existed (Dec 21, 2026) carry no
+     such field and are read from their text, as follows.
+
+     The watch writes free text, and nearly every report says something like
+     "no streets or boil advisory", so matching the phrase alone counts the
+     denials. Each mention is read inside its own clause instead:
        none   denied: "no boil advisory", "no street, times or boil order"
        maybe  conditional: "escalate if ... a boil advisory is published"
        ref    a pointer, not a statement: "boil-order event", "boil-advisory
@@ -52,9 +57,7 @@
      either way. Where a report can be read both ways it is counted, because an
      order shown after it has lifted costs less than one missed: any "on" counts,
      and a recorded lift does not clear a report that still awaits another one.
-     Checked against every hourly sync from Nov 11 to Dec 21, 2026. This is
-     still a reading of prose; a boil_order field written by the watch task
-     would be firmer. */
+     Checked against every hourly sync from Nov 11 to Dec 21, 2026. */
   const BOIL_RE = /\bboil(?:[- ]water)?[- ](?:orders?|advisor(?:y|ies)|notices?)\b/gi;
   const LIFT_RE = /\b(?:lift(?:s|ed|ing)?|cancel(?:s|led|ed|lation)?|rescind(?:s|ed)?|expired|ended|withdrawn)\b/gi;
   const NOT_YET = /\b(?:no|not|without|until|when|once|if|awaiting|pending)\b/i;
@@ -114,13 +117,26 @@
     while ((k = LIFT_RE.exec(c))) if (liftPending(c, k)) found = true;
     return found;
   });
-  const hasBoilOrder = r => {
+  const readsAsBoilOrder = r => {
     const a = boilMentions(r.assessment);
     if (a.includes("on")) return true;
     if (a.includes("off")) return awaitsLift(r.assessment);
     if (a.includes("none")) return false;
     const t = boilMentions(r.title, true);
     return t.includes("on") && !t.includes("off");
+  };
+  // The task's own answer: true, false, or null when the report has none. The
+  // contract is a JSON boolean; "yes"/"no" and "true"/"false" strings are
+  // accepted, and anything else is treated as missing.
+  const boilFlag = r => {
+    const v = r.boil_order;
+    if (v === true || v === false) return v;
+    const s = lower(v).trim();
+    return s === "true" || s === "yes" ? true : s === "false" || s === "no" ? false : null;
+  };
+  const hasBoilOrder = r => {
+    const flag = boilFlag(r);
+    return flag === null ? readsAsBoilOrder(r) : flag;
   };
   // Rings 1 and 2 are St. Louis City and County; ring 3 is everything beyond. A
   // report with no usable ring is treated as local, so it is not lost.
