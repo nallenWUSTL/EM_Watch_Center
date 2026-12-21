@@ -36,7 +36,95 @@
   const levelMeaning = { normal: "Nothing affecting WashU", watch: "Possible impact or Ring 1 item", alert: "Likely or confirmed impact, or a boil order touching an asset" };
 
   const firstSentence = s => { const m = String(s || "").match(/^.*?[.!?](\s|$)/); return m ? m[0].trim() : String(s || ""); };
-  const mentionsBoil = r => /boil[- ](water )?(order|advisory|notice)/i.test([r.title, r.assessment].join(" ")) && !/no boil/i.test([r.title, r.assessment].join(" "));
+
+  /* Boil orders. The watch writes free text, and nearly every report says
+     something like "no streets or boil advisory", so matching the phrase alone
+     counts the denials. Each mention is read inside its own clause instead:
+       none   denied: "no boil advisory", "no street, times or boil order"
+       maybe  conditional: "escalate if ... a boil advisory is published"
+       ref    a pointer, not a statement: "boil-order event", "boil-advisory
+              page", "boil order still listed", another alert named by number
+       off    lifted or cancelled in the same clause
+       on     anything else, including "boil order once service is restored"
+     A lift that is denied or still to come ("no lift shown", "resolve when the
+     lift is posted") leaves the order on. The assessment is the latest reading,
+     so it decides, and the title decides only when the assessment says nothing
+     either way. Where a report can be read both ways it is counted, because an
+     order shown after it has lifted costs less than one missed: any "on" counts,
+     and a recorded lift does not clear a report that still awaits another one.
+     Checked against every hourly sync from Nov 11 to Dec 21, 2026. This is
+     still a reading of prose; a boil_order field written by the watch task
+     would be firmer. */
+  const BOIL_RE = /\bboil(?:[- ]water)?[- ](?:orders?|advisor(?:y|ies)|notices?)\b/gi;
+  const LIFT_RE = /\b(?:lift(?:s|ed|ing)?|cancel(?:s|led|ed|lation)?|rescind(?:s|ed)?|expired|ended|withdrawn)\b/gi;
+  const NOT_YET = /\b(?:no|not|without|until|when|once|if|awaiting|pending)\b/i;
+  const NOT_YET_AFTER = /^\s*(?:(?:is|was|has)\s+)?(?:not|pending|expected|unconfirmed|to follow)\b/i;
+  // "St. Louis", "N. Broadway" and "p.m." are not sentence ends.
+  const plainStops = s => String(s == null ? "" : s)
+    .replace(/\b(St|Ste|Ave|Blvd|Rd|Dr|Mt|Ft|Hwy|Pkwy|Ct|Ln|approx|est|Co|Inc|hr|hrs|mi)\./g, "$1")
+    .replace(/\b([ap])\.m\./gi, "$1m")
+    .replace(/\b([A-Z])\.(?=\s)/g, "$1");
+  const clausesOf = s => plainStops(s).split(/[.!?]+(?:\s+|$)|[;:]\s+/);
+  const BE = "(?:(?:is|was|were|has been|have been)\\s+)?";
+  const R_NOT_LIFTED = new RegExp("^\\s*" + BE + "(?:not|never)\\s+(?:yet\\s+)?(?:been\\s+)?lift", "i");
+  const R_LIFTED = new RegExp("^\\s*" + BE + "lift", "i");
+  const R_DENIED = new RegExp("^\\s*" + BE + "(?:not|never)\\b", "i");
+  const IF_CUE = /\b(?:if|unless|whether|in case|should|could|would|might|(?:watch|check|look|monitor)(?:ing)? for)\b/i;
+  // A lift named in clause c at match k that is denied or still awaited.
+  const liftPending = (c, k) => NOT_YET.test(c.slice(0, k.index).split(",").pop()) || NOT_YET_AFTER.test(c.slice(k.index + k[0].length));
+  const boilMentions = (text, isTitle) => {
+    const out = [];
+    clausesOf(text).forEach(c => {
+      BOIL_RE.lastIndex = 0;
+      let m;
+      while ((m = BOIL_RE.exec(c))) {
+        const L = c.slice(0, m.index), R = c.slice(m.index + m[0].length);
+        // A page or file name ("boil-advisory.php") is not a statement.
+        if (c.charAt(m.index - 1) === "/" || /^[.\/]\w/.test(R)) continue;
+        let kind = "on";
+        if (R_NOT_LIFTED.test(R)) kind = "on";
+        else if (R_LIFTED.test(R)) kind = NOT_YET.test(L.split(",").pop()) ? "on" : "off";
+        else if (R_DENIED.test(R)) kind = "none";
+        else if (IF_CUE.test(L)) kind = "maybe";
+        else if (/\b(?:no|not|without|never|neither|nor)\s+(?:(?!(?:and|but|with|then|while|after)\b)[\w'’\/-]+\s+){0,3}$/i.test(L)) kind = "none";
+        else if (/\b(?:no|not|without|never|neither)\b/i.test(L) && (/\b(?:or|nor)\s+(?:[\w'’\/-]+\s+){0,2}$/i.test(L) || /^\s+(?:or|nor)\b/i.test(R))) kind = "none";
+        else if (/^\s+(?:events?|alerts?|text|pages?|lists?|datasets?|(?:still\s+)?(?:listed|tracked))\b/i.test(R)) kind = "ref";
+        // In an assessment, "boil advisory 146581" names another alert; that alert's own report carries the order.
+        else if (!isTitle && /^\s+#?\d{5,7}\b/.test(R)) kind = "ref";
+        // "... (repair plus boil advisory), not St. Louis County": the clause itself places it somewhere else.
+        else if (/\bnot (?:in |within )?St\.? Louis\b|\bout[- ]of[- ](?:region|state|area)\b/i.test(R)) kind = "ref";
+        else {
+          LIFT_RE.lastIndex = 0;
+          let k;
+          while ((k = LIFT_RE.exec(c))) {
+            if (!liftPending(c, k)) { kind = "off"; break; }
+          }
+        }
+        out.push(kind);
+      }
+    });
+    return out;
+  };
+  // True when any clause, with or without the word "boil", speaks of a lift that
+  // has not happened: "advisory 146585 has no lift notice", "keep open until the
+  // lift is posted". It keeps a report counted through a partial lift.
+  const awaitsLift = text => clausesOf(text).some(c => {
+    LIFT_RE.lastIndex = 0;
+    let k, found = false;
+    while ((k = LIFT_RE.exec(c))) if (liftPending(c, k)) found = true;
+    return found;
+  });
+  const hasBoilOrder = r => {
+    const a = boilMentions(r.assessment);
+    if (a.includes("on")) return true;
+    if (a.includes("off")) return awaitsLift(r.assessment);
+    if (a.includes("none")) return false;
+    const t = boilMentions(r.title, true);
+    return t.includes("on") && !t.includes("off");
+  };
+  // Rings 1 and 2 are St. Louis City and County; ring 3 is everything beyond. A
+  // report with no usable ring is treated as local, so it is not lost.
+  const isLocal = r => !(Number(r.ring) >= 3);
   // The run note carries an "Unreachable: a, b, c." clause; surface it on its own.
   const unreachableOf = note => { const m = String(note || "").match(/Unreachable:\s*([^.]+)\./i); return m ? m[1].split(/,\s*/).map(s => s.trim()).filter(Boolean) : []; };
   const hostOf = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return ""; } };
@@ -77,7 +165,9 @@
       .sort((a, b) => String(b.last_updated || "").localeCompare(String(a.last_updated || "")) || String(b.id || "").localeCompare(String(a.id || "")));
     const aged = rows.filter(r => isOpen(r) && isExpired(r)).length;
     const ring1 = active.filter(r => Number(r.ring) === 1 || /^(possible|likely|confirmed)$/.test(lower(r.washu_impact))).length;
-    const boil = active.filter(mentionsBoil).length;
+    const boilRows = active.filter(hasBoilOrder);
+    const boil = boilRows.filter(isLocal).length;
+    const boilFar = boilRows.length - boil;
     const unreachable = latest ? unreachableOf(latest.note) : [];
     const checked = lastChecked ? fmtZoned(lastChecked.toISOString()) : "";
 
@@ -108,7 +198,7 @@
         <div class="metric">
           <span class="meta-caps">Boil orders</span>
           <span class="metric-value" style="color: ${boil ? "#ec3013" : "#201e1d"};">${String(boil)}</span>
-          <span class="sub">St. Louis City and County</span>
+          <span class="sub">${"St. Louis City and County" + (boilFar ? " · " + boilFar + " more elsewhere" : "")}</span>
         </div>
       </div>
       <div class="two-col two-col--power">
