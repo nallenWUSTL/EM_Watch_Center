@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "4:45 PM CT 12/21 four-lane run. No new incidents. City outages page live (4:30 PM): Alaska/Eichelberger active, S Kingshighway gone, no boil advisories; work orders Acme, Morganford, Carter/Red Bud, Meramec/Chippewa, N 20th/Cass still listed (already tracked). MAW 149420/149427 past ~4 PM ETR, not marked complete; 149459/149462/149473 in progress; 149225 still not closed. MAW boil page: none. KFVS Heartland list unchanged since 12/18. WashU Alert and Facilities (stale copies): no water notices. Probe: 149491/149493/149495/149500/149505 empty; others in 149483-149505 unchecked. Not reached: MSD, MO DNR, Reddit (blocked), X/Facebook/Nextdoor, BJC/Cortex/MoDOT.",
-    "open_count": 680,
-    "run_at": "2026-12-21T22:45:00Z",
-    "top_incident": "No new Ring 1 incidents or boil orders in St. Louis City/County. City outages on Alaska Ave and Eichelberger St (south City, ETR ~2 AM 12/22) still active, Ring 2, impact none. MAW 149427 (heading Richmond Heights, body Hazelwood) past ETR, still uncorroborated; impact possible (low)."
+    "note": "5:45 PM CT 12/21 four-lane run. New: MAW Sunset Hills 149488, Chesterfield 149490 (Ring 2, no boil). Buchanan County boil advisory 149290 moved to monitoring after St. Joseph lift 149484 (4 PM 12/21). City outages page copies were stale (10:30 AM, no active outages); Alaska/Eichelberger not reconfirmed. MAW boil page: none. KFVS Heartland list unchanged since 12/18. WashU Alert/Facilities: no water notices; City Code Blue Level 4 starts 12/23 (hard freeze, break risk). Probe: 149474-149492 checked; 149494, 149496-149499, 149510 empty; 149501-149509 unchecked. Not reached: MSD, Kirkwood, MO DNR table, X/Facebook/Nextdoor/Reddit, BJC/Cortex/MoDOT.",
+    "open_count": 682,
+    "run_at": "2026-12-21T23:45:00Z",
+    "top_incident": "No new Ring 1 incidents or boil orders in St. Louis City/County. Two new MAW main breaks (Sunset Hills 149488, Chesterfield 149490; from 4:45 PM, ETR ~10:45 PM), Ring 2, impact none. MAW 149427 (heading Richmond Heights, body Hazelwood) still past ETR; impact possible (low)."
   },
   "incidents": [
     {
@@ -3359,19 +3359,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 4:45 PM CT 12/20 (Lane 1 only, MAW Missouri alerts list): the only Missouri boil advisory listed, active through 12/23; alert detail not opened, so streets and cause not captured. ~250 mi NW; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
-      "boil_order": true,
+      "assessment": "Updated 5:45 PM CT 12/21 (Lane 1; page re-opened by supervisor): MAW alert 149484 lifts a St. Joseph precautionary boil advisory at 4:00 PM 12/21 (samples met standards; no alert number or streets cited). This is the only tracked Buchanan County boil advisory, so most likely its lift; not confirmed, so moved to monitoring, not resolved. ~250 mi NW; separate system; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-20T22:45:00Z",
       "id": "maw-buchanancounty-alert149290-20261220",
-      "last_updated": "2026-12-20T22:45:00Z",
+      "last_updated": "2026-12-21T23:45:00Z",
       "location": "Buchanan County, MO (St. Joseph area; streets not captured)",
       "ring": 3,
       "single_source": true,
       "sources": [
-        "https://amwater.com/moaw/alerts"
+        "https://amwater.com/moaw/alerts",
+        "https://alertsdetail.awapps.com/alert/149484"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water boil advisory, Buchanan County, MO (alert 149290), through 12/23",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -3463,6 +3464,25 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Chesterfield — emergency repairs (alert 148089)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 5:45 PM CT 12/21 (Lane 1 only, ID probe): main break, emergency repairs from 4:45 PM 12/21, ~6 hr estimate (~10:45 PM); no street; no boil advisory. ~12+ mi W of West Campus; ~10 mi from Tyson (own well); no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "first_seen": "2026-12-21T23:45:00Z",
+      "id": "maw-chesterfield-alert149490-20261221",
+      "last_updated": "2026-12-21T23:45:00Z",
+      "location": "Chesterfield, MO (west St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149490"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Chesterfield (alert 149490)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -11057,6 +11077,25 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, St. Louis County — emergency repairs (alert 148007)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 5:45 PM CT 12/21 (Lane 1 only, ID probe): main break, emergency repairs from 4:45 PM 12/21, ~6 hr estimate (~10:45 PM); no street; no boil advisory. ~7-8 mi S of South Campus; separate from WashU-serving mains; no Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "first_seen": "2026-12-21T23:45:00Z",
+      "id": "maw-sunsethills-alert149488-20261221",
+      "last_updated": "2026-12-21T23:45:00Z",
+      "location": "Sunset Hills, MO (south St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149488"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Sunset Hills (alert 149488)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
