@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:45 AM CT 12/21 four-lane run: nothing new in Rings 1-2 and no WashU impact change; no incident records changed. stlwater outages.php (8:30 AM 12/21 refresh): only active outage still S Kingshighway Lisette-Macklind (ETR 12/18 9:37 AM not revised, likely stale); same 7 work orders, nothing after Acme/W Florissant 12/20 8:30 AM. MAW alerts list again only a cached copy (12/20 16:33 UTC); items 149286, 149288, 149296, 149240, 149150 Vinita Park all already tracked. Probes: 149316-149321 out of region (NJ, CA, Lisle IL, Chesterton IN); 149322-149325, 149328, 149330, 149340, 149342, 149347, 149350, 149355 empty; 149345 Mt Prospect IL. Resume probe at 149326-149339 (skipping empties) and 149356+. ILAW cached 12/20 21:33 UTC: Belleville 148977 and Forest Homes/Cottage Hills 148999 still listed with boil orders past expiry (no lift posted). KFVS list unchanged since 12/18 (Missouri none). City Water news newest 8/25/2026. WashU emergency page no active alerts; Medical Campus Facilities newest post 12/17, no water items. Undated, unverified: Brentwood Nextdoor 'Water Main Break' post (blocked); AOL MAW boil advisory Maryland Heights/Bridgeton/Earth City (undated, likely older event, absent from MAW list) - not recorded. KSDK and FOX 2 fetches failed again. Not reached: live MAW list, MSD, Kirkwood, MO DNR, BJC, Cortex/Loop, Forest Park Forever, MoDOT, Clayton/Richmond Heights/Brentwood news.",
-    "open_count": 668,
-    "run_at": "2026-12-21T14:45:00Z",
-    "top_incident": "No change: MAW main break, University City (alert 149225; investigation 149224), repairs from 10:15 AM 12/19, ~8 hr estimate; detail pages still posted with no end time or completion (MAW list copy shows expiry 12/19, so likely done but unconfirmed); impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 likewise unchanged. No boil advisory in St. Louis City or County."
+    "note": "9:45 AM CT 12/21 four-lane run. New: MAW 149427 (Richmond Heights heading / Hazelwood body, Ring 1 provisional), 149426 Hazelwood, 149425 Northwoods, 149420 St. Louis County (all 8:30 AM 12/21, ~7.5 hr, no boil advisory). Updated: ILAW Belleville 148977 to monitoring after alert 149412 cancelled a Belleville boil order (no boil needed). ILAW East St. Louis lift 149111 already recorded. Forest Homes/Cottage Hills 148999 still listed, no lift. MAW list and stlwater outages only reachable as cached copies (12/20 ~16:33 UTC); S Kingshighway Lisette-Macklind still listed with stale ETR; City work orders unchanged (newest Acme/W Florissant 12/20). AOL Maryland Heights/Bridgeton boil advisory dated to Feb/Mar 2026 event (stale, not recorded). stlwater ?p=9725 boil advisory page undated, matches Aug 2026 event (stale). Medical Campus Facilities: 12/12 Taylor/Scott city main break repaired 12/13 (historical, not recorded). WashU emergency page no active alerts. Probes: 149326, 149356-149364, 149370, 149380, 149390, 149400 empty; 149428-149431 out of region. Resume probe at 149327-149339, 149365-149410 gaps, 149433+. Not reached: live MAW list, MSD, Kirkwood, MO DNR, BJC, Cortex/Loop, Forest Park Forever, MoDOT, KFVS list, X/Reddit/Facebook.",
+    "open_count": 672,
+    "run_at": "2026-12-21T15:45:00Z",
+    "top_incident": "New: MAW alert 149427 headed Richmond Heights (body text says Hazelwood), main break, repairs from 8:30 AM 12/21, ~7.5 hr (ETR ~4 PM), no streets, no boil advisory; possibly a template error tied to Hazelwood 149426; if Richmond Heights, Ring 1 near South/West Campus; impact possible (low). UCity 149225 and Richmond Heights 149147 still posted with no completion. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
@@ -552,19 +552,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 3:45 PM CT 12/19 (Lane 1, alert page and ILAW list opened): boil order not lifted; listed expiry moved from 12/19 to 12/20. ~15-18 mi E; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "assessment": "Updated 9:45 AM CT 12/21 (Lane 1; page re-opened by supervisor): IAW alert 149412 cancels a Belleville boil order: work finished without losing pressure (above 20 psi), so no boil order was needed. No alert number or street cited; most likely this event (the only Belleville boil order still listed). Moved to monitoring, not resolved. ~15-18 mi E; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-12-19T11:45:00Z",
       "id": "ilaw-belleville-alert148977-20261217",
-      "last_updated": "2026-12-19T21:45:00Z",
+      "last_updated": "2026-12-21T15:45:00Z",
       "location": "Belleville, IL (St. Clair County, Metro East; streets not published)",
       "ring": 3,
       "single_source": true,
       "sources": [
         "https://amwater.com/ilaw/alerts",
-        "https://alertsdetail.awapps.com/alert/148977"
+        "https://alertsdetail.awapps.com/alert/148977",
+        "https://alertsdetail.awapps.com/alert/149412"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Illinois American Water emergency repairs with boil order, Belleville, IL (alert 148977)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
@@ -5767,6 +5768,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 9:45 AM CT 12/21 (Lane 1 only, ID probe): emergency repairs from 8:30 AM 12/21, ~7.5 hr estimate (~4 PM); no streets; no boil advisory. ~8-10 mi N of North Campus; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-21T15:45:00Z",
+      "id": "maw-hazelwood-alert149426-20261221",
+      "last_updated": "2026-12-21T15:45:00Z",
+      "location": "Hazelwood, MO (north St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149426"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Hazelwood (alert 149426)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Resolved 10:40 AM CT 10/22: alert 142176 no longer appears on the MAW active alerts index (Lane 1) and its detail URL returns only the generic welcome page, after showing an empty shell since 10/21 morning. Treated as repair complete / alert expired per utility index. No street ever published, no boil advisory. Hazelwood is north St. Louis County, roughly 15 mi from Danforth and the Medical Campus; no WashU asset; impact none.",
       "confidence": "Medium",
       "first_seen": "2026-10-21T00:40:00Z",
@@ -7468,6 +7487,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 9:45 AM CT 12/21 (Lane 1 only, ID probe): emergency repairs from 8:30 AM 12/21, ~7.5 hr estimate (~4 PM); no streets; no boil advisory. ~4 mi N of North Campus/Danforth; not a Ring 1 corridor; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-21T15:45:00Z",
+      "id": "maw-northwoods-alert149425-20261221",
+      "last_updated": "2026-12-21T15:45:00Z",
+      "location": "Northwoods, MO (north St. Louis County near Normandy; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149425"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Northwoods (alert 149425)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 4:40 AM CT 11/10 (Lane 1 only, ID probe): MAW 144404 emergency repairs with discoloration, dated 11/8, ~8 hr estimate; 144402 and 144410 are investigations, likely the same event. Last Updated blank; start date may be a placeholder. No street; no boil advisory. ~3-4 mi N of North Campus and Danforth (estimate); different pressure zone; no WashU asset; no Ring 1 corridor. Impact none. No news or social corroboration (Lanes 2, 4). Escalate if a street toward Delmar/University City is published. Monitor; resolve when dropped. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-11-10T10:40:00Z",
@@ -7893,6 +7930,27 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break emergency repairs, Richmond Heights (alert 149147)",
+      "utility": "Missouri American Water",
+      "washu_impact": "possible"
+    },
+    {
+      "affected_assets": [
+        "South Campus",
+        "West Campus"
+      ],
+      "assessment": "New 9:45 AM CT 12/21 (Lane 1; page re-opened by supervisor): main break, emergency repairs from 8:30 AM 12/21, ~7.5 hr estimate (~4 PM); discolored water, low or no pressure possible; no streets; no boil advisory. Heading says Richmond Heights but body says Hazelwood; likely a template error tied to Hazelwood 149426 (same start and estimate), not confirmed. If Richmond Heights: Ring 1, ~1-2 mi from South/West Campus and the Clayton Rd/Big Bend corridor. Impact possible (low) until location confirmed. Action: EM confirm location on MAW map; Facilities note any low-pressure or discoloration reports at South/West Campus. Owner: Emergency Management / Facilities.",
+      "confidence": "Low",
+      "first_seen": "2026-12-21T15:45:00Z",
+      "id": "maw-richmondheights-alert149427-20261221",
+      "last_updated": "2026-12-21T15:45:00Z",
+      "location": "Richmond Heights, MO per alert heading; alert body places repairs in Hazelwood (north St. Louis County); streets not published",
+      "ring": 1,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149427"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, headed Richmond Heights (body text names Hazelwood) (alert 149427)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
     },
@@ -9125,6 +9183,24 @@
       ],
       "status": "open",
       "title": "Missouri American Water scheduled leak repair, St. Louis County (alert 149310)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 9:45 AM CT 12/21 (Lane 1 only, ID probe): emergency repairs from 8:30 AM 12/21, ~7.5 hr estimate; no location or boil advisory. Same start and estimate as 149425-149427, possibly a county-level duplicate. Ring unknown, carried as Ring 2. Impact none on current information. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Low",
+      "first_seen": "2026-12-21T15:45:00Z",
+      "id": "maw-stlouiscounty-alert149420-20261221",
+      "last_updated": "2026-12-21T15:45:00Z",
+      "location": "St. Louis County, MO (municipality and streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149420"
+      ],
+      "status": "open",
+      "title": "Missouri American Water emergency repairs, St. Louis County, municipality not named (alert 149420)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
