@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "2:45 PM CT 12/21 four-lane run. New: MAW 149473 Normandy (Ring 2). Unchanged: MAW 149420/149425/149426/149427 (ETR ~4 PM) and 149459/149462 (ETR ~6:30 PM) still active, none complete. City outages page (10:30 AM): no active outages, no boil advisory; Union Blvd, Mitchell Ave, S Kingshighway no longer listed (closeout not posted). City banner: Code Blue Level 4 begins 12/23, elevated main-break risk. KFVS list unchanged since 12/18. WashU Alert, Danforth and Medical Campus Facilities: no water notices. Social: nothing in Ring 1. Not recorded: out-of-region probe IDs 149469-149479 (incl. Peoria 149474 boil order, Bolingbrook 149477 lift, Jefferson City 149434/149441, Joplin 149436); KSDK Ferguson/Haplin Dr story still unverifiable. Probe: highest found 149479; resume at 149480. Not reached: MSD, Kirkwood, MO DNR page, MoDOT, Reddit (blocked), X/Facebook/Nextdoor.",
-    "open_count": 678,
-    "run_at": "2026-12-21T20:45:00Z",
-    "top_incident": "No new Ring 1 incidents or boil orders in St. Louis City/County. New: MAW 149473 Normandy main break (2 PM, ETR ~8 PM, Ring 2, impact none). MAW 149427 (heading Richmond Heights, body Hazelwood; ETR ~4 PM) still posted, uncorroborated as Richmond Heights; impact possible (low)."
+    "note": "3:45 PM CT 12/21 four-lane run. New: City outages Alaska/Eichelberger (Ring 2); Millstone WD Pope County IL boil order (Ring 3, from KFVS list, unchanged since 12/18). City outages page (3:30 PM): no boil advisory. MAW list read only as 11:34 AM cached copy; 149420/149425/149426/149427 and 149459/149473 not marked complete. WashU Alert, Danforth and Medical Campus Facilities (cached copies): no water notices. Social: nothing reachable. Probe: 149480-149482 out of region; 149483-149490 empty; resume at 149483. Not reached: MSD, Kirkwood, MO DNR, MoDOT, KSDK/FOX 2 (blocked), Reddit/X/Facebook/Nextdoor.",
+    "open_count": 680,
+    "run_at": "2026-12-21T21:45:00Z",
+    "top_incident": "No new Ring 1 incidents or boil orders in St. Louis City/County. New: City Water outages on Alaska Ave and Eichelberger St, south City (from ~2 PM, ETR ~2 AM 12/22; Ring 2, impact none). MAW 149427 (heading Richmond Heights, body Hazelwood) still uncorroborated; impact possible (low)."
   },
   "incidents": [
     {
@@ -12670,6 +12670,25 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 3:45 PM CT 12/21 (Lane 2 only, KFVS Heartland boil list last updated 11:19 AM 12/18): boil order dated 12/17 still listed; not previously tracked. ~150 mi SE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "boil_order": true,
+      "confidence": "Low",
+      "first_seen": "2026-12-21T21:45:00Z",
+      "id": "millstone-popecountyil-wwashingtonst-20261217",
+      "last_updated": "2026-12-21T21:45:00Z",
+      "location": "West Washington St to the end of the line, Pope County, IL (Southern Illinois; town not named)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
+      ],
+      "status": "open",
+      "title": "Millstone Water District boil order, West Washington St to end of line (Pope County, IL)",
+      "utility": "Millstone Water District (IL)",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Updated 4:50 PM CT 11/23 (Lane 2): Millstone WD order no longer appears on the KFVS Heartland boil list (modified 21:25 UTC 11/23); lift not confirmed by the district, so moved to monitoring, not resolved. ~150 mi SE; separate system; no WashU asset. Impact none. Resolve once a lift is confirmed. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-11-22T01:40:00Z",
@@ -13170,6 +13189,25 @@
       ],
       "status": "resolved",
       "title": "City Water Division service outages, Alabama Ave (Walsh–Eiler) and Eiler St (Virginia–Alabama)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 3:45 PM CT 12/21 (Lane 1; outages page re-opened by supervisor, stamped 3:30 PM): two adjacent outages out of service since ~2:00 PM 12/21, estimated restoration ~2:00 AM 12/22; treated as one event. No boil advisory listed. South City, ~5 mi SE of the Medical Campus; not a WashU-serving segment. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "High",
+      "first_seen": "2026-12-21T21:45:00Z",
+      "id": "stlwater-stlouiscity-alaska-eichelberger-20261221",
+      "last_updated": "2026-12-21T21:45:00Z",
+      "location": "Alaska Ave between Eichelberger St and Walsh St; Eichelberger St between Alabama Ave and Idaho Ave, south St. Louis City (Dutchtown / Holly Hills area)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outages, Alaska Ave (Eichelberger-Walsh) and Eichelberger St (Alabama-Idaho), south St. Louis City",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
