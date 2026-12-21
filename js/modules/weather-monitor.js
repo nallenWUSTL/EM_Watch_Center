@@ -27,7 +27,11 @@
 
   const API_URL = "https://api.weather.gov/alerts/active";
   const COUNTY_GEO_URL = "https://raw.githubusercontent.com/plotly/datasets/master/geojson-counties-fips.json";
-  const RADAR_URL = "https://mesonet.agron.iastate.edu/cgi-bin/wms/nexrad/n0q.cgi";
+  // Iowa Environmental Mesonet NEXRAD mosaic, read from IEM's Cloudflare-fronted
+  // host. The primary host (mesonet.agron.iastate.edu) stopped answering on
+  // 21 Dec 2026 when the ISU network began blocking inbound traffic; IEM's own
+  // notice points users here. Same service and layer names on both hosts.
+  const RADAR_URL = "https://iem.weather.im/cgi-bin/wms/nexrad/n0q.cgi";
   const DAT_URL = "https://services.dat.noaa.gov/arcgis/rest/services/nws_damageassessmenttoolkit/DamageViewer/FeatureServer";
   const DAT_LAYERS = [
     { id: 0, name: "Damage points", geom: "point" },
