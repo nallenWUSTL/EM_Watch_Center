@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "12:45 PM CT 12/21 four-lane run. New: MAW 149459 Wellston, 149462 unlocated County (Ring 2); MAW 149460 Saint Peters (Ring 3). Updated: 149427 (likely duplicate of 149420), 149225 (stale 12/19 relisting). City stlwater outages page (10:30 AM): no active outages, no boil advisory; S Kingshighway Lisette-Macklind and Union Blvd Kingsbury-Pershing no longer shown (left as monitoring pending confirmation). Millstone WD Pope County IL boil order still on KFVS list (already tracked). Not recorded: MAW 149453 St. Joseph planned 12/22, 149452 Ironton investigation, ILAW 149458 Bolingbrook. Probe: 149451-149462; resume at 149463. Not reached: MSD, Kirkwood, MO DNR list (did not load), ILAW 149412, MoDOT/city closures, BJC/Cortex/Loop, Reddit (blocked), X/Facebook.",
-    "open_count": 675,
-    "run_at": "2026-12-21T18:45:00Z",
-    "top_incident": "No new Ring 1 incidents or boil orders in St. Louis City/County. MAW 149427 (heading Richmond Heights, body Hazelwood; ETR ~4 PM, no boil advisory) still listed, probable duplicate of 149420, leaning Hazelwood; impact possible (low). New Ring 2: MAW 149459 Wellston main break (ETR ~6:30 PM), 149462 unlocated County."
+    "note": "1:45 PM CT 12/21 four-lane run. New: MAW 149468 Town and Country planned cut and cap Wed 12/23 9 AM-2 PM (Ring 2). Unchanged: 8:30 AM MAW alerts 149420/149425/149426/149427 still listed, none complete; 149459/149462 active. City outages.php 1:30 PM: no active outages, no boil advisory; Acme/W Florissant now a completed work order. KFVS list unchanged since 12/18 (no MO entries). WashU Facilities, Med Campus Facilities, emergency.washu.edu: no water notices 12/18-21. Not recorded: ILAW 149412 Belleville cancellation (already logged), probe 149463-149467 out of region, undated KSDK Ferguson/Haplin Dr story (failed to load). Probe: highest found 149468; resume at 149469. Not reached: MSD, Kirkwood, MO DNR, BJC/Cortex/Loop sites, MoDOT, Reddit (blocked), X/Facebook/Nextdoor.",
+    "open_count": 676,
+    "run_at": "2026-12-21T19:45:00Z",
+    "top_incident": "No new Ring 1 incidents or boil orders in St. Louis City/County. MAW 149427 (heading Richmond Heights, body Hazelwood; ETR ~4 PM, no boil advisory) still active, no news/social/Facilities corroboration of a Richmond Heights break; leaning Hazelwood; impact possible (low). Wellston 149459 and County 149462 still active (ETR ~6:30 PM)."
   },
   "incidents": [
     {
@@ -11100,6 +11100,24 @@
       ],
       "status": "monitoring",
       "title": "Missouri American Water planned work, Town and Country (alert 148992), through 12/21",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 1:45 PM CT 12/21 (Lane 1 only, ID probe): planned cut and cap Wed 12/23, 9 AM to ~2 PM, weather permitting; low pressure, discoloration or no water possible; no boil order. Separate ID from tracked 148992. ~8-10 mi W of South/West Campus; MAW County system not known to feed a WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-21T19:45:00Z",
+      "id": "maw-townandcountry-planned149468-20261223",
+      "last_updated": "2026-12-21T19:45:00Z",
+      "location": "Town and Country, MO (west St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149468"
+      ],
+      "status": "open",
+      "title": "Missouri American Water planned cut and cap, Town and Country, Wed Dec 23 (alert 149468)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
