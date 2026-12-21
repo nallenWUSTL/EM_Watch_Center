@@ -57,6 +57,15 @@
 
   const PULSE_EVENTS = ["Tornado Warning", "Tornado Watch", "Severe Thunderstorm Warning", "Severe Thunderstorm Watch", "Flash Flood Warning", "Flood Warning"];
 
+  // The critical-alerts ticker shows only alerts whose area comes within this
+  // many miles of Brookings Hall. The feed is national, and before this limit
+  // the ticker scrolled flood warnings from other regions past the desk.
+  const TICKER_RADIUS_MI = 100;
+  // No county or warning outline has an edge long enough to reach back inside
+  // the ticker distance when its nearest corner is this much farther out, so
+  // those areas skip the exact test.
+  const FAR_SKIP_MI = 250;
+
   // The four convective products the team acts on. Warnings read as solid heavy
   // outlines, watches as dashed — so warning/watch is legible before colour is.
   const PRIORITY_STYLE = {
@@ -118,7 +127,7 @@
 
     <div style="display:flex;align-items:stretch;border-bottom:2px solid ${RULE};background:${SURFACE};">
       <div style="display:flex;align-items:center;gap:8px;padding:10px 20px;background:${RED};color:${GROUND};font-size:10px;font-weight:800;letter-spacing:0.16em;text-transform:uppercase;white-space:nowrap;">
-        <span style="width:7px;height:7px;background:${GROUND};animation:wmPulse 1.4s infinite;"></span>Critical alerts · campus time
+        <span style="width:7px;height:7px;background:${GROUND};animation:wmPulse 1.4s infinite;"></span>Critical alerts · within ${TICKER_RADIUS_MI} mi · campus time
       </div>
       <div style="flex:1;overflow:hidden;position:relative;height:38px;">
         <div data-ticker style="position:absolute;top:0;bottom:0;display:flex;align-items:center;white-space:nowrap;animation:wmTicker 40s linear infinite;">
@@ -896,6 +905,7 @@
         const p = a.properties;
         if (this.activeFilters.size > 0 && !this.activeFilters.has(p.event)) return;
         if (!PULSE_EVENTS.includes(p.event)) return;
+        if (!this.nearCampus(a, TICKER_RADIUS_MI)) return;
         const key = p.event + "|" + (p.areaDesc || "").split(";").map(s => s.trim()).sort().join("|");
         if (seen.has(key)) return;
         seen.add(key);
@@ -903,7 +913,7 @@
       });
 
       if (!items.length) {
-        track.innerHTML = '<span style="font-size:11px;font-weight:600;color:' + MUTED + ';padding:0 24px;">No critical alerts active nationwide</span>';
+        track.innerHTML = '<span style="font-size:11px;font-weight:600;color:' + MUTED + ';padding:0 24px;">No critical alerts within ' + TICKER_RADIUS_MI + ' miles of Brookings Hall</span>';
         return;
       }
 
@@ -1015,6 +1025,38 @@
         } catch (e) { /* malformed geometry */ }
       });
       this._nearCache.set(key, hit);
+      return hit;
+    }
+
+    /* True when any part of the alert's area comes within `miles` of Brookings
+       Hall. Used by the ticker.
+
+       The quick test measures to the nearest corner of the area. That misses an
+       area whose edge passes inside the distance while both of its corners sit
+       outside it, so an area that fails the quick test is also tested against the
+       circle itself.
+
+       An alert that cannot be placed at all (no outline, and no county code the
+       county file knows) is kept when it names Missouri or Illinois, so that a
+       nearby alert is never dropped for want of a shape. */
+    nearCampus(alert, miles) {
+      const shapes = this.alertGeometries(alert);
+      if (!shapes.length) return isMoIlAlert(alert);
+      this._reachCache = this._reachCache || new Map();
+      const key = alert.properties.id + "|" + miles;
+      if (this._reachCache.has(key)) return this._reachCache.get(key);
+      this._campusRings = this._campusRings || new Map();
+      if (!this._campusRings.has(miles)) this._campusRings.set(miles, turf.circle(ASSET_LNG_LAT, miles, { units: "miles", steps: 128 }));
+      const ring = this._campusRings.get(miles);
+      let hit = false;
+      shapes.forEach(f => {
+        if (hit) return;
+        const d = minDistMiles(f);
+        if (d != null && d <= miles) { hit = true; return; }
+        if (d != null && d > miles + FAR_SKIP_MI) return;
+        try { if (turf.booleanIntersects(ring, f)) hit = true; } catch (e) { /* malformed geometry */ }
+      });
+      this._reachCache.set(key, hit);
       return hit;
     }
 
