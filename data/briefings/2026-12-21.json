@@ -1,0 +1,190 @@
+{
+  "bluf": "No NWS products for St. Louis City/County; no Ring 1 violence, threat naming WashU, or outage at a WashU asset. Decision point is a strong cold front Tue night–Wed (Dec 22–23): rain >80%, possible damaging gusts or a brief tornado Wed, then a ~30°F drop with single-digit/teen wind chills, on the peak travel day and last workday before the Dec 24–25 closure. Today is preparation: freeze protection and wind securing before Tue PM, and IT confirmation on CISA's Dec 16 KEV batch. Early H1N1 flu (~4x last year in Missouri) is the Medical Campus demand driver into January.",
+  "briefing_url": "https://claude.ai/artifact/4waHa2yyHShFo2eD1aV1JY",
+  "date": "2026-12-21",
+  "dissents": [
+    {
+      "note": "Convergent with Public Health; top This-week item.",
+      "title": "Underrated: H1N1 surge reaching Medical Campus after holidays",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Overrules Weather Sev 2; raised to 3 and Today. Refreeze on wet pavement is Red Team inference only.",
+      "title": "Underrated: warm-then-crash front into empty buildings",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Snow <20% in Ring 1; framed as wind/rain/cold.",
+      "title": "Overrated: Christmas-week winter storm",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Kept at Monitor.",
+      "title": "Overrated: MO cyber emergency EO 23 as direct WashU threat",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Sev 5, Low likelihood, Low confidence; confirm EHR downtime and comms plans before Dec 24.",
+      "title": "Scenario: ransomware on BJC/WashU Medicine EHR during holiday staffing and flu surge",
+      "verdict": "carried"
+    }
+  ],
+  "lanes_quiet": [
+    2,
+    6
+  ],
+  "lookahead": [
+    {
+      "date": "2026-12-21",
+      "dow": "Mon",
+      "loads": "Nutcracker at Fox 2 PM. Light.",
+      "stacked": false,
+      "wx": "Sunny, ~60°F, breezy"
+    },
+    {
+      "date": "2026-12-22",
+      "dow": "Tue",
+      "loads": "Gatsby opens at Fox. Wind/freeze prep deadline 5 PM.",
+      "stacked": false,
+      "wx": "Low/mid 60s, gusts 25–35 mph; storms overnight"
+    },
+    {
+      "date": "2026-12-23",
+      "dow": "Wed",
+      "loads": "Cold front; peak AAA travel day; last workday before closure.",
+      "stacked": true,
+      "wx": "AM rain, possible strong storms; temps falling to 30s, lows low 20s"
+    },
+    {
+      "date": "2026-12-24",
+      "dow": "Thu",
+      "loads": "WashU closed. Warming centers likely.",
+      "stacked": false,
+      "wx": "Mid 30s, single-digit/teen wind chills AM"
+    },
+    {
+      "date": "2026-12-25",
+      "dow": "Fri",
+      "loads": "WashU closed. Very light.",
+      "stacked": false,
+      "wx": "Sunny, upper 40s"
+    },
+    {
+      "date": "2026-12-26",
+      "dow": "Sat",
+      "loads": "Gatsby x2; Loop shows 8 PM; weekend travel.",
+      "stacked": true,
+      "wx": "~50°F"
+    },
+    {
+      "date": "2026-12-27",
+      "dow": "Sun",
+      "loads": "Blues vs Rangers 4 PM; Gatsby x2; SLAM Kwanzaa; return travel.",
+      "stacked": true,
+      "wx": "Mostly dry, weak front"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "active",
+      "summary": "No headlines. Front Tue night–Wed with rain, possible strong storms Wed in metro, 30°F drop, wind chills single digits/teens Wed night. Snow unlikely in Ring 1. No regional M2.5+ quakes. River stages/AQI unread."
+    },
+    {
+      "name": "Life safety",
+      "pir": 2,
+      "status": "quiet",
+      "summary": "No Ring 1 violence, threat naming WashU, or >100-person demonstration in 72 h. Context: Dec 3 animal-testing march (~50) at Danforth edge; Dec 17 UMaine bomb threat (Ring 3). TV coverage Dec 19–21 incomplete."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "watch",
+      "summary": "H1N1-dominant flu ~4x last year in Missouri; COVID high at 13 of 25 MO wastewater sites; peak likely Dec 28–early Jan. CDC measles HAN active; one MO congenital case, no current STL exposure. No diversion/outbreak/recall."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "watch",
+      "summary": "KEV batch (Today item). MetroLink Blue Line ends at Forest Park–DeBaliviere through Dec 27 (+5–10 min to CWE). Ameren outage risk from Tue gusts. No Ring 1 water outage. MO cyber emergency EO 23 (state UI system) at Monitor."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "watch",
+      "summary": "No Ring 1 event >5,000, no notable speaker, no home athletics. WashU closed Dec 24–25. Travel peaks Wed Dec 23. Weekend: Gatsby at the Fox x2 daily, Blues Sun 4 PM, SLAM Kwanzaa Sun."
+    },
+    {
+      "name": "Policy, legal, funding",
+      "pir": 6,
+      "status": "quiet",
+      "summary": "CR signed Dec 12 funds government through Mar 19, 2027. FEMA still awarding BRIC/HMGP. MO 2027 pre-filed transit-carry bills; no campus-carry bill found. No advisory, Clery or peer AAR change."
+    }
+  ],
+  "posture": "Normal",
+  "published_at": "2026-12-21T11:57:30Z",
+  "run_note": "Charter read OK (rev 10). All 7 lanes reported. Run 5:52–~6:00 AM CT. Current SPC Day 1/2 could not be retrieved; NWS AFD re-verified by supervisor. Posture may rise to Elevated Wed AM if SPC upgrades.",
+  "title": "WashU EM Daily Intelligence Briefing, December 21, 2026",
+  "today_items": [
+    {
+      "action": "Brief on-call; recheck SPC Day 2 after noon and Day 1 Tue night; ready WashU Alert severe-weather templates; secure outdoor items by Tue 5 PM.",
+      "confidence": "Medium",
+      "likelihood": "Rain High; severe Low–Medium",
+      "owner": "EM, WUPD, Communications",
+      "pir": 1,
+      "rank": 1,
+      "severity": 3,
+      "source": "https://tgftp.ncep.noaa.gov/data/forecasts/discussion/st_louis.txt",
+      "title": "Tue night–Wed cold front: rain, possible damaging gusts or brief tornado",
+      "ttd": "Today"
+    },
+    {
+      "action": "Walk vacant buildings before Tue PM (windows, HVAC setbacks, roof drains), priority West Campus below-grade archives; confirm generator and research-freezer readiness.",
+      "confidence": "Medium",
+      "likelihood": "Medium",
+      "owner": "Facilities, EHS",
+      "pir": 1,
+      "rank": 2,
+      "severity": 3,
+      "source": "https://tgftp.ncep.noaa.gov/data/forecasts/discussion/st_louis.txt",
+      "title": "Warm-then-hard-freeze in lightly occupied buildings (Wed 3 PM–Thu AM)",
+      "ttd": "Today"
+    },
+    {
+      "action": "Ask WashU IT to confirm exposure and patch status, edge devices and Veeam backups first, before holiday staffing thins.",
+      "confidence": "High",
+      "likelihood": "Medium",
+      "owner": "WashU IT; EM tracks",
+      "pir": 4,
+      "rank": 3,
+      "severity": 3,
+      "source": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/436ab52",
+      "title": "CISA added 22 actively exploited CVEs to KEV (Cisco ASA/FTD, Fortinet, F5, Veeam, Windows, SAP, Apache)",
+      "ttd": "Today"
+    },
+    {
+      "action": "Contractor confirms crane wind limits for Tue; hold Tyson field work Tue PM–Wed.",
+      "confidence": "Medium",
+      "likelihood": "High",
+      "owner": "Facilities",
+      "pir": 1,
+      "rank": 4,
+      "severity": 2,
+      "source": "https://tgftp.ncep.noaa.gov/data/forecasts/discussion/st_louis.txt",
+      "title": "Tuesday gusts 25–35 mph at 6200 Forsyth crane and Tyson",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "Tue night–Wed cold front (rain >80%, possible damaging gusts/brief tornado, 30°F drop) on peak travel day: finish wind and freeze prep by Tue 5 PM.",
+  "unreachable": [
+    "SPC Day 1/2 current outlooks",
+    "api.weather.gov alerts",
+    "River stages; AQI",
+    "fox2now.com; ksdk.com",
+    "DHSS flu dashboard; CDC NWSS",
+    "BJC/SSM/Mercy diversion status",
+    "MoDOT current closures",
+    "MO legislature pre-file lists"
+  ]
+}
