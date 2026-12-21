@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "1:45 PM CT 12/21 four-lane run. New: MAW 149468 Town and Country planned cut and cap Wed 12/23 9 AM-2 PM (Ring 2). Unchanged: 8:30 AM MAW alerts 149420/149425/149426/149427 still listed, none complete; 149459/149462 active. City outages.php 1:30 PM: no active outages, no boil advisory; Acme/W Florissant now a completed work order. KFVS list unchanged since 12/18 (no MO entries). WashU Facilities, Med Campus Facilities, emergency.washu.edu: no water notices 12/18-21. Not recorded: ILAW 149412 Belleville cancellation (already logged), probe 149463-149467 out of region, undated KSDK Ferguson/Haplin Dr story (failed to load). Probe: highest found 149468; resume at 149469. Not reached: MSD, Kirkwood, MO DNR, BJC/Cortex/Loop sites, MoDOT, Reddit (blocked), X/Facebook/Nextdoor.",
-    "open_count": 676,
-    "run_at": "2026-12-21T19:45:00Z",
-    "top_incident": "No new Ring 1 incidents or boil orders in St. Louis City/County. MAW 149427 (heading Richmond Heights, body Hazelwood; ETR ~4 PM, no boil advisory) still active, no news/social/Facilities corroboration of a Richmond Heights break; leaning Hazelwood; impact possible (low). Wellston 149459 and County 149462 still active (ETR ~6:30 PM)."
+    "note": "2:45 PM CT 12/21 four-lane run. New: MAW 149473 Normandy (Ring 2). Unchanged: MAW 149420/149425/149426/149427 (ETR ~4 PM) and 149459/149462 (ETR ~6:30 PM) still active, none complete. City outages page (10:30 AM): no active outages, no boil advisory; Union Blvd, Mitchell Ave, S Kingshighway no longer listed (closeout not posted). City banner: Code Blue Level 4 begins 12/23, elevated main-break risk. KFVS list unchanged since 12/18. WashU Alert, Danforth and Medical Campus Facilities: no water notices. Social: nothing in Ring 1. Not recorded: out-of-region probe IDs 149469-149479 (incl. Peoria 149474 boil order, Bolingbrook 149477 lift, Jefferson City 149434/149441, Joplin 149436); KSDK Ferguson/Haplin Dr story still unverifiable. Probe: highest found 149479; resume at 149480. Not reached: MSD, Kirkwood, MO DNR page, MoDOT, Reddit (blocked), X/Facebook/Nextdoor.",
+    "open_count": 678,
+    "run_at": "2026-12-21T20:45:00Z",
+    "top_incident": "No new Ring 1 incidents or boil orders in St. Louis City/County. New: MAW 149473 Normandy main break (2 PM, ETR ~8 PM, Ring 2, impact none). MAW 149427 (heading Richmond Heights, body Hazelwood; ETR ~4 PM) still posted, uncorroborated as Richmond Heights; impact possible (low)."
   },
   "incidents": [
     {
@@ -553,6 +553,7 @@
     {
       "affected_assets": [],
       "assessment": "Updated 9:45 AM CT 12/21 (Lane 1; page re-opened by supervisor): IAW alert 149412 cancels a Belleville boil order: work finished without losing pressure (above 20 psi), so no boil order was needed. No alert number or street cited; most likely this event (the only Belleville boil order still listed). Moved to monitoring, not resolved. ~15-18 mi E; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-19T11:45:00Z",
       "id": "ilaw-belleville-alert148977-20261217",
@@ -1136,6 +1137,7 @@
     {
       "affected_assets": [],
       "assessment": "New 9:45 PM CT 12/19 (Lane 1, alert page opened by supervisor): main break, emergency repairs from 12:15 PM (date not printed; alert ID places it ~12/17-18), ~4 hr estimate, boil order once service is restored; still listed active on ILAW list. ~20 mi N; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "boil_order": true,
       "confidence": "Medium",
       "first_seen": "2026-12-20T03:45:00Z",
       "id": "ilaw-foresthomes-cottagehills-alert148999-20261217",
@@ -1970,6 +1972,7 @@
     {
       "affected_assets": [],
       "assessment": "New 4:45 PM CT 12/20 (Lane 1 only, ID probe): main break, emergency repairs from 3:30 PM 12/20, ~6.5 hr estimate, boil order once service is restored. ~200 mi NNE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "boil_order": true,
       "confidence": "Medium",
       "first_seen": "2026-12-20T22:45:00Z",
       "id": "ilaw-streator-alert149312-20261220",
@@ -3357,6 +3360,7 @@
     {
       "affected_assets": [],
       "assessment": "New 4:45 PM CT 12/20 (Lane 1 only, MAW Missouri alerts list): the only Missouri boil advisory listed, active through 12/23; alert detail not opened, so streets and cause not captured. ~250 mi NW; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "boil_order": true,
       "confidence": "Low",
       "first_seen": "2026-12-20T22:45:00Z",
       "id": "maw-buchanancounty-alert149290-20261220",
@@ -4802,6 +4806,7 @@
     {
       "affected_assets": [],
       "assessment": "New 5:45 PM CT 12/18 (Lane 1 only, ID probe): emergency main-break repairs from 4:45 PM 12/18, ~6 hr estimate; no boil advisory. Separate ID from tracked investigation 149009. 10+ mi N of North Campus; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-18T23:45:00Z",
       "id": "maw-florissant-alert149146-20261218",
@@ -4910,6 +4915,7 @@
     {
       "affected_assets": [],
       "assessment": "New 8:45 AM CT 12/19 (Lane 2, MAW alert list only): planned work listed through 12/22; no streets or boil advisory. ~12 mi N of Danforth; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-19T14:45:00Z",
       "id": "maw-florissant-planned149134-20261218",
@@ -4928,6 +4934,7 @@
     {
       "affected_assets": [],
       "assessment": "New 11:45 AM CT 12/21 (Lane 1 only, ID probe): planned main replacement project running about 1/11/2027 to 4/12/2027; not an incident. North County, ~12+ mi from Danforth; separate pressure zone; no WashU asset. Impact none. Owner: Emergency Management (awareness only).",
+      "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-21T17:45:00Z",
       "id": "maw-florissant-planned149445-20270111",
@@ -5787,6 +5794,7 @@
     {
       "affected_assets": [],
       "assessment": "New 9:45 AM CT 12/21 (Lane 1 only, ID probe): emergency repairs from 8:30 AM 12/21, ~7.5 hr estimate (~4 PM); no streets; no boil advisory. ~8-10 mi N of North Campus; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-21T15:45:00Z",
       "id": "maw-hazelwood-alert149426-20261221",
@@ -6592,6 +6600,7 @@
     {
       "affected_assets": [],
       "assessment": "New 8:45 AM CT 12/19 (Lanes 1, 2, 4 all opened the alert): main break, repairs from 8:00 AM 12/19, ~8 hr estimate (~4 PM); low/no pressure or discoloration possible; no streets; no boil advisory. Ladue borders Clayton and Richmond Heights west of South and West Campus; without a street treated as Ring 2, not a known WashU-serving main. Impact none unless the location proves to be east Ladue near Clayton Rd / Hanley. Action: EM watch for street detail; Facilities note any low-pressure reports at South/West Campus. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-19T14:45:00Z",
       "id": "maw-ladue-alert149217-20261219",
@@ -6869,6 +6878,7 @@
     {
       "affected_assets": [],
       "assessment": "New 8:45 AM CT 12/20 (Lane 1 only, ID probe): main break emergency repairs from 8:00 AM 12/20, ~8 hr estimate (~4 PM); no streets; no boil advisory. ~10+ mi W of Danforth/West Campus; Tyson on own well; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-20T14:45:00Z",
       "id": "maw-manchester-alert149286-20261220",
@@ -7469,6 +7479,25 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 2:45 PM CT 12/21 (Lane 1 only, ID probe): main break, emergency repairs from 2:00 PM 12/21, ~6 hr estimate (~8 PM); low pressure, no water or discoloration possible; no streets; no boil advisory. ~3-4 mi N of North Campus/Danforth (estimate); MAW County system, not a Ring 1 corridor; no WashU asset. Impact none. Part of continuing cold-weather break cluster (City Code Blue Level 4 from 12/23). Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "first_seen": "2026-12-21T20:45:00Z",
+      "id": "maw-normandy-alert149473-20261221",
+      "last_updated": "2026-12-21T20:45:00Z",
+      "location": "Normandy, MO (north St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149473"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Normandy (alert 149473)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 9:45 AM CT 11/30 (Lane 1 only, ID probe): MAW alert 146885, main-break repairs from 8:00 AM 11/30, ~6 hr estimate (~2 PM); no street; no boil advisory. ~2.5-3 mi N of North Campus (municipality-center estimate); no WashU asset; no Ring 1 corridor named. Impact none. Escalate if a street near Natural Bridge/Lucas and Hunt toward Delmar is published. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-11-30T15:45:00Z",
@@ -7506,6 +7535,7 @@
     {
       "affected_assets": [],
       "assessment": "New 9:45 AM CT 12/21 (Lane 1 only, ID probe): emergency repairs from 8:30 AM 12/21, ~7.5 hr estimate (~4 PM); no streets; no boil advisory. ~4 mi N of North Campus/Danforth; not a Ring 1 corridor; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-21T15:45:00Z",
       "id": "maw-northwoods-alert149425-20261221",
@@ -7934,6 +7964,7 @@
         "West Campus"
       ],
       "assessment": "Updated 11:45 AM CT 12/21 (Lane 1): 149147 no longer appears on the MAW alerts list; alert page not marked complete. No streets or boil advisory. Probably finished but not formally closed, so moved to monitoring, not resolved. Richmond Heights is near South Campus (Ring 1). Impact possible (low). Owner: Facilities / Emergency Management.",
+      "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-18T23:45:00Z",
       "id": "maw-richmondheights-alert149147-20261218",
@@ -7956,6 +7987,7 @@
         "West Campus"
       ],
       "assessment": "Updated 12:45 PM CT 12/21 (Lane 1): 149427 and 149420 both still listed, same start (8:30 AM) and ETR (~4 PM); probable duplicates. Heading says Richmond Heights, body says Hazelwood; no streets. No other lane found a Richmond Heights break (news, Facilities, social all quiet). Leaning Hazelwood (Ring 2). No boil advisory. Impact possible (low) until location resolved; if Richmond Heights, check West Campus/South Campus pressure. Owner: Emergency Management (track); Facilities if confirmed near campus.",
+      "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-21T15:45:00Z",
       "id": "maw-richmondheights-alert149427-20261221",
@@ -8161,6 +8193,7 @@
     {
       "affected_assets": [],
       "assessment": "New 4:45 PM CT 12/18 (Lane 1 only, ID probe): main-break emergency repairs from 4:45 PM 12/18, ~6 hr estimate (~10:45 PM); discolored water and low pressure possible; no boil advisory. Part of the post-cold-snap County cluster. ~8-9 mi NW of Danforth; not a WashU-serving segment. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-18T22:45:00Z",
       "id": "maw-saintann-alert149145-20261218",
@@ -8197,6 +8230,7 @@
     {
       "affected_assets": [],
       "assessment": "New 12:45 PM CT 12/21 (Lane 1 only): main break from 12:15 PM 12/21, ~6.5 hr estimate; no boil advisory. ~25 mi NW; separate system; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-21T18:45:00Z",
       "id": "maw-saintpeters-alert149460-20261221",
@@ -8731,6 +8765,7 @@
     {
       "affected_assets": [],
       "assessment": "New 3:45 PM CT 12/18 (Lane 1 only, ID probe): emergency main repairs from 3:30 PM 12/18, ~3.5 hr estimate; discolored water, low pressure or outage possible; no boil order stated. ~300 mi NW; separate system; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-18T21:45:00Z",
       "id": "maw-stjoseph-alert149141-20261218",
@@ -8877,6 +8912,7 @@
     {
       "affected_assets": [],
       "assessment": "Updated 8:45 AM CT 12/19 (Lanes 1, 2): leaking-valve repair under way from 8:00 AM 12/19, ~4-6 hr estimate (~noon-2 PM); no boil advisory. Location probably north County, not confirmed; Ring 2; not a WashU-serving main as far as known. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-19T03:45:00Z",
       "id": "maw-stlouis-redmanave-20261219",
@@ -9060,6 +9096,7 @@
     {
       "affected_assets": [],
       "assessment": "Updated 12:45 PM CT 12/19 (Lane 1): alert 149089 no longer on the MAW Missouri alert list (copy 10:33 AM CT 12/19); probably closed, not confirmed, so moved to monitoring, not resolved. Unlocated, Ring 2. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-18T14:45:00Z",
       "id": "maw-stlouiscounty-alert149089-20261218",
@@ -9079,6 +9116,7 @@
     {
       "affected_assets": [],
       "assessment": "Updated 12:45 PM CT 12/19 (Lane 1): alert 149090 no longer on the MAW Missouri alert list (copy 10:33 AM CT 12/19); probably closed, not confirmed, so moved to monitoring, not resolved. Unlocated, Ring 2. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-18T13:45:00Z",
       "id": "maw-stlouiscounty-alert149090-20261218",
@@ -9116,6 +9154,7 @@
     {
       "affected_assets": [],
       "assessment": "New 8:45 PM CT 12/18 (Lane 1 only, ID probe): investigation of a possible service issue; some customers may see low or no pressure; no municipality, streets, start time, ETR or boil advisory. Unlocated, so treated as Ring 2; no WashU asset known affected. Impact none. Watch for a follow-on main-break alert naming a Ring 1 municipality. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-19T02:45:00Z",
       "id": "maw-stlouiscounty-alert149148-20261218",
@@ -9134,6 +9173,7 @@
     {
       "affected_assets": [],
       "assessment": "New 8:45 AM CT 12/19 (Lanes 1, 2, 4): main break, repairs from 8:00 AM 12/19, ~8 hr estimate; no municipality, streets or boil advisory. Unlocated, so Ring 2; no WashU asset known affected. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-19T14:45:00Z",
       "id": "maw-stlouiscounty-alert149216-20261219",
@@ -9152,6 +9192,7 @@
     {
       "affected_assets": [],
       "assessment": "New 2:45 PM CT 12/19 (Lane 1 only, ID probe): main break emergency repairs from 2:00 PM 12/19, ~8 hr estimate (ETR ~10 PM); no municipality, streets or boil advisory. Unlocated, so Ring 2; no WashU asset known affected. Impact none unless placed near Clayton, University City or Richmond Heights. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-19T20:45:00Z",
       "id": "maw-stlouiscounty-alert149240-20261219",
@@ -9170,6 +9211,7 @@
     {
       "affected_assets": [],
       "assessment": "New 8:45 AM CT 12/20 (Lane 1 only, ID probe): main break emergency repairs from 8:15 AM 12/20, ~8 hr estimate (~4:15 PM); no municipality, streets or boil advisory. Unlocated, so Ring 2; no WashU asset known affected. Impact none unless placed in Clayton, University City or Richmond Heights. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-20T14:45:00Z",
       "id": "maw-stlouiscounty-alert149288-20261220",
@@ -9188,6 +9230,7 @@
     {
       "affected_assets": [],
       "assessment": "New 9:45 AM CT 12/20 (Lane 1 only, ID probe): main break emergency repairs from 9:15 AM 12/20, ~8 hr estimate (~5:15 PM); discolored water, low or no pressure possible; no municipality, streets or boil advisory. Unlocated, so Ring 2; no WashU asset known affected. Impact none unless placed in Clayton, University City or Richmond Heights. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-20T15:45:00Z",
       "id": "maw-stlouiscounty-alert149296-20261220",
@@ -9206,6 +9249,7 @@
     {
       "affected_assets": [],
       "assessment": "New 3:45 PM CT 12/20 (Lane 1 only, ID probe): emergency leak information, repairs scheduled, utility says customers should not be affected; no streets or times; no boil advisory. Location unknown, defaulted to Ring 2. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-20T21:45:00Z",
       "id": "maw-stlouiscounty-alert149310-20261220",
@@ -9224,6 +9268,7 @@
     {
       "affected_assets": [],
       "assessment": "New 9:45 AM CT 12/21 (Lane 1 only, ID probe): emergency repairs from 8:30 AM 12/21, ~7.5 hr estimate; no location or boil advisory. Same start and estimate as 149425-149427, possibly a county-level duplicate. Ring unknown, carried as Ring 2. Impact none on current information. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-21T15:45:00Z",
       "id": "maw-stlouiscounty-alert149420-20261221",
@@ -9242,6 +9287,7 @@
     {
       "affected_assets": [],
       "assessment": "New 12:45 PM CT 12/21 (Lane 1 only): main break, repairs from 12:30 PM 12/21, ETR ~6:30 PM; no boil advisory; no location beyond the county. Same start/ETR as Wellston 149459, possibly a duplicate. Impact none pending location. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-21T18:45:00Z",
       "id": "maw-stlouiscounty-alert149462-20261221",
@@ -9280,6 +9326,7 @@
     {
       "affected_assets": [],
       "assessment": "New 8:45 AM CT 12/19 (Lanes 2, 4, MAW alert list only; detail pages not opened): emergency repairs from 2:30 PM (149131) and 1:45 PM (149132) 12/18; no locations; no boil advisory. Likely part of the cold-snap cluster. Ring 2; no WashU asset known affected. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-19T14:45:00Z",
       "id": "maw-stlouiscounty-alerts149131-149132-20261218",
@@ -9298,6 +9345,7 @@
     {
       "affected_assets": [],
       "assessment": "New 12:45 PM CT 12/19 (Lane 1 only, ID probe): investigation of a possible service issue, low or no pressure possible; no times, ETR or boil advisory. North County, ~8+ mi from Danforth/North Campus; not a WashU-serving main. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-19T18:45:00Z",
       "id": "maw-stlouiscounty-bellefontainerd-20261219",
@@ -11088,6 +11136,7 @@
     {
       "affected_assets": [],
       "assessment": "Updated 1:45 PM CT 12/20 (Lane 1): alert 148992 no longer on the MAW Missouri alert list (copy 10:33 AM CT 12/20), before its listed 12/21 end; no completion note. Probably complete, not confirmed, so moved to monitoring. ~10 mi W of Danforth; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-19T14:45:00Z",
       "id": "maw-townandcountry-planned148992-20261218",
@@ -11106,6 +11155,7 @@
     {
       "affected_assets": [],
       "assessment": "New 1:45 PM CT 12/21 (Lane 1 only, ID probe): planned cut and cap Wed 12/23, 9 AM to ~2 PM, weather permitting; low pressure, discoloration or no water possible; no boil order. Separate ID from tracked 148992. ~8-10 mi W of South/West Campus; MAW County system not known to feed a WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-21T19:45:00Z",
       "id": "maw-townandcountry-planned149468-20261223",
@@ -11321,6 +11371,7 @@
         "Danforth Campus (University City side)"
       ],
       "assessment": "Updated 12:45 PM CT 12/21 (Lane 1): 149225 reappears on the MAW alerts list with 149224 (investigation) and 149217 (Ladue), all still dated 12/19; looks like stale listing, not a new event. No streets, no boil advisory; no Facilities or news report of University City impacts. Kept monitoring. Impact possible (low). Owner: Emergency Management / Facilities (Danforth).",
+      "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-19T16:45:00Z",
       "id": "maw-universitycity-alert149225-20261219",
@@ -11769,6 +11820,7 @@
     {
       "affected_assets": [],
       "assessment": "Updated 5:45 AM CT 12/19 (Lanes 1, 2 re-opened alert): still posted, end field blank, past the 2-4 AM ETR; no boil advisory. Ring 2, ~2-3 mi NW of North Campus; separate MAW service area as far as known. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-19T04:45:00Z",
       "id": "maw-vinitapark-jeffersonave-20261218",
@@ -12155,6 +12207,7 @@
     {
       "affected_assets": [],
       "assessment": "New 5:45 PM CT 12/20 (Lane 1 only, ID probe): investigation of a possible service issue, low or no pressure possible; no streets, times or boil advisory; not yet on MAW list page. Wellston borders University City to the north, ~1-2 mi from North Campus and Delmar Loop properties; not known to share a WashU-serving main. Impact none. Watch for upgrade to a main-break alert naming streets near Delmar/Skinker. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-20T23:45:00Z",
       "id": "maw-wellston-alert149315-20261220",
@@ -12173,6 +12226,7 @@
     {
       "affected_assets": [],
       "assessment": "New 12:45 PM CT 12/21 (Lane 1 only): main break, repairs from 12:30 PM 12/21, ~6 hr estimate (ETR ~6:30 PM); no boil advisory. Separate from tracked 149315 investigation. ~1.5-2 mi N of North Campus / Delmar Loop; MAW County system, not known to feed a WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-21T18:45:00Z",
       "id": "maw-wellston-alert149459-20261221",
@@ -13085,6 +13139,7 @@
     {
       "affected_assets": [],
       "assessment": "Updated 4:45 PM CT 12/20 (Lane 1, stlwater outages.php updated 4:30 PM; Lanes 2 and 4 agree on earlier copy): Acme Ave no longer on the current-outage list; only the main-repair work order (from 8:30 AM 12/20) remains. Service likely restored, not confirmed; moved to monitoring. North City, ~6 mi from Danforth and Medical Campus. Impact none. Resolve when the work order drops. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-20T15:45:00Z",
       "id": "stlwater-stlouiscity-acme-wflorissant-20261220",
@@ -13495,6 +13550,7 @@
     {
       "affected_assets": [],
       "assessment": "Updated 11:45 PM CT 12/18 (Lane 1; stlwater outages.php stamped 11:30 PM): no longer listed as an outage or work order. Service most likely restored; no closure notice, so kept in monitoring, not resolved. Downtown, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-18T07:45:00Z",
       "id": "stlwater-stlouiscity-delmar-n19th-20261218",
@@ -14374,6 +14430,7 @@
     {
       "affected_assets": [],
       "assessment": "Updated 11:45 PM CT 12/18 (Lane 1; stlwater outages.php stamped 11:30 PM): no longer listed as an outage or work order. Service most likely restored; no closure notice, so kept in monitoring, not resolved. Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-17T17:45:00Z",
       "id": "stlwater-stlouiscity-mitchell-mccausland-20261217",
@@ -14448,6 +14505,7 @@
     {
       "affected_assets": [],
       "assessment": "New 1:45 AM CT 12/20 (Lanes 1 and 4; stlwater outages.php stamped 1:30 AM 12/20): valve repair work order opened 8:25 PM 12/19; not listed as an outage; no ETR; no boil advisory. ~3.5 mi SE of the Medical Campus; not a WashU-serving segment. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-20T07:45:00Z",
       "id": "stlwater-stlouiscity-morganford-connecticut-20261219",
@@ -14520,6 +14578,7 @@
     {
       "affected_assets": [],
       "assessment": "Updated 8:45 PM CT 12/18 (Lane 1; stlwater outages.php stamped 8:30 PM): the 1724 N 20th St main-repair work order is no longer listed; outages were already gone. Repair most likely complete; no closure notice, so kept in monitoring. Ring 2, ~4-5 mi from Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-11T17:45:00Z",
       "id": "stlwater-stlouiscity-n20th-howard-20261211",
@@ -14538,6 +14597,7 @@
     {
       "affected_assets": [],
       "assessment": "Updated 11:45 PM CT 12/18 (Lane 1; stlwater outages.php stamped 11:30 PM): no longer listed as an outage or work order. Service most likely restored; no closure notice, so kept in monitoring, not resolved. Downtown, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-18T07:45:00Z",
       "id": "stlwater-stlouiscity-n20th-locust-carr-20261218",
@@ -15400,6 +15460,7 @@
     {
       "affected_assets": [],
       "assessment": "Updated 10:45 AM CT 12/21 (Lane 1; Lanes 3, 4 saw only a stale 12/20 copy): stlwater outages page now shows no active water main outages and no boil advisories; the S Kingshighway Lisette-Macklind outage is no longer listed. Consistent with restoration, but no completion notice posted, so moved to monitoring, not resolved. South City, ~2.5-3 mi S of the Medical Campus, Ring 2. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "High",
       "first_seen": "2026-12-18T10:45:00Z",
       "id": "stlwater-stlouiscity-skingshighway-lisette-20261218",
