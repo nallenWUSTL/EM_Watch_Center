@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "10:45 PM CT 12/20 four-lane run: nothing new in Ring 1 or with WashU impact; no incident records changed. stlwater outages.php (page update 10:30 PM): S Kingshighway Lisette-Macklind still listed (ETR stale since 12/18); work orders Acme/W Florissant, Morganford/Connecticut, Meramec/Chippewa, Pitzman/N Broadway, Carter/Red Bud, S 2nd/Lynch, N 20th/Cass unchanged; Union Blvd still not listed (monitoring). City boil advisories: none. MAW ID probe: 149316-149321 real but all out of Missouri (NJ, CA, Lisle IL, Chesterton IN); 149322-149325, 149330, 149340, 149350 empty; highest real alert now 149321. MAW 149288/149296 still unplaced (no municipality). ILAW Belleville 148977 and Forest Homes 148999 no lift posted. KFVS Heartland list (12/18): Missouri none, no changes. WashU Alert: no active alerts (cached 12/20). Medical Campus Facilities outages: no water items. Lane 4: no social reports; Nextdoor Clayton PD water-main post (undated) not reachable. Not reached: MO DNR, MSD, Kirkwood, municipal pages, MoDOT feed; MAW list cached ~10:33 AM.",
+    "note": "11:45 PM CT 12/20 four-lane run: nothing new in Ring 1 or with WashU impact; no incident records changed (MAW 149240, 149290, 149296 and Millstone IL already tracked). stlwater outages.php (live, page update 11:30 PM): S Kingshighway Lisette-Macklind still listed (ETR stale since 12/18); seven work orders unchanged; Union Blvd not listed (monitoring); City boil advisories none. MAW ID probe sampled 149322-149360: all empty; highest real still 149321. KFVS Heartland list (12/18): Missouri none. WashU Alert: no active alerts (cached 12/20). Medical Campus Facilities: no water items. Lane 4: no social reports. Not reached: MSD, Kirkwood, MO DNR, municipal alert pages, BJC/Cortex/Loop/Forest Park/MoDOT feeds; MAW list cached ~10:30 AM 12/20.",
     "open_count": 668,
-    "run_at": "2026-12-21T04:45:00Z",
-    "top_incident": "No change: MAW main break, University City (alert 149225; investigation 149224), repairs from 10:15 AM 12/19, no streets or completion posted; list page shows expiry 12/19, likely repaired; impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 likewise unchanged. No boil advisory in St. Louis City or County."
+    "run_at": "2026-12-21T05:45:00Z",
+    "top_incident": "No change: MAW main break, University City (alert 149225; investigation 149224), repairs from 10:15 AM 12/19, no streets or completion posted; likely repaired; impact possible (borders Danforth, North Campus, Loop). Richmond Heights 149147 likewise unchanged. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
