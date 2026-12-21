@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "10:45 AM CT 12/21 four-lane run. No new St. Louis City/County or Metro East incidents. Updated: City S Kingshighway Lisette-Macklind outage no longer listed (stlwater outages page: no active outages, no boil advisories; work orders updated 10:30 AM 12/21) -> monitoring. Unchanged: MAW 149427, 149225, 149147; ILAW 148999 still active; 149412 Belleville cancel confirmed. Probes 149428-149440 all out of region (Monterey, Jefferson City, Gary IN lift, Joplin, Davenport, etc.). Lane 2: 12/16 Ladue McKnight Rd / UCity Wilner Dr cluster (historical, repaired 12/16, not recorded). WashU Facilities and Medical Campus Facilities show no water notices; Danforth chilled-water items no longer listed (not confirmed closed). Code Blue Level 4 from 12/23 (cold may drive more breaks). Live MAW list only reachable as 12/20 cache. Resume probe at 149441+, gaps 149327-149339 and 149365-149410. Not reached: MSD, Kirkwood, MO DNR (did not render), KFVS list, KSDK/FOX 2 articles, BJC, Cortex/Loop, MoDOT, X/Reddit/Facebook/Nextdoor.",
+    "note": "11:45 AM CT 12/21 four-lane run. New: MAW 149445 Florissant planned main replacement Jan-Apr 2027 (Ring 2, awareness). Updated: 149225 and 149147 -> monitoring (not confirmed complete). City stlwater outages page (10:30 AM): no active outages, no boil advisory; Delmar N19th-20th, Mitchell/McCausland, N 20th Locust-Carr and N 20th/Howard dropped off work-order list (left as monitoring). Untracked Ring 2 city work orders 12/17-12/18 (Carter/Red Bud, Meramec/Chippewa, N 20th/Cass mains; Pitzman/N Broadway, S 2nd/Lynch hydrants) not recorded. MAW 149420 may duplicate 149427 (same start/ETR). ILAW 148999 past expiry, no lift. Only MO boil order: Buchanan County (Ring 3). Medical Campus Facilities: Taylor Ave lane restrictions from 12/12 break, no newer notice. Probe: 149441-149450 out of region except 149445; resume at 149451. Not reached: MSD, Kirkwood, MO DNR, several KSDK/FOX 2 articles (server errors), BJC, Cortex/Loop, MoDOT; social lane thin.",
     "open_count": 672,
-    "run_at": "2026-12-21T16:45:00Z",
-    "top_incident": "No new incidents. MAW 149427 (heading Richmond Heights, body Hazelwood; 8:30 AM 12/21, ETR ~4 PM, no boil advisory) still unchanged; if Richmond Heights, Ring 1 near South/West Campus, impact possible (low). UCity 149225 and Richmond Heights 149147 still posted with no completion. No boil advisory in St. Louis City or County."
+    "run_at": "2026-12-21T17:45:00Z",
+    "top_incident": "No new incidents affecting WashU. MAW 149427 (heading Richmond Heights, body Hazelwood; 8:30 AM 12/21, ETR ~4 PM, no boil advisory) still open, location unresolved; impact possible (low). UCity 149225 and Richmond Heights 149147 dropped/expired on MAW list -> monitoring. No boil advisory in St. Louis City or County."
   },
   "incidents": [
     {
@@ -4927,6 +4927,24 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 11:45 AM CT 12/21 (Lane 1 only, ID probe): planned main replacement project running about 1/11/2027 to 4/12/2027; not an incident. North County, ~12+ mi from Danforth; separate pressure zone; no WashU asset. Impact none. Owner: Emergency Management (awareness only).",
+      "confidence": "Medium",
+      "first_seen": "2026-12-21T17:45:00Z",
+      "id": "maw-florissant-planned149445-20270111",
+      "last_updated": "2026-12-21T17:45:00Z",
+      "location": "Florissant, MO (north St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149445"
+      ],
+      "status": "monitoring",
+      "title": "Missouri American Water planned main replacement, Florissant (alert 149445), ~1/11/2027 to ~4/12/2027",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Resolved 9:40 AM CT 10/26: alert 142475 no longer appears on the MAW active alerts index (Lanes 1 and 3, all 12 previously tracked MAW IDs gone; Lanes 2 and 4 consistent). Treated as repair complete / alert expired per utility index. No street change, no boil advisory (MAW boil page none; MO DNR none in St. Louis City/County). No WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-10-23T05:35:00Z",
@@ -7915,20 +7933,19 @@
         "South Campus",
         "West Campus"
       ],
-      "assessment": "Updated 7:45 AM CT 12/20 (Lanes 1, 3): alert 149147 detail page unchanged (start 4:00 PM 12/18, ~6.75 hr, no streets, no completion note, no boil advisory). Richmond Heights Street Projects page lists no water main work; its only Dale Ave item is an undated concrete slab job near Big Bend, which weakens the Dale Ave / Big Bend placement. Likely repaired but unconfirmed. Impact kept possible pending location. Action: Facilities (South/West Campus) note any low-pressure or discoloration reports; EM confirm street via MAW Customer Advisory Map. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 11:45 AM CT 12/21 (Lane 1): 149147 no longer appears on the MAW alerts list; alert page not marked complete. No streets or boil advisory. Probably finished but not formally closed, so moved to monitoring, not resolved. Richmond Heights is near South Campus (Ring 1). Impact possible (low). Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-12-18T23:45:00Z",
       "id": "maw-richmondheights-alert149147-20261218",
-      "last_updated": "2026-12-20T13:45:00Z",
+      "last_updated": "2026-12-21T17:45:00Z",
       "location": "Richmond Heights, MO (St. Louis County; streets not published)",
       "ring": 1,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/149147",
-        "https://www.facebook.com/RichmondHeightsMO/videos/video-of-a-big-water-main-break-on-dale-avenue-just-west-of-big-bend-blvd-please/835105356824201/",
-        "https://richmondheights.org/departments/public_works/steet_projects.php"
+        "https://amwater.com/moaw/alerts"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break emergency repairs, Richmond Heights (alert 149147)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
@@ -11249,21 +11266,19 @@
         "Delmar Loop properties",
         "Danforth Campus (University City side)"
       ],
-      "assessment": "Updated 11:45 AM CT 12/20 (Lanes 1, 3, 4 re-opened the alert): still posted, no streets, no completion notice; ~8 hr ETR (~6:15 PM 12/19) long passed, so repair most likely done but unconfirmed. Companion investigation alert 149224 (U City, possible low/no pressure) also still listed. Lane 4: the Olive and Eastover Nextdoor post comes from the University City government agency account (post ID 128489350), raising confidence a break occurred there, but the page is blocked and it remains undated and not tied to this alert; U City newsflash has nothing on it. No boil advisory. Impact possible (U City borders Danforth, North Campus, Loop; Olive/Eastover ~1.5 mi N of North Campus). Action: Facilities check the MAW Customer Advisory Map and confirm normal pressure at North Campus and Loop properties. Owner: Facilities / Emergency Management.",
+      "assessment": "Updated 11:45 AM CT 12/21 (Lanes 1 and 3): MAW alerts list shows 149225 expired 12/19; alert page not marked complete; related investigation notice 149224 still listed. No streets published; no boil advisory. Completion not confirmed by the utility, so moved to monitoring, not resolved. University City borders Danforth/North Campus (Ring 1). Impact possible (low). Action: Facilities confirm no pressure or discoloration reports at Danforth/North Campus. Owner: Facilities / Emergency Management.",
       "confidence": "Medium",
       "first_seen": "2026-12-19T16:45:00Z",
       "id": "maw-universitycity-alert149225-20261219",
-      "last_updated": "2026-12-20T17:45:00Z",
+      "last_updated": "2026-12-21T17:45:00Z",
       "location": "University City, MO (St. Louis County; streets not published; MAW Customer Advisory Map not opened)",
       "ring": 1,
       "single_source": false,
       "sources": [
         "https://alertsdetail.awapps.com/alert/149225",
-        "https://alertsdetail.awapps.com/alert/149224",
-        "https://www.amwater.com/moaw/alerts",
-        "https://nextdoor.com/agency-post/mo/university-city/university-city-2/water-main-break-at-olive-and-eastover-128489350/"
+        "https://amwater.com/moaw/alerts"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break emergency repairs, University City (alert 149225; investigation 149224)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
