@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "4:45 PM CT 12/22 four-lane run. New: City hydrant repair work order Buchanan St & N Broadway (Ring 2, no outage). Updated: Morganford Fyler-Fairview off the live stlwater list (4:30 PM), moved to monitoring; Alaska/Eichelberger still listed, overdue; MAW 149588 duplicates Brentwood planned replacement 149582; Millstone WD (Pope County, IL) W Washington St order lifted 12/22, two records resolved, one unlocated record to monitoring. ID probe: highest with content 149588; 149589-149594 empty; next run starts at 149589. Union Blvd (Ring 1) not on the City list; stays monitoring. Clayton MO news item 4239 (water main road closure) would not load; date unknown, re-check next run. Not reached: MSD, Kirkwood, MO DNR, BJC/Cortex/Loop, MoDOT. Social: nothing current. No boil_order backfill needed.",
-    "open_count": 705,
-    "run_at": "2026-12-22T22:45:00Z",
-    "top_incident": "No new Ring 1 incidents and no boil orders in St. Louis City/County. South City outages continue at Hampton/Hartford (ETR ~11:20 PM) and Alaska/Eichelberger (ETR ~14.5 hr overdue), Ring 2; Morganford (Fyler-Fairview) off the outage list."
+    "note": "5:45 PM CT 12/22 four-lane run. New: ILAW Oswego, IL main break 149592 (Ring 3, no boil order). Updated: Alaska/Eichelberger still on live stlwater list (outages.php 5:30 PM), ~15.5 hr overdue. Hampton/Hartford unchanged. ID probe: 149589-149591 out of state, 149592 Oswego; 149593-149597 showed no content (may not have rendered); next run re-probe from 149593. MAW/ILAW list copies stale (12:33 PM / 2:34 PM CT); tracked MAW 149561-149588 not re-confirmed. Not reached: MSD, Kirkwood, MO DNR list (embedded, did not load), BJC/Cortex/Loop, MoDOT. Clayton news item 4239 still undated. Undated items to retry: KSDK Ferguson/Haplin Dr breaks, Yahoo Berkeley main break. Social: nothing current. No boil_order backfill needed.",
+    "open_count": 706,
+    "run_at": "2026-12-22T23:45:00Z",
+    "top_incident": "No new Ring 1 incidents and no boil orders in St. Louis City/County. South City outages continue at Hampton/Hartford (ETR ~11:20 PM) and Alaska/Eichelberger (~15.5 hr overdue), Ring 2."
   },
   "incidents": [
     {
@@ -1719,6 +1719,25 @@
       ],
       "status": "monitoring",
       "title": "Illinois American Water emergency repairs with boil order, Mt. Prospect, IL (alert 147604)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 5:45 PM CT 12/22 (Lane 1 only, ID probe): emergency main-break repair from 5:30 PM 12/22, ~6.5 hr estimate; no streets; no boil order mentioned. Likely follows ILAW investigation 149577. ~270 mi NE; separate system; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Low",
+      "first_seen": "2026-12-22T23:45:00Z",
+      "id": "ilaw-oswego-alert149592-20261222",
+      "last_updated": "2026-12-22T23:45:00Z",
+      "location": "Oswego, IL (Kendall County, Chicago suburbs; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149592"
+      ],
+      "status": "open",
+      "title": "Illinois American Water emergency main break repair, Oswego, IL (alert 149592)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
     },
@@ -13700,12 +13719,12 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 4:45 PM CT 12/22 (Lanes 1-4; stlwater outages page updated 4:30 PM): both segments still listed; ~2 AM 12/22 ETRs now ~14.5 hr overdue, outage ~27 hr old, no new ETR. Possibly stale listing or delayed repair; not confirmed. No boil advisory. South City, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 5:45 PM CT 12/22 (Lanes 1-3; stlwater outages.php updated 5:30 PM): both segments still listed; ~2 AM 12/22 ETRs now ~15.5 hr overdue, outage ~28 hr old, no new ETR. Possibly stale listing or delayed repair; not confirmed. No boil advisory. South City, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "High",
       "first_seen": "2026-12-21T21:45:00Z",
       "id": "stlwater-stlouiscity-alaska-eichelberger-20261221",
-      "last_updated": "2026-12-22T22:45:00Z",
+      "last_updated": "2026-12-22T23:45:00Z",
       "location": "Alaska Ave between Eichelberger St and Walsh St; Eichelberger St between Alabama Ave and Idaho Ave, south St. Louis City (Dutchtown / Holly Hills area)",
       "ring": 2,
       "single_source": true,
