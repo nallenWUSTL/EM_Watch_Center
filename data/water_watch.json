@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "5:45 PM CT 12/21 four-lane run. New: MAW Sunset Hills 149488, Chesterfield 149490 (Ring 2, no boil). Buchanan County boil advisory 149290 moved to monitoring after St. Joseph lift 149484 (4 PM 12/21). City outages page copies were stale (10:30 AM, no active outages); Alaska/Eichelberger not reconfirmed. MAW boil page: none. KFVS Heartland list unchanged since 12/18. WashU Alert/Facilities: no water notices; City Code Blue Level 4 starts 12/23 (hard freeze, break risk). Probe: 149474-149492 checked; 149494, 149496-149499, 149510 empty; 149501-149509 unchecked. Not reached: MSD, Kirkwood, MO DNR table, X/Facebook/Nextdoor/Reddit, BJC/Cortex/MoDOT.",
+    "note": "6:45 PM CT 12/21 four-lane run. Nothing new in region. Probe: 149493 (Lexington KY, out of region); 149495, 149500-149509, 149512, 149520 empty; 149510-149530 otherwise unchecked. MAW and IAW list copies cached late morning (stale). Out-of-region MAW: Jefferson City 149434/149441, Joplin 149436 (Ring 3+, not tracked). KFVS Heartland list unchanged since 12/18. WashU Alert/Facilities: no water notices. Code Blue Level 4 starts 12/23 (freeze-break risk). KSDK Ferguson/Haplin Dr 'without water' story could not be dated; retry next run. Not reached: MSD, Kirkwood, MO DNR table, live social posts, BJC/Cortex/MoDOT.",
     "open_count": 682,
-    "run_at": "2026-12-21T23:45:00Z",
-    "top_incident": "No new Ring 1 incidents or boil orders in St. Louis City/County. Two new MAW main breaks (Sunset Hills 149488, Chesterfield 149490; from 4:45 PM, ETR ~10:45 PM), Ring 2, impact none. MAW 149427 (heading Richmond Heights, body Hazelwood) still past ETR; impact possible (low)."
+    "run_at": "2026-12-22T00:45:00Z",
+    "top_incident": "No new St. Louis-region incidents or boil orders in St. Louis City/County. MAW 149427 (heading Richmond Heights, body Hazelwood) unchanged, past ~4 PM ETR, location unresolved; impact possible (low). City outage Alaska Ave/Eichelberger St (South City, Ring 2) still active, ETR ~2 AM 12/22."
   },
   "incidents": [
     {
@@ -13233,12 +13233,12 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 3:45 PM CT 12/21 (Lane 1; outages page re-opened by supervisor, stamped 3:30 PM): two adjacent outages out of service since ~2:00 PM 12/21, estimated restoration ~2:00 AM 12/22; treated as one event. No boil advisory listed. South City, ~5 mi SE of the Medical Campus; not a WashU-serving segment. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 6:45 PM CT 12/21 (Lane 1; outages page stamped 6:30 PM): both outages still listed and being worked. Alaska Ave (Eichelberger-Walsh) out since 2:00 PM, ETR ~2:00 AM 12/22; Eichelberger St (Alabama-Idaho) out since 1:58 PM, ETR ~1:58 AM 12/22. No boil advisory listed. South City (Dutchtown/Holly Hills), ~4-5 mi SE of the Medical Campus; not a WashU-serving segment. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "High",
       "first_seen": "2026-12-21T21:45:00Z",
       "id": "stlwater-stlouiscity-alaska-eichelberger-20261221",
-      "last_updated": "2026-12-21T21:45:00Z",
+      "last_updated": "2026-12-22T00:45:00Z",
       "location": "Alaska Ave between Eichelberger St and Walsh St; Eichelberger St between Alabama Ave and Idaho Ave, south St. Louis City (Dutchtown / Holly Hills area)",
       "ring": 2,
       "single_source": true,
