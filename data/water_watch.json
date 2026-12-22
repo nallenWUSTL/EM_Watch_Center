@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "11:35 AM CT 12/22 four-lane run. Updated Ring 2: City Water Division Hampton & Juniata repair now has outages on Hampton (Arsenal–Juniata) and Hartford (Hampton–59th), ETR ~11:20 PM. New Ring 2: MAW Crestwood 149561 main break (~8 hr). New Ring 3: MAW St. Joseph 149558. Alaska/Eichelberger outages still listed, ETR ~10 hr overdue. Union Blvd and Mitchell Ave not on stlwater list (kept monitoring, no confirmation). ID probe reached 149566 (149562-149566 empty); next run starts at 149562. Out of region: PA, WV, KY, NJ, IN (Gary boil advisory); Joplin planned 12/28; Butler City (state not printed). Undated KSDK story on a 20-inch MAW break on S Hanley Rd (Bonhomme–Forsyth, Clayton) not counted; date unconfirmed. City banner: Code Blue Level 4 from 12/23, expect more cold-driven breaks. Heartland list unchanged since 12/18. Not reached: MSD, Kirkwood, MO DNR, ILAW Metro East, KMOV/Post-Dispatch direct. Social: nothing current. No boil_order backfill needed.",
-    "open_count": 703,
-    "run_at": "2026-12-22T17:45:00Z",
-    "top_incident": "No new Ring 1 incidents and no boil orders in St. Louis City/County. Hampton Ave (Arsenal–Juniata) and Hartford St outages in south City, ETR ~11:20 PM; impact none."
+    "note": "12:35 PM CT 12/22 four-lane run. New Ring 2: MAW Maplewood 149562/149563 main break (~3 hr, no streets); MAW Des Peres 149564 planned main replacement 1/4-4/5/2027. Updated Ring 3: ILAW 149567 Bolingbrook boil lift, applied to 149307 (monitoring). City outage list (11:30 AM) shows only Hampton (Arsenal–Juniata), Hartford (Hampton–59th), ETR ~11:20 PM, and Alaska/Eichelberger (incl. Eichelberger Alabama–Idaho), ETR 2 AM overdue. Gravois/Pennsylvania, Magnolia, S Kingshighway and Union Blvd (Ring 1) no longer listed; likely restored, not confirmed, kept monitoring. MAW list no longer shows Richmond Heights 149427/149147, U City 149225, Wellston, Northwoods, Hazelwood 149426 (not confirmed resolved). S Hanley Rd (Clayton) KSDK story still undated; treated as old. ID probe reached 149572 (149568-149572 empty); next run starts at 149568. Not reached: MSD, Kirkwood, MO DNR. Social: nothing current. Code Blue Level 4 from 12/23. No boil_order backfill needed.",
+    "open_count": 705,
+    "run_at": "2026-12-22T18:45:00Z",
+    "top_incident": "No new Ring 1 incidents and no boil orders in St. Louis City/County. New MAW main break in Maplewood (Ring 2, ~3 hr repair, no streets); impact none."
   },
   "incidents": [
     {
@@ -705,19 +705,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 3:45 AM CT 12/22 (Lane 1 only, ILAW alert list stored copy 15:33 UTC 12/21): boil order listed, running through 12/22; no streets captured. Separate ID from earlier tracked Bolingbrook events. ~280 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
-      "boil_order": true,
+      "assessment": "Updated 12:45 PM CT 12/22 (Lane 1, ID probe): ILAW alert 149567 posts a Bolingbrook boil order lift (no street). Several Bolingbrook events are open; most likely this newest one (149307, listed through 12/22), but not confirmed, so moved to monitoring, not resolved. ~280 mi NE; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-22T09:45:00Z",
       "id": "ilaw-bolingbrook-alert149307-20261220",
-      "last_updated": "2026-12-22T09:45:00Z",
+      "last_updated": "2026-12-22T18:45:00Z",
       "location": "Bolingbrook, IL (Will County, Chicago area; streets not captured)",
       "ring": 3,
       "single_source": true,
       "sources": [
-        "https://amwater.com/ilaw/alerts"
+        "https://amwater.com/ilaw/alerts",
+        "https://alertsdetail.awapps.com/alert/149567"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Illinois American Water boil order, Bolingbrook, IL (alert 149307), through 12/22",
       "utility": "Illinois American Water",
       "washu_impact": "none"
@@ -4340,6 +4341,25 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 12:45 PM CT 12/22 (Lane 1 only, ID probe): planned water main replacement from ~1/4/2027 (weather permitting) to ~4/5/2027; planned work, not an outage; no boil order. ~8 mi W of West Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Low",
+      "first_seen": "2026-12-22T18:45:00Z",
+      "id": "maw-desperes-planned149564-20270104",
+      "last_updated": "2026-12-22T18:45:00Z",
+      "location": "Des Peres, MO (west St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149564"
+      ],
+      "status": "monitoring",
+      "title": "Missouri American Water planned main replacement, Des Peres (alert 149564), ~1/4/2027 to ~4/5/2027",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Resolved 5:35 PM CT 10/22: alert 142330 no longer appears on the MAW active alerts index (Lanes 1, 3 and 4, confirmed by supervisor), roughly 26 hours after its 10/21 3:30 PM start. Treated as repair complete / alert expired per utility index. No street ever published, no boil advisory. The second Des Peres break (142355, 8:00 PM 10/21) remains listed under its own record. Des Peres is west St. Louis County; no WashU asset; impact none.",
       "confidence": "Medium",
       "first_seen": "2026-10-21T20:40:00Z",
@@ -7308,6 +7328,26 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Manchester — emergency repairs (alert 147842)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 12:45 PM CT 12/22 (Lane 1 only, ID probe): main break dated Mon 12/22, ~3 hr repair estimate; discolored water, low pressure or no water possible; no street or boil order; not yet on the MAW list page. Maplewood borders Richmond Heights; ~2-3 mi from South Campus and the Danforth/West Campus area, separate from WashU-serving mains as far as known. Impact none. Confirm street with MAW if it lingers; resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Low",
+      "first_seen": "2026-12-22T18:45:00Z",
+      "id": "maw-maplewood-alert149562-20261222",
+      "last_updated": "2026-12-22T18:45:00Z",
+      "location": "Maplewood, MO (St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149562",
+        "https://alertsdetail.awapps.com/alert/149563"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Maplewood (alerts 149562, 149563)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
