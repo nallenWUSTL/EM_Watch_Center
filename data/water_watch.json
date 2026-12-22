@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "3:45 PM CT 12/22 four-lane run. New: MAW 149582 Brentwood planned main replacement ~1/4-4/5/2027 (Ring 2, near South Campus; streets not published). Updated: Richmond Heights 149427 off the MAW list, moved to monitoring. Utility pages read as cached copies (stlwater 11:30 AM, MAW 12:33 PM), so they lag the last 2 hours. ID probe: highest with content now 149587 (all out of region); next run starts at 149588. ILAW: Belleville, Bolingbrook, Lisle, Streator, Mt. Prospect lifts confirmed; Alton 149547, Peoria 149546, Urbana 149540/149544 still active. KFVS: Missouri none; Du Quoin Pawnee and Carterville Mulberry still listed. Not reached: MSD, Kirkwood, MO DNR, BJC/Cortex/Loop, Post-Dispatch/STLPR. Social: nothing current. Code Blue 12/23; freeze-driven breaks likely. No boil_order backfill needed.",
-    "open_count": 706,
-    "run_at": "2026-12-22T21:45:00Z",
-    "top_incident": "No new Ring 1 incidents and no boil orders in St. Louis City/County. City outages on Morganford (Fyler-Fairview), Hampton/Hartford (ETR ~11:20 PM) and Alaska/Eichelberger (ETR ~13.5 hr overdue) continue in south City, Ring 2."
+    "note": "4:45 PM CT 12/22 four-lane run. New: City hydrant repair work order Buchanan St & N Broadway (Ring 2, no outage). Updated: Morganford Fyler-Fairview off the live stlwater list (4:30 PM), moved to monitoring; Alaska/Eichelberger still listed, overdue; MAW 149588 duplicates Brentwood planned replacement 149582; Millstone WD (Pope County, IL) W Washington St order lifted 12/22, two records resolved, one unlocated record to monitoring. ID probe: highest with content 149588; 149589-149594 empty; next run starts at 149589. Union Blvd (Ring 1) not on the City list; stays monitoring. Clayton MO news item 4239 (water main road closure) would not load; date unknown, re-check next run. Not reached: MSD, Kirkwood, MO DNR, BJC/Cortex/Loop, MoDOT. Social: nothing current. No boil_order backfill needed.",
+    "open_count": 705,
+    "run_at": "2026-12-22T22:45:00Z",
+    "top_incident": "No new Ring 1 incidents and no boil orders in St. Louis City/County. South City outages continue at Hampton/Hartford (ETR ~11:20 PM) and Alaska/Eichelberger (ETR ~14.5 hr overdue), Ring 2; Morganford (Fyler-Fairview) off the outage list."
   },
   "incidents": [
     {
@@ -3334,17 +3334,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 3:45 PM CT 12/22 (Lane 1 only, ID probe): planned main replacement project ~1/4/2027 to ~4/5/2027, weather permitting; not an outage; no boil order. Brentwood borders Richmond Heights/Clayton near South Campus and Clayton Rd, but streets not published, so distance unconfirmed. Impact none now. Check the MAW map before January for any work near Clayton Rd, Big Bend or Brentwood Blvd north of I-64. Owner: Emergency Management (track); Facilities if work lands near South/West Campus.",
+      "assessment": "Updated 4:45 PM CT 12/22 (Lane 1, ID probe): MAW alert 149588 repeats the Brentwood planned main replacement, 7:00 AM 1/4/2027 to ~5:00 PM 4/5/2027; treated as a duplicate of 149582. Not an outage; no boil order. Streets not published, so distance to South Campus/Clayton Rd unconfirmed. Impact none now. Check the MAW map before January for work near Clayton Rd, Big Bend or Brentwood Blvd north of I-64. Owner: Emergency Management (track); Facilities if work lands near South/West Campus.",
       "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-22T21:45:00Z",
       "id": "maw-brentwood-planned149582-20270104",
-      "last_updated": "2026-12-22T21:45:00Z",
+      "last_updated": "2026-12-22T22:45:00Z",
       "location": "Brentwood, MO (mid St. Louis County; streets not published, alert points to MAW map)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/149582"
+        "https://alertsdetail.awapps.com/alert/149582",
+        "https://alertsdetail.awapps.com/alert/149588"
       ],
       "status": "monitoring",
       "title": "Missouri American Water planned main replacement, Brentwood (alert 149582), ~1/4/2027 to ~4/5/2027",
@@ -13154,18 +13155,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 6:45 PM CT 12/17 (Lane 2 only): KFVS Heartland boil list (modified 21:26 UTC 12/17) shows a boil order issued 12/17. ~140+ mi SE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 4:45 PM CT 12/22 (Lane 2): KFVS Heartland boil list (modified 15:28 UTC 12/22) shows the Millstone WD West Washington St (Eddyville) boil order lifted Tue 12/22. ~150 mi SE; separate system; no WashU asset. Impact none. Owner: Emergency Management (closed).",
+      "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-18T00:45:00Z",
       "id": "millstone-popecounty-wwashingtonst-20261217",
-      "last_updated": "2026-12-18T00:45:00Z",
+      "last_updated": "2026-12-22T22:45:00Z",
       "location": "West Washington St and connected side roads, Pope County, IL",
       "ring": 3,
       "single_source": true,
       "sources": [
         "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
       ],
-      "status": "open",
+      "status": "resolved",
       "title": "Millstone Water District boil order, West Washington St and side roads, Pope County, IL",
       "utility": "Millstone Water District (IL)",
       "washu_impact": "none"
@@ -13317,36 +13319,38 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 6:45 AM CT 12/18 (Lane 2 only): KFVS Heartland boil list (modified 21:26 UTC 12/17) shows a boil order issued 12/17, until further notice. ~150+ mi SE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 4:45 PM CT 12/22 (Lane 2): KFVS Heartland boil list (modified 15:28 UTC 12/22) shows the Millstone WD West Washington St (Eddyville) boil order lifted Tue 12/22 (duplicate record). ~150 mi SE; separate system; no WashU asset. Impact none. Owner: Emergency Management (closed).",
+      "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-18T12:45:00Z",
       "id": "millstonewd-popecounty-wwashingtonst-20261217",
-      "last_updated": "2026-12-18T12:45:00Z",
+      "last_updated": "2026-12-22T22:45:00Z",
       "location": "West Washington St and connecting side roads, Pope County, IL (southern Illinois; town not named)",
       "ring": 3,
       "single_source": true,
       "sources": [
         "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
       ],
-      "status": "open",
+      "status": "resolved",
       "title": "Millstone Water District boil order, West Washington St and connecting side roads, Pope County, IL",
       "utility": "Millstone Water District (IL)",
       "washu_impact": "none"
     },
     {
       "affected_assets": [],
-      "assessment": "New 3:45 PM CT 12/17 (Lane 2 only): KFVS Heartland boil list (modified ~21:26 UTC 12/17) shows a boil order issued 12/17; no streets or cause captured. ~140+ mi SE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "assessment": "Updated 4:45 PM CT 12/22 (Lane 2): KFVS Heartland boil list (modified 15:28 UTC 12/22) shows the 12/17 Millstone WD West Washington St order lifted 12/22; this unlocated 12/17 Pope County record is most likely the same order, but not confirmed, so moved to monitoring, not resolved. ~140+ mi SE; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-17T21:45:00Z",
       "id": "millstonewd-popecountyil-unlocated-20261217",
-      "last_updated": "2026-12-17T21:45:00Z",
+      "last_updated": "2026-12-22T22:45:00Z",
       "location": "Pope County, IL (southern Illinois; streets not captured)",
       "ring": 3,
       "single_source": true,
       "sources": [
         "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Millstone Water District boil order, Pope County, IL",
       "utility": "Millstone Water District (IL)",
       "washu_impact": "none"
@@ -13696,18 +13700,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 2:45 PM CT 12/22 (Lanes 1-4; stlwater outages page updated 2:30 PM): both segments (Alaska Ave Eichelberger-Walsh; Eichelberger St Alabama-Idaho, out since 1:58 PM 12/21) still listed; ~2 AM 12/22 ETRs now ~12.5 hr overdue, no new ETR. Possibly stale listing or delayed repair; not confirmed. No boil advisory. South City, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 4:45 PM CT 12/22 (Lanes 1-4; stlwater outages page updated 4:30 PM): both segments still listed; ~2 AM 12/22 ETRs now ~14.5 hr overdue, outage ~27 hr old, no new ETR. Possibly stale listing or delayed repair; not confirmed. No boil advisory. South City, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "High",
       "first_seen": "2026-12-21T21:45:00Z",
       "id": "stlwater-stlouiscity-alaska-eichelberger-20261221",
-      "last_updated": "2026-12-22T20:45:00Z",
+      "last_updated": "2026-12-22T22:45:00Z",
       "location": "Alaska Ave between Eichelberger St and Walsh St; Eichelberger St between Alabama Ave and Idaho Ave, south St. Louis City (Dutchtown / Holly Hills area)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php",
-        "https://www.stlwater.com/outages/"
+        "https://www.stlwater.com/outages/",
+        "https://www.stlwater.com/outages/?r=1633"
       ],
       "status": "open",
       "title": "City Water Division water service outages, Alaska Ave (Eichelberger-Walsh) and Eichelberger St (Alabama-Idaho), south St. Louis City",
@@ -13825,6 +13830,25 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division hydrant repair, Brooklyn St & N 9th St",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 4:45 PM CT 12/22 (Lane 1 only; stlwater outages page updated 4:30 PM): hydrant repair work order opened 12:46 PM 12/22; no service outage or ETR listed; no boil advisory. ~6-7 mi NE of Medical Campus; not a Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "first_seen": "2026-12-22T22:45:00Z",
+      "id": "stlwater-stlouiscity-buchanan-nbroadway-20261222",
+      "last_updated": "2026-12-22T22:45:00Z",
+      "location": "Buchanan St & N Broadway, north St. Louis City",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages/?r=1633"
+      ],
+      "status": "open",
+      "title": "City Water Division fire hydrant repair work order, Buchanan St & N Broadway (north City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
@@ -15122,19 +15146,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 2:45 PM CT 12/22 (Lane 1 only; stlwater outages.php updated 2:30 PM): service out since 11:57 AM 12/22, restoration estimated ~11:57 PM tonight. Near the tracked Morganford & Connecticut valve work order but listed as a separate active outage. No boil advisory. ~3.5-4 mi SE of South and Medical Campus; not a Ring 1 corridor; separate from WashU-serving mains. Impact none. Resolve when dropped and confirmed. Owner: Emergency Management (track only).",
+      "assessment": "Updated 4:45 PM CT 12/22 (Lane 1; stlwater outages page updated 4:30 PM): Morganford Rd (Fyler-Fairview) no longer listed as a current outage, so probably restored ahead of the ~11:57 PM ETR; City posts no restoration notice, so moved to monitoring, not resolved. No boil advisory. South City, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-22T20:45:00Z",
       "id": "stlwater-stlouiscity-morganford-fyler-20261222",
-      "last_updated": "2026-12-22T20:45:00Z",
+      "last_updated": "2026-12-22T22:45:00Z",
       "location": "Morganford Rd between Fyler Ave and Fairview Ave, south St. Louis City (Tower Grove South / Bevo area)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages.php",
+        "https://www.stlwater.com/outages/?r=1633"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division water service outage, Morganford Rd between Fyler Ave and Fairview Ave, south St. Louis City",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
