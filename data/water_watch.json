@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "6:45 PM CT 12/21 four-lane run. Nothing new in region. Probe: 149493 (Lexington KY, out of region); 149495, 149500-149509, 149512, 149520 empty; 149510-149530 otherwise unchecked. MAW and IAW list copies cached late morning (stale). Out-of-region MAW: Jefferson City 149434/149441, Joplin 149436 (Ring 3+, not tracked). KFVS Heartland list unchanged since 12/18. WashU Alert/Facilities: no water notices. Code Blue Level 4 starts 12/23 (freeze-break risk). KSDK Ferguson/Haplin Dr 'without water' story could not be dated; retry next run. Not reached: MSD, Kirkwood, MO DNR table, live social posts, BJC/Cortex/MoDOT.",
+    "note": "7:45 PM CT 12/21 four-lane run. Nothing new in region; no incident records changed. Probe: 149491-149494 out of region (Sacramento, Monterey, Lexington KY, Duarte CA); 149495+ empty (next run start at 149495; 149499, 149501-149509 unopened). MAW 149462, 149488, 149490 still in progress. City outages page (7:30 PM) lists only Alaska/Eichelberger. KSDK Ferguson/Haplin Dr story dated Jan 13, 2025 (stale, dropped). KFVS Heartland list unchanged since 12/18. WashU Alert/Facilities: no water notices; Taylor/Scott lane restriction residual only. MAW/IAW list copies cached (stale). Code Blue Level 4 starts 12/23 (freeze-break risk). Not reached: MSD, Kirkwood, MO DNR, MAW boil page, live social, BJC/Cortex/MoDOT.",
     "open_count": 682,
-    "run_at": "2026-12-22T00:45:00Z",
-    "top_incident": "No new St. Louis-region incidents or boil orders in St. Louis City/County. MAW 149427 (heading Richmond Heights, body Hazelwood) unchanged, past ~4 PM ETR, location unresolved; impact possible (low). City outage Alaska Ave/Eichelberger St (South City, Ring 2) still active, ETR ~2 AM 12/22."
+    "run_at": "2026-12-22T01:45:00Z",
+    "top_incident": "No new St. Louis-region incidents and no boil orders in St. Louis City/County. MAW 149427 (heading Richmond Heights, body Hazelwood) still in progress past ~4 PM ETR, no streets; leaning Hazelwood (Ring 2); impact possible (low). City outages Alaska Ave/Eichelberger St (South City, Ring 2) still active, ETR ~2 AM 12/22."
   },
   "incidents": [
     {
