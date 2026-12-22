@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "4:35 AM CT 12/22 four-lane run. No new or changed incidents; all lane items (MAW 149420, 149462, 149460; Millstone WD W Washington St; City work orders Acme, Morganford, Carter/Red Bud, Meramec, N 20th/Cass, hydrants) already tracked. City outages page (stale 10:30 AM 12/21 copy) shows no active main outages; S Kingshighway, Union Blvd and Alaska/Eichelberger absent but not confirmed restored, so left unchanged. ID probe: 149514 now Scranton PA (out of region); 149515, 149518, 149522, 149529, 149535, 149545 empty; next run start at 149516. Bridgeton/Maryland Heights boil advisory lead (aol.com) is from Feb-Mar 2026, not current. WashU Emergency, IT status and Medical Campus facilities: no water items. Code Blue Level 4 from 12/23; expect freeze breaks. No boil_order backfill needed. Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT, Forest Park Forever; social platforms not directly reachable.",
-    "open_count": 687,
-    "run_at": "2026-12-22T10:45:00Z",
-    "top_incident": "No new St. Louis-region incidents and no boil orders in St. Louis City/County. MAW Ring 1 alerts 149225 (University City) and 149147 (Richmond Heights) remain in monitoring with no closure notice; impact possible but low."
+    "note": "5:35 AM CT 12/22 four-lane run. One update: ILAW Lisle boil order lifted (alert 149510), resolved. No new St. Louis-region incidents; MAW 149420, 149462, 149488, 149490, 149473 already tracked. MAW 149225 (UC) and 149147 (Richmond Heights) no longer on the MAW list; left in monitoring pending a closure notice. City outages page (stale 12/21 copy) shows no active main outages; Union Blvd, N/S Kingshighway and Alaska/Eichelberger absent but not confirmed restored. ID probe: highest real ID 149513 (Davenport); 149516-149550 sampled empty; next run start at 149516. McKnight Rd south of I-64 12-inch break (12/15-16, reopened 12/16) seen in news, already over; not logged. WashU Emergency, Medical Campus facilities: no water items. Code Blue Level 4 from 12/23; expect freeze breaks. No boil_order backfill needed. Not reached: MSD, Kirkwood, MO DNR, MoDOT; social platforms blocked.",
+    "open_count": 686,
+    "run_at": "2026-12-22T11:45:00Z",
+    "top_incident": "No new St. Louis-region incidents and no boil orders in St. Louis City/County. MAW Ring 1 alerts 149225 (University City) and 149147 (Richmond Heights) have dropped off the MAW active list (likely closed, not confirmed); impact possible but low."
   },
   "incidents": [
     {
@@ -1512,19 +1512,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 3:45 AM CT 12/22 (Lane 1 only, ILAW alert list stored copy 15:33 UTC 12/21): boil order listed, running through 12/23; no streets captured. ~270 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
-      "boil_order": true,
-      "confidence": "Low",
+      "assessment": "Resolved 5:45 AM CT 12/22 (Lane 1, ID probe): IAW alert 149510 cancels the Lisle boil water order; normal use may resume (no date or streets). This is the only tracked Lisle event, so treated as its lift. ~270 mi NE; no WashU asset; impact none. Owner: Emergency Management (closed).",
+      "boil_order": false,
+      "confidence": "Medium",
       "first_seen": "2026-12-22T09:45:00Z",
       "id": "ilaw-lisle-alert149422-20261221",
-      "last_updated": "2026-12-22T09:45:00Z",
+      "last_updated": "2026-12-22T11:45:00Z",
       "location": "Lisle, IL (DuPage County, Chicago area; streets not captured)",
       "ring": 3,
       "single_source": true,
       "sources": [
-        "https://amwater.com/ilaw/alerts"
+        "https://amwater.com/ilaw/alerts",
+        "https://alertsdetail.awapps.com/alert/149510"
       ],
-      "status": "open",
+      "status": "resolved",
       "title": "Illinois American Water boil order, Lisle, IL (alert 149422), through 12/23",
       "utility": "Illinois American Water",
       "washu_impact": "none"
