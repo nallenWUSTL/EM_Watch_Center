@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:45 PM CT 12/21 four-lane run. New: MAW 149495 St. Joseph scheduled repairs (Ring 3, no customer impact). Probe: 149496-149501, 149505, 149510 empty; 149502-149504, 149506-149509 unopened (next run start at 149496). MAW 149420, 149427, 149459, 149462, 149473 still read in progress past ETR; 149488, 149490 ETR ~10:45 PM. City outages page 8:30 PM lists only Alaska and Eichelberger (two separate listings); cached 10:30 AM copy showing no outages is stale. Union Blvd Kingsbury-Pershing absent from recent work orders (likely done, not confirmed). KFVS list unchanged since 12/18. WashU Alert/Facilities: no water notices. KSDK Ferguson/Haplin and Clayton S Hanley stories stale. Not reached: MSD, Kirkwood, MO DNR, MAW boil page, BJC/Cortex/MoDOT, live social.",
+    "note": "9:45 PM CT 12/21 four-lane run. No new or changed incidents; no database incident writes. Probe: 149502-149504, 149506-149509, 149511, 149513, 149515, 149520, 149525, 149530 empty; 149512, 149514, 149516-149519, 149521-149524, 149526-149529 unopened (next run start at 149512; direct sweep blocked by proxy). MAW 149420, 149427, 149459, 149462, 149473, 149488, 149490, 149225, 149147 still read in progress past ETR. City outages page only reachable as 10:30 AM 12/21 copy (no active outages); Alaska Ave/Eichelberger status unconfirmed (ETR ~2 AM 12/22). Union Blvd Kingsbury-Pershing and Danforth chilled-water windows passed without a closing notice; left as monitoring. Taylor/Scott (Medical Campus) already resolved. KFVS list unchanged since 12/18. WashU Alert/Facilities: no water notices. Unverified KSDK Ferguson/Haplin item not fetched. Not reached: MSD, Kirkwood, MO DNR (table did not render), BJC/Cortex/MoDOT, live social.",
     "open_count": 683,
-    "run_at": "2026-12-22T02:45:00Z",
-    "top_incident": "No new St. Louis-region incidents and no boil orders in St. Louis City/County. MAW 149427 (heading Richmond Heights, body Hazelwood) still reads in progress, past ETR, no streets; leaning Hazelwood (Ring 2); impact possible (low). City outages Alaska Ave (Eichelberger-Walsh) and Eichelberger St (Alabama-Idaho), South City Ring 2, still active per 8:30 PM page, ETR ~2 AM 12/22."
+    "run_at": "2026-12-22T03:45:00Z",
+    "top_incident": "No new St. Louis-region incidents and no boil orders in St. Louis City/County. MAW Ring 1-2 alerts 149427 (heading Richmond Heights, body Hazelwood), 149225 (University City), 149147 (Richmond Heights) and 149459 (Wellston) still read active with no streets, all past ETR; likely stale pages. Impact possible (low) for Ring 1 items."
   },
   "incidents": [
     {
