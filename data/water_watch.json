@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "5:35 AM CT 12/22 four-lane run. One update: ILAW Lisle boil order lifted (alert 149510), resolved. No new St. Louis-region incidents; MAW 149420, 149462, 149488, 149490, 149473 already tracked. MAW 149225 (UC) and 149147 (Richmond Heights) no longer on the MAW list; left in monitoring pending a closure notice. City outages page (stale 12/21 copy) shows no active main outages; Union Blvd, N/S Kingshighway and Alaska/Eichelberger absent but not confirmed restored. ID probe: highest real ID 149513 (Davenport); 149516-149550 sampled empty; next run start at 149516. McKnight Rd south of I-64 12-inch break (12/15-16, reopened 12/16) seen in news, already over; not logged. WashU Emergency, Medical Campus facilities: no water items. Code Blue Level 4 from 12/23; expect freeze breaks. No boil_order backfill needed. Not reached: MSD, Kirkwood, MO DNR, MoDOT; social platforms blocked.",
-    "open_count": 686,
-    "run_at": "2026-12-22T11:45:00Z",
-    "top_incident": "No new St. Louis-region incidents and no boil orders in St. Louis City/County. MAW Ring 1 alerts 149225 (University City) and 149147 (Richmond Heights) have dropped off the MAW active list (likely closed, not confirmed); impact possible but low."
+    "note": "6:35 AM CT 12/22 four-lane run. New: City outages Gravois/Pennsylvania/Pestalozzi cluster (11:16 PM 12/21, ETR ~11:15 AM) and Magnolia Ave (4:20 AM, ETR 10:20 AM). Updated: Alaska/Eichelberger outage overdue. Union Blvd and S Kingshighway still off the outages page (left in monitoring). ID probe: 149514-149517 are PA/other; 149518-149530 sampled empty; next run start at 149518. MAW and ILAW list copies stale (11:33 PM / 12/21). WashU Alert no active alerts. Not reached: MSD, Kirkwood, MO DNR, MoDOT, BJC, Cortex; social platforms blocked. No boil_order backfill needed.",
+    "open_count": 688,
+    "run_at": "2026-12-22T12:45:00Z",
+    "top_incident": "No Ring 1 incidents and no boil orders in St. Louis City/County. New south City Water Division outages (Gravois/Pennsylvania/Pestalozzi cluster, Magnolia Ave), ~3.5 mi from Medical Campus; impact none."
   },
   "incidents": [
     {
@@ -13329,12 +13329,12 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 6:45 PM CT 12/21 (Lane 1; outages page stamped 6:30 PM): both outages still listed and being worked. Alaska Ave (Eichelberger-Walsh) out since 2:00 PM, ETR ~2:00 AM 12/22; Eichelberger St (Alabama-Idaho) out since 1:58 PM, ETR ~1:58 AM 12/22. No boil advisory listed. South City (Dutchtown/Holly Hills), ~4-5 mi SE of the Medical Campus; not a WashU-serving segment. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 6:45 AM CT 12/22 (Lanes 1, 3, 4; stlwater outages.php stamped 6:30 AM): both segments still listed as being worked; ~2 AM restoration estimates now ~4.5 hr overdue, no new ETR. No boil advisory. South City, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "High",
       "first_seen": "2026-12-21T21:45:00Z",
       "id": "stlwater-stlouiscity-alaska-eichelberger-20261221",
-      "last_updated": "2026-12-22T00:45:00Z",
+      "last_updated": "2026-12-22T12:45:00Z",
       "location": "Alaska Ave between Eichelberger St and Walsh St; Eichelberger St between Alabama Ave and Idaho Ave, south St. Louis City (Dutchtown / Holly Hills area)",
       "ring": 2,
       "single_source": true,
@@ -14004,6 +14004,25 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 6:45 AM CT 12/22 (Lanes 1, 3, 4; stlwater outages.php stamped 6:30 AM): three linked outage entries started 11:16-11:18 PM 12/21, est. restoration ~11:16-11:18 AM 12/22; crews restoring; probably one break with several shutoffs (inference). No boil advisory. ~3.5-4 mi ESE of Medical Campus; not a Ring 1 corridor; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "first_seen": "2026-12-22T12:45:00Z",
+      "id": "stlwater-stlouiscity-gravois-pennsylvania-20261221",
+      "last_updated": "2026-12-22T12:45:00Z",
+      "location": "Pennsylvania Ave between Gravois Ave and Pestalozzi St; Gravois Ave between Oregon Ave and Pennsylvania Ave; Pestalozzi St between Pennsylvania Ave and Michigan Ave, south St. Louis City (Gravois Park / Benton Park West)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outages, Gravois Ave / Pennsylvania Ave / Pestalozzi St cluster, south St. Louis City",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Resolved 4:35 AM CT 11/20 (Lane 1): no longer listed on the City Water outage/repair table stamped 4:30 AM 11/20, which now shows only 7 rows; treated as restored per utility page (restoration not explicitly stated). No City boil advisory posted. Ring 2; no WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-11-16T16:40:00Z",
@@ -14466,6 +14485,25 @@
       ],
       "status": "monitoring",
       "title": "City Water Division water service outage, Madison St between N 19th St and N 20th St",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 6:45 AM CT 12/22 (Lanes 1, 3, 4; stlwater outages.php stamped 6:30 AM): outage from 4:20 AM 12/22, est. restoration 10:20 AM; crews working. Near the Gravois/Pennsylvania cluster; may be related (not confirmed). No boil advisory. ~3.5 mi ESE of Medical Campus; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "first_seen": "2026-12-22T12:45:00Z",
+      "id": "stlwater-stlouiscity-magnolia-nebraska-20261222",
+      "last_updated": "2026-12-22T12:45:00Z",
+      "location": "Magnolia Ave between Nebraska Ave and Pennsylvania Ave, south St. Louis City (Tower Grove East / Gravois Park)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outage, Magnolia Ave between Nebraska Ave and Pennsylvania Ave, south St. Louis City",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
