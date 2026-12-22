@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "7:35 AM CT 12/22 four-lane run. New (Ring 3, impact none): MAW Lawson MO main break (149523); ILAW Lisle IL planned work with boil order on restoration (149519). Updated: Gravois/Pennsylvania/Pestalozzi cluster and Magnolia Ave dropped off stlwater outages page, moved to monitoring; Alaska/Eichelberger still overdue. City banner: Code Blue Level 4 from 12/23, expect freeze breaks. ID probe: 149518-149524 found (others out of region); 149525-149530 empty; next run start at 149525. MAW list copy stale (05:33 UTC). WashU Alert no active alerts. Not reached: BJC, Cortex, Delmar Loop, Forest Park, MoDOT, several municipal pages; social platforms returned nothing current. No boil_order backfill needed.",
-    "open_count": 690,
-    "run_at": "2026-12-22T13:45:00Z",
-    "top_incident": "No Ring 1 incidents and no boil orders in St. Louis City/County. City outage page (7:30 AM) down to Alaska/Eichelberger only (~5.5 hr overdue, Ring 2, impact none)."
+    "note": "8:35 AM CT 12/22 four-lane run. New: MAW 149526 St. Louis County (municipality unknown), 149529 Town and Country, 149530 Hazelwood (all 8:30 AM main breaks, no boil advisory); 149534 Joplin (Ring 3). Updated: ILAW Streator 149312 resolved (lift 149535); ILAW Lisle 149519 to monitoring (lift 149533). Out of region, not tracked: 149525/149527/149532 PA, 149528 KY, 149531 Gary IN (boil advisory). ID probe: next run start at 149536. stlwater outages and MAW list fetches returned stored copies (12/21 16:33 UTC, 12/22 05:33 UTC), so City items unchanged. stlwater homepage mentions a River Des Peres main-break restoration with no street or date; unverified. WashU emergency site and Medical Campus outages: nothing water-related. Not reached: Danforth facilities page (fetch error), BJC, Cortex, Delmar Loop, Forest Park, MoDOT, MSD, Kirkwood, MO DNR; social platforms returned nothing current. No boil_order backfill needed.",
+    "open_count": 693,
+    "run_at": "2026-12-22T14:45:00Z",
+    "top_incident": "No Ring 1 incidents and no boil orders in St. Louis City/County. New MAW St. Louis County main break 149526 (municipality unpublished, 8:30 AM-~4 PM) needs location check."
   },
   "incidents": [
     {
@@ -1532,19 +1532,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 7:45 AM CT 12/22 (Lane 1): ILAW alert 149519, planned ~8 hr valve replacement 12/22; boil order applies once service is restored. Chicago area, ~270 mi; no WashU asset. Impact none. Owner: Emergency Management (track only).",
-      "boil_order": true,
+      "assessment": "Updated 8:45 AM CT 12/22 (Lane 1; page re-opened by supervisor): ILAW alert 149533 posts a Lisle boil order lift (no dates, streets or work named). The earlier Lisle order (149422) was already lifted by 149510, so this most likely lifts 149519, though timing against the ~8 hr planned work is unclear; moved to monitoring, not resolved. ~270 mi NE; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-22T13:45:00Z",
       "id": "ilaw-lisle-alert149519-20261222",
-      "last_updated": "2026-12-22T13:45:00Z",
+      "last_updated": "2026-12-22T14:45:00Z",
       "location": "Lisle, IL (DuPage County, Chicago suburbs; streets not captured)",
       "ring": 3,
       "single_source": true,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/149519"
+        "https://alertsdetail.awapps.com/alert/149519",
+        "https://alertsdetail.awapps.com/alert/149533"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Illinois American Water planned valve replacement with boil order on restoration, Lisle, IL (alert 149519)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
@@ -2067,19 +2068,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 4:45 PM CT 12/20 (Lane 1 only, ID probe): main break, emergency repairs from 3:30 PM 12/20, ~6.5 hr estimate, boil order once service is restored. ~200 mi NNE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
-      "boil_order": true,
+      "assessment": "Resolved 8:45 AM CT 12/22 (Lane 1, ID probe): ILAW alert 149535 posts the Streator boil order lift; this is the only tracked Streator event, so treated as its lift. ~200 mi NNE; no WashU asset; impact none. Owner: Emergency Management (closed).",
+      "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-20T22:45:00Z",
       "id": "ilaw-streator-alert149312-20261220",
-      "last_updated": "2026-12-20T22:45:00Z",
+      "last_updated": "2026-12-22T14:45:00Z",
       "location": "Streator, IL (LaSalle County; streets not published)",
       "ring": 3,
       "single_source": true,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/149312"
+        "https://alertsdetail.awapps.com/alert/149312",
+        "https://alertsdetail.awapps.com/alert/149535"
       ],
-      "status": "open",
+      "status": "resolved",
       "title": "Illinois American Water main break with boil order on restoration, Streator, IL (alert 149312)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
@@ -5928,6 +5930,25 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 8:45 AM CT 12/22 (Lane 1 only, ID probe): main break, repairs from 8:30 AM 12/22, ~7.5 hr estimate; no boil advisory. Separate from tracked 149426. ~10 mi N of North Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "first_seen": "2026-12-22T14:45:00Z",
+      "id": "maw-hazelwood-alert149530-20261222",
+      "last_updated": "2026-12-22T14:45:00Z",
+      "location": "Hazelwood, MO (north St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149530"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Hazelwood (alert 149530)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Resolved 10:40 AM CT 10/22: alert 142176 no longer appears on the MAW active alerts index (Lane 1) and its detail URL returns only the generic welcome page, after showing an empty shell since 10/21 morning. Treated as repair complete / alert expired per utility index. No street ever published, no boil advisory. Hazelwood is north St. Louis County, roughly 15 mi from Danforth and the Medical Campus; no WashU asset; impact none.",
       "confidence": "Medium",
       "first_seen": "2026-10-21T00:40:00Z",
@@ -6325,6 +6346,25 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Jennings — emergency repairs (alert 147843)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 8:45 AM CT 12/22 (Lane 1 only, ID probe): main break, repairs from 9:00 AM 12/22, ~6.5 hr estimate; no boil advisory. ~250 mi SW; separate system; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Low",
+      "first_seen": "2026-12-22T14:45:00Z",
+      "id": "maw-joplin-alert149534-20261222",
+      "last_updated": "2026-12-22T14:45:00Z",
+      "location": "Joplin, MO (Jasper County, SW Missouri; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149534"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Joplin, MO (alert 149534)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -9459,6 +9499,25 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 8:45 AM CT 12/22 (Lane 1; page re-opened by supervisor): main break, emergency repairs from 8:30 AM 12/22, ~7.5 hr estimate (~4:00 PM); discolored/cloudy water or low pressure possible; no boil advisory. Location unknown, so Ring 1 (Clayton/U City/Richmond Heights) cannot be ruled out; carried as Ring 2. Impact none pending location. Action: EM check MAW map for municipality. Owner: Emergency Management.",
+      "boil_order": false,
+      "confidence": "Medium",
+      "first_seen": "2026-12-22T14:45:00Z",
+      "id": "maw-stlouiscounty-alert149526-20261222",
+      "last_updated": "2026-12-22T14:45:00Z",
+      "location": "St. Louis County, MO (municipality and streets not published; alert points to MAW map)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149526"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, St. Louis County, municipality not named (alert 149526)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 7:45 AM CT 12/18 (Lanes 1, 2, 4): three County main-break repairs from 11:30 AM, 1:00 PM and 1:30 PM 12/17, each ~8 hr; no boil advisory. Cold-snap cluster; likely restored. Unlocated; cannot be placed against WashU assets. Impact none on current information. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-18T13:45:00Z",
@@ -11267,6 +11326,25 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Town and Country (alert 148984)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 8:45 AM CT 12/22 (Lane 1 only, ID probe): main break, repairs from 8:30 AM 12/22, ~7.5 hr estimate; no boil advisory. Separate from tracked planned cut-and-cap 149468 (12/23). ~7 mi W of West/South Campus; not a WashU-serving main. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "first_seen": "2026-12-22T14:45:00Z",
+      "id": "maw-townandcountry-alert149529-20261222",
+      "last_updated": "2026-12-22T14:45:00Z",
+      "location": "Town and Country, MO (west St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149529"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Town and Country (alert 149529)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
