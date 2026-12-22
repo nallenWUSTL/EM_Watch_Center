@@ -1,0 +1,190 @@
+{
+  "bluf": "Cold front brings rain (>80%) and possible storms Tue 6 PM to Wed 2 PM, then a ~30°F drop with single-digit to teen wind chills Wed night to Thu, as buildings enter the holiday closure mostly empty. No NWS headline, Ring 1 violent incident, credible threat or WashU outage found. Flu (H1N1) and measles are rising in Missouri but not at campus threshold. Decide today: freeze and wind prep before Wed afternoon, and on-call coverage Dec 24-26.",
+  "briefing_url": "https://claude.ai/artifact/GBpPGsx3dn93b2x6J8c4W8",
+  "date": "2026-12-22",
+  "dissents": [
+    {
+      "note": "Overrules Weather's Severity 2; now item 1 at Severity 3, decide Today.",
+      "title": "Underrated: freeze damage in empty buildings",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Folded into the holiday staffing item; the case-trend item stays at This week.",
+      "title": "Underrated: flu-driven staff call-outs",
+      "verdict": "Adopted in part"
+    },
+    {
+      "note": "The circulating article is from Jan 2025; NWS says accumulating snow is unlikely in St. Louis.",
+      "title": "Overrated: significant winter storm/snow",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Stale UNM/Hawaii items excluded; the fresh Orlando Health event kept at Monitor.",
+      "title": "Overrated: peer ransomware headlines",
+      "verdict": "Rejected in part"
+    },
+    {
+      "note": "Sev 4, Low likelihood, Low confidence. LSX supports possible strong storms east; SPC Day 3 Slight risk is in IL. Mitigated by item 2.",
+      "title": "LPHC: Wednesday storm line hits Ring 1, then hard freeze",
+      "verdict": "Carried as dissent"
+    }
+  ],
+  "lanes_quiet": [
+    2,
+    6
+  ],
+  "lookahead": [
+    {
+      "date": "2026-12-22",
+      "dow": "Tue",
+      "loads": "Front arrives evening; Wild Lights; Fox; travel building",
+      "stacked": true,
+      "wx": "~62/50, windy, gusts 30; rain overnight"
+    },
+    {
+      "date": "2026-12-23",
+      "dow": "Wed",
+      "loads": "National air-travel peak; commute in rain; freeze-prep deadline; Wild Lights",
+      "stacked": true,
+      "wx": "Rain, storms possible AM; falls to upper 30s; low ~22"
+    },
+    {
+      "date": "2026-12-24",
+      "dow": "Thu",
+      "loads": "University holiday; hard freeze in empty buildings; possible AM refreeze",
+      "stacked": true,
+      "wx": "Mid-30s/low 20s; wind chills single digits-teens"
+    },
+    {
+      "date": "2026-12-25",
+      "dow": "Fri",
+      "loads": "University holiday; skeleton staffing",
+      "stacked": false,
+      "wx": "Upper 40s/low 30s, sunny"
+    },
+    {
+      "date": "2026-12-26",
+      "dow": "Sat",
+      "loads": "Possible closure day; travel rebound; Wild Lights; Fox x2",
+      "stacked": true,
+      "wx": "~50, partly sunny"
+    },
+    {
+      "date": "2026-12-27",
+      "dow": "Sun",
+      "loads": "Week's peak load: Blues vs Rangers 4 PM; Wild Lights; Fox x2",
+      "stacked": true,
+      "wx": "No official numbers; weak front, mostly dry"
+    },
+    {
+      "date": "2026-12-28",
+      "dow": "Mon",
+      "loads": "Return travel; Wild Lights; Fox",
+      "stacked": false,
+      "wx": "No official numbers; near normal ~47/32"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "watch",
+      "summary": "Front Tue night-Wed with possible strong storms east; ~30°F drop, wind chills single digits-teens Wed night-Thu. No snow expected; no NWS headline found. No quakes, river, AQI or fire issues."
+    },
+    {
+      "name": "Life-safety threats",
+      "pir": 2,
+      "status": "quiet",
+      "summary": "No Ring 1 violent incident, WashU Alert, credible threat or planned demonstration. WUPD logged a Dec 18 unauthorized entry at a Fontbonne building. Monitor UMaine bomb-threat copycat risk and the Wellston police-video release."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "watch",
+      "summary": "Missouri flu about 4x last year, mostly H1N1, with Region 7 admissions rising. Measles: 58 MO cases plus a CDC HAN; no St. Louis exposure sites. COVID wastewater very high statewide. No hospital diversion found."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "watch",
+      "summary": "CISA added 25 exploited flaws Dec 16-17 (Cisco ASA, F5, Barracuda ESG, Drupal); check the perimeter. Orlando Health cyber event since Dec 21 with no local link. Taylor Ave main; Blue Line cut back through Dec 27. No CISA emergency directive."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "quiet",
+      "summary": "No Ring 1 event over 5,000 attendees, notable speaker or corridor closure. University holiday Dec 24-25. FAA projects its busiest holiday travel peak on Wed Dec 23. Blues home game Sun Dec 27."
+    },
+    {
+      "name": "Policy, legal, funding",
+      "pir": 6,
+      "status": "quiet",
+      "summary": "CR funds DHS/FEMA through Mar 19, 2027, so no holiday shutdown. UAE and Oman advisories revised, still Level 3. MO prefiled transit concealed-carry bills; no campus-carry bill found."
+    }
+  ],
+  "posture": "Normal",
+  "published_at": "2026-12-22T11:57:32Z",
+  "run_note": "All 7 lanes reported; charter read (rev 10). No NWS/SPC product issued today was retrievable; newest LSX discussion 2:43 AM Dec 21, SPC Day 1-3 Dec 21. Several police, utility, events and BJC sources unreachable.",
+  "title": "WashU EM Daily Intelligence Briefing, December 22, 2026",
+  "today_items": [
+    {
+      "action": "By Wed noon check setbacks, heat trace, freeze-prone zones (priority West Campus below-grade archives); pre-treat walks for Thu AM; confirm water-leak on-call.",
+      "confidence": "Medium",
+      "likelihood": "High (cold); Medium (damage)",
+      "owner": "Facilities, EM",
+      "pir": 1,
+      "rank": 1,
+      "severity": 3,
+      "source": "https://tgftp.ncep.noaa.gov/data/forecasts/discussion/st_louis.txt",
+      "title": "Hard freeze after rain in empty buildings, Wed night to Thu",
+      "ttd": "Today"
+    },
+    {
+      "action": "Secure loose material and check crane wind limits at 6200 Forsyth; clear West Campus low-spot drains; recheck SPC Day 1/2 updates.",
+      "confidence": "Medium",
+      "likelihood": "High (rain); Low-Medium (severe)",
+      "owner": "Facilities, EM",
+      "pir": 1,
+      "rank": 2,
+      "severity": 2,
+      "source": "https://tgftp.nws.noaa.gov/data/raw/ac/acus03.kwns.swo.dy3.txt",
+      "title": "Cold front rain and possible storms, Tue 6 PM to Wed 2 PM; gusts 25-35 mph today",
+      "ttd": "Today"
+    },
+    {
+      "action": "Confirm on-call roster and building-check schedule with backups for essential WUPD, Facilities and Medical Campus roles.",
+      "confidence": "Medium",
+      "likelihood": "Occurring",
+      "owner": "EM, Facilities, WUPD",
+      "pir": 5,
+      "rank": 3,
+      "severity": 2,
+      "source": "https://hr.wustl.edu/items/holidays/",
+      "title": "Holiday closure staffing Dec 24-26 amid freeze and flu call-out risk",
+      "ttd": "Today"
+    },
+    {
+      "action": "Confirm road status and any building water or loading-dock impact on Taylor.",
+      "confidence": "Medium",
+      "likelihood": "Occurring",
+      "owner": "Facilities, Medical Campus Security",
+      "pir": 4,
+      "rank": 4,
+      "severity": 2,
+      "source": "https://metrostlouis.org/rider-alerts",
+      "title": "Taylor Ave water main break at Medical Campus edge; #95 bus reroute through Dec 31",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "Hard freeze after rain hits empty holiday-closure buildings Wed night to Thu: finish pipe/heat-trace checks (priority: West Campus archives) and walkway pre-treatment by Wed noon.",
+  "unreachable": [
+    "api.weather.gov live alerts; today's NWS/SPC issuances",
+    "WPC; AirNow; river gauge",
+    "SLMPD, Clayton, University City, County PD releases",
+    "Fox 2 Central West End shooting headline (undated, not opened)",
+    "events.wustl.edu; WashU FY27 holiday PDF; Bears schedule",
+    "Ameren/Spire outage maps; MoDOT; Lambert status",
+    "BJC diversion status; St. Louis County DPH",
+    "sema.dps.mo.gov; house.mo.gov; Federal Register"
+  ]
+}
