@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "11:45 PM CT 12/21 four-lane run. No new or changed incidents; no incident writes; boil_order backfill found nothing to fill. Probe: 149514-149518 empty; 149519-149560 unopened (next run start at 149519; host refuses curl, WebFetch only). MAW list and City outages page still only cached copies (~17:34 UTC and 10:30 AM CT 12/21); City shows no active outages, tracked City items not listed but not confirmed closed, left as is. KFVS list unchanged since 12/18. WashU Emergency: no active alerts. Bridgeton/Maryland Heights MAW boil advisory story confirmed Mar 2026 (past). MAW 149224 (U City investigation, 12/19, expired) noted, not tracked separately. City Code Blue Level 4 from 12/23: expect more freeze breaks. Not reached: MSD, Kirkwood, MO DNR, BJC/Cortex/MoDOT sites, live social.",
+    "note": "12:45 AM CT 12/22 four-lane run. No new or changed incidents; no incident writes; boil_order backfill found nothing to fill. Probe: 149519-149524 empty (next run start at 149519); MAW list top ID 149495 (St. Joseph). All St. Louis-area MAW items on list already tracked (incl. Saint Peters 149460). City outages page still cached copy (10:30 AM CT 12/21): no active outages; Union Blvd and Alaska/Eichelberger not listed but not confirmed restored, left as is. ILAW: Belleville 149412 cancel and East St. Louis 149111 lift already recorded; Forest Homes/Cottage Hills 148999 still active. KFVS list unchanged since 12/18. WashU Emergency: no active alerts (cached 12/21). AOL Bridgeton/Maryland Heights MAW boil advisory = past event (Mar 2026). City Code Blue Level 4 from 12/23: expect freeze breaks. Not reached: MSD, Kirkwood, MO DNR, Danforth Facilities notices, MoDOT/City closures, Reddit (blocked), live social.",
     "open_count": 683,
-    "run_at": "2026-12-22T05:45:00Z",
-    "top_incident": "No new St. Louis-region incidents and no boil orders in St. Louis City/County. MAW Ring 1 alerts 149225 (University City) and 149147 (Richmond Heights), and 149427 (heading Richmond Heights, body Hazelwood), still read in progress with no streets, all past ETR; likely stale pages. Impact possible (low) for Ring 1 items."
+    "run_at": "2026-12-22T06:45:00Z",
+    "top_incident": "No new St. Louis-region incidents and no boil orders in St. Louis City/County. MAW Ring 1 alerts 149225 (University City), 149147 and 149427 (Richmond Heights; 149427 body names Hazelwood) remain tracked with no streets; MAW list shows all St. Louis County alerts expired 12/21 except Chesterfield 149490 and Sunset Hills 149488 (expire 12/22). Impact possible (low) for Ring 1 items."
   },
   "incidents": [
     {
