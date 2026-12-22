@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "2:35 AM CT 12/22 four-lane run. No new or changed incidents and no incident writes; the boil_order backfill found nothing to fill. Probe: 149511 (Mt. Ephraim, likely NJ) and 149512 (Hanover, not MO/IL) are out of region; 149513-149521, 149524 and 149530 were empty. Next run should start at 149513, because empty IDs can fill later. The MAW list (05:33 UTC copy) and the City outages page (10:30 AM CT 12/21 copy) are the same as last run: no active City outages, and S Kingshighway, Union Blvd and Alaska/Eichelberger are not listed but not confirmed restored. ILAW: Forest Homes/Cottage Hills 148999 and Streator 149312 boil orders are still listed. KFVS list unchanged since 12/18. WashU Emergency: no active alerts. Medical Campus facilities: no water outages. Unverified lead: KSDK story on Ferguson (Haplin Dr) main breaks would not load and is undated; FOX 2 story on an overnight County road closure is also undated. City Code Blue Level 4 from 12/23, so expect freeze breaks. Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT, live social (Reddit blocked).",
-    "open_count": 683,
-    "run_at": "2026-12-22T08:45:00Z",
-    "top_incident": "No new St. Louis-region incidents and no boil orders in St. Louis City/County. MAW Ring 1 alerts 149225 (University City) and 149147 (Richmond Heights) are still absent from the MAW list (stored copy 05:33 UTC), but there is no closure notice, so both remain in monitoring; 149427 (titled Richmond Heights, body names Hazelwood) expired 12/21. Impact for the Ring 1 items is possible but low."
+    "note": "3:35 AM CT 12/22 four-lane run. Added four Ring 3 ILAW boil orders seen on the ILAW list (stale copy 15:33 UTC 12/21): Mount Pulaski 149106, Lisle 149422, Bolingbrook 149307, ChicagoMetro 149345; no WashU impact. No St. Louis-region changes. Probe: 149513 is Davenport, IA (out of region); 149514-149528, 149530, 149540, 149550, 149560 empty; 149529 not checked. Next run start at 149514. City outages page (10:30 AM CT 12/21 copy): no active main outages; S Kingshighway, Union Blvd and Alaska/Eichelberger not listed but not confirmed restored. Chesterfield 149490 and Sunset Hills 149488 still listed, expire 12/22. stlwater.com ?p=9725 'boil advisory in effect' page is the stale 8/17/2026 advisory, lifted 8/18; not active. Last run's leads closed: KSDK Ferguson/Haplin Dr story is from 1/13/2025; FOX 2 County closure was the McKnight Rd break of 12/15-16, repaired. WashU Emergency: no active alerts. Danforth Facilities: compressed-air interruption Bryan Hall 12/21 (not water). Code Blue Level 4 from 12/23; expect freeze breaks. Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT, Forest Park Forever; KSDK/FOX 2 article pages would not load.",
+    "open_count": 687,
+    "run_at": "2026-12-22T09:45:00Z",
+    "top_incident": "No new St. Louis-region incidents and no boil orders in St. Louis City/County. MAW Ring 1 alerts 149225 (University City) and 149147 (Richmond Heights) are still absent from the MAW list (05:33 UTC copy) with no closure notice, so both remain in monitoring; 149427 (titled Richmond Heights, body names Hazelwood) expired 12/21. Impact for the Ring 1 items is possible but low."
   },
   "incidents": [
     {
@@ -686,6 +686,25 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 3:45 AM CT 12/22 (Lane 1 only, ILAW alert list stored copy 15:33 UTC 12/21): boil order listed, running through 12/22; no streets captured. Separate ID from earlier tracked Bolingbrook events. ~280 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "boil_order": true,
+      "confidence": "Low",
+      "first_seen": "2026-12-22T09:45:00Z",
+      "id": "ilaw-bolingbrook-alert149307-20261220",
+      "last_updated": "2026-12-22T09:45:00Z",
+      "location": "Bolingbrook, IL (Will County, Chicago area; streets not captured)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://amwater.com/ilaw/alerts"
+      ],
+      "status": "open",
+      "title": "Illinois American Water boil order, Bolingbrook, IL (alert 149307), through 12/22",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Updated 1:45 PM CT 12/11 (Lane 1, ID probe): IAW alert 148423 posts a Bolingbrook boil order lift (no street). Several Bolingbrook events are open, so the lift cannot be tied with certainty; most likely this newest event (148308). Moved to monitoring, not resolved. ~280 mi NE; no WashU asset; impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-11T04:45:00Z",
@@ -1033,6 +1052,25 @@
       ],
       "status": "open",
       "title": "Illinois American Water main break with boil order on restoration, W Clark St, Champaign, IL (alert 148282)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 3:45 AM CT 12/22 (Lane 1 only, ILAW alert list stored copy 15:33 UTC 12/21): boil order listed under ChicagoMetro; municipality, streets and end date not captured, so treated as in effect but unconfirmed. ~270+ mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "boil_order": true,
+      "confidence": "Low",
+      "first_seen": "2026-12-22T09:45:00Z",
+      "id": "ilaw-chicagometro-alert149345-20261220",
+      "last_updated": "2026-12-22T09:45:00Z",
+      "location": "Chicago Metro service area, IL (municipality and streets not captured)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://amwater.com/ilaw/alerts"
+      ],
+      "status": "open",
+      "title": "Illinois American Water boil order, Chicago Metro district, IL (alert 149345)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
     },
@@ -1474,6 +1512,25 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 3:45 AM CT 12/22 (Lane 1 only, ILAW alert list stored copy 15:33 UTC 12/21): boil order listed, running through 12/23; no streets captured. ~270 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "boil_order": true,
+      "confidence": "Low",
+      "first_seen": "2026-12-22T09:45:00Z",
+      "id": "ilaw-lisle-alert149422-20261221",
+      "last_updated": "2026-12-22T09:45:00Z",
+      "location": "Lisle, IL (DuPage County, Chicago area; streets not captured)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://amwater.com/ilaw/alerts"
+      ],
+      "status": "open",
+      "title": "Illinois American Water boil order, Lisle, IL (alert 149422), through 12/23",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 7:40 PM CT 10/26 (Lane 1 only): Illinois American Water alert 142922, main-break repairs starting 8:00 PM CT 10/26, ~4 hr estimate, followed by a boil water order until a separate lift notice; no street. Metro East, outside St. Louis City and County; no WashU asset; separate utility system. Impact none. No Missouri boil advisory in St. Louis City/County (MAW boil page none; MO DNR none). Monitor; resolve when the boil order lift is posted. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-10-27T00:40:00Z",
@@ -1506,6 +1563,25 @@
       "status": "open",
       "title": "American Water emergency repairs (main break), Madison — state unconfirmed (alert 145941)",
       "utility": "American Water (likely Illinois American Water)",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 3:45 AM CT 12/22 (Lane 1 only, ILAW alert list stored copy 15:33 UTC 12/21): boil order listed, running through 12/24; no streets captured. ~140 mi NE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
+      "boil_order": true,
+      "confidence": "Low",
+      "first_seen": "2026-12-22T09:45:00Z",
+      "id": "ilaw-mountpulaski-alert149106-20261221",
+      "last_updated": "2026-12-22T09:45:00Z",
+      "location": "Mount Pulaski, IL (Logan County; streets not captured)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://amwater.com/ilaw/alerts"
+      ],
+      "status": "open",
+      "title": "Illinois American Water boil order, Mount Pulaski, IL (alert 149106), through 12/24",
+      "utility": "Illinois American Water",
       "washu_impact": "none"
     },
     {
