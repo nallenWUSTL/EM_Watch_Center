@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "7:45 PM CT 12/21 four-lane run. Nothing new in region; no incident records changed. Probe: 149491-149494 out of region (Sacramento, Monterey, Lexington KY, Duarte CA); 149495+ empty (next run start at 149495; 149499, 149501-149509 unopened). MAW 149462, 149488, 149490 still in progress. City outages page (7:30 PM) lists only Alaska/Eichelberger. KSDK Ferguson/Haplin Dr story dated Jan 13, 2025 (stale, dropped). KFVS Heartland list unchanged since 12/18. WashU Alert/Facilities: no water notices; Taylor/Scott lane restriction residual only. MAW/IAW list copies cached (stale). Code Blue Level 4 starts 12/23 (freeze-break risk). Not reached: MSD, Kirkwood, MO DNR, MAW boil page, live social, BJC/Cortex/MoDOT.",
-    "open_count": 682,
-    "run_at": "2026-12-22T01:45:00Z",
-    "top_incident": "No new St. Louis-region incidents and no boil orders in St. Louis City/County. MAW 149427 (heading Richmond Heights, body Hazelwood) still in progress past ~4 PM ETR, no streets; leaning Hazelwood (Ring 2); impact possible (low). City outages Alaska Ave/Eichelberger St (South City, Ring 2) still active, ETR ~2 AM 12/22."
+    "note": "8:45 PM CT 12/21 four-lane run. New: MAW 149495 St. Joseph scheduled repairs (Ring 3, no customer impact). Probe: 149496-149501, 149505, 149510 empty; 149502-149504, 149506-149509 unopened (next run start at 149496). MAW 149420, 149427, 149459, 149462, 149473 still read in progress past ETR; 149488, 149490 ETR ~10:45 PM. City outages page 8:30 PM lists only Alaska and Eichelberger (two separate listings); cached 10:30 AM copy showing no outages is stale. Union Blvd Kingsbury-Pershing absent from recent work orders (likely done, not confirmed). KFVS list unchanged since 12/18. WashU Alert/Facilities: no water notices. KSDK Ferguson/Haplin and Clayton S Hanley stories stale. Not reached: MSD, Kirkwood, MO DNR, MAW boil page, BJC/Cortex/MoDOT, live social.",
+    "open_count": 683,
+    "run_at": "2026-12-22T02:45:00Z",
+    "top_incident": "No new St. Louis-region incidents and no boil orders in St. Louis City/County. MAW 149427 (heading Richmond Heights, body Hazelwood) still reads in progress, past ETR, no streets; leaning Hazelwood (Ring 2); impact possible (low). City outages Alaska Ave (Eichelberger-Walsh) and Eichelberger St (Alabama-Idaho), South City Ring 2, still active per 8:30 PM page, ETR ~2 AM 12/22."
   },
   "incidents": [
     {
@@ -8798,6 +8798,25 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break emergency repairs, St. Joseph, MO (alert 149141)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 8:45 PM CT 12/21 (Lane 1 only, ID probe): main break, repairs scheduled; utility says customers not expected to be affected; no streets, times or boil advisory. Separate from the Buchanan County boil advisory 149290 (lift posted 149484). ~250 mi NW; separate system; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Low",
+      "first_seen": "2026-12-22T02:45:00Z",
+      "id": "maw-stjoseph-alert149495-20261221",
+      "last_updated": "2026-12-22T02:45:00Z",
+      "location": "St. Joseph, MO (Buchanan County, NW Missouri; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149495"
+      ],
+      "status": "open",
+      "title": "Missouri American Water scheduled main break repairs, St. Joseph, MO (alert 149495)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
