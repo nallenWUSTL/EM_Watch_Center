@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "12:35 PM CT 12/22 four-lane run. New Ring 2: MAW Maplewood 149562/149563 main break (~3 hr, no streets); MAW Des Peres 149564 planned main replacement 1/4-4/5/2027. Updated Ring 3: ILAW 149567 Bolingbrook boil lift, applied to 149307 (monitoring). City outage list (11:30 AM) shows only Hampton (Arsenal–Juniata), Hartford (Hampton–59th), ETR ~11:20 PM, and Alaska/Eichelberger (incl. Eichelberger Alabama–Idaho), ETR 2 AM overdue. Gravois/Pennsylvania, Magnolia, S Kingshighway and Union Blvd (Ring 1) no longer listed; likely restored, not confirmed, kept monitoring. MAW list no longer shows Richmond Heights 149427/149147, U City 149225, Wellston, Northwoods, Hazelwood 149426 (not confirmed resolved). S Hanley Rd (Clayton) KSDK story still undated; treated as old. ID probe reached 149572 (149568-149572 empty); next run starts at 149568. Not reached: MSD, Kirkwood, MO DNR. Social: nothing current. Code Blue Level 4 from 12/23. No boil_order backfill needed.",
-    "open_count": 705,
-    "run_at": "2026-12-22T18:45:00Z",
-    "top_incident": "No new Ring 1 incidents and no boil orders in St. Louis City/County. New MAW main break in Maplewood (Ring 2, ~3 hr repair, no streets); impact none."
+    "note": "1:35 PM CT 12/22 four-lane run. Updated: Millstone WD Pope County IL boil order lifted 12/22 (resolved). MAW Maplewood 149562/149563 re-tied to New Jersey American Water (Ring 3, monitoring). City outage list (11:30 AM) unchanged: Hampton (Arsenal–Juniata) and Hartford (Hampton–59th), ETR ~11:20 PM; Alaska/Eichelberger ETR 2 AM overdue. Gravois, Magnolia, S Kingshighway and Union Blvd (Ring 1) still absent; likely restored, not confirmed. MAW list no longer shows Maplewood, Wellston, Northwoods, Richmond Heights, U City (not confirmed resolved). ILAW list no longer shows Belleville 148977 or Forest Homes 148999 (no lift seen). ID probe reached 149580 (149573 West Virginia; 149574-149580 empty); next run starts at 149574. Not reached: MSD, Kirkwood, MO DNR. Social: nothing current. Code Blue Level 4 from 12/23. No boil_order backfill needed.",
+    "open_count": 704,
+    "run_at": "2026-12-22T19:45:00Z",
+    "top_incident": "No new Ring 1 incidents and no boil orders in St. Louis City/County. MAW Maplewood 149562/149563 corrected to most likely Maplewood, NJ (Ring 3)."
   },
   "incidents": [
     {
@@ -7333,22 +7333,22 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 12:45 PM CT 12/22 (Lane 1 only, ID probe): main break dated Mon 12/22, ~3 hr repair estimate; discolored water, low pressure or no water possible; no street or boil order; not yet on the MAW list page. Maplewood borders Richmond Heights; ~2-3 mi from South Campus and the Danforth/West Campus area, separate from WashU-serving mains as far as known. Impact none. Confirm street with MAW if it lingers; resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Corrected 1:45 PM CT 12/22 (Lane 1; page 149563 re-opened by supervisor): the Spanish-language line on alert 149563 names New Jersey American Water, so this Maplewood main break (~3 hr, no boil order) is most likely Maplewood, NJ, not Maplewood, MO. 149562 carries only the title. Moved to Ring 3 and monitoring; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-22T18:45:00Z",
       "id": "maw-maplewood-alert149562-20261222",
-      "last_updated": "2026-12-22T18:45:00Z",
-      "location": "Maplewood, MO (St. Louis County; streets not published)",
-      "ring": 2,
+      "last_updated": "2026-12-22T19:45:00Z",
+      "location": "Maplewood (most likely Maplewood, NJ per alert's Spanish-language line; state not printed in English; streets not published)",
+      "ring": 3,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/149562",
         "https://alertsdetail.awapps.com/alert/149563"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break emergency repairs, Maplewood (alerts 149562, 149563)",
-      "utility": "Missouri American Water",
+      "utility": "American Water (Spanish line names New Jersey American Water)",
       "washu_impact": "none"
     },
     {
@@ -13152,19 +13152,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 3:45 PM CT 12/21 (Lane 2 only, KFVS Heartland boil list last updated 11:19 AM 12/18): boil order dated 12/17 still listed; not previously tracked. ~150 mi SE; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
-      "boil_order": true,
+      "assessment": "Resolved 1:45 PM CT 12/22 (Lane 2): KFVS Heartland boil list (modified 15:28 UTC 12/22) shows the Millstone WD West Washington St (Eddyville) boil order lifted Tue 12/22. ~150 mi SE; separate system; no WashU asset. Impact none. Owner: Emergency Management (closed).",
+      "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-21T21:45:00Z",
       "id": "millstone-popecountyil-wwashingtonst-20261217",
-      "last_updated": "2026-12-21T21:45:00Z",
+      "last_updated": "2026-12-22T19:45:00Z",
       "location": "West Washington St to the end of the line, Pope County, IL (Southern Illinois; town not named)",
       "ring": 3,
       "single_source": true,
       "sources": [
         "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
       ],
-      "status": "open",
+      "status": "resolved",
       "title": "Millstone Water District boil order, West Washington St to end of line (Pope County, IL)",
       "utility": "Millstone Water District (IL)",
       "washu_impact": "none"
