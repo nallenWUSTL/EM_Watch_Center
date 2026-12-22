@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "1:35 PM CT 12/22 four-lane run. Updated: Millstone WD Pope County IL boil order lifted 12/22 (resolved). MAW Maplewood 149562/149563 re-tied to New Jersey American Water (Ring 3, monitoring). City outage list (11:30 AM) unchanged: Hampton (Arsenal–Juniata) and Hartford (Hampton–59th), ETR ~11:20 PM; Alaska/Eichelberger ETR 2 AM overdue. Gravois, Magnolia, S Kingshighway and Union Blvd (Ring 1) still absent; likely restored, not confirmed. MAW list no longer shows Maplewood, Wellston, Northwoods, Richmond Heights, U City (not confirmed resolved). ILAW list no longer shows Belleville 148977 or Forest Homes 148999 (no lift seen). ID probe reached 149580 (149573 West Virginia; 149574-149580 empty); next run starts at 149574. Not reached: MSD, Kirkwood, MO DNR. Social: nothing current. Code Blue Level 4 from 12/23. No boil_order backfill needed.",
-    "open_count": 704,
-    "run_at": "2026-12-22T19:45:00Z",
-    "top_incident": "No new Ring 1 incidents and no boil orders in St. Louis City/County. MAW Maplewood 149562/149563 corrected to most likely Maplewood, NJ (Ring 3)."
+    "note": "2:45 PM CT 12/22 four-lane run. New: City Water Division outage Morganford Rd Fyler-Fairview (Ring 2, out 11:57 AM, ETR ~11:57 PM). Updated: Alaska/Eichelberger still listed, ETR ~12.5 hr overdue (stlwater page 2:30 PM). Hampton/Hartford unchanged (ETR ~11:20 PM). New hydrant work order Buchanan St & N Broadway (not an outage, not tracked). MAW and ILAW lists: no new St. Louis-area or Metro East alerts; Alton 149547 boil order still listed. Alert-ID probe spot-checked only (proxy blocked direct probing); highest with content 149577 (Oswego IL); 149581-149620 only partly verified; next run starts at 149578. Not reached: MSD, Kirkwood, MO DNR, BJC/Cortex/Loop, Danforth Facilities. Social: nothing current (low confidence). Code Blue Level 4 from 12/23; freeze-driven main breaks likely. No boil_order backfill needed.",
+    "open_count": 705,
+    "run_at": "2026-12-22T20:45:00Z",
+    "top_incident": "No new Ring 1 incidents and no boil orders in St. Louis City/County. New Ring 2 City outage on Morganford Rd (Fyler-Fairview), ETR ~11:57 PM."
   },
   "incidents": [
     {
@@ -13676,17 +13676,18 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 10:45 AM CT 12/22 (Lanes 1 and 3; live stlwater outages page updated 10:30 AM): both segments (Alaska Ave Eichelberger-Walsh; Eichelberger St Alabama-Idaho) still listed as out of service and being worked; ~2 AM 12/22 restoration estimates now ~8.5 hr overdue, no new ETR. No boil advisory. South City, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 2:45 PM CT 12/22 (Lanes 1-4; stlwater outages page updated 2:30 PM): both segments (Alaska Ave Eichelberger-Walsh; Eichelberger St Alabama-Idaho, out since 1:58 PM 12/21) still listed; ~2 AM 12/22 ETRs now ~12.5 hr overdue, no new ETR. Possibly stale listing or delayed repair; not confirmed. No boil advisory. South City, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "High",
       "first_seen": "2026-12-21T21:45:00Z",
       "id": "stlwater-stlouiscity-alaska-eichelberger-20261221",
-      "last_updated": "2026-12-22T16:45:00Z",
+      "last_updated": "2026-12-22T20:45:00Z",
       "location": "Alaska Ave between Eichelberger St and Walsh St; Eichelberger St between Alabama Ave and Idaho Ave, south St. Louis City (Dutchtown / Holly Hills area)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages.php",
+        "https://www.stlwater.com/outages/"
       ],
       "status": "open",
       "title": "City Water Division water service outages, Alaska Ave (Eichelberger-Walsh) and Eichelberger St (Alabama-Idaho), south St. Louis City",
@@ -15096,6 +15097,25 @@
       ],
       "status": "open",
       "title": "City Water Division valve repair work order, Morganford Rd & Connecticut St (Tower Grove South)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 2:45 PM CT 12/22 (Lane 1 only; stlwater outages.php updated 2:30 PM): service out since 11:57 AM 12/22, restoration estimated ~11:57 PM tonight. Near the tracked Morganford & Connecticut valve work order but listed as a separate active outage. No boil advisory. ~3.5-4 mi SE of South and Medical Campus; not a Ring 1 corridor; separate from WashU-serving mains. Impact none. Resolve when dropped and confirmed. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "first_seen": "2026-12-22T20:45:00Z",
+      "id": "stlwater-stlouiscity-morganford-fyler-20261222",
+      "last_updated": "2026-12-22T20:45:00Z",
+      "location": "Morganford Rd between Fyler Ave and Fairview Ave, south St. Louis City (Tower Grove South / Bevo area)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outage, Morganford Rd between Fyler Ave and Fairview Ave, south St. Louis City",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
