@@ -1,9 +1,9 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "10:45 PM CT 12/21 four-lane run. No new or changed incidents; no incident writes; boil_order backfill found nothing to fill. Probe: 149512 and 149531 empty; 149514, 149516-149519, 149521-149524, 149526-149530, 149532-149560 unopened (next run start at 149514). MAW list and City outages page only reachable as cached copies (17:34 UTC and 10:30 AM CT 12/21; City shows no active outages, Alaska Ave/Eichelberger no longer listed but not confirmed closed, left open). MAW 149420, 149427, 149459, 149488, 149490, 149225, 149147 still read in progress past or near ETR. KFVS list unchanged since 12/18. WashU Alert/Facilities: no water notices. Unverified, undated Bridgeton/Maryland Heights/Earth City MAW boil advisory story (AOL), likely a past event; not tracked. City Code Blue Level 4 from 12/23: expect more freeze breaks. Not reached: MSD, Kirkwood, MO DNR, IL American Water list, BJC/Cortex/MoDOT, live social.",
+    "note": "11:45 PM CT 12/21 four-lane run. No new or changed incidents; no incident writes; boil_order backfill found nothing to fill. Probe: 149514-149518 empty; 149519-149560 unopened (next run start at 149519; host refuses curl, WebFetch only). MAW list and City outages page still only cached copies (~17:34 UTC and 10:30 AM CT 12/21); City shows no active outages, tracked City items not listed but not confirmed closed, left as is. KFVS list unchanged since 12/18. WashU Emergency: no active alerts. Bridgeton/Maryland Heights MAW boil advisory story confirmed Mar 2026 (past). MAW 149224 (U City investigation, 12/19, expired) noted, not tracked separately. City Code Blue Level 4 from 12/23: expect more freeze breaks. Not reached: MSD, Kirkwood, MO DNR, BJC/Cortex/MoDOT sites, live social.",
     "open_count": 683,
-    "run_at": "2026-12-22T04:45:00Z",
+    "run_at": "2026-12-22T05:45:00Z",
     "top_incident": "No new St. Louis-region incidents and no boil orders in St. Louis City/County. MAW Ring 1 alerts 149225 (University City) and 149147 (Richmond Heights), and 149427 (heading Richmond Heights, body Hazelwood), still read in progress with no streets, all past ETR; likely stale pages. Impact possible (low) for Ring 1 items."
   },
   "incidents": [
