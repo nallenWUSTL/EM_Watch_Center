@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:35 AM CT 12/22 four-lane run. New: MAW 149526 St. Louis County (municipality unknown), 149529 Town and Country, 149530 Hazelwood (all 8:30 AM main breaks, no boil advisory); 149534 Joplin (Ring 3). Updated: ILAW Streator 149312 resolved (lift 149535); ILAW Lisle 149519 to monitoring (lift 149533). Out of region, not tracked: 149525/149527/149532 PA, 149528 KY, 149531 Gary IN (boil advisory). ID probe: next run start at 149536. stlwater outages and MAW list fetches returned stored copies (12/21 16:33 UTC, 12/22 05:33 UTC), so City items unchanged. stlwater homepage mentions a River Des Peres main-break restoration with no street or date; unverified. WashU emergency site and Medical Campus outages: nothing water-related. Not reached: Danforth facilities page (fetch error), BJC, Cortex, Delmar Loop, Forest Park, MoDOT, MSD, Kirkwood, MO DNR; social platforms returned nothing current. No boil_order backfill needed.",
+    "note": "9:33 AM CT 12/22 four-lane run. No new St. Louis City/County incidents. New: Millstone WD Eddyville IL boil order lifted 12/22 (Ring 3, logged resolved). Updated: MAW Saint Peters 149460 to monitoring (alert expired 12/21). ID probe: 149536 Berwick PA, 149537 Hanover Twp PA (out of region); 149538-149541 blank; next run start at 149538. MAW list and stlwater outages returned stale stored copies (05:33 UTC 12/22 and 16:33 UTC 12/21), so City outage and MAW expiries not acted on. Heartland: Carterville and Du Quoin orders still active; Missouri none. KSDK undated Brentwood Blvd (Darst-Antler) main-break page not placed in window; unverified. Not reached: Danforth Facilities page, BJC, Cortex, Delmar Loop, Forest Park, MoDOT, MSD, Kirkwood, MO DNR, municipal pages; social platforms nothing current. No boil_order backfill needed.",
     "open_count": 693,
-    "run_at": "2026-12-22T14:45:00Z",
-    "top_incident": "No Ring 1 incidents and no boil orders in St. Louis City/County. New MAW St. Louis County main break 149526 (municipality unpublished, 8:30 AM-~4 PM) needs location check."
+    "run_at": "2026-12-22T15:45:00Z",
+    "top_incident": "No new Ring 1 incidents and no boil orders in St. Louis City/County. Richmond Heights 149427 body text names Hazelwood; location still unverified."
   },
   "incidents": [
     {
@@ -8404,19 +8404,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 12:45 PM CT 12/21 (Lane 1 only): main break from 12:15 PM 12/21, ~6.5 hr estimate; no boil advisory. ~25 mi NW; separate system; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 9:45 AM CT 12/22 (Lanes 1 and 4, MAW alert list stored copy 05:33 UTC 12/22): alert 149460 shown as posted and expired 12/21 (start 12:15 PM 12/21), no ETR, no street, no boil advisory. Probably repaired, not confirmed, so moved to monitoring, not resolved. St. Charles County, ~20 mi NW of Danforth; separate system; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-21T18:45:00Z",
       "id": "maw-saintpeters-alert149460-20261221",
-      "last_updated": "2026-12-21T18:45:00Z",
+      "last_updated": "2026-12-22T15:45:00Z",
       "location": "Saint Peters, MO (St. Charles County; streets not published)",
       "ring": 3,
       "single_source": true,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/149460"
+        "https://alertsdetail.awapps.com/alert/149460",
+        "https://amwater.com/moaw/alerts"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break emergency repairs, Saint Peters (alert 149460)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -12791,6 +12792,25 @@
       "status": "open",
       "title": "Missouri American Water main break, Woodson Terrace — emergency repairs (alert 145538)",
       "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New and resolved 9:45 AM CT 12/22 (Lane 2 only, KFVS Heartland list modified 15:28 UTC 12/22): listed as a boil order lifted Tue 12/22; issue date not given; not previously tracked. ~150 mi SE; separate system; no WashU asset. Impact none. Owner: Emergency Management (closed).",
+      "boil_order": false,
+      "confidence": "Low",
+      "first_seen": "2026-12-22T15:45:00Z",
+      "id": "millstone-eddyville-wwashingtonst-20261222",
+      "last_updated": "2026-12-22T15:45:00Z",
+      "location": "West Washington St, Eddyville, IL (Pope County; cross street not given)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://kfvs12.com/2021/10/14/current-boil-water-ordersadvisories-heartland"
+      ],
+      "status": "resolved",
+      "title": "Millstone Water District boil order, W Washington St, Eddyville, IL (lifted 12/22)",
+      "utility": "Millstone Water District (IL)",
       "washu_impact": "none"
     },
     {
