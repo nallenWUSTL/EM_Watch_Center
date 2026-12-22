@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "10:35 AM CT 12/22 four-lane run. New Ring 2: City Water Division Hampton & Juniata main repair (opened 9:21 AM, no outage listed). New Ring 3: ILAW Alton 149547, Peoria 149546, Urbana 149540/149544 (all boil orders); MAW St. Joseph 149541/149552, Lawson 149550. Updated: Alaska/Eichelberger outages still listed, ETR ~8.5 hr overdue; Union Blvd Kingsbury-Pershing dropped from stlwater list (kept monitoring). 149526, 149530 and 149529 are still active, ETR ~4 PM. MAW list was a stale copy (05:33 UTC); individual alert pages were used. ID probe reached 149552; next run starts at 149553. Out of region: PA, WV, IN (Portage boil advisory). Heartland: Carterville and Du Quoin still active; Missouri none. KSDK Galleria/Brentwood Blvd page judged archival. Not reached: BJC, Cortex, Delmar Loop, Forest Park, MoDOT, MSD, Kirkwood, MO DNR. Social: nothing current. No boil_order backfill needed.",
-    "open_count": 701,
-    "run_at": "2026-12-22T16:45:00Z",
-    "top_incident": "No new Ring 1 incidents and no boil orders in St. Louis City/County. Richmond Heights 149427 still says Hazelwood in its body text; it most likely is not near campus."
+    "note": "11:35 AM CT 12/22 four-lane run. Updated Ring 2: City Water Division Hampton & Juniata repair now has outages on Hampton (Arsenal–Juniata) and Hartford (Hampton–59th), ETR ~11:20 PM. New Ring 2: MAW Crestwood 149561 main break (~8 hr). New Ring 3: MAW St. Joseph 149558. Alaska/Eichelberger outages still listed, ETR ~10 hr overdue. Union Blvd and Mitchell Ave not on stlwater list (kept monitoring, no confirmation). ID probe reached 149566 (149562-149566 empty); next run starts at 149562. Out of region: PA, WV, KY, NJ, IN (Gary boil advisory); Joplin planned 12/28; Butler City (state not printed). Undated KSDK story on a 20-inch MAW break on S Hanley Rd (Bonhomme–Forsyth, Clayton) not counted; date unconfirmed. City banner: Code Blue Level 4 from 12/23, expect more cold-driven breaks. Heartland list unchanged since 12/18. Not reached: MSD, Kirkwood, MO DNR, ILAW Metro East, KMOV/Post-Dispatch direct. Social: nothing current. No boil_order backfill needed.",
+    "open_count": 703,
+    "run_at": "2026-12-22T17:45:00Z",
+    "top_incident": "No new Ring 1 incidents and no boil orders in St. Louis City/County. Hampton Ave (Arsenal–Juniata) and Hartford St outages in south City, ETR ~11:20 PM; impact none."
   },
   "incidents": [
     {
@@ -4045,6 +4045,25 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Crestwood — emergency repairs (alerts 148394, 148401)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 11:45 AM CT 12/22 (Lane 1 only, ID probe): main break dated today, ~8 hr repair estimate; discolored or cloudy water and low pressure possible; no streets, start time or boil advisory. ~7-9 mi SW of Danforth and South Campus; not a Ring 1 corridor; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "first_seen": "2026-12-22T17:45:00Z",
+      "id": "maw-crestwood-alert149561-20261222",
+      "last_updated": "2026-12-22T17:45:00Z",
+      "location": "Crestwood, MO (southwest St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149561"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Crestwood (alert 149561)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -9087,6 +9106,25 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, St. Joseph, MO (alert 149552)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 11:45 AM CT 12/22 (Lane 1 only, ID probe): main break, ~4-5 hr repair estimate; no boil advisory reported. ~250 mi NW; separate system; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Low",
+      "first_seen": "2026-12-22T17:45:00Z",
+      "id": "maw-stjoseph-alert149558-20261222",
+      "last_updated": "2026-12-22T17:45:00Z",
+      "location": "St. Joseph, MO (Buchanan County; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149558"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, St. Joseph, MO (alert 149558)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -14364,20 +14402,21 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 10:45 AM CT 12/22 (Lanes 1 and 3, live stlwater outages page updated 10:30 AM): main repair work order opened 9:21 AM 12/22; listed as a work order, not an active outage; no ETR or boil advisory. ~3-4 mi S of the Medical Campus and South Campus; not a Ring 1 corridor. An undated KSDK page on a south City boil advisory near Hampton could not be opened; not tied to this. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:45 AM CT 12/22 (Lanes 1, 2 and 3, stlwater outages page updated 11:30 AM): the 9:21 AM main repair work order now has active service outages on Hampton between Arsenal and Juniata (out 11:17 AM) and Hartford between Hampton and 59th (out 11:22 AM), restoration estimated ~11:17-11:22 PM tonight; treated as one repair. No boil advisory. ~2.5-4 mi S/SE of Danforth, South Campus and the Medical Campus; not a Ring 1 corridor; separate from WashU-serving mains. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
-      "confidence": "Medium",
+      "confidence": "High",
       "first_seen": "2026-12-22T16:45:00Z",
       "id": "stlwater-stlouiscity-hampton-juniata-20261222",
-      "last_updated": "2026-12-22T16:45:00Z",
-      "location": "Hampton Ave & Juniata St, south St. Louis City (Southampton / St. Louis Hills area)",
+      "last_updated": "2026-12-22T17:45:00Z",
+      "location": "Hampton Ave between Arsenal St and Juniata St; Hartford St between Hampton Ave and 59th St, south St. Louis City (Southampton / Lindenwood Park area)",
       "ring": 2,
       "single_source": false,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages.php",
+        "https://www.stlwater.com/outages/"
       ],
       "status": "open",
-      "title": "City Water Division main repair work order, Hampton Ave & Juniata St (south City)",
+      "title": "City Water Division main repair and water service outages, Hampton Ave (Arsenal–Juniata) and Hartford St (Hampton–59th), south City",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
