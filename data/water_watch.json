@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "2:45 PM CT 12/22 four-lane run. New: City Water Division outage Morganford Rd Fyler-Fairview (Ring 2, out 11:57 AM, ETR ~11:57 PM). Updated: Alaska/Eichelberger still listed, ETR ~12.5 hr overdue (stlwater page 2:30 PM). Hampton/Hartford unchanged (ETR ~11:20 PM). New hydrant work order Buchanan St & N Broadway (not an outage, not tracked). MAW and ILAW lists: no new St. Louis-area or Metro East alerts; Alton 149547 boil order still listed. Alert-ID probe spot-checked only (proxy blocked direct probing); highest with content 149577 (Oswego IL); 149581-149620 only partly verified; next run starts at 149578. Not reached: MSD, Kirkwood, MO DNR, BJC/Cortex/Loop, Danforth Facilities. Social: nothing current (low confidence). Code Blue Level 4 from 12/23; freeze-driven main breaks likely. No boil_order backfill needed.",
-    "open_count": 705,
-    "run_at": "2026-12-22T20:45:00Z",
-    "top_incident": "No new Ring 1 incidents and no boil orders in St. Louis City/County. New Ring 2 City outage on Morganford Rd (Fyler-Fairview), ETR ~11:57 PM."
+    "note": "3:45 PM CT 12/22 four-lane run. New: MAW 149582 Brentwood planned main replacement ~1/4-4/5/2027 (Ring 2, near South Campus; streets not published). Updated: Richmond Heights 149427 off the MAW list, moved to monitoring. Utility pages read as cached copies (stlwater 11:30 AM, MAW 12:33 PM), so they lag the last 2 hours. ID probe: highest with content now 149587 (all out of region); next run starts at 149588. ILAW: Belleville, Bolingbrook, Lisle, Streator, Mt. Prospect lifts confirmed; Alton 149547, Peoria 149546, Urbana 149540/149544 still active. KFVS: Missouri none; Du Quoin Pawnee and Carterville Mulberry still listed. Not reached: MSD, Kirkwood, MO DNR, BJC/Cortex/Loop, Post-Dispatch/STLPR. Social: nothing current. Code Blue 12/23; freeze-driven breaks likely. No boil_order backfill needed.",
+    "open_count": 706,
+    "run_at": "2026-12-22T21:45:00Z",
+    "top_incident": "No new Ring 1 incidents and no boil orders in St. Louis City/County. City outages on Morganford (Fyler-Fairview), Hampton/Hartford (ETR ~11:20 PM) and Alaska/Eichelberger (ETR ~13.5 hr overdue) continue in south City, Ring 2."
   },
   "incidents": [
     {
@@ -3329,6 +3329,25 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Breckenridge Hills (alert 145928)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 3:45 PM CT 12/22 (Lane 1 only, ID probe): planned main replacement project ~1/4/2027 to ~4/5/2027, weather permitting; not an outage; no boil order. Brentwood borders Richmond Heights/Clayton near South Campus and Clayton Rd, but streets not published, so distance unconfirmed. Impact none now. Check the MAW map before January for any work near Clayton Rd, Big Bend or Brentwood Blvd north of I-64. Owner: Emergency Management (track); Facilities if work lands near South/West Campus.",
+      "boil_order": false,
+      "confidence": "Medium",
+      "first_seen": "2026-12-22T21:45:00Z",
+      "id": "maw-brentwood-planned149582-20270104",
+      "last_updated": "2026-12-22T21:45:00Z",
+      "location": "Brentwood, MO (mid St. Louis County; streets not published, alert points to MAW map)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149582"
+      ],
+      "status": "monitoring",
+      "title": "Missouri American Water planned main replacement, Brentwood (alert 149582), ~1/4/2027 to ~4/5/2027",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -8315,19 +8334,20 @@
         "South Campus",
         "West Campus"
       ],
-      "assessment": "Updated 4:45 PM CT 12/21 (Lane 1 re-opened alert): still reads repairs in progress, now past its ~4 PM ETR; no completion, streets or boil advisory. Heading Richmond Heights, body Hazelwood; no news, Facilities, WashU Alert or social report of a Richmond Heights break (Lanes 2-4). Leaning Hazelwood (Ring 2). Impact possible (low) until location resolved; if Richmond Heights, check West/South Campus pressure. Owner: Emergency Management (track); Facilities if confirmed near campus.",
+      "assessment": "Updated 3:45 PM CT 12/22 (Lanes 3 and 4): alert 149427 no longer appears on the MAW Missouri alert list (stored copy ~12:33 PM CT 12/22, 20 alerts, none for Richmond Heights, Clayton or University City); likely expired or repaired, but no completion notice seen, so moved to monitoring, not resolved. Heading Richmond Heights, body Hazelwood; no boil advisory. Impact possible (low) until confirmed closed. Owner: Emergency Management (track).",
       "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-21T15:45:00Z",
       "id": "maw-richmondheights-alert149427-20261221",
-      "last_updated": "2026-12-21T22:45:00Z",
+      "last_updated": "2026-12-22T21:45:00Z",
       "location": "Richmond Heights, MO per alert heading; alert body places repairs in Hazelwood (north St. Louis County); streets not published",
       "ring": 1,
       "single_source": true,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/149427"
+        "https://alertsdetail.awapps.com/alert/149427",
+        "https://www.amwater.com/moaw/alerts"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break emergency repairs, headed Richmond Heights (body text names Hazelwood) (alert 149427)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
