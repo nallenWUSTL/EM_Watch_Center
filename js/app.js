@@ -41,6 +41,14 @@
     { id: "alni2", label: "Mississippi at Mel Price", note: "Alton lock and dam" }
   ];
 
+  /* A Worker request that came back with an error status. Keep the status, and
+     the Worker's own reason when it sent one (it answers a failed feed with
+     HTTP 502 and {"error": "..."}), so the page can say which feed failed and
+     why instead of blaming the Worker. */
+  const workerJson = r => r.ok ? r.json()
+    : r.json().then(b => b && b.error ? String(b.error).slice(0, 140) : "", () => "")
+        .then(why => Promise.reject(new Error("HTTP " + r.status + (why ? ": " + why : ""))));
+
   async function load() {
     setState({ loading: true, errors: {} });
     const errors = {};
@@ -59,17 +67,17 @@
       const origin = W.proxyOrigin();
       setState({ metroLoading: true });
       fetch(origin + "/metro?radius=3", { signal: AbortSignal.timeout(25000) })
-        .then(r => r.ok ? r.json() : Promise.reject(new Error("HTTP " + r.status)))
+        .then(workerJson)
         .then(metro => setState({ metro, metroLoading: false }))
         .catch(e => setState({ metro: { error: e && e.message ? e.message : String(e) }, metroLoading: false }));
       setState({ localLoading: true });
       fetch(origin + "/localnews?hours=24", { signal: AbortSignal.timeout(25000) })
-        .then(r => r.ok ? r.json() : Promise.reject(new Error("HTTP " + r.status)))
+        .then(workerJson)
         .then(local => setState({ local, localLoading: false }))
         .catch(e => setState({ local: { error: e && e.message ? e.message : String(e) }, localLoading: false }));
       const radius = Math.max(2, Math.min(30, CFG.ringRadiusMiles || 10));
       fetch(origin + "/ameren?radius=" + radius, { signal: AbortSignal.timeout(25000) })
-        .then(r => r.ok ? r.json() : Promise.reject(new Error("HTTP " + r.status)))
+        .then(workerJson)
         .then(power => setState({ power, powerLoading: false }))
         .catch(e => setState({ power: { error: e && e.message ? e.message : String(e) }, powerLoading: false }));
     }

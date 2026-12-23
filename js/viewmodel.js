@@ -336,7 +336,30 @@
     const proxyOrigin = W.proxyOrigin();
     const proxyHost = (function () { try { return new URL(proxyOrigin).hostname; } catch (e) { return proxyOrigin; } })();
     const proxyBad = W.proxyInvalid();
-    const proxyBlocked = !!proxyBad || (!!powerErrorRaw && /failed to fetch|networkerror|load failed/i.test(powerErrorRaw));
+    /* Why a Worker-fed panel is empty. Three feeds come through the Worker
+       (Ameren outages, Metro transit, local news), and a failed request used to
+       be reported as "the Worker is not answering" whatever the cause. That was
+       wrong whenever the Worker had answered: it returns HTTP 502 for one feed
+       when that feed's own source fails, while serving the others normally.
+         HTTP nnn         the Worker answered; the trouble is behind that feed
+         timed out        no answer within the 25-second limit
+         failed to fetch  the request never got through: the Worker is
+                          unreachable only if none of the three got an answer */
+    const isHttp = e => /^HTTP \d+/.test(e || "");
+    const isSlow = e => !isHttp(e) && /timed? ?out|timeout|abort/i.test(e || "");
+    const isNetFail = e => !isHttp(e) && /failed to fetch|networkerror|load failed/i.test(e || "");
+    const feedErrors = [powerErrorRaw, (s.metro && s.metro.error) || null, (s.local && s.local.error) || null];
+    const workerAnswered = feedErrors.some(isHttp)
+      || [s.power, s.metro, s.local].some(x => !!x && !x.error && Object.keys(x).length > 0);
+    // f: { start: "Metro data", mid: "Metro data", source: "Metro's transit feed" }
+    const workerFeedNote = (f, e) =>
+      /^HTTP 502/.test(e) ? "The Worker is answering, but " + f.source + " is not (" + e + "). " + f.start + " returns when that feed does."
+      : isHttp(e) ? "The Worker answered the request for " + f.mid + " with an error (" + e + ")."
+      : isSlow(e) ? f.start + " did not arrive within 25 seconds. It is tried again the next time the feeds are refreshed."
+      : isNetFail(e) && workerAnswered ? "The request for " + f.mid + " did not get through, though the Worker is answering its other feeds. It is tried again the next time the feeds are refreshed."
+      : isNetFail(e) ? "The Worker at " + proxyHost + " is not answering. " + f.start + " comes through the Worker. Set its address in the Outages tab."
+      : f.start + " could not be read (" + e + ").";
+    const proxyBlocked = !!proxyBad || isNetFail(powerErrorRaw);
     const proxyOverridden = proxyOrigin !== W.WORKER_DEFAULT;
     const proxyPanel = proxyBlocked || proxyOverridden;
     const proxyPanelNote = proxyBad
@@ -472,7 +495,7 @@
       : proxyBad
       ? "The saved Worker address \u201c" + proxyBad + "\u201d is not valid. Fix it in the Outages tab."
       : metroError
-      ? "The Worker at " + proxyHost + " is not answering. Metro data comes through the Worker. Set its address in the Outages tab."
+      ? workerFeedNote({ start: "Metro data", mid: "Metro data", source: "Metro's transit feed" }, metroError)
       : "Metro transit feed · " + mt.counts.vehiclesReporting + " vehicles and "
         + mt.counts.tripsReporting + " trips reporting · updated "
         + (mt.feedTimestamps && mt.feedTimestamps.vehicles ? fmtZoned(mt.feedTimestamps.vehicles) : "—");
@@ -510,7 +533,7 @@
       : proxyBad
       ? "The saved Worker address \u201c" + proxyBad + "\u201d is not valid. Fix it in the Outages tab. These feeds need the Worker."
       : localError
-      ? "The Worker at " + proxyHost + " is not answering. Local news comes through the Worker. Set its address in the Outages tab."
+      ? workerFeedNote({ start: "Local news", mid: "local news", source: "the local news feed" }, localError)
       : lc.outletsAnswering + " of " + lc.outletsTotal + " outlets answering · " + lc.itemsScanned
         + " headlines in " + lc.windowHours + " h · " + lc.counts.relevant + " matched a hazard or campus-area term";
     const localItems = localReady ? lc.items.slice(0, 12).map(i => ({
@@ -731,14 +754,28 @@
       summaryCols: opsBits.length ? "repeat(4, 1fr)" : "repeat(3, 1fr)",
       summaryGaps: (function () {
         const absent = ["social media", "campus CAD"];
-        const pending = [];
-        if (!powerReady) pending.push("Ameren outages");
-        if (!metroReady) pending.push("Metro transit");
-        if (!localReady) pending.push("local news");
+        // Say why each Worker feed is missing: still loading, the Worker out of
+        // reach, or that one feed failing while the Worker answers.
+        const missing = [
+          { name: "Ameren outages", plural: true, ready: powerReady, loading: !!s.powerLoading || !s.power, e: powerErrorRaw },
+          { name: "Metro transit", ready: metroReady, loading: !!s.metroLoading || !s.metro, e: metroError },
+          { name: "local news", ready: localReady, loading: !!s.localLoading || !s.local, e: localError }
+        ].filter(f => !f.ready);
+        const list = a => a.length === 1 ? a[0] : a.slice(0, -1).join(", ") + " and " + a[a.length - 1];
+        const cap = t => t.replace(/^./, c => c.toUpperCase());
+        const loading = missing.filter(f => f.loading || !f.e).map(f => f.name);
+        const failed = missing.filter(f => !f.loading && f.e);
+        const unreachable = failed.filter(f => isNetFail(f.e) && !workerAnswered).map(f => f.name);
+        const own = failed.filter(f => !unreachable.includes(f.name));
+        let more = "";
+        if (unreachable.length) more += " " + cap(list(unreachable)) + (unreachable.length === 1 ? " is" : " are") + " missing too. The Worker is not answering, so "
+          + (unreachable.length === 1 ? "it is" : "they are") + " not shown.";
+        own.forEach(f => { more += " " + cap(f.name) + (f.plural ? " are" : " is") + " missing too: "
+          + (isHttp(f.e) ? "the feed returned an error to the Worker (" + f.e + ")" : isSlow(f.e) ? "no answer arrived in time" : isNetFail(f.e) ? "the request did not get through" : "the answer could not be read (" + f.e + ")") + "."; });
+        if (own.length) more += " The Worker itself is answering.";
+        if (loading.length) more += " " + cap(list(loading)) + (loading.length === 1 ? " is" : " are") + " still loading.";
         return "No " + absent.slice(0, -1).join(", ") + " or " + absent[absent.length - 1] + " data. Those feeds are not connected."
-          + (pending.length ? " " + (pending.length === 1 ? pending[0] : pending.slice(0, -1).join(", ") + " and " + pending[pending.length - 1]).replace(/^./, c => c.toUpperCase())
-            + (pending.length === 1 ? " is" : " are") + " missing too. The Worker is not answering, so "
-            + (pending.length === 1 ? "it is" : "they are") + " not shown." : "")
+          + more
           + " MoDOT road conditions are live on the Road Conditions tab.";
       })(),
       hourlySource: err.hourly || err.points ? "Unavailable" : "api.weather.gov",
