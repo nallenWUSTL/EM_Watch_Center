@@ -777,7 +777,7 @@
         const refused = m.key === "ili" && this.iliError;
         box.innerHTML = '<div style="' + label() + '">' + esc(m.label) + " &middot; "
           + esc(refused ? this.iliError.short : "waiting for data") + "</div>"
-          + (refused ? '<div style="font-size:10px;font-weight:600;color:' + DEEPRED + ';margin-top:5px;max-width:250px;line-height:1.5;">The feed refused the request. The week is not empty.</div>' : "");
+          + (refused ? '<div style="font-size:10px;font-weight:600;color:' + DEEPRED + ';margin-top:5px;max-width:250px;line-height:1.5;">' + esc(this.iliError.legend) + "</div>" : "");
         return;
       }
       const edges = [null].concat(b);
@@ -939,12 +939,13 @@
       results.forEach((r, i) => {
         if (r.status === "rejected") console.warn("[" + this.tagName.toLowerCase() + "] feed " + i + " failed:", r.reason);
       });
-      const names = ["ILINet", "hospital reporting", "food recalls", "drug shortages", "air quality", "health news"];
+      const names = [this.iliError && this.iliError.kind === "states" ? "ILINet state figures" : "ILINet",
+        "hospital reporting", "food recalls", "drug shortages", "air quality", "health news"];
       const failed = results.map((r, i) => r.status === "rejected" ? names[i] : null).filter(Boolean);
       this.q("[data-updated]").textContent = "Updated " + new Date().toLocaleString("en-US", { timeZone: "America/Chicago", hour: "numeric", minute: "2-digit" }) + " CT";
       this.status(failed.length
         ? (6 - failed.length) + " of six feeds answering. Unavailable: " + failed.join(", ") + ". "
-          + (this.iliError ? this.iliError.status : "Those panels stay empty. Stale numbers are not shown.")
+          + (this.iliError ? esc(this.iliError.status) : "Those panels stay empty. Stale numbers are not shown.")
         : "All six feeds answering: CDC flu-like illness (ILINet), CDC hospital reporting, openFDA food recalls, openFDA drug shortages, Open-Meteo air quality, and public health news.");
       // If ILI could not load, land the map on a measure that did.
       if (!Object.keys(this.iliStates || {}).length && this.metric === "ili" && Object.keys(this.hospStates || {}).length) {
@@ -971,13 +972,26 @@
         e.rateLimited = true;
         throw e;
       }
+      let j;
       try {
-        return JSON.parse(text);
+        j = JSON.parse(text);
       } catch (err) {
         const e = new Error("delphi-bad-response");
         e.badResponse = true;
         throw e;
       }
+      /* Epidata answers HTTP 200 even when it says no. result 1 is success and -2
+         is "no results"; any other negative result is the service declining the
+         request, with its reason in "message". Since late 2026 it answers -3 for
+         weeks after its cutoff date. That used to pass as a week in which no
+         state reported, and the page went on saying every feed was answering. */
+      if (j && typeof j.result === "number" && j.result < 0 && j.result !== -2) {
+        const e = new Error("delphi-declined");
+        e.declined = true;
+        e.apiMessage = String(j.message || "").replace(/\s+/g, " ").trim();
+        throw e;
+      }
+      return j;
     }
 
     async loadIli() {
@@ -1007,16 +1021,44 @@
         this.iliCoolOffUntil = 0;
       } catch (e) {
         this.iliStates = {};
+        // The service's own reason, cut to its first clause: enough to say why
+        // without printing a paragraph of someone else's text.
+        const why = e.declined && e.apiMessage ? e.apiMessage.split(/[;.](?:\s|$)/)[0].slice(0, 160) : "";
+        const said = why ? " The source says: \u201c" + why + "\u201d." : "";
+        const haveNational = !!(this.iliNat && this.iliNat.length);
         this.iliError = e.rateLimited
           ? {
               kind: "rate",
               short: "CDC ILINet refused the request",
+              tile: "no data: feed refused",
+              legend: "The feed refused the request. The week is not empty.",
               status: "CDC ILINet refused the request; it limits anonymous use. A free Delphi key removes the limit. Retry in 30 minutes.",
               panel: "CDC ILINet refused the request; it limits anonymous use. The week is not empty. A free key from api.delphi.cmu.edu removes the limit. The dashboard retries in 30 minutes."
+            }
+          : e.declined && haveNational
+          ? {
+              // The national series came back; this week's state rows did not.
+              kind: "states",
+              short: "State figures not provided",
+              tile: "national figure still current",
+              legend: "The source did not provide this week\u2019s state figures. The week is not empty.",
+              status: "The ILINet source returned the national trend but not this week\u2019s state figures, so Missouri and the other states are not shown." + said,
+              panel: "The source returned the national trend but not this week\u2019s state figures." + said + " The week is not empty."
+            }
+          : e.declined
+          ? {
+              kind: "declined",
+              short: "CDC ILINet declined the request",
+              tile: "no data: source declined the request",
+              legend: "The source declined the request. The week is not empty.",
+              status: "The ILINet source declined the request." + said + " The week is not empty.",
+              panel: "The ILINet source declined the request." + said + " The week is not empty."
             }
           : {
               kind: "error",
               short: "CDC ILINet unavailable",
+              tile: "no data: feed failed",
+              legend: "The feed failed. The week is not empty.",
               status: "CDC ILINet did not return usable data. The feed failed. The week is not empty.",
               panel: "CDC ILINet did not return usable data. The feed failed. The week is not empty. Outpatient figures return when it answers."
             };
@@ -1603,6 +1645,16 @@
       const recalls = this.recalls || [];
       const class1 = recalls.filter(r => r.classification === "Class I").length;
       const moState = (this.iliStates || {})[HOME.toLowerCase()];
+      /* Why an ILI tile is empty. "Feed refused" used to be printed for every
+         empty tile, including while the status line said all feeds were
+         answering. Now: the failure's own words if the load failed; otherwise
+         still loading, or the state simply absent from this week's report. */
+      const iliLoaded = this.iliStates !== undefined;
+      const statesReporting = Object.keys(this.iliStates || {}).length;
+      const natEmpty = this.iliError && this.iliError.kind !== "states" ? this.iliError.tile : iliLoaded ? "no national figure returned" : "loading";
+      const moEmpty = this.iliError ? this.iliError.tile
+        : !iliLoaded ? "loading"
+        : statesReporting ? "Missouri is not in this week\u2019s report" : "no state reported this week";
 
       const delta = (now, prev) => {
         if (now == null || prev == null || !prev) return { text: "no prior week", tone: MUTED };
@@ -1615,12 +1667,12 @@
 
       const cells = [
         { l: "Flu-like illness · US", v: iliNow == null ? "—" : iliNow.toFixed(2) + "%", d: iliNow == null && this.iliError ? { text: this.iliError.short, tone: DEEPRED } : delta(iliNow, iliPrev),
-          n: iliNow != null ? (this.iliWeekLabel ? "week ending " + this.iliWeekLabel : "") : "no data: feed refused", spark: nat.map(x => x.v) },
+          n: iliNow != null ? (this.iliWeekLabel ? "week ending " + this.iliWeekLabel : "") : natEmpty, spark: nat.map(x => x.v) },
         { l: "Flu-like illness · Missouri", v: moState == null ? "—" : moState.toFixed(2) + "%",
           d: moState == null && this.iliError
               ? { text: this.iliError.short, tone: DEEPRED }
               : { text: iliNow != null && moState != null ? (moState > iliNow ? "above national" : "below national") : "", tone: moState != null && iliNow != null && moState > iliNow ? DEEPRED : MUTED },
-          n: moState != null ? "same ILINet week" : "no data: feed refused", spark: (this.stateTrendCache[POSTAL_FIPS[HOME]] || []).map(x => x.v) },
+          n: moState != null ? "same ILINet week" : moEmpty, spark: (this.stateTrendCache[POSTAL_FIPS[HOME]] || []).map(x => x.v) },
         { l: "Influenza admissions", v: usa ? Math.round(num(usa.totalconfflunewadm) || 0).toLocaleString("en-US") : "—",
           d: delta(usa && num(usa.totalconfflunewadm), usaPrev && num(usaPrev.totalconfflunewadm)),
           n: this.hospWeek ? "week ending " + fmtDate(this.hospWeek) : "", spark: (this.hospNat || []).map(r => num(r.totalconfflunewadm)) },
