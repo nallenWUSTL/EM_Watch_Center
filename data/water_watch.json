@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "2:45 AM CT 12/23 four-lane run. No new incidents. Updated: Hampton/Hartford and Alaska/Eichelberger still listed past ETR; Acme/W Florissant and Buchanan/N Broadway work orders reappeared on the 2:30 AM City list (reopened). City Current Advisories empty. MAW probes 149606-149620 blank; MAW list copy still stale (18:33 UTC 12/22). ILAW Alton 149547 boil order still in effect (Ring 3). KFVS list (15:28 UTC 12/22): Missouri none. emergency.washu.edu no alerts. No dated news or social posts in last 24 hr. Not reached: MSD, Kirkwood, MO DNR, Forest Park, MoDOT. No boil_order backfill needed.",
+    "note": "3:45 AM CT 12/23 four-lane run. No new incidents. Updated: Hampton/Hartford and Alaska/Eichelberger still listed past ETR; Acme/W Florissant and Buchanan/N Broadway work orders off the 3:30 AM City list again (moved to monitoring). City Current Advisories empty; Code Blue Level 4 12/23-24 (cold raises break risk). MAW probes 149606/612/620/628/640 blank (sampled only); MAW/ILAW list copies stale (12/22). KFVS list (15:28 UTC 12/22): Missouri none. emergency.washu.edu copy stale (12/22), no alerts. No dated news or social posts in last 24 hr. stlwater.com/?p=9725 undated 'boil advisory' page judged stale (Aug 2026). Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex, Forest Park, MoDOT. No boil_order backfill needed.",
     "open_count": 711,
-    "run_at": "2026-12-23T08:45:00Z",
-    "top_incident": "No new incidents, no Ring 1 incidents and no boil orders in St. Louis City/County. City outage list (2:30 AM) still shows 4 segments in two south City Ring 2 clusters: Hampton/Hartford (~3.5 hr past ETR) and Alaska/Eichelberger (~24.5 hr overdue)."
+    "run_at": "2026-12-23T09:45:00Z",
+    "top_incident": "No new incidents, no Ring 1 incidents and no boil orders in St. Louis City/County. City outage list (3:30 AM) still shows 4 segments in two south City Ring 2 clusters: Hampton/Hartford (~4.5 hr past ETR) and Alaska/Eichelberger (~25.5 hr overdue)."
   },
   "incidents": [
     {
@@ -13741,19 +13741,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 2:45 AM CT 12/23 (Lanes 1, 3; stlwater outages.php updated 2:30 AM): Acme/W Florissant main-repair work order (from 8:30 AM 12/20) is listed again after dropping off the 1:30 AM copy; no outage segment attached, no ETR. Reopened. North City, Ring 2; no WashU asset. No boil advisory. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 3:45 AM CT 12/23 (Lane 3; stlwater outages.php updated 3:30 AM): Acme/W Florissant work order no longer listed (it has dropped off and reappeared on recent copies). Likely complete; no completion notice, so moved to monitoring, not resolved. North City, Ring 2; no WashU asset. No boil advisory. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-20T15:45:00Z",
       "id": "stlwater-stlouiscity-acme-wflorissant-20261220",
-      "last_updated": "2026-12-23T08:45:00Z",
+      "last_updated": "2026-12-23T09:45:00Z",
       "location": "Acme Ave between Johanna Ave and W Florissant Ave, north St. Louis City",
       "ring": 2,
       "single_source": false,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division water service outage and main repair, Acme Ave (Johanna Ave to W Florissant Ave), north St. Louis City",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -13778,12 +13778,12 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 2:45 AM CT 12/23 (Lanes 1, 3; stlwater outages.php updated 2:30 AM): both segments still listed (Alaska Eichelberger-Walsh, out 2:00 PM 12/21; Eichelberger Alabama-Idaho, out 1:58 PM 12/21); ~2 AM 12/22 ETRs now ~24.5 hr overdue, outage ~36.5 hr old, no new ETR. Possibly stale listing or delayed repair; not confirmed. No boil advisory. South City, Ring 2, ~4+ mi S of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 3:45 AM CT 12/23 (Lanes 1, 3; stlwater outages.php updated 3:30 AM): both segments still listed (Alaska Eichelberger-Walsh, out 2:00 PM 12/21; Eichelberger Alabama-Idaho, out 1:58 PM 12/21); ETRs now ~25.5 hr overdue, outage ~37.5 hr old, no new ETR. Possibly stale listing or delayed repair; not confirmed. No boil advisory. South City, Ring 2, ~4+ mi S of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "High",
       "first_seen": "2026-12-21T21:45:00Z",
       "id": "stlwater-stlouiscity-alaska-eichelberger-20261221",
-      "last_updated": "2026-12-23T08:45:00Z",
+      "last_updated": "2026-12-23T09:45:00Z",
       "location": "Alaska Ave between Eichelberger St and Walsh St; Eichelberger St between Alabama Ave and Idaho Ave, south St. Louis City (Dutchtown / Holly Hills area)",
       "ring": 2,
       "single_source": true,
@@ -13912,19 +13912,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 2:45 AM CT 12/23 (Lanes 1, 3; stlwater outages.php updated 2:30 AM): Buchanan/Broadway hydrant repair work order (from 12:46 PM 12/22) listed again after dropping off the 1:30 AM copy; no outage or ETR. Reopened. North City, Ring 2; no WashU asset. No boil advisory. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 3:45 AM CT 12/23 (Lane 3; stlwater outages.php updated 3:30 AM): Buchanan/Broadway hydrant work order no longer listed (it has dropped off and reappeared on recent copies). Likely complete; no completion notice, so moved to monitoring, not resolved. North City, Ring 2; no WashU asset. No boil advisory. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-22T22:45:00Z",
       "id": "stlwater-stlouiscity-buchanan-nbroadway-20261222",
-      "last_updated": "2026-12-23T08:45:00Z",
+      "last_updated": "2026-12-23T09:45:00Z",
       "location": "Buchanan St & N Broadway, north St. Louis City",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division fire hydrant repair work order, Buchanan St & N Broadway (north City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -14564,12 +14564,12 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 2:45 AM CT 12/23 (Lanes 1, 3; stlwater outages.php updated 2:30 AM): Hampton (Arsenal-Juniata, out 11:17 AM 12/22) and Hartford (Hampton-59th, out 11:22 AM 12/22) still listed, ~3.5 hr past their 11:17-11:22 PM ETRs, no new ETR; Hampton/Juniata main-repair work order (9:21 AM 12/22) also still open. No boil advisory (Current Advisories empty). South City, ~2-2.5 mi SSE of Danforth/South Campus; not a Ring 1 corridor. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 3:45 AM CT 12/23 (Lanes 1, 3; stlwater outages.php updated 3:30 AM): Hampton (Arsenal-Juniata, out 11:17 AM 12/22) and Hartford (Hampton-59th, out 11:22 AM 12/22) still listed, ~4.5 hr past their ETRs, no new ETR. No boil advisory (Current Advisories empty). City Code Blue Level 4 12/23-24: extreme cold raises new-break risk. South City, ~2-2.5 mi SSE of Danforth/South Campus; not a Ring 1 corridor. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "High",
       "first_seen": "2026-12-22T16:45:00Z",
       "id": "stlwater-stlouiscity-hampton-juniata-20261222",
-      "last_updated": "2026-12-23T08:45:00Z",
+      "last_updated": "2026-12-23T09:45:00Z",
       "location": "Hampton Ave between Arsenal St and Juniata St; Hartford St between Hampton Ave and 59th St, south St. Louis City (Southampton / Lindenwood Park area)",
       "ring": 2,
       "single_source": false,
