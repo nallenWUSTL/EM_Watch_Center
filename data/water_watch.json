@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:45 AM CT 12/23 four-lane run. No new incidents; no confirmed updates. stlwater.com/outages still the stored copy from 11:30 AM 12/22; MAW alert list newest items 12/22 (likely stale). MAW ID probe failed (detail pages render by JavaScript; empty shells). stlwater.com/?p=9725 'boil advisory in effect' page is a leftover from the Aug 17 advisory, lifted 8/18; disregarded. Medical Campus Facilities news shows the 12/12 Taylor & Scott main break repaired 12/13 (closed, not recorded). FOX 2 overnight County road-closure main-break story could not be opened; likely the 12/16 McKnight Rd break (repaired). Social lane returned no direct posts. Code Blue: sharp freeze tonight (low ~24F) raises main-break risk 12/23-24. No boil_order backfill needed.",
-    "open_count": 709,
-    "run_at": "2026-12-23T14:45:00Z",
-    "top_incident": "No new incidents, no Ring 1 incidents and no boil orders in St. Louis City/County. City outage list (stored copy, 11:30 AM 12/22) still shows Hampton/Juniata, Hartford/Hampton-59th and Alaska/Eichelberger outages in south City (Ring 2), all past ETR; restoration unconfirmed."
+    "note": "9:45 AM CT 12/23 four-lane run. Live stlwater outages page (updated 9:30 AM) opened: one new outage (Morganford Rd Potomac-Fairview); Union Blvd, S Kingshighway, Gravois/Pennsylvania and downtown items remain off the list (already monitoring); Hampton/Juniata, Hartford/Hampton-59th and Alaska/Eichelberger still listed past ETR (likely stale). City water news: no boil advisory. MAW alert list stored copy 7:34 AM shows no IDs above 149605; detail probes 149606-149608 rendered empty shells. Added Jefferson City planned valve alert 149430 (Ring 3). Not checked: Illinois American Water, MSD, Kirkwood, MO DNR. Social and campus lanes quiet; WashU emergency site shows no notice. Freeze tonight (~24F) raises main-break risk 12/23-24. No boil_order backfill needed.",
+    "open_count": 711,
+    "run_at": "2026-12-23T15:45:00Z",
+    "top_incident": "No Ring 1 incidents and no boil orders in St. Louis City/County. New Ring 2 City outage on Morganford Rd (Potomac-Fairview), south City, from 8:59 AM, ETR ~9 PM 12/23; no WashU impact."
   },
   "incidents": [
     {
@@ -6317,6 +6317,25 @@
       ],
       "status": "open",
       "title": "Missouri American Water planned water system improvement, Jefferson City, Nov 12 (alert 144801)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 9:45 AM CT 12/23 (Lane 4 from MAW alert list, stored copy 7:34 AM 12/23): planned valve replacement posted 12/22, expires 12/23; no streets, times or boil advisory. ~120 mi W; separate system; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Low",
+      "first_seen": "2026-12-23T15:45:00Z",
+      "id": "maw-jeffersoncity-planned149430-20261223",
+      "last_updated": "2026-12-23T15:45:00Z",
+      "location": "Jefferson City, MO (Cole County; streets and times not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water planned valve replacement, Jefferson City, MO (alert 149430)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -15256,6 +15275,25 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division main repair, Morganford Rd & Humphrey St (south City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 9:45 AM CT 12/23 (Lane 1 only; live stlwater outages page updated 9:30 AM): out of service from 8:59 AM 12/23, ETR ~8:59 PM 12/23, ahead of tonight's ~24F freeze. Adjoins the tracked Morganford Fyler-Fairview outage (12/22, monitoring) and Morganford & Connecticut valve work, so may be a recurrence on the same corridor. ~3 mi SSW of Medical Campus; not a WashU-serving segment; no Ring 1 corridor. No boil advisory. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "first_seen": "2026-12-23T15:45:00Z",
+      "id": "stlwater-stlouiscity-morganford-potomac-20261223",
+      "last_updated": "2026-12-23T15:45:00Z",
+      "location": "Morganford Rd between Potomac St and Fairview Ave, south St. Louis City (Tower Grove South / Bevo area)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages/"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outage, Morganford Rd between Potomac St and Fairview Ave (south City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
