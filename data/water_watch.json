@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "3:45 AM CT 12/23 four-lane run. No new incidents. Updated: Hampton/Hartford and Alaska/Eichelberger still listed past ETR; Acme/W Florissant and Buchanan/N Broadway work orders off the 3:30 AM City list again (moved to monitoring). City Current Advisories empty; Code Blue Level 4 12/23-24 (cold raises break risk). MAW probes 149606/612/620/628/640 blank (sampled only); MAW/ILAW list copies stale (12/22). KFVS list (15:28 UTC 12/22): Missouri none. emergency.washu.edu copy stale (12/22), no alerts. No dated news or social posts in last 24 hr. stlwater.com/?p=9725 undated 'boil advisory' page judged stale (Aug 2026). Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex, Forest Park, MoDOT. No boil_order backfill needed.",
-    "open_count": 711,
-    "run_at": "2026-12-23T09:45:00Z",
-    "top_incident": "No new incidents, no Ring 1 incidents and no boil orders in St. Louis City/County. City outage list (3:30 AM) still shows 4 segments in two south City Ring 2 clusters: Hampton/Hartford (~4.5 hr past ETR) and Alaska/Eichelberger (~25.5 hr overdue)."
+    "note": "4:45 AM CT 12/23 four-lane run. No new incidents; no confirmed updates. Lane reports of Hampton/Juniata, Eichelberger, MAW 149488/149490/149526/149604 and City work orders all matched already-tracked records. Union Blvd/Kingsbury absent from the stale 12/22 outage copy (not resolved; needs live check). Unconfirmed KSDK 'Hampton break boil advisory' link (page failed, undated) treated as stale; City Water news shows no December advisory. stlwater.com and MAW lists only reachable as 12/22 stored copies. UCity search hit 'water tap installation, LOCAL on Delmar' without date or text; unconfirmed. Not reached: MSD, Kirkwood, MO DNR, ILAW, KFVS, BJC, Cortex, Forest Park, MoDOT, social platforms. No boil_order backfill needed.",
+    "open_count": 709,
+    "run_at": "2026-12-23T10:45:00Z",
+    "top_incident": "No new incidents, no Ring 1 incidents and no boil orders in St. Louis City/County. City outage list (stored copy, 11:30 AM 12/22) still shows Hampton/Juniata, Hartford/Hampton and Alaska/Eichelberger outages in south City (Ring 2), all past ETR; restoration unconfirmed."
   },
   "incidents": [
     {
