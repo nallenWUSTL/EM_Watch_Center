@@ -1,9 +1,9 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "3:40 PM CT 12/23 check. No new water utility incidents and no changes to tracked ones. The City Water Division outage page (still showing its 11:30 AM update) lists the same six outages in north and south City, four of them past their estimated restoration times; none are near a campus, and the City has posted no boil advisories. Missouri American Water's alert list (12:51 PM copy) shows only alerts already tracked, including two in Hazelwood with about 8 hours of repair work, and no boil advisories. Illinois American Water's Alton boil order in Madison County remains in effect through 12/24. WashU Alert shows no active alerts, and WashU Medicine Facilities has posted nothing new about water. Unreachable: KSDK and FOX 2 news pages, social media posts, MSD, Kirkwood Water, Missouri DNR boil orders, BJC hospital notices.",
+    "note": "4:40 PM CT 12/23 check. No new water utility incidents and no changes to tracked ones. The City Water Division outage page still shows its 11:30 AM update with the same six outages in north and south City, all elsewhere in St. Louis City and none near a campus; the Hartford St and Eichelberger St rows belong to outages already tracked, and the City has posted no boil advisories. Missouri American Water's alert list (12:51 PM copy) shows only alerts already tracked and no boil advisories. The Alton boil order in Madison County is still recorded as in effect but could not be re-checked this run. WashU Alert shows no active alerts, and no social media reports of new water problems were found. With the City under a Code Blue cold advisory through 12/24, more main breaks are likely. Unreachable: Illinois American Water alerts page, KSDK and FOX 2 news video pages, Yahoo news pages.",
     "open_count": 568,
-    "run_at": "2026-12-23T21:40:00Z",
+    "run_at": "2026-12-23T22:40:00Z",
     "top_incident": "No water problems near any WashU campus and no boil orders in St. Louis City or County. Missouri American Water main breaks from the cold snap continue across St. Louis County, none near WashU."
   },
   "incidents": [
