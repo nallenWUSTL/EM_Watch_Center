@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "7:45 PM CT 12/22 four-lane run. Nothing new in St. Louis City/County or Metro East. Updated: Alaska/Eichelberger still listed, overdue. stlwater advisories empty; City news page shows Code Blue Level 4 starting 12/23 (raises overnight main-break risk). ID probe: 149598-149603 out of area (VA, IN, CA, NJ), 149604-149607 blank; next run re-probe from 149604. MAW alert list copy stale (12:33 PM CT). Lane 3: U City news-flash lists a 'LOCAL on Delmar water tap installation' construction notice with no date or details; worth a manual check. Not reached: MSD, Kirkwood, MO DNR, BJC/Cortex/Loop notices, municipal pages; KSDK/FOX 2 would not load. KSDK Ferguson and Yahoo Berkeley items still undated. Social: nothing current. No boil_order backfill needed.",
+    "note": "8:45 PM CT 12/22 four-lane run. Nothing new in St. Louis City/County or Metro East. Updated: Alaska/Eichelberger still listed, overdue; MAW Normandy 149473 expired, moved to monitoring. City work-order list also shows older Ring 2 items (Carter & Red Bud, Meramec & Chippewa main repairs; Pitzman & N Broadway, S 2nd & Lynch hydrants) without outages, not added. ID probe: 149604, 149606, 149608, 149610, 149612, 149615, 149620, 149625 blank; odd IDs 149605-149624 not reached (proxy block); next run re-probe from 149604. MAW and ILAW alert list copies stale (~12:33/2:34 PM CT). ILAW Alton boil order 149547 still active (Ring 3). WashU emergency site: no alerts. U City 'LOCAL on Delmar water tap installation' notice still undated/unconfirmed. Not reached: MO DNR boil table (did not load), Kirkwood, BJC/Cortex/Clayton/MoDOT pages; no Dec 21-22 social posts found. Code Blue Level 4 from 12/23 raises overnight break risk. No boil_order backfill needed.",
     "open_count": 708,
-    "run_at": "2026-12-23T01:45:00Z",
-    "top_incident": "No new Ring 1 incidents and no boil orders in St. Louis City/County. City outage list (7:30 PM) shows Hampton/Hartford (ETR ~11:20 PM) and Alaska/Eichelberger (~17.5 hr overdue), both Ring 2."
+    "run_at": "2026-12-23T02:45:00Z",
+    "top_incident": "No new Ring 1 incidents and no boil orders in St. Louis City/County. City outage list (8:30 PM) down to 4: Hampton/Hartford (ETR ~11:20 PM) and Alaska/Eichelberger (~18.5 hr overdue), all Ring 2."
   },
   "incidents": [
     {
@@ -7885,19 +7885,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 2:45 PM CT 12/21 (Lane 1 only, ID probe): main break, emergency repairs from 2:00 PM 12/21, ~6 hr estimate (~8 PM); low pressure, no water or discoloration possible; no streets; no boil advisory. ~3-4 mi N of North Campus/Danforth (estimate); MAW County system, not a Ring 1 corridor; no WashU asset. Impact none. Part of continuing cold-weather break cluster (City Code Blue Level 4 from 12/23). Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 PM CT 12/22 (Lane 2; MAW Missouri alerts list, stored copy ~12:33 PM CT): alert 149473 (main break, repairs from 2:00 PM 12/21) shown as expired; no completion notice, so moved to monitoring, not resolved. No streets; no boil advisory. ~3-4 mi N of North Campus/Danforth; MAW County system, not a Ring 1 corridor; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-21T20:45:00Z",
       "id": "maw-normandy-alert149473-20261221",
-      "last_updated": "2026-12-21T20:45:00Z",
+      "last_updated": "2026-12-23T02:45:00Z",
       "location": "Normandy, MO (north St. Louis County; streets not published)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/149473"
+        "https://alertsdetail.awapps.com/alert/149473",
+        "https://amwater.com/moaw/alerts"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break emergency repairs, Normandy (alert 149473)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -13757,12 +13758,12 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 7:45 PM CT 12/22 (Lanes 1, 3; stlwater outages.php updated 7:30 PM): both segments still listed (Alaska out ~2 PM 12/21; Eichelberger Alabama-Idaho out 1:58 PM 12/21); the ~2 AM 12/22 ETRs are now ~17.5 hr overdue, outage ~30 hr old, with no new ETR. Possibly a stale listing or a delayed repair; not confirmed. No boil advisory. South City, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 PM CT 12/22 (Lanes 1, 3, 4; stlwater outages.php updated 8:30 PM, 4 active outages): both segments still listed (Alaska Eichelberger-Walsh; Eichelberger Alabama-Idaho, out 1:58 PM 12/21); ~2 AM 12/22 ETRs now ~18.5 hr overdue, outage ~31 hr old, no new ETR. Possibly stale listing or delayed repair; not confirmed. No boil advisory (stlwater advisories empty). South City, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "High",
       "first_seen": "2026-12-21T21:45:00Z",
       "id": "stlwater-stlouiscity-alaska-eichelberger-20261221",
-      "last_updated": "2026-12-23T01:45:00Z",
+      "last_updated": "2026-12-23T02:45:00Z",
       "location": "Alaska Ave between Eichelberger St and Walsh St; Eichelberger St between Alabama Ave and Idaho Ave, south St. Louis City (Dutchtown / Holly Hills area)",
       "ring": 2,
       "single_source": true,
