@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "10:45 PM CT 12/22 four-lane run. Nothing new in St. Louis City/County or Metro East; no incident records changed. stlwater outages.php (10:30 PM): Hampton (Arsenal-Juniata), Hartford (Hampton-59th), Alaska and Eichelberger still listed; Buchanan/Broadway, Acme/W Florissant, Morganford/Connecticut work orders still listed; Union Blvd, Morganford/Fyler, Gravois, Magnolia, S Kingshighway still off. Older untracked City work orders (12/17-12/18, Ring 2): Pitzman/N Broadway, Carter/Red Bud, S 2nd/Lynch, Meramec/Chippewa, N 20th/Cass. ID probe: 149596-149603 out of region; 149604-149610, 149612, 149615, 149620 blank; next run re-probe from 149604. MAW and ILAW list copies stale (12:33 PM / 2:34 PM CT). ILAW Alton 149547 boil order in effect to 12/24; Peoria 149546 extended to 12/25 (Ring 3). KFVS (15:28 UTC): Millstone WD Eddyville IL lift 12/22, Ring 3, not tracked. WashU emergency site: no alerts. Clayton road-closure notice (News/4239) could not be opened; check manually. Not reached: MSD, Kirkwood, MO DNR. No social posts found. Code Blue from 12/23 raises overnight break risk. No boil_order backfill needed.",
-    "open_count": 708,
-    "run_at": "2026-12-23T04:45:00Z",
-    "top_incident": "No new Ring 1 incidents and no boil orders in St. Louis City/County. City outage list (10:30 PM) still 4: Hampton/Hartford (ETR ~11:20 PM) and Alaska/Eichelberger (~20.5 hr overdue), all Ring 2."
+    "note": "11:45 PM CT 12/22 four-lane run. New: MAW Lawson, MO main break 149604/149605 (Ring 3, out of region). Updated: Hampton/Hartford past ETR. stlwater outages (11:30 PM): Hartford/Hampton, Hampton/Juniata, Alaska/Eichelberger, Eichelberger/Alabama (part of tracked Alaska-Eichelberger); Acme/W Florissant off outage list, work order remains. MAW Bel Nor 149595 and Maryland Heights 149593 investigations unchanged. ID probe: 149606-149616, 149618, 149620, 149625, 149630 blank; 149622 rate-limited; next run re-probe from 149606. MAW/ILAW list copies stale (12:33 PM / 2:34 PM CT). ILAW Alton 149547 boil order to 12/24 (Ring 3). WashU emergency site: no alerts. Not reached: MSD, Kirkwood, MO DNR, BJC, Cortex, MoDOT, Clayton News/4239. No social posts found. Code Blue from 12/23 raises overnight break risk. No boil_order backfill needed.",
+    "open_count": 709,
+    "run_at": "2026-12-23T05:45:00Z",
+    "top_incident": "No new Ring 1 incidents and no boil orders in St. Louis City/County. City outage list (11:30 PM) still 4 segments: Hampton/Hartford (now past ~11:20 PM ETR) and Alaska/Eichelberger (~21.5 hr overdue), all Ring 2."
   },
   "incidents": [
     {
@@ -7166,6 +7166,26 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Lawson, MO (alert 149550)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 11:45 PM CT 12/22 (Lane 1 only, ID probe): main break posted 12/22, ~9 hr repair estimate; discolored water possible; no streets; no boil advisory. ~220+ mi W; separate system; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "first_seen": "2026-12-23T05:45:00Z",
+      "id": "maw-lawson-alert149604-20261222",
+      "last_updated": "2026-12-23T05:45:00Z",
+      "location": "Lawson, MO (Ray/Clay County, Kansas City area; streets not published)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149604",
+        "https://alertsdetail.awapps.com/alert/149605"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Lawson, MO (alerts 149604, 149605)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -14546,12 +14566,12 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 9:45 PM CT 12/22 (Lanes 1, 3; stlwater outages.php updated 9:30 PM, 4 active outages): Hampton (Arsenal-Juniata, out 11:17 AM) and Hartford (Hampton-59th, out 11:22 AM) still listed, ETRs ~11:17-11:22 PM tonight unchanged. No boil advisory. ~2.5-4 mi S/SE of Danforth, South Campus and Medical Campus; not a Ring 1 corridor; separate from WashU-serving mains. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:45 PM CT 12/22 (Lane 1, stlwater outages list updated 11:30 PM): Hampton (Arsenal-Juniata) and Hartford (Hampton-59th) outages still listed, now past their ~11:17-11:22 PM ETRs; Hampton main-repair work order (9:21 AM) open. No boil advisory. South City, ~4-5 mi SE of Danforth/Medical Campus; not a Ring 1 corridor. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "High",
       "first_seen": "2026-12-22T16:45:00Z",
       "id": "stlwater-stlouiscity-hampton-juniata-20261222",
-      "last_updated": "2026-12-23T03:45:00Z",
+      "last_updated": "2026-12-23T05:45:00Z",
       "location": "Hampton Ave between Arsenal St and Juniata St; Hartford St between Hampton Ave and 59th St, south St. Louis City (Southampton / Lindenwood Park area)",
       "ring": 2,
       "single_source": false,
