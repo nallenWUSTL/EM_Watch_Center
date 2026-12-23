@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "5:45 AM CT 12/23 four-lane run. No new incidents; no confirmed updates. All lanes reached only stored copies (stlwater.com/outages 17:33 UTC 12/22; MAW list 18:33 UTC 12/22; KFVS 15:28 UTC 12/22), so the last 2 hours are not covered. Union Blvd/Kingsbury and Mitchell Ave absent from the stale City outage list (not resolved; needs live check). stlwater.com ?p=9725 undated boil advisory page treated as stale; City Water news newest 8/25. MAW alert IDs above 149605 could not be probed (detail pages blocked/empty). Code Blue cold 12/23-24 raises main-break risk. Not reached: MSD, Kirkwood, MO DNR, ILAW, BJC, Cortex, Forest Park, MoDOT, social platforms. No boil_order backfill needed.",
+    "note": "6:45 AM CT 12/23 four-lane run. No new incidents; no confirmed updates. Lanes again reached only stored copies (stlwater.com/outages 17:33 UTC 12/22; MAW list 18:33 UTC 12/22), so overnight and the last 2 hours are not covered. MAW ID probes 149596-149615: only Ring 3/out-of-state items (Lawson MO main breaks 149604/149605, no boil order; Indiana advisories lifted) - not recorded. Unverified lead: undated FOX 2 page on a 20-inch MAW main break, N Hanley Rd between Maryland Ave and Forest Park Pkwy, Clayton (Ring 1), 'Monday night', no customer impact; no matching MAW alert on the 12/22 list and no date found, so not recorded - needs live check. Code Blue cold 12/23-24 raises main-break risk. Not reached: MSD, MO DNR table, KFVS list, Clayton news page, BJC, Cortex, Forest Park, MoDOT, social platforms directly. No boil_order backfill needed.",
     "open_count": 709,
-    "run_at": "2026-12-23T11:45:00Z",
-    "top_incident": "No new incidents, no Ring 1 incidents and no boil orders in St. Louis City/County. City outage list (stored copy, 11:30 AM 12/22) still shows Hampton/Juniata, Hartford/Hampton and Alaska/Eichelberger outages in south City (Ring 2), all past ETR; restoration unconfirmed."
+    "run_at": "2026-12-23T12:45:00Z",
+    "top_incident": "No new incidents, no Ring 1 incidents and no boil orders in St. Louis City/County. City outage list (stored copy, 11:30 AM 12/22) still shows Hampton/Juniata, Hartford/Hampton-59th and Alaska/Eichelberger outages in south City (Ring 2), all past ETR; restoration unconfirmed."
   },
   "incidents": [
     {
