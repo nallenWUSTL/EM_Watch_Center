@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "5:45 PM CT 12/22 four-lane run. New: ILAW Oswego, IL main break 149592 (Ring 3, no boil order). Updated: Alaska/Eichelberger still on live stlwater list (outages.php 5:30 PM), ~15.5 hr overdue. Hampton/Hartford unchanged. ID probe: 149589-149591 out of state, 149592 Oswego; 149593-149597 showed no content (may not have rendered); next run re-probe from 149593. MAW/ILAW list copies stale (12:33 PM / 2:34 PM CT); tracked MAW 149561-149588 not re-confirmed. Not reached: MSD, Kirkwood, MO DNR list (embedded, did not load), BJC/Cortex/Loop, MoDOT. Clayton news item 4239 still undated. Undated items to retry: KSDK Ferguson/Haplin Dr breaks, Yahoo Berkeley main break. Social: nothing current. No boil_order backfill needed.",
-    "open_count": 706,
-    "run_at": "2026-12-22T23:45:00Z",
-    "top_incident": "No new Ring 1 incidents and no boil orders in St. Louis City/County. South City outages continue at Hampton/Hartford (ETR ~11:20 PM) and Alaska/Eichelberger (~15.5 hr overdue), Ring 2."
+    "note": "6:45 PM CT 12/22 four-lane run. New: MAW investigations Maryland Heights 149593 and Bel Nor 149595 (Ring 2, no boil order). Updated: Buchanan/N Broadway hydrant dropped from stlwater list (monitoring). Union Blvd, Morganford/Fyler and other City rows still absent from 6:30 PM list. Medical Campus Facilities page notes 12/12-13 Taylor/Scott main break, repaired; lane restrictions near Taylor Ave Bldg (outside window, not tracked). ID probe: 149594/149596/149597 out of area, 149598-149601 blank; next run re-probe from 149598. MAW/ILAW list copies stale (12:33 PM / 2:34 PM CT). Not reached: MSD, Kirkwood, MO DNR, BJC/Cortex/Loop, MoDOT. KSDK Ferguson and Yahoo Berkeley items still undated. Social: nothing current. No boil_order backfill needed.",
+    "open_count": 708,
+    "run_at": "2026-12-23T00:45:00Z",
+    "top_incident": "No new Ring 1 incidents and no boil orders in St. Louis City/County. City outage list (6:30 PM) down to four rows: Hampton/Hartford (ETR ~11:20 PM) and Alaska/Eichelberger (~16.5 hr overdue), Ring 2."
   },
   "incidents": [
     {
@@ -3203,6 +3203,25 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Bellefontaine Neighbors — emergency repairs (alert 147057)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 6:45 PM CT 12/22 (Lane 1 only, ID probe): investigation of a possible service issue, low or no pressure possible; no street, start time, ETR or boil advisory. ~3-4 mi N of North Campus/Danforth; separate MAW area, not on a Ring 1 corridor. Impact none. Watch for a follow-on main-break alert with streets. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Low",
+      "first_seen": "2026-12-23T00:45:00Z",
+      "id": "maw-belnor-alert149595-20261222",
+      "last_updated": "2026-12-23T00:45:00Z",
+      "location": "Bel Nor, MO (north St. Louis County near UMSL/Natural Bridge; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149595"
+      ],
+      "status": "open",
+      "title": "Missouri American Water service investigation, Bel Nor — possible low/no pressure (alert 149595)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -7443,6 +7462,25 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Maryland Heights — emergency repairs (alert 148239)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 6:45 PM CT 12/22 (Lane 1 only, ID probe): investigation of a possible service issue, low or no pressure possible; no street, start time, ETR or boil advisory. ~9-10 mi NW of Danforth/West Campus; not a WashU-serving main; no Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Low",
+      "first_seen": "2026-12-23T00:45:00Z",
+      "id": "maw-marylandheights-alert149593-20261222",
+      "last_updated": "2026-12-23T00:45:00Z",
+      "location": "Maryland Heights, MO (west-central St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149593"
+      ],
+      "status": "open",
+      "title": "Missouri American Water service investigation, Maryland Heights — possible low/no pressure (alert 149593)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -13854,19 +13892,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 4:45 PM CT 12/22 (Lane 1 only; stlwater outages page updated 4:30 PM): hydrant repair work order opened 12:46 PM 12/22; no service outage or ETR listed; no boil advisory. ~6-7 mi NE of Medical Campus; not a Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 6:45 PM CT 12/22 (Lanes 1, 3): no longer on the live stlwater outage list (updated 6:30 PM 12/22). Consistent with completion, but no confirmation, so moved to monitoring, not resolved. ~6-7 mi NE of Medical Campus; no boil advisory. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-22T22:45:00Z",
       "id": "stlwater-stlouiscity-buchanan-nbroadway-20261222",
-      "last_updated": "2026-12-22T22:45:00Z",
+      "last_updated": "2026-12-23T00:45:00Z",
       "location": "Buchanan St & N Broadway, north St. Louis City",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages/?r=1633"
+        "https://www.stlwater.com/outages/?r=1633",
+        "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division fire hydrant repair work order, Buchanan St & N Broadway (north City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
