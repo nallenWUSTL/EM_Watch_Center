@@ -1,9 +1,9 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "4:45 AM CT 12/23 four-lane run. No new incidents; no confirmed updates. Lane reports of Hampton/Juniata, Eichelberger, MAW 149488/149490/149526/149604 and City work orders all matched already-tracked records. Union Blvd/Kingsbury absent from the stale 12/22 outage copy (not resolved; needs live check). Unconfirmed KSDK 'Hampton break boil advisory' link (page failed, undated) treated as stale; City Water news shows no December advisory. stlwater.com and MAW lists only reachable as 12/22 stored copies. UCity search hit 'water tap installation, LOCAL on Delmar' without date or text; unconfirmed. Not reached: MSD, Kirkwood, MO DNR, ILAW, KFVS, BJC, Cortex, Forest Park, MoDOT, social platforms. No boil_order backfill needed.",
+    "note": "5:45 AM CT 12/23 four-lane run. No new incidents; no confirmed updates. All lanes reached only stored copies (stlwater.com/outages 17:33 UTC 12/22; MAW list 18:33 UTC 12/22; KFVS 15:28 UTC 12/22), so the last 2 hours are not covered. Union Blvd/Kingsbury and Mitchell Ave absent from the stale City outage list (not resolved; needs live check). stlwater.com ?p=9725 undated boil advisory page treated as stale; City Water news newest 8/25. MAW alert IDs above 149605 could not be probed (detail pages blocked/empty). Code Blue cold 12/23-24 raises main-break risk. Not reached: MSD, Kirkwood, MO DNR, ILAW, BJC, Cortex, Forest Park, MoDOT, social platforms. No boil_order backfill needed.",
     "open_count": 709,
-    "run_at": "2026-12-23T10:45:00Z",
+    "run_at": "2026-12-23T11:45:00Z",
     "top_incident": "No new incidents, no Ring 1 incidents and no boil orders in St. Louis City/County. City outage list (stored copy, 11:30 AM 12/22) still shows Hampton/Juniata, Hartford/Hampton and Alaska/Eichelberger outages in south City (Ring 2), all past ETR; restoration unconfirmed."
   },
   "incidents": [
