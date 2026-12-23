@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "12:45 PM CT 12/23 four-lane run. Live MAW Active Advisory List (browser, ~12:40 PM) shows 15 alerts: 149666, 149664, 149652, 149651, 149650, 149649, 149648, 149647, 149646, 149605, 149604, 149595, 149593, 149468, 149541; no new IDs, no boil advisory. Rating review: Richmond Heights 149147 and 149427 and University City 149225 downgraded possible to none (no longer listed). Hazelwood 149426, Northwoods 149425, Lawson 149523/149550 moved to monitoring (off list). stlwater outages (12:30 PM) unchanged at six (Kossuth, Morganford, Hampton, Hartford, Alaska, Eichelberger); four past ETR; Union Blvd and S Kingshighway still off list, not confirmed restored. No City boil advisory. Lanes 2-4 nothing new. Not checked: MSD, Kirkwood, MO DNR. Code Blue through 12/24.",
-    "open_count": 720,
-    "run_at": "2026-12-23T18:45:00Z",
-    "top_incident": "No Ring 1 incidents and no boil orders in St. Louis City/County. No new incidents since 11:45 AM; St. Louis County cold-snap MAW main breaks (Ballwin, St. Ann, Bridgeton, Hazelwood, Ellisville, Chimney Rock Dr, Betsy Ross Ln) remain listed; no WashU impact."
+    "note": "1:45 PM CT 12/23 check. Missouri American Water's active list (opened about 1:35 PM) shows no new alerts in the St. Louis area and no boil advisories; Wellston and an unnamed St. Louis County leak repair are off the list and moved to monitoring. City Water Division outage page (updated 11:30 AM) still lists six south and north City outages: Kossuth, Morganford, Hartford, Hampton, Alaska Ave and Eichelberger; four are past their estimated restoration times. Union Blvd and South Kingshighway remain off the list, restoration not confirmed. No new news, campus or social reports. Unreachable: several FOX 2 and KSDK news pages, Illinois American Water alerts (only a 12/22 copy), MSD, Kirkwood Water, Missouri DNR boil orders.",
+    "open_count": 568,
+    "run_at": "2026-12-23T19:45:00Z",
+    "top_incident": "No water problems near any WashU campus and no boil orders in St. Louis City or County. The cold-snap wave of Missouri American Water main breaks in St. Louis County (Ballwin, St. Ann, Bridgeton, Hazelwood, Ellisville and others) continues, none near WashU."
   },
   "incidents": [
     {
@@ -9873,19 +9873,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 3:45 PM CT 12/20 (Lane 1 only, ID probe): emergency leak information, repairs scheduled, utility says customers should not be affected; no streets or times; no boil advisory. Location unknown, defaulted to Ring 2. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 1:45 PM CT 12/23: no longer on the Missouri American Water active alert list (opened about 1:35 PM); completion not confirmed, so moved to monitoring, not resolved. Impact none. Earlier: New 3:45 PM CT 12/20: emergency leak information, repairs scheduled, utility said customers should not be affected; no streets or times; no boil advisory. Location unknown, defaulted to elsewhere in St. Louis County. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-20T21:45:00Z",
       "id": "maw-stlouiscounty-alert149310-20261220",
-      "last_updated": "2026-12-20T21:45:00Z",
+      "last_updated": "2026-12-23T19:45:00Z",
       "location": "St. Louis County, MO (municipality and streets not published)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/149310"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water scheduled leak repair, St. Louis County (alert 149310)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -12950,19 +12950,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 5:45 PM CT 12/20 (Lane 1 only, ID probe): investigation of a possible service issue, low or no pressure possible; no streets, times or boil advisory; not yet on MAW list page. Wellston borders University City to the north, ~1-2 mi from North Campus and Delmar Loop properties; not known to share a WashU-serving main. Impact none. Watch for upgrade to a main-break alert naming streets near Delmar/Skinker. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 1:45 PM CT 12/23: no longer on the Missouri American Water active alert list (opened about 1:35 PM); restoration not confirmed by the utility, so moved to monitoring, not resolved. No boil advisory. Impact none. Earlier: New 5:45 PM CT 12/20 (Lane 1 only, ID probe): investigation of a possible service issue, low or no pressure possible; no streets, times or boil advisory. Wellston borders University City to the north, ~1-2 mi from North Campus and Delmar Loop properties; not known to share a WashU-serving main. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-20T23:45:00Z",
       "id": "maw-wellston-alert149315-20261220",
-      "last_updated": "2026-12-20T23:45:00Z",
+      "last_updated": "2026-12-23T19:45:00Z",
       "location": "Wellston, MO (St. Louis County; streets, start time and ETR not published)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/149315"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water service investigation, Wellston — possible low/no pressure (alert 149315)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
