@@ -1,10 +1,10 @@
 {
   "latest": {
-    "alert_level": "watch",
-    "note": "11:45 AM CT 12/23 four-lane run. Live MAW list (Lane 1 via browser) shows new 12/23 main breaks 149646 Ballwin, 149647 St. Ann, 149648 Bridgeton, 149649 Betsy Ross Ln (N County), 149650 Chimney Rock Dr, 149651/149652 Hazelwood, 149664 County, 149666 Ellisville; no boil advisory seen (Show More text not expanded). Crestwood 149561, Hazelwood 149530, T&C 149529, County 149526/149420/149462, Wellston, Chesterfield, Sunset Hills dropped from list; moved to monitoring. stlwater outages page (11:30 AM) unchanged at six outages; Hampton/Hartford and Alaska/Eichelberger past ETR; Union Blvd (Ring 1) still off the list, not confirmed restored. City boil-advisory: none. KFVS: Millstone Eddyville lifted; Du Quoin and Carterville still active (Ring 3). Olive/Eastover U City Nextdoor post still unverified (fetch blocked, undated); not tracked. FOX 2 County road story was the 12/16 McKnight Rd break (stale). Campus/institutional and social lanes quiet. Not checked: MSD, Kirkwood, MO DNR. Code Blue 12/23-24.",
+    "alert_level": "normal",
+    "note": "12:45 PM CT 12/23 four-lane run. Live MAW Active Advisory List (browser, ~12:40 PM) shows 15 alerts: 149666, 149664, 149652, 149651, 149650, 149649, 149648, 149647, 149646, 149605, 149604, 149595, 149593, 149468, 149541; no new IDs, no boil advisory. Rating review: Richmond Heights 149147 and 149427 and University City 149225 downgraded possible to none (no longer listed). Hazelwood 149426, Northwoods 149425, Lawson 149523/149550 moved to monitoring (off list). stlwater outages (12:30 PM) unchanged at six (Kossuth, Morganford, Hampton, Hartford, Alaska, Eichelberger); four past ETR; Union Blvd and S Kingshighway still off list, not confirmed restored. No City boil advisory. Lanes 2-4 nothing new. Not checked: MSD, Kirkwood, MO DNR. Code Blue through 12/24.",
     "open_count": 720,
-    "run_at": "2026-12-23T17:45:00Z",
-    "top_incident": "No Ring 1 incidents and no boil orders in St. Louis City/County. Nine new MAW main-break alerts across St. Louis County on 12/23 (cold-snap cluster), nearest Chimney Rock Dr/Guelbreth Ln (Creve Coeur/Olivette, ~6-8 mi W); no WashU impact."
+    "run_at": "2026-12-23T18:45:00Z",
+    "top_incident": "No Ring 1 incidents and no boil orders in St. Louis City/County. No new incidents since 11:45 AM; St. Louis County cold-snap MAW main breaks (Ballwin, St. Ann, Bridgeton, Hazelwood, Ellisville, Chimney Rock Dr, Betsy Ross Ln) remain listed; no WashU impact."
   },
   "incidents": [
     {
@@ -6141,19 +6141,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 9:45 AM CT 12/21 (Lane 1 only, ID probe): emergency repairs from 8:30 AM 12/21, ~7.5 hr estimate (~4 PM); no streets; no boil advisory. ~8-10 mi N of North Campus; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 12:45 PM CT 12/23: alert 149426 not on the live MAW Active Advisory List; likely repaired, no completion notice, so monitoring, not resolved. ~8-10 mi N of North Campus; no WashU asset. No boil advisory. Impact none.",
       "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-21T15:45:00Z",
       "id": "maw-hazelwood-alert149426-20261221",
-      "last_updated": "2026-12-21T15:45:00Z",
+      "last_updated": "2026-12-23T18:45:00Z",
       "location": "Hazelwood, MO (north St. Louis County; streets not published)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/149426"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break emergency repairs, Hazelwood (alert 149426)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -7230,38 +7230,38 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 7:45 AM CT 12/22 (Lane 1): MAW alert 149523 posted 12/22, emergency main break repairs, about 7 hr estimated. No boil advisory. ~230 mi W of Danforth; separate system; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 12:45 PM CT 12/23: alert 149523 not on the live MAW Active Advisory List (Lawson 149604/149605 remain). Monitoring, not resolved. ~230 mi W; separate system; no WashU asset. Impact none.",
       "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-22T13:45:00Z",
       "id": "maw-lawson-alert149523-20261222",
-      "last_updated": "2026-12-22T13:45:00Z",
+      "last_updated": "2026-12-23T18:45:00Z",
       "location": "Lawson, MO (Ray/Clay County, Kansas City area; streets not published)",
       "ring": 3,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/149523"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break emergency repairs, Lawson, MO (alert 149523)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
     {
       "affected_assets": [],
-      "assessment": "New 10:45 AM CT 12/22 (Lane 1 only, ID probe): main break, ~4 hr repair estimate; no boil advisory reported. Separate ID from tracked Lawson 149523. ~230 mi W; separate system; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 12:45 PM CT 12/23: alert 149550 not on the live MAW Active Advisory List (Lawson 149604/149605 remain). Monitoring, not resolved. ~230 mi W; separate system; no WashU asset. Impact none.",
       "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-22T16:45:00Z",
       "id": "maw-lawson-alert149550-20261222",
-      "last_updated": "2026-12-22T16:45:00Z",
+      "last_updated": "2026-12-23T18:45:00Z",
       "location": "Lawson, MO (Ray/Clay County, Kansas City area; streets not published)",
       "ring": 3,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/149550"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break, Lawson, MO (alert 149550)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -8058,19 +8058,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 9:45 AM CT 12/21 (Lane 1 only, ID probe): emergency repairs from 8:30 AM 12/21, ~7.5 hr estimate (~4 PM); no streets; no boil advisory. ~4 mi N of North Campus/Danforth; not a Ring 1 corridor; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 12:45 PM CT 12/23: alert 149425 not on the live MAW Active Advisory List; likely repaired, no completion notice, so monitoring, not resolved. ~4 mi N of North Campus; not a Ring 1 corridor. No boil advisory. Impact none.",
       "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-21T15:45:00Z",
       "id": "maw-northwoods-alert149425-20261221",
-      "last_updated": "2026-12-21T15:45:00Z",
+      "last_updated": "2026-12-23T18:45:00Z",
       "location": "Northwoods, MO (north St. Louis County near Normandy; streets not published)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/149425"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break emergency repairs, Northwoods (alert 149425)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -8487,9 +8487,11 @@
         "South Campus",
         "West Campus"
       ],
-      "assessment": "Updated 11:45 AM CT 12/21 (Lane 1): 149147 no longer appears on the MAW alerts list; alert page not marked complete. No streets or boil advisory. Probably finished but not formally closed, so moved to monitoring, not resolved. Richmond Heights is near South Campus (Ring 1). Impact possible (low). Owner: Facilities / Emergency Management.",
+      "assessment": "Downgraded 12:45 PM CT 12/23: alert 149147 is not on the live MAW Active Advisory List opened this run (15 active alerts, none for Richmond Heights). Kept monitoring, not resolved, as no completion notice was seen. No boil advisory. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
+      "downgrade_reason": "no longer listed",
+      "downgraded_at": "2026-12-23T18:45:00Z",
       "first_seen": "2026-12-18T23:45:00Z",
       "id": "maw-richmondheights-alert149147-20261218",
       "last_updated": "2026-12-21T17:45:00Z",
@@ -8503,16 +8505,18 @@
       "status": "monitoring",
       "title": "Missouri American Water main break emergency repairs, Richmond Heights (alert 149147)",
       "utility": "Missouri American Water",
-      "washu_impact": "possible"
+      "washu_impact": "none"
     },
     {
       "affected_assets": [
         "South Campus",
         "West Campus"
       ],
-      "assessment": "Updated 3:45 PM CT 12/22 (Lanes 3 and 4): alert 149427 no longer appears on the MAW Missouri alert list (stored copy ~12:33 PM CT 12/22, 20 alerts, none for Richmond Heights, Clayton or University City); likely expired or repaired, but no completion notice seen, so moved to monitoring, not resolved. Heading Richmond Heights, body Hazelwood; no boil advisory. Impact possible (low) until confirmed closed. Owner: Emergency Management (track).",
+      "assessment": "Downgraded 12:45 PM CT 12/23: alert 149427 is not on the live MAW Active Advisory List opened this run (no Richmond Heights or Hazelwood-12/21 entry). Alert body had placed repairs in Hazelwood. Kept monitoring, not resolved. No boil advisory. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Low",
+      "downgrade_reason": "no longer listed",
+      "downgraded_at": "2026-12-23T18:45:00Z",
       "first_seen": "2026-12-21T15:45:00Z",
       "id": "maw-richmondheights-alert149427-20261221",
       "last_updated": "2026-12-22T21:45:00Z",
@@ -8526,7 +8530,7 @@
       "status": "monitoring",
       "title": "Missouri American Water main break emergency repairs, headed Richmond Heights (body text names Hazelwood) (alert 149427)",
       "utility": "Missouri American Water",
-      "washu_impact": "possible"
+      "washu_impact": "none"
     },
     {
       "affected_assets": [
@@ -12108,9 +12112,11 @@
         "Delmar Loop properties",
         "Danforth Campus (University City side)"
       ],
-      "assessment": "Updated 12:45 PM CT 12/21 (Lane 1): 149225 reappears on the MAW alerts list with 149224 (investigation) and 149217 (Ladue), all still dated 12/19; looks like stale listing, not a new event. No streets, no boil advisory; no Facilities or news report of University City impacts. Kept monitoring. Impact possible (low). Owner: Emergency Management / Facilities (Danforth).",
+      "assessment": "Downgraded 12:45 PM CT 12/23: alerts 149225 and 149224 are not on the live MAW Active Advisory List opened this run (no University City entries). Kept monitoring, not resolved; no completion notice. No boil advisory; no Facilities or news report of University City impacts. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
+      "downgrade_reason": "no longer listed",
+      "downgraded_at": "2026-12-23T18:45:00Z",
       "first_seen": "2026-12-19T16:45:00Z",
       "id": "maw-universitycity-alert149225-20261219",
       "last_updated": "2026-12-21T18:45:00Z",
@@ -12124,7 +12130,7 @@
       "status": "monitoring",
       "title": "Missouri American Water main break emergency repairs, University City (alert 149225; investigation 149224)",
       "utility": "Missouri American Water",
-      "washu_impact": "possible"
+      "washu_impact": "none"
     },
     {
       "affected_assets": [
