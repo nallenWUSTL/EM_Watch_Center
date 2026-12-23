@@ -76,7 +76,8 @@ Incident fields: `id`, `title`, `utility`, `location`, `ring` (1–3), `status`
 (`open` \| `monitoring` \| `resolved`), `first_seen`, `last_updated` (ISO 8601
 UTC), `assessment`, `washu_impact` (`none` \| `possible` \| `likely` \|
 `confirmed`), `confidence` (`Low` \| `Medium` \| `High`), `single_source`
-(bool), `affected_assets[]`, `sources[]`, `boil_order` (bool).
+(bool), `affected_assets[]`, `sources[]`, `boil_order` (bool), `downgraded_at`
+(ISO 8601 UTC or null), `downgrade_reason` (string or null).
 
 `boil_order` is `true` while a boil-water order, advisory or precautionary boil
 notice is in effect for the incident's area, or the utility has said one will
@@ -91,6 +92,26 @@ The strip's **Boil orders** tile counts incidents it shows whose `boil_order`
 is `true`, and for a document with no `boil_order` it reads the title and
 assessment instead (`js/water-watch.js`). The headline number is rings 1 and 2,
 St. Louis City and County; ring 3 is shown beside it as "N more elsewhere".
+
+`downgraded_at` and `downgrade_reason` record a rating review the task has run
+since Dec 23, 2026. Each run it looks again at every incident rated `possible`
+that it updated in the last 72 hours, and downgrades it to `none` when the
+evidence has fallen away: the utility's own list no longer carries it
+(`no longer listed`), its stated restoration time passed more than 12 hours
+ago with no report of work continuing (`restoration time passed`), or it
+proved to be a duplicate (`duplicate`) or away from WashU assets (`located
+elsewhere`). A downgrade sets `washu_impact` to `none`, `status` to
+`monitoring`, stamps the two fields, starts the assessment with "Downgraded
+<time>: <reason>", and leaves `last_updated` alone. Time on the books is never
+a reason by itself, and an incident with a boil order or a `likely` or
+`confirmed` rating is never downgraded. If the incident proves active again the
+task restores the rating and sets both fields to null.
+
+The strip lists a stamped incident under Routine, in a group named "Downgraded
+by the watch", even when it is within about a mile of a campus. The stamp
+counts only while `washu_impact` is `none` and `downgraded_at` is a readable
+date; a boil order in St. Louis City or County keeps an incident in the top
+group regardless.
 
 The strip shows incidents whose status is not `resolved`, newest
 `last_updated` first; resolved rows stay in the file so the archive is

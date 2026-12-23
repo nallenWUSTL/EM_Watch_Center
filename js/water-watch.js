@@ -162,12 +162,25 @@
        Could affect WashU   rated possible impact or higher, within about a mile
                             of a campus, or a boil order in the City or County.
                             Shown in full, most serious first.
-       Routine              everything else, folded into two groups by distance
-                            (City and County, beyond the County). Closed until
-                            the desk opens them; each row opens on its own. */
+       Routine              everything else, folded into groups: reports the
+                            watch has downgraded, then by distance (City and
+                            County, beyond the County). Closed until the desk
+                            opens them; each row opens on its own. */
   const IMPACT_RANK = { confirmed: 3, likely: 2, possible: 1 };
   const impactRank = r => IMPACT_RANK[lower(r.washu_impact)] || 0;
-  const needsLook = r => isPriority(r) || (hasBoilOrder(r) && isLocal(r));
+  /* Downgrades. When the evidence for a "possible" rating falls away (the
+     utility has taken the listing down, its restoration time is well past, or
+     the report proved to be a duplicate or somewhere else), the watch sets
+     washu_impact to none and stamps the report with downgraded_at and
+     downgrade_reason. A stamped report leaves the top group even when it is
+     near a campus, and is listed under Routine in a group of its own, so the
+     desk can see what was stood down and why. The stamp counts only while the
+     rating is none: if the watch raises the rating again the report is back in
+     the top group whatever the stamp says. A boil order in the City or County
+     always stays in the top group. */
+  const downgradedAt = r => { const t = typeof r.downgraded_at === "string" ? Date.parse(r.downgraded_at) : NaN; return isNaN(t) ? null : t; };
+  const isDowngraded = r => downgradedAt(r) !== null && impactRank(r) === 0;
+  const needsLook = r => (isPriority(r) && !isDowngraded(r)) || (hasBoilOrder(r) && isLocal(r));
   // The watch's ring number in plain words.
   const ringPlace = r => { const n = Number(r.ring); return n === 1 ? "within about 1 mile of a campus" : n === 2 ? "St. Louis City or County" : n >= 3 ? "beyond St. Louis County" : ""; };
   const utilityName = r => String(r.utility || "Utility not named").replace(/\s*\(.*$/, "");
@@ -196,26 +209,31 @@
     const k = "r:" + (r.id || r.title);
     return html`
             <details class="ww-row" data-k="${k}"${openAttr(k)}>
-              <summary><span class="caps-sm">${r.status || "open"}</span><span class="ww-row-title">${r.title || r.id}${hasBoilOrder(r) ? html` ${boilChip(r)}` : ""}</span><span class="sub tnum">${r.last_updated ? fmtDay(r.last_updated) : ""}</span></summary>
+              <summary><span class="caps-sm">${r.status || "open"}</span><span class="ww-row-title">${r.title || r.id}${hasBoilOrder(r) ? html` ${boilChip(r)}` : ""}</span><span class="sub tnum">${isDowngraded(r) ? fmtDay(r.downgraded_at) : r.last_updated ? fmtDay(r.last_updated) : ""}</span></summary>
               <div class="ww-row-body">
                 ${r.assessment ? html`<span class="item-desc">${firstSentence(r.assessment)}</span>` : ""}
-                <span class="sub">${[r.location, r.confidence ? "confidence " + r.confidence : "", r.single_source ? "single source" : "", r.first_seen ? "first seen " + fmtDay(r.first_seen) : ""].filter(Boolean).join(" · ")}</span>
+                <span class="sub">${[r.location, isDowngraded(r) ? ringPlace(r) : "", isDowngraded(r) && r.downgrade_reason ? "downgraded: " + r.downgrade_reason : "", r.confidence ? "confidence " + r.confidence : "", r.single_source ? "single source" : "", r.first_seen ? "first seen " + fmtDay(r.first_seen) : ""].filter(Boolean).join(" · ")}</span>
                 ${sourceLink(r)}
               </div>
             </details>`;
   };
   // rows arrive newest first
-  const group = (k, name, rows) => {
+  const group = (k, name, rows, ownLine) => {
     if (!rows.length) return "";
     const boils = rows.filter(hasBoilOrder).length;
     const who = tally(rows, utilityName).slice(0, 3).map(([n, c]) => n + " " + c).join(" · ");
-    const line = ["Rated no WashU impact", boils ? boils + " with a boil order" : "", who, rows[0].last_updated ? "latest update " + fmtDay(rows[0].last_updated) : ""].filter(Boolean).join(" · ");
+    const line = ownLine || ["Rated no WashU impact", boils ? boils + " with a boil order" : "", who, rows[0].last_updated ? "latest update " + fmtDay(rows[0].last_updated) : ""].filter(Boolean).join(" · ");
     return html`
           <details class="ww-group" data-k="${k}"${openAttr(k)}>
             <summary><span class="ww-group-name">${name} · ${String(rows.length)}</span><span class="ww-group-toggle sec-link"></span><span class="sub ww-group-sub">${line}</span></summary>
             ${rows.map(row)}
           </details>`;
   };
+
+  // Summary line for the downgraded group: why they were stood down, and when the last one was.
+  const downLine = rows => rows.length ? ["Rated a possible impact earlier",
+    tally(rows, r => String(r.downgrade_reason || "reason not given")).map(([n, c]) => n + " " + c).join(" · "),
+    "latest " + fmtDay(rows[0].downgraded_at)].join(" · ") : "";
 
   async function fetchJson(path) {
     const r = await fetch(bust(path), { cache: "no-store" });
@@ -245,6 +263,8 @@
     const aged = rows.filter(r => isOpen(r) && isExpired(r)).length;
     const look = active.filter(needsLook).sort((a, b) => impactRank(b) - impactRank(a) || (hasBoilOrder(b) ? 1 : 0) - (hasBoilOrder(a) ? 1 : 0) || byNewest(a, b));
     const routine = active.filter(r => !needsLook(r));
+    const down = routine.filter(isDowngraded).sort((a, b) => downgradedAt(b) - downgradedAt(a));
+    const rest = routine.filter(r => !isDowngraded(r));
     const boilRows = active.filter(hasBoilOrder);
     const boil = boilRows.filter(isLocal).length;
     const boilFar = boilRows.length - boil;
@@ -284,11 +304,12 @@
       <div class="two-col two-col--power">
         <div class="col">
           <div class="list-head">Could affect WashU · ${String(look.length)}</div>
-          <div class="sub ww-crit">Rated possible impact or higher, within about 1 mile of a campus, or a boil order in St. Louis City or County. Most serious first.</div>
+          <div class="sub ww-crit">Rated possible impact or higher, within about 1 mile of a campus, or a boil order in St. Louis City or County. Most serious first.${down.length ? " Reports the watch has downgraded are under Routine." : ""}</div>
           ${look.length ? look.map(card) : html`<div class="quiet ww-none">${active.length ? "Nothing in this group." : "No water utility incidents being tracked."} Last run ${fmtZoned(latest.run_at)}.</div>`}
           ${routine.length ? html`<div class="list-head ww-routine-head">Routine · ${String(routine.length)}</div>` : ""}
-          ${group("g:local", "Elsewhere in St. Louis City and County", routine.filter(isLocal))}
-          ${group("g:far", "Beyond St. Louis County", routine.filter(r => !isLocal(r)))}
+          ${group("g:down", "Downgraded by the watch", down, downLine(down))}
+          ${group("g:local", "Elsewhere in St. Louis City and County", rest.filter(isLocal))}
+          ${group("g:far", "Beyond St. Louis County", rest.filter(r => !isLocal(r)))}
           ${aged ? html`<div class="sub ww-aged">Reports the watch has not re-confirmed in ${String(MAX_AGE_H)} hours drop off this page (${String(aged)} today). They stay in the archive file.</div>` : ""}
         </div>
         <div class="col">
