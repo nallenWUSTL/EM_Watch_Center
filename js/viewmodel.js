@@ -340,7 +340,8 @@
        (Ameren outages, Metro transit, local news), and a failed request used to
        be reported as "the Worker is not answering" whatever the cause. That was
        wrong whenever the Worker had answered: it returns HTTP 502 for one feed
-       when that feed's own source fails, while serving the others normally.
+       when it cannot fetch or decode that feed's source, while serving the
+       others normally.
          HTTP nnn         the Worker answered; the trouble is behind that feed
          timed out        no answer within the 25-second limit
          failed to fetch  the request never got through: the Worker is
@@ -353,7 +354,7 @@
       || [s.power, s.metro, s.local].some(x => !!x && !x.error && Object.keys(x).length > 0);
     // f: { start: "Metro data", mid: "Metro data", source: "Metro's transit feed" }
     const workerFeedNote = (f, e) =>
-      /^HTTP 502/.test(e) ? "The Worker is answering, but " + f.source + " is not (" + e + "). " + f.start + " returns when that feed does."
+      /^HTTP 502/.test(e) ? "The Worker is answering, but it could not read " + f.source + " (" + e + ")."
       : isHttp(e) ? "The Worker answered the request for " + f.mid + " with an error (" + e + ")."
       : isSlow(e) ? f.start + " did not arrive within 25 seconds. It is tried again the next time the feeds are refreshed."
       : isNetFail(e) && workerAnswered ? "The request for " + f.mid + " did not get through, though the Worker is answering its other feeds. It is tried again the next time the feeds are refreshed."
@@ -771,7 +772,7 @@
         if (unreachable.length) more += " " + cap(list(unreachable)) + (unreachable.length === 1 ? " is" : " are") + " missing too. The Worker is not answering, so "
           + (unreachable.length === 1 ? "it is" : "they are") + " not shown.";
         own.forEach(f => { more += " " + cap(f.name) + (f.plural ? " are" : " is") + " missing too: "
-          + (isHttp(f.e) ? "the feed returned an error to the Worker (" + f.e + ")" : isSlow(f.e) ? "no answer arrived in time" : isNetFail(f.e) ? "the request did not get through" : "the answer could not be read (" + f.e + ")") + "."; });
+          + (isHttp(f.e) ? "the Worker could not read the feed (" + f.e + ")" : isSlow(f.e) ? "no answer arrived in time" : isNetFail(f.e) ? "the request did not get through" : "the answer could not be read (" + f.e + ")") + "."; });
         if (own.length) more += " The Worker itself is answering.";
         if (loading.length) more += " " + cap(list(loading)) + (loading.length === 1 ? " is" : " are") + " still loading.";
         return "No " + absent.slice(0, -1).join(", ") + " or " + absent[absent.length - 1] + " data. Those feeds are not connected."
