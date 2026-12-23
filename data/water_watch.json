@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "9:45 AM CT 12/23 four-lane run. Live stlwater outages page (updated 9:30 AM) opened: one new outage (Morganford Rd Potomac-Fairview); Union Blvd, S Kingshighway, Gravois/Pennsylvania and downtown items remain off the list (already monitoring); Hampton/Juniata, Hartford/Hampton-59th and Alaska/Eichelberger still listed past ETR (likely stale). City water news: no boil advisory. MAW alert list stored copy 7:34 AM shows no IDs above 149605; detail probes 149606-149608 rendered empty shells. Added Jefferson City planned valve alert 149430 (Ring 3). Not checked: Illinois American Water, MSD, Kirkwood, MO DNR. Social and campus lanes quiet; WashU emergency site shows no notice. Freeze tonight (~24F) raises main-break risk 12/23-24. No boil_order backfill needed.",
-    "open_count": 711,
-    "run_at": "2026-12-23T15:45:00Z",
-    "top_incident": "No Ring 1 incidents and no boil orders in St. Louis City/County. New Ring 2 City outage on Morganford Rd (Potomac-Fairview), south City, from 8:59 AM, ETR ~9 PM 12/23; no WashU impact."
+    "note": "10:45 AM CT 12/23 four-lane run. stlwater outages page (updated 10:30 AM) lists six outages: new Kossuth Ave; Morganford Potomac-Fairview (tracked); Hampton/Juniata, Hartford/Hampton-59th and Alaska/Eichelberger still listed well past ETR (likely stale). City boil-advisory page: none. MAW stored list (7:34 AM CT) still tops out at 149605; Crestwood 149561, Hazelwood 149530, Town and Country 149529, County 149526 shown expired 12/22 but not closed pending confirmation; ID probes above 149605 blocked/empty. ILAW stored list (12/22) unchanged for Metro East; Alton 149547 boil order active to 12/24. Unconfirmed, undated Nextdoor item on Olive/Eastover (U City) and a FOX 2 County road-closure story could not be opened; not tracked. Not checked: MSD, Kirkwood, MO DNR. Campus and social lanes quiet. Code Blue 12/23-24; freeze raises main-break risk. No boil_order backfill needed.",
+    "open_count": 712,
+    "run_at": "2026-12-23T16:45:00Z",
+    "top_incident": "No Ring 1 incidents and no boil orders in St. Louis City/County. New Ring 2 City outage on Kossuth Ave (Pleasant-Grove), north City, from 9:50 AM, ETR ~9:50 PM 12/23; no WashU impact."
   },
   "incidents": [
     {
@@ -14864,6 +14864,25 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division service outage, Knapp St between Madison St and Howard St (near north downtown)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 10:45 AM CT 12/23 (Lane 1 only; stlwater outages page updated 10:30 AM): service out since 9:50 AM 12/23, ETR ~9:50 PM 12/23; crews working; no boil advisory. ~3.5-4 mi NE of Medical Campus; not a Ring 1 corridor; separate from mains serving WashU. Impact none. Resolve when dropped from the outage list. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "first_seen": "2026-12-23T16:45:00Z",
+      "id": "stlwater-stlouiscity-kossuth-pleasant-20261223",
+      "last_updated": "2026-12-23T16:45:00Z",
+      "location": "Kossuth Ave between Pleasant St and Grove St, north St. Louis City (east of Fairground Park, College Hill / Fairground area)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outage, Kossuth Ave between Pleasant St and Grove St (north City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
