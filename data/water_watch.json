@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "9:45 PM CT 12/22 four-lane run. Nothing new in St. Louis City/County or Metro East. Updated: Hampton/Hartford still active; Alaska/Eichelberger still listed, overdue. Morganford, Magnolia, Gravois, S Kingshighway, Union Blvd remain off the list (monitoring). ID probe: 149596-149603 all out of region (CA, IN, VA, NJ); 149604-149608, 149610 blank; 149609, 149611+ not reached (proxy 403); next run re-probe from 149604. MAW alert list copy stale (~12:33 PM CT). ILAW Alton 149547 boil order still not lifted (Ring 3). KFVS: Millstone Water District (Eddyville IL) lift 12/22, not tracked, Ring 3. Undated AOL/KSDK piece on a MAW Bridgeton/Maryland Heights/Earth City boil advisory judged older, not on MAW list. WashU emergency site: no alerts. Not reached: MSD, Kirkwood, MO DNR, BJC/Cortex/Loop/MoDOT, Reddit (blocked); no Dec 21-22 social posts found. Code Blue from 12/23 raises overnight break risk. No boil_order backfill needed.",
+    "note": "10:45 PM CT 12/22 four-lane run. Nothing new in St. Louis City/County or Metro East; no incident records changed. stlwater outages.php (10:30 PM): Hampton (Arsenal-Juniata), Hartford (Hampton-59th), Alaska and Eichelberger still listed; Buchanan/Broadway, Acme/W Florissant, Morganford/Connecticut work orders still listed; Union Blvd, Morganford/Fyler, Gravois, Magnolia, S Kingshighway still off. Older untracked City work orders (12/17-12/18, Ring 2): Pitzman/N Broadway, Carter/Red Bud, S 2nd/Lynch, Meramec/Chippewa, N 20th/Cass. ID probe: 149596-149603 out of region; 149604-149610, 149612, 149615, 149620 blank; next run re-probe from 149604. MAW and ILAW list copies stale (12:33 PM / 2:34 PM CT). ILAW Alton 149547 boil order in effect to 12/24; Peoria 149546 extended to 12/25 (Ring 3). KFVS (15:28 UTC): Millstone WD Eddyville IL lift 12/22, Ring 3, not tracked. WashU emergency site: no alerts. Clayton road-closure notice (News/4239) could not be opened; check manually. Not reached: MSD, Kirkwood, MO DNR. No social posts found. Code Blue from 12/23 raises overnight break risk. No boil_order backfill needed.",
     "open_count": 708,
-    "run_at": "2026-12-23T03:45:00Z",
-    "top_incident": "No new Ring 1 incidents and no boil orders in St. Louis City/County. City outage list (9:30 PM) still 4: Hampton/Hartford (ETR ~11:20 PM) and Alaska/Eichelberger (~19.5 hr overdue), all Ring 2."
+    "run_at": "2026-12-23T04:45:00Z",
+    "top_incident": "No new Ring 1 incidents and no boil orders in St. Louis City/County. City outage list (10:30 PM) still 4: Hampton/Hartford (ETR ~11:20 PM) and Alaska/Eichelberger (~20.5 hr overdue), all Ring 2."
   },
   "incidents": [
     {
