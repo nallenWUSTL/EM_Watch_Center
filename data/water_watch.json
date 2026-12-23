@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "4:40 PM CT 12/23 check. No new water utility incidents and no changes to tracked ones. The City Water Division outage page still shows its 11:30 AM update with the same six outages in north and south City, all elsewhere in St. Louis City and none near a campus; the Hartford St and Eichelberger St rows belong to outages already tracked, and the City has posted no boil advisories. Missouri American Water's alert list (12:51 PM copy) shows only alerts already tracked and no boil advisories. The Alton boil order in Madison County is still recorded as in effect but could not be re-checked this run. WashU Alert shows no active alerts, and no social media reports of new water problems were found. With the City under a Code Blue cold advisory through 12/24, more main breaks are likely. Unreachable: Illinois American Water alerts page, KSDK and FOX 2 news video pages, Yahoo news pages.",
+    "note": "5:45 PM CT 12/23 check. Illinois American Water posted two notices lifting the Alton boil order in Madison County; that incident moves to monitoring. No new water utility incidents were found. The City Water Division outage page still shows its 11:30 AM update: Kossuth Ave and Morganford Rd outages have estimated restoration tonight, Hampton Ave, Hartford St and Eichelberger St outages are past their estimated restoration but still listed, all elsewhere in St. Louis City and none near a campus, and no City boil advisories are posted. Missouri American Water's alert list (12:51 PM copy) shows no new St. Louis area alerts and no boil advisories. WashU's emergency page shows no water alerts, and no social media reports of new water problems were found. Unreachable: Missouri DNR boil order report, Missouri American Water outage map, MSD, FOX 2 and Yahoo news pages, KSDK video pages.",
     "open_count": 568,
-    "run_at": "2026-12-23T22:40:00Z",
-    "top_incident": "No water problems near any WashU campus and no boil orders in St. Louis City or County. Missouri American Water main breaks from the cold snap continue across St. Louis County, none near WashU."
+    "run_at": "2026-12-23T23:45:00Z",
+    "top_incident": "No water problems near any WashU campus and no boil orders in St. Louis City or County. The Alton boil order in Madison County has been lifted."
   },
   "incidents": [
     {
@@ -437,19 +437,22 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 10:45 AM CT 12/22 (Lane 1 only, ID probe): main break, repairs from 10:00 AM 12/22, ~5 hr estimate; boil order once service is restored. ~20 mi N; separate system; no WashU asset. Impact none. Resolve when lift posted. Owner: Emergency Management (track only).",
-      "boil_order": true,
+      "assessment": "Updated 5:45 PM CT 12/23: Illinois American Water posted two Alton boil-order lift notices on 12/23 (alerts 149692 and 149693; samples met standards, normal use may resume). They do not cite 149547, but no other Alton boil order is open, so the boil order is treated as lifted; 149547 itself stays listed until it expires 12/24, so moved to monitoring, not resolved. About 20 mi north in Madison County on a separate system; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-22T16:45:00Z",
       "id": "ilaw-alton-alert149547-20261222",
-      "last_updated": "2026-12-22T16:45:00Z",
+      "last_updated": "2026-12-23T23:45:00Z",
       "location": "Alton, IL (Madison County, Metro East; streets not published)",
       "ring": 3,
-      "single_source": true,
+      "single_source": false,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/149547"
+        "https://alertsdetail.awapps.com/alert/149547",
+        "https://www.amwater.com/ilaw/alerts",
+        "https://alertsdetail.awapps.com/alert/149692",
+        "https://alertsdetail.awapps.com/alert/149693"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Illinois American Water main break with boil order on restoration, Alton, IL (alert 149547)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
