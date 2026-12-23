@@ -55,7 +55,20 @@
   ]];
   const DRILL_ID = "urn:washu-em:drill:tornado-warning";
 
-  const PULSE_EVENTS = ["Tornado Warning", "Tornado Watch", "Severe Thunderstorm Warning", "Severe Thunderstorm Watch", "Flash Flood Warning", "Flood Warning"];
+  /* The alert types this tab treats as critical. One list feeds the ticker, the
+     Critical alerts count in the sidebar and the context shared with the other
+     tabs, so the three never disagree about what "critical" means.
+
+     Winter and wind warnings joined the list on 23 Dec 2026. They are warnings
+     only: the watches and advisories for those hazards (Winter Storm Watch,
+     Wind Advisory, Cold Weather Advisory and the like) are left out so the
+     ticker stays short. They still show on the map and in the timeline. */
+  const PULSE_EVENTS = [
+    "Tornado Warning", "Tornado Watch", "Severe Thunderstorm Warning", "Severe Thunderstorm Watch",
+    "Flash Flood Warning", "Flood Warning",
+    "Blizzard Warning", "Ice Storm Warning", "Snow Squall Warning", "Winter Storm Warning",
+    "High Wind Warning", "Extreme Cold Warning"
+  ];
 
   // The critical-alerts ticker shows only alerts whose area comes within this
   // many miles of Brookings Hall. The feed is national, and before this limit
@@ -100,7 +113,14 @@
     "Default": "#bab6b6"
   };
 
-  const EVENT_PRIORITY = { "Tornado Warning": 1, "Severe Thunderstorm Warning": 2, "Tornado Watch": 3, "Severe Thunderstorm Watch": 4, "Flash Flood Warning": 5, "Flood Warning": 6 };
+  // Lower number = more urgent. Orders the ticker, the timeline and the filter
+  // list, and decides which outlines sit on top on the map. Unlisted types are 9.
+  const EVENT_PRIORITY = {
+    "Tornado Warning": 1, "Severe Thunderstorm Warning": 2, "Tornado Watch": 3, "Severe Thunderstorm Watch": 4,
+    "Flash Flood Warning": 5, "Flood Warning": 6,
+    "Blizzard Warning": 7, "Ice Storm Warning": 7, "Snow Squall Warning": 7,
+    "Winter Storm Warning": 8, "High Wind Warning": 8, "Extreme Cold Warning": 8
+  };
 
   const INK = "#201e1d", RULE = "rgba(32,30,29,0.4)", MUTED = "#605d5d", HAIR = "#d7d3d3", GROUND = "#f3f2f2", SURFACE = "#eae9e9", RED = "#ec3013", DEEPRED = "#ae1800", GREEN = "#1f7a4d";
 
@@ -179,7 +199,7 @@
           <div style="border-top:2px solid ${RULE};padding-top:18px;">
             <div style="${label("margin-bottom:6px;")}">Critical alerts</div>
             <div data-stat-high style="font-family:Archivo,system-ui,sans-serif;font-weight:800;font-size:44px;line-height:1;letter-spacing:-0.03em;font-variant-numeric:tabular-nums;color:${DEEPRED};">0</div>
-            <div style="font-size:11px;color:${MUTED};margin-top:4px;">Tornado and severe thunderstorm warnings and watches. Flash flood and flood warnings.</div>
+            <div style="font-size:11px;color:${MUTED};margin-top:4px;">Tornado and severe thunderstorm warnings and watches. Flood, winter storm, high wind and extreme cold warnings.</div>
           </div>
         </div>
         <div style="padding:20px 20px 28px 32px;">
@@ -931,6 +951,11 @@
         seen.add(key);
         items.push(a);
       });
+
+      // Most urgent type first, and the newest first within a type, so a tornado
+      // warning is never queued behind a wind warning.
+      items.sort((a, b) => (EVENT_PRIORITY[a.properties.event] || 9) - (EVENT_PRIORITY[b.properties.event] || 9)
+        || (Date.parse(b.properties.sent) || 0) - (Date.parse(a.properties.sent) || 0));
 
       // The tag is red, and its square pulses, only while an alert is showing.
       const tag = this.q("[data-ticker-tag]"), dot = this.q("[data-ticker-dot]");
