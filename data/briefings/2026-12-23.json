@@ -1,0 +1,199 @@
+{
+  "bluf": "An Arctic front crosses the metro late morning to afternoon today: about a 30F drop by Thu 6 AM, gusts near 30 kt, and wind chills in the single digits to teens. The main risk is refreeze and frozen pipes in buildings empty for the Dec 24-25 closure. Isolated strong storms are possible 10 AM-4 PM, but NWS favors Illinois. Before staffing thins, confirm patches for actively exploited email-gateway, IIS and Veeam flaws. Flu (H1N1) is climbing regionally; no diversion and no life-safety threat to WashU found.",
+  "briefing_url": "https://claude.ai/artifact/A1sPSnq1TJuhrsNWPkHzwr",
+  "date": "2026-12-23",
+  "dissents": [
+    {
+      "note": "Overrules the Weather lane's storm-first framing; now the top item.",
+      "title": "Underrated: Arctic front on empty buildings",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Exploitation verified; WashU exposure unknown. Kept at Sev 3.",
+      "title": "Underrated: Veeam/backup exploitation (Red Team Sev 4)",
+      "verdict": "carried"
+    },
+    {
+      "note": "NWS expects little to no accumulation.",
+      "title": "Overrated: Christmas Eve snow",
+      "verdict": "adopted"
+    },
+    {
+      "note": "NWS favors Illinois; later SPC issuances not retrieved. Kept at Sev 3 with Low likelihood; downgrade if no watch by noon.",
+      "title": "Overrated: severe storms at St. Louis",
+      "verdict": "carried"
+    },
+    {
+      "note": "Thu night to Fri, undetected through Christmas; mitigation folded into item 1.",
+      "title": "LPHC: burst pipe in an empty research building or archive",
+      "verdict": "carried"
+    }
+  ],
+  "lanes_quiet": [
+    2,
+    5,
+    6
+  ],
+  "lookahead": [
+    {
+      "date": "2026-12-23",
+      "dow": "Wed",
+      "loads": "Pre-holiday travel; Wild Lights; The Pageant; Gatsby at the Fox",
+      "stacked": false,
+      "wx": "Storms 10a-4p, 30F drop, gusts to 35 mph, snow showers tonight"
+    },
+    {
+      "date": "2026-12-24",
+      "dow": "Thu",
+      "loads": "University closed; freeze risk in empty buildings",
+      "stacked": false,
+      "wx": "Low-mid 30s, NW gusts to 30 mph, wind chill single digits to teens"
+    },
+    {
+      "date": "2026-12-25",
+      "dow": "Fri",
+      "loads": "University closed",
+      "stacked": false,
+      "wx": "Upper 40s, dry"
+    },
+    {
+      "date": "2026-12-26",
+      "dow": "Sat",
+      "loads": "Peak return travel; Wild Lights; The Pageant; Garden Glow",
+      "stacked": true,
+      "wx": "40s-50s; possible rain/snow mix at night"
+    },
+    {
+      "date": "2026-12-27",
+      "dow": "Sun",
+      "loads": "Blues home game 4 PM; Powell Hall 3 PM; Wild Lights; return travel",
+      "stacked": true,
+      "wx": "40s; early mix, then drying"
+    },
+    {
+      "date": "2026-12-28",
+      "dow": "Mon",
+      "loads": "Wild Lights; Garden Glow",
+      "stacked": false,
+      "wx": "About 40s/20s, dry"
+    },
+    {
+      "date": "2026-12-29",
+      "dow": "Tue",
+      "loads": "Wild Lights; Garden Glow",
+      "stacked": false,
+      "wx": "About 40s/20s, dry"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "active",
+      "summary": "Arctic front today: about a 30F drop, gusts near 30 kt, wind chills in single digits to teens Thu, isolated storms 10 AM-4 PM. No NWS products in effect. Little to no snow. No M3.0+ quakes."
+    },
+    {
+      "name": "Life-safety threats",
+      "pir": 2,
+      "status": "quiet",
+      "summary": "No Ring 1 violent incident, no threat naming WashU, no demonstration over 100. Academy-neighborhood shooting Dec 21 just outside Ring 1."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "watch",
+      "summary": "H1N1 flu is surging (Missouri about 4x last year, Region 7 rising). Missouri measles outbreak, rural, no college link. No diversion found."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "watch",
+      "summary": "Holiday exploit risk; Orlando Health cyber event. No outage at a WashU asset. Blue Line truncated through Dec 27. South-city main breaks only."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "quiet",
+      "summary": "Low load; no event over 5,000 in Ring 1. Closure Dec 24-25. Sat-Sun mildly stacked with return travel, the Blues home game Sun 4 PM and Wild Lights."
+    },
+    {
+      "name": "Policy, legal, funding",
+      "pir": 6,
+      "status": "quiet",
+      "summary": "CR through Mar 19, 2027. No Missouri FEMA changes. UAE advisory renewed at Level 3. Track Missouri SB 541 before the session opens."
+    }
+  ],
+  "posture": "Elevated",
+  "published_at": "2026-12-23T11:58:07Z",
+  "run_note": "All 7 lanes reported; charter read OK. Elevated for the Arctic front through Thu midday. Severity 4 Red Team items re-verified. Several live status pages (NWS alerts API, SPC 06Z/13Z, AQI, police pages, Ameren/Spire maps) were unreachable.",
+  "title": "WashU EM Daily Intelligence Briefing, December 23, 2026",
+  "today_items": [
+    {
+      "action": "Before noon, run a freeze-protection sweep: HVAC setpoints, perimeter rooms, sprinkler risers, and leak alarms routed to on-call. Pre-treat walkways tonight.",
+      "confidence": "High",
+      "likelihood": "High",
+      "owner": "Facilities/FPM, EHS, Libraries",
+      "pir": 1,
+      "rank": 1,
+      "severity": 3,
+      "source": "https://tgftp.ncep.noaa.gov/data/forecasts/discussion/st_louis.txt",
+      "title": "Arctic front and refreeze hit holiday-empty buildings",
+      "ttd": "Today"
+    },
+    {
+      "action": "Have the 6200 Forsyth contractor confirm crane wind limits. Watch for an SPC watch after 9 AM. Send lightning and shelter messaging to staff on site.",
+      "confidence": "Medium",
+      "likelihood": "Low",
+      "owner": "EM, Construction PM, WUPD",
+      "pir": 1,
+      "rank": 2,
+      "severity": 3,
+      "source": "https://www.firstalert4.com/2026/12/23/isolated-severe-storm-risk-evening-spotty-snow-flurries/",
+      "title": "Isolated strong storms 10 AM-4 PM, then 25-35 mph gusts",
+      "ttd": "Today"
+    },
+    {
+      "action": "Confirm patch status for the email gateway, IIS, VPN/firewall and backups. Confirm on-call coverage and ask vendors whether they run VSPC.",
+      "confidence": "High",
+      "likelihood": "Medium",
+      "owner": "WashU IT Security/CISO, BJC IS liaison",
+      "pir": 4,
+      "rank": 3,
+      "severity": 3,
+      "source": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/436ab52",
+      "title": "Actively exploited flaws (Cisco ESA, IIS/HTTP.sys, Veeam VSPC, 22 new KEVs) before holiday staffing",
+      "ttd": "Today"
+    },
+    {
+      "action": "Confirm the on-call roster, building-check rounds and access control at vacant buildings.",
+      "confidence": "High",
+      "likelihood": "Occurring",
+      "owner": "EM, Facilities, WUPD",
+      "pir": 5,
+      "rank": 4,
+      "severity": 2,
+      "source": "https://admissions.washu.edu/university-holidays/",
+      "title": "University holiday closure Dec 24-25 (and Dec 31)",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "Arctic front hits holiday-empty buildings: run a freeze-protection sweep before noon (HVAC setpoints, sprinkler risers, leak alarms to on-call; West Campus archives, Medical Campus research) and pre-treat walkways tonight.",
+  "unreachable": [
+    "api.weather.gov alerts",
+    "SPC Day 1 06Z/13Z",
+    "NWS point forecast (stale cache)",
+    "AirNow AQI",
+    "River stages/WPC",
+    "SLMPD, Clayton, University City, County PD pages",
+    "WashU Alert archive",
+    "KSDK/FOX2 article pages",
+    "Ameren/Spire outage maps",
+    "Lambert status",
+    "Workday/Canvas/Everbridge status",
+    "MoDOT 2026 work zones",
+    "BJC diversion status",
+    "DHSS flu dashboard",
+    "SEMA/Federal Register",
+    "Post-Dispatch (paywall)"
+  ]
+}
