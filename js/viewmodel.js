@@ -675,6 +675,10 @@
         + (closest && closest.location ? "; nearest " + closest.miles + " mi at " + String(closest.location).toLowerCase() : "") + ".");
     } else if (rc && rc.crashReports === 0) {
       opsBits.push("No Highway Patrol crash reports in the St. Louis-area counties over the last 7 days.");
+    } else if (rc && rc.crashReports > 0 && rc.crashesPlaced === 0) {
+      // Saying nothing here would read as "none near campus" when the truth is "not known".
+      opsBits.push(rc.crashReports + " Highway Patrol crash report" + (rc.crashReports === 1 ? "" : "s")
+        + " in the last 7 days could not be placed on the map, so " + (rc.crashReports === 1 ? "its" : "their") + " distance from campus is not known.");
     }
     if (rc && rc.crashNews && rc.crashNews.length) {
       opsBits.push(rc.crashNews.length + " local outlet " + (rc.crashNews.length === 1 ? "story" : "stories")

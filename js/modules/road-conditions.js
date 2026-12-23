@@ -202,6 +202,23 @@
     return PROXY_DEFAULT;
   };
 
+  /* Highway Patrol reports give a written location, not coordinates. The Worker
+     looks up the ones that name a cross street ("X AT Y", "X & Y"); a bare
+     "I-70 east of Natural Bridge" is never looked up, because it would land on
+     the middle of the whole highway. So a report can be off the map for two
+     different reasons, and the page says which. */
+  const crashNamesCross = loc => /^.{3,60}?\s*(?:,\s*)?(?:\bAT\b|&|\bAND\b)\s+.{3,60}$/i.test(String(loc || "").trim());
+  const crashPlaced = c => typeof c.lat === "number" && typeof c.lon === "number";
+  /* The Patrol writes "INTERSTATE 170", "MISSOURI 100" and "US-67"; the corridor
+     patterns were written for MoDOT's "IS 170", "MO 100" and "US 67". */
+  const crashRouteText = loc => String(loc || "")
+    .replace(/\bINTERSTATE[\s-]+(?=\d)/gi, "IS ")
+    .replace(/\bI-\s?(?=\d)/gi, "IS ")
+    .replace(/\b(?:MISSOURI|MO)[\s-]+(?=\d)/gi, "MO ")
+    .replace(/\bU\.?S\.?(?:\s+HIGHWAY)?[\s-]+(?=\d)/gi, "US ");
+  // The corridor tiles cover the roads campus depends on, all in the City or County.
+  const crashInCityOrCounty = c => /^ST\.? LOUIS( CITY)?$/i.test(String(c.county || "").trim());
+
   const CRASH_SEVERITY = {
     "FATAL":     { color: "#ec3013", label: "Fatal",    rank: 4 },
     "SERIOUS":   { color: "#e0700b", label: "Serious",  rank: 3 },
@@ -731,15 +748,31 @@
         });
         this.crashes = crashes;
         const near = crashes.filter(c => c.miles != null && c.miles <= 5);
+        const placed = crashes.filter(c => c.miles != null);
+        const unplaced = crashes.length - placed.length;
+        const named = crashes.filter(c => c.miles == null && crashNamesCross(c.location)).length;
+        const plural = (n, one, many) => n + " " + (n === 1 ? one : many);
+        /* "0 within 5 mi of campus" used to be printed even when no report had
+           been placed, which read as all clear when the distance was simply
+           unknown. The count is now given only for the reports it covers. */
+        const where = !placed.length
+          ? '<b style="color:' + DEEPRED + ';">None could be placed on the map, so their distance from campus is not known.</b> '
+            + (named
+                ? named + " of them name" + (named === 1 ? "s" : "") + " a cross street and still " + (named === 1 ? "was" : "were") + " not placed, so the address lookup may be failing. "
+                : "None names a cross street, which the lookup needs. ")
+          : unplaced
+          ? near.length + " of the " + placed.length + " placed on the map " + (near.length === 1 ? "is" : "are") + " within 5 mi of campus. "
+            + '<b style="color:' + DEEPRED + ';">' + plural(unplaced, "report", "reports") + " could not be placed; " + (unplaced === 1 ? "its" : "their") + " distance is not known.</b> "
+          : near.length + " within 5 mi of campus. ";
         note.innerHTML = crashes.length
-          ? crashes.length + " MSHP crash report" + (crashes.length === 1 ? "" : "s") + " in Troop C over 7 days · "
-            + data.fatalCount + " fatal · " + near.length + " within 5 mi of campus. "
+          ? plural(crashes.length, "MSHP crash report", "MSHP crash reports") + " in Troop C over 7 days · " + data.fatalCount + " fatal. " + where
             + '<span style="color:' + MUTED + ';">Highway Patrol crashes only. City and county police crashes are not included. Map points are placed from the written location and are approximate.</span>'
           : "No MSHP crash reports in the St. Louis area in the last 7 days.";
         this.renderCrashList(crashes);
         this.plotCrashes(crashes);
         this.publishRoads({
           crashReports: crashes.length,
+          crashesPlaced: placed.length,
           crashFatalities: data.fatalCount,
           crashesWithin5Miles: near.map(c => ({ location: c.location, county: c.county, at: c.at, severity: c.worstInjury, miles: c.miles })),
           crashSource: "MSHP online crash reports, rolling 7 days, via the dashboard Worker"
@@ -783,7 +816,7 @@
       box.innerHTML = crashes.slice(0, 25).map((c, i) => {
         const sev = CRASH_SEVERITY[c.worstInjury] || CRASH_SEVERITY["NO INJURY"];
         const when = c.at ? fmtEpoch(Date.parse(c.at)) : (c.date + " " + c.time);
-        const dist = c.miles != null ? c.miles + " mi" : "not on map";
+        const dist = c.miles != null ? c.miles + " mi" : crashNamesCross(c.location) ? "not placed" : "no cross street named";
         return '<div data-crash-idx="' + i + '" title="Open crash details" style="display:grid;grid-template-columns:auto 1fr auto;gap:9px;align-items:baseline;padding:9px 0;border-bottom:1px solid ' + HAIR + ';cursor:pointer;">'
           + '<span style="width:9px;height:9px;border-radius:50%;background:' + sev.color + ';"></span>'
           + '<span style="min-width:0;">'
@@ -793,7 +826,7 @@
           + ' · <span style="color:' + DEEPRED + ';font-weight:700;">Report ' + esc(c.report) + "</span></span></span>"
           + (c.lat
               ? '<button data-crash-lat="' + c.lat + '" data-crash-lng="' + c.lon + '" title="Show on map" style="font-family:Archivo,system-ui,sans-serif;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;padding:4px 7px;border:2px solid ' + RULE + ';background:transparent;color:' + (c.miles <= 5 ? DEEPRED : MUTED) + ';cursor:pointer;white-space:nowrap;font-variant-numeric:tabular-nums;">' + dist + "</button>"
-              : '<span style="font-size:10px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:' + MUTED + ';white-space:nowrap;">' + dist + "</span>")
+              : '<span title="Not on the map. Its distance from campus is not known." style="font-size:10px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:' + MUTED + ';white-space:nowrap;">' + dist + "</span>")
           + "</div>";
       }).join("");
     }
@@ -829,7 +862,8 @@
         + row("When", c.at ? fmtEpoch(Date.parse(c.at)) : (c.date + " " + c.time))
         + row("People involved", c.involved)
         + row("Injured", c.injured)
-        + (c.miles != null ? row("From Brookings Hall", c.miles + " mi") : "")
+        + row("From Brookings Hall", c.miles != null ? c.miles + " mi (approximate)"
+            : "Not known. " + (crashNamesCross(c.location) ? "The address lookup did not place this location." : "The report names no cross street, so it was not looked up."))
         + row("Troop", c.troop || "C")
         + '<div style="font-size:11px;color:' + MUTED + ';margin-top:12px;line-height:1.5;">Preliminary and unofficial. Source: Missouri State Highway Patrol. Names and ages are left out on purpose. '
         + "</div>"
@@ -981,7 +1015,7 @@
       const impacted = buckets.filter(b => b.items.length).length;
       const recentCrashes = (this.crashes || []).filter(c => c.at && Date.now() - Date.parse(c.at) < 86400000);
       buckets.forEach(b => {
-        b.crashes = recentCrashes.filter(c => b.c.re.test(String(c.location || "").replace(/\bI-/gi, "IS ")));
+        b.crashes = recentCrashes.filter(c => crashInCityOrCounty(c) && b.c.re.test(crashRouteText(c.location)));
       });
       this.q("[data-corridor-note]").textContent = impacted
         ? impacted + " of " + CORRIDORS.length + " corridors have events · " + radiusMi + " mi scan"
