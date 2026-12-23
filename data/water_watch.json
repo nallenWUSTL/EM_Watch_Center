@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "1:45 PM CT 12/23 check. Missouri American Water's active list (opened about 1:35 PM) shows no new alerts in the St. Louis area and no boil advisories; Wellston and an unnamed St. Louis County leak repair are off the list and moved to monitoring. City Water Division outage page (updated 11:30 AM) still lists six south and north City outages: Kossuth, Morganford, Hartford, Hampton, Alaska Ave and Eichelberger; four are past their estimated restoration times. Union Blvd and South Kingshighway remain off the list, restoration not confirmed. No new news, campus or social reports. Unreachable: several FOX 2 and KSDK news pages, Illinois American Water alerts (only a 12/22 copy), MSD, Kirkwood Water, Missouri DNR boil orders.",
+    "note": "2:35 PM CT 12/23 check. No new water utility incidents and no changes to tracked ones. City Water Division outage page (updated 11:30 AM) still lists the same six south and north City outages: Kossuth, Morganford, two on Hampton and Hartford, and two on Alaska and Eichelberger; four are past their estimated restoration times. Missouri American Water's alert list (12:51 PM copy) shows only alerts already tracked and no boil advisories. A River Des Peres and Chippewa main break headline on the City Water Division homepage is undated and not on the outage list, so it is not tracked. Illinois American Water posted a boil order cancellation for Belleville that does not say which order it cancels; the Belleville boil order stays as recorded until confirmed. WashU Alert shows no active alerts. Unreachable: KSDK and FOX 2 news pages, social media posts, MSD, Kirkwood Water, Missouri DNR boil orders, BJC and WashU Medicine facilities notices.",
     "open_count": 568,
-    "run_at": "2026-12-23T19:45:00Z",
-    "top_incident": "No water problems near any WashU campus and no boil orders in St. Louis City or County. The cold-snap wave of Missouri American Water main breaks in St. Louis County (Ballwin, St. Ann, Bridgeton, Hazelwood, Ellisville and others) continues, none near WashU."
+    "run_at": "2026-12-23T20:35:00Z",
+    "top_incident": "No water problems near any WashU campus and no boil orders in St. Louis City or County. The cold-snap wave of Missouri American Water main breaks in St. Louis County continues, none near WashU."
   },
   "incidents": [
     {
