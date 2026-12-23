@@ -1,9 +1,9 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "7:45 AM CT 12/23 four-lane run. No new incidents; no confirmed updates. Sources again reached only stored copies (stlwater.com/outages 11:30 AM 12/22; MAW list 18:33 UTC 12/22), so overnight is not covered. N Hanley Rd Clayton 20-inch main break lead (FOX 2, undated) assessed as likely archival: no MAW alert, and a matching KSDK Hanley/Bonhomme story aligns with a Dec 27, 2022 Spectrum report; not recorded. Union Blvd (Kingsbury-Pershing) no longer on the stale City list; restoration not confirmed, left as monitoring. MAW ID probe 149596-149626: only out-of-state and Lawson MO items; 149606+ mostly not yet issued. Not reached: live City/MAW pages, MO DNR table, KFVS list, BJC, Cortex, Forest Park, MoDOT, Nextdoor. Code Blue cold 12/23-24 raises main-break risk. No boil_order backfill needed.",
+    "note": "8:45 AM CT 12/23 four-lane run. No new incidents; no confirmed updates. stlwater.com/outages still the stored copy from 11:30 AM 12/22; MAW alert list newest items 12/22 (likely stale). MAW ID probe failed (detail pages render by JavaScript; empty shells). stlwater.com/?p=9725 'boil advisory in effect' page is a leftover from the Aug 17 advisory, lifted 8/18; disregarded. Medical Campus Facilities news shows the 12/12 Taylor & Scott main break repaired 12/13 (closed, not recorded). FOX 2 overnight County road-closure main-break story could not be opened; likely the 12/16 McKnight Rd break (repaired). Social lane returned no direct posts. Code Blue: sharp freeze tonight (low ~24F) raises main-break risk 12/23-24. No boil_order backfill needed.",
     "open_count": 709,
-    "run_at": "2026-12-23T13:45:00Z",
+    "run_at": "2026-12-23T14:45:00Z",
     "top_incident": "No new incidents, no Ring 1 incidents and no boil orders in St. Louis City/County. City outage list (stored copy, 11:30 AM 12/22) still shows Hampton/Juniata, Hartford/Hampton-59th and Alaska/Eichelberger outages in south City (Ring 2), all past ETR; restoration unconfirmed."
   },
   "incidents": [
