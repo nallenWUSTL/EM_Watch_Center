@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:45 PM CT 12/22 four-lane run. Nothing new in St. Louis City/County or Metro East. Updated: Alaska/Eichelberger still listed, overdue; MAW Normandy 149473 expired, moved to monitoring. City work-order list also shows older Ring 2 items (Carter & Red Bud, Meramec & Chippewa main repairs; Pitzman & N Broadway, S 2nd & Lynch hydrants) without outages, not added. ID probe: 149604, 149606, 149608, 149610, 149612, 149615, 149620, 149625 blank; odd IDs 149605-149624 not reached (proxy block); next run re-probe from 149604. MAW and ILAW alert list copies stale (~12:33/2:34 PM CT). ILAW Alton boil order 149547 still active (Ring 3). WashU emergency site: no alerts. U City 'LOCAL on Delmar water tap installation' notice still undated/unconfirmed. Not reached: MO DNR boil table (did not load), Kirkwood, BJC/Cortex/Clayton/MoDOT pages; no Dec 21-22 social posts found. Code Blue Level 4 from 12/23 raises overnight break risk. No boil_order backfill needed.",
+    "note": "9:45 PM CT 12/22 four-lane run. Nothing new in St. Louis City/County or Metro East. Updated: Hampton/Hartford still active; Alaska/Eichelberger still listed, overdue. Morganford, Magnolia, Gravois, S Kingshighway, Union Blvd remain off the list (monitoring). ID probe: 149596-149603 all out of region (CA, IN, VA, NJ); 149604-149608, 149610 blank; 149609, 149611+ not reached (proxy 403); next run re-probe from 149604. MAW alert list copy stale (~12:33 PM CT). ILAW Alton 149547 boil order still not lifted (Ring 3). KFVS: Millstone Water District (Eddyville IL) lift 12/22, not tracked, Ring 3. Undated AOL/KSDK piece on a MAW Bridgeton/Maryland Heights/Earth City boil advisory judged older, not on MAW list. WashU emergency site: no alerts. Not reached: MSD, Kirkwood, MO DNR, BJC/Cortex/Loop/MoDOT, Reddit (blocked); no Dec 21-22 social posts found. Code Blue from 12/23 raises overnight break risk. No boil_order backfill needed.",
     "open_count": 708,
-    "run_at": "2026-12-23T02:45:00Z",
-    "top_incident": "No new Ring 1 incidents and no boil orders in St. Louis City/County. City outage list (8:30 PM) down to 4: Hampton/Hartford (ETR ~11:20 PM) and Alaska/Eichelberger (~18.5 hr overdue), all Ring 2."
+    "run_at": "2026-12-23T03:45:00Z",
+    "top_incident": "No new Ring 1 incidents and no boil orders in St. Louis City/County. City outage list (9:30 PM) still 4: Hampton/Hartford (ETR ~11:20 PM) and Alaska/Eichelberger (~19.5 hr overdue), all Ring 2."
   },
   "incidents": [
     {
@@ -13758,12 +13758,12 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 8:45 PM CT 12/22 (Lanes 1, 3, 4; stlwater outages.php updated 8:30 PM, 4 active outages): both segments still listed (Alaska Eichelberger-Walsh; Eichelberger Alabama-Idaho, out 1:58 PM 12/21); ~2 AM 12/22 ETRs now ~18.5 hr overdue, outage ~31 hr old, no new ETR. Possibly stale listing or delayed repair; not confirmed. No boil advisory (stlwater advisories empty). South City, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 9:45 PM CT 12/22 (Lanes 1, 3; stlwater outages.php updated 9:30 PM): both segments still listed (Alaska Eichelberger-Walsh; Eichelberger Alabama-Idaho, out ~2 PM 12/21); ~2 AM 12/22 ETRs now ~19.5 hr overdue, outage ~32 hr old, no new ETR. Possibly stale listing or delayed repair; not confirmed. No boil advisory. South City, Ring 2; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "High",
       "first_seen": "2026-12-21T21:45:00Z",
       "id": "stlwater-stlouiscity-alaska-eichelberger-20261221",
-      "last_updated": "2026-12-23T02:45:00Z",
+      "last_updated": "2026-12-23T03:45:00Z",
       "location": "Alaska Ave between Eichelberger St and Walsh St; Eichelberger St between Alabama Ave and Idaho Ave, south St. Louis City (Dutchtown / Holly Hills area)",
       "ring": 2,
       "single_source": true,
@@ -14546,12 +14546,12 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 11:45 AM CT 12/22 (Lanes 1, 2 and 3, stlwater outages page updated 11:30 AM): the 9:21 AM main repair work order now has active service outages on Hampton between Arsenal and Juniata (out 11:17 AM) and Hartford between Hampton and 59th (out 11:22 AM), restoration estimated ~11:17-11:22 PM tonight; treated as one repair. No boil advisory. ~2.5-4 mi S/SE of Danforth, South Campus and the Medical Campus; not a Ring 1 corridor; separate from WashU-serving mains. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 9:45 PM CT 12/22 (Lanes 1, 3; stlwater outages.php updated 9:30 PM, 4 active outages): Hampton (Arsenal-Juniata, out 11:17 AM) and Hartford (Hampton-59th, out 11:22 AM) still listed, ETRs ~11:17-11:22 PM tonight unchanged. No boil advisory. ~2.5-4 mi S/SE of Danforth, South Campus and Medical Campus; not a Ring 1 corridor; separate from WashU-serving mains. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "High",
       "first_seen": "2026-12-22T16:45:00Z",
       "id": "stlwater-stlouiscity-hampton-juniata-20261222",
-      "last_updated": "2026-12-22T17:45:00Z",
+      "last_updated": "2026-12-23T03:45:00Z",
       "location": "Hampton Ave between Arsenal St and Juniata St; Hartford St between Hampton Ave and 59th St, south St. Louis City (Southampton / Lindenwood Park area)",
       "ring": 2,
       "single_source": false,
