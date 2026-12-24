@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "10:40 PM CT 12/23 check. The City Water Division outage page (updated 10:30 PM) lists only two outages: Queens Ave between W Florissant Ave and Thekla Ave (estimated restoration 4:33 AM) and Kossuth Ave between Pleasant St and Grove St, which is now past its 9:50 PM estimated restoration and still shown as active. All other City outages tracked earlier remain off the list. No City or Missouri American Water boil advisories are posted, and Illinois American Water has lifted the Alton boil order. Missouri American Water's alert list was read only as a midday copy and showed no new St. Louis County alerts beyond those already tracked. WashU's emergency page, Medical Campus facilities notices, local news and social media had no new water stories. The City is under a Code Blue cold alert through Dec 24, which raises the chance of overnight main breaks. Unreachable: Missouri American Water live alert list, Missouri DNR boil order report, Metropolitan St. Louis Sewer District, Kirkwood Water, FOX 2 news page on a County main break.",
+    "note": "11:40 PM CT 12/23 check. No new or changed water utility incidents were found in St. Louis City, St. Louis County or the bordering counties. The only copies of the City Water Division outage page and Missouri American Water alert list reachable this run were from about midday, older than the 10:40 PM check, so earlier findings stand: Queens Ave and Kossuth Ave outages in north St. Louis City, and the St. Louis County main breaks already tracked. No boil advisories are posted by the City or Missouri American Water. WashU's emergency page, University City news, MoDOT work zones, local news and social media showed no new water stories near a campus. The City's Code Blue cold alert runs through Dec 24, which raises the chance of overnight main breaks. Unreachable: live City Water Division outage page, Missouri American Water live alert list, Illinois American Water alert list, Metropolitan St. Louis Sewer District, Kirkwood Water, Missouri DNR boil order report, current Medical Campus facilities notices.",
     "open_count": 565,
-    "run_at": "2026-12-24T04:40:00Z",
-    "top_incident": "No water problems near any WashU campus and no boil orders in St. Louis City or County. Two small City outages remain in north St. Louis City, on Queens Ave and Kossuth Ave, both far from any campus."
+    "run_at": "2026-12-24T05:40:00Z",
+    "top_incident": "No water problems near any WashU campus and no boil orders in St. Louis City or County. The only open City outage is a small one on Kossuth Ave in north St. Louis City, far from any campus."
   },
   "incidents": [
     {
