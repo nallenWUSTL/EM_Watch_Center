@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "10:35 AM CT 12/24 check. No new or changed water utility incidents found in St. Louis City and County or the bordering counties since the 9:32 AM check. The City Water Division and Missouri American Water outage lists could again only be read as copies from Dec 23, so no earlier incident was changed or downgraded on that basis; the City outages that copy showed (Hartford and Hampton, Kossuth, Morganford, Eichelberger and Alaska) are already tracked. No boil advisories are posted by the City, Missouri American Water or the WashU emergency page, and Illinois American Water shows no active boil orders in the Metro East. A KSDK story about a boil order in Maplewood, Shrewsbury and Webster Groves surfaced in search but appears to be an old event and could not be opened. Local news and social media turned up nothing current. The City Code Blue cold alert for Dec 24 and 25 keeps the chance of new main breaks elevated. Unreachable: live City Water Division outage list, live Missouri American Water alert list, Missouri American Water advisory map, Missouri DNR boil order report, Metropolitan St. Louis Sewer District, Kirkwood Water, BJC hospital notices, Cortex and Delmar Loop notices, street closure feeds, recent social media posts.",
-    "open_count": 554,
-    "run_at": "2026-12-24T16:40:00Z",
-    "top_incident": "No water problems near any WashU campus and no boil orders in St. Louis City or County. The Missouri American Water main break in Webster Groves, about 4 to 5 miles from South Campus, is still expected to be repaired around 4 PM today."
+    "note": "11:35 AM CT 12/24 check. One new item: a City Water Division main repair at 59th St and Arsenal St, opened 9:53 AM, next to the Hampton Ave and Hartford St repair already tracked; the City outage page (updated 11:30 AM) shows no active water main outages and no boil advisory. The Missouri American Water main break repair in Webster Groves is still expected to finish around 4 PM today. Illinois American Water shows the Alton boil orders lifted and none active in the Metro East. No boil advisories are posted by the City, Missouri American Water or the WashU emergency page, and local news and social media turned up nothing current. The Missouri American Water alert list could only be read as a copy from Dec 23, so no earlier incident was changed or downgraded on that basis. Unreachable: live Missouri American Water alert list, City of St. Louis water outages list on the city website, Missouri DNR boil order report, Metropolitan St. Louis Sewer District, Kirkwood Water, BJC hospital notices, Cortex and Delmar Loop notices, street closure feeds, recent social media posts.",
+    "open_count": 555,
+    "run_at": "2026-12-24T17:35:00Z",
+    "top_incident": "No water problems near any WashU campus and no boil orders in St. Louis City or County. The City Water Division opened a main repair at 59th St and Arsenal St in south City this morning, about 2 miles from South Campus, with no outage posted."
   },
   "incidents": [
     {
@@ -13970,6 +13970,27 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division hydrant repair, \"41 Dock\" (location as published)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 11:35 AM CT 12/24 (Lanes 1-4, all from the same City outages page updated 11:30 AM): main repair work order opened 9:53 AM 12/24 at 59th St and Arsenal St. The page lists no active water main outages and no boil advisory, and gives no restoration estimate. Sits next to the tracked Hampton Ave / Hartford St repair (Hartford runs from Hampton to 59th), so it may be follow-on work on the same main. About 2 mi from South Campus and the Danforth Campus; not on a campus corridor. Cold weather (City Code Blue Dec 24-25) raises the chance of more breaks. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-24T17:35:00Z",
+      "id": "stlwater-stlouiscity-59th-arsenal-20261224",
+      "last_updated": "2026-12-24T17:35:00Z",
+      "location": "59th St at Arsenal St, south St. Louis City (Lindenwood Park / Clifton Heights area)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages/"
+      ],
+      "status": "open",
+      "title": "City Water Division main repair work order, 59th St & Arsenal St (south City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
