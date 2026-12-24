@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "8:45 PM CT 12/23 check. No new or changed water utility incidents near WashU. The City Water Division outage page still shows its 11:30 AM update: Kossuth Ave and Morganford Rd (Potomac to Fairview) outages had estimated restoration this evening, and the Hampton Ave, Hartford St, Alaska Ave and Eichelberger St outages are past their estimated restoration but still listed, all elsewhere in St. Louis City and none near a campus. No City boil advisories are posted. Missouri American Water's alert list shows only alerts already being tracked (Ellisville, Hazelwood, Bridgeton, St. Ann, Ballwin and unnamed County locations) and no boil advisories. WashU's emergency page shows no water alerts, local news had no new water stories in the last day, and no social media reports of new water problems were found. Utility pages could only be read as copies several hours old, so the last two hours are not confirmed. Unreachable: Missouri DNR boil order report, FOX 2 news page on a County main break, KSDK news page on a south City main break, Metropolitan St. Louis Sewer District, Kirkwood Water.",
-    "open_count": 567,
-    "run_at": "2026-12-24T02:45:00Z",
-    "top_incident": "No water problems near any WashU campus and no boil orders in St. Louis City or County. All current outages are elsewhere in St. Louis City and County."
+    "note": "9:40 PM CT 12/23 check. The City Water Division outage page (updated 9:30 PM) shows a new outage on Queens Ave between W Florissant Ave and Thekla Ave in north St. Louis City, out since 8:33 PM with estimated restoration 4:33 AM, plus the Kossuth Ave outage still listed; the Alaska Ave, Eichelberger St, Hampton Ave, Hartford St and Morganford Rd outages are no longer listed and are now being monitored. No City boil advisories are posted. Missouri American Water's alert list, read only as a midday copy, showed no new St. Louis County alerts beyond those already tracked and no boil advisories. WashU's emergency page and Medical Campus facilities notices show no water alerts, and local news and social media had no new water stories. Unreachable: Missouri American Water live alert list, Illinois American Water alert list, Missouri DNR boil order report, FOX 2 news page on a County main break, Metropolitan St. Louis Sewer District, Kirkwood Water.",
+    "open_count": 565,
+    "run_at": "2026-12-24T03:40:00Z",
+    "top_incident": "No water problems near any WashU campus and no boil orders in St. Louis City or County. The one new outage, on Queens Ave in north St. Louis City, is far from any campus."
   },
   "incidents": [
     {
@@ -13986,12 +13986,12 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 3:45 AM CT 12/23 (Lanes 1, 3; stlwater outages.php updated 3:30 AM): both segments still listed (Alaska Eichelberger-Walsh, out 2:00 PM 12/21; Eichelberger Alabama-Idaho, out 1:58 PM 12/21); ETRs now ~25.5 hr overdue, outage ~37.5 hr old, no new ETR. Possibly stale listing or delayed repair; not confirmed. No boil advisory. South City, Ring 2, ~4+ mi S of Medical Campus; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 9:40 PM CT 12/23 (Lane 1; supervisor confirmed live stlwater outages page updated 9:30 PM): neither the Alaska Ave nor the Eichelberger St outage is listed any more, and neither appears among recent work orders. Consistent with restoration, but no completion notice, so moved to monitoring, not resolved. No boil advisory. South City, no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "High",
       "first_seen": "2026-12-21T21:45:00Z",
       "id": "stlwater-stlouiscity-alaska-eichelberger-20261221",
-      "last_updated": "2026-12-23T09:45:00Z",
+      "last_updated": "2026-12-24T03:40:00Z",
       "location": "Alaska Ave between Eichelberger St and Walsh St; Eichelberger St between Alabama Ave and Idaho Ave, south St. Louis City (Dutchtown / Holly Hills area)",
       "ring": 2,
       "single_source": true,
@@ -13999,7 +13999,7 @@
         "https://www.stlwater.com/outages.php",
         "https://www.stlwater.com/outages/"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division water service outages, Alaska Ave (Eichelberger-Walsh) and Eichelberger St (Alabama-Idaho), south St. Louis City",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -14772,12 +14772,12 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 3:45 AM CT 12/23 (Lanes 1, 3; stlwater outages.php updated 3:30 AM): Hampton (Arsenal-Juniata, out 11:17 AM 12/22) and Hartford (Hampton-59th, out 11:22 AM 12/22) still listed, ~4.5 hr past their ETRs, no new ETR. No boil advisory (Current Advisories empty). City Code Blue Level 4 12/23-24: extreme cold raises new-break risk. South City, ~2-2.5 mi SSE of Danforth/South Campus; not a Ring 1 corridor. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 9:40 PM CT 12/23 (Lanes 1-4; supervisor confirmed live stlwater outages page updated 9:30 PM): the Hampton Ave and Hartford St service outages are no longer listed; the Hampton Ave & Juniata St main repair work order (opened 9:21 AM 12/22) is still on the recent work-order list with no status. Service likely restored, repair possibly still open; no completion notice, so monitoring, not resolved. No boil advisory. South City, about 2-2.5 mi from Danforth and South Campus; not a campus corridor. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "High",
       "first_seen": "2026-12-22T16:45:00Z",
       "id": "stlwater-stlouiscity-hampton-juniata-20261222",
-      "last_updated": "2026-12-23T09:45:00Z",
+      "last_updated": "2026-12-24T03:40:00Z",
       "location": "Hampton Ave between Arsenal St and Juniata St; Hartford St between Hampton Ave and 59th St, south St. Louis City (Southampton / Lindenwood Park area)",
       "ring": 2,
       "single_source": false,
@@ -14785,7 +14785,7 @@
         "https://www.stlwater.com/outages.php",
         "https://www.stlwater.com/outages/"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division main repair and water service outages, Hampton Ave (Arsenal–Juniata) and Hartford St (Hampton–59th), south City",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -15058,12 +15058,12 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 10:45 AM CT 12/23 (Lane 1 only; stlwater outages page updated 10:30 AM): service out since 9:50 AM 12/23, ETR ~9:50 PM 12/23; crews working; no boil advisory. ~3.5-4 mi NE of Medical Campus; not a Ring 1 corridor; separate from mains serving WashU. Impact none. Resolve when dropped from the outage list. Owner: Emergency Management (track only).",
+      "assessment": "Updated 9:40 PM CT 12/23 (Lane 1; supervisor confirmed live stlwater outages page updated 9:30 PM): still listed as an active outage, out since 9:50 AM 12/23, estimated restoration 9:50 PM 12/23 (not yet past at the page update). No boil advisory. About 3.5-4 mi NE of Medical Campus; impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-23T16:45:00Z",
       "id": "stlwater-stlouiscity-kossuth-pleasant-20261223",
-      "last_updated": "2026-12-23T16:45:00Z",
+      "last_updated": "2026-12-24T03:40:00Z",
       "location": "Kossuth Ave between Pleasant St and Grove St, north St. Louis City (east of Fairground Park, College Hill / Fairground area)",
       "ring": 2,
       "single_source": true,
@@ -15488,19 +15488,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 9:45 AM CT 12/23 (Lane 1 only; live stlwater outages page updated 9:30 AM): out of service from 8:59 AM 12/23, ETR ~8:59 PM 12/23, ahead of tonight's ~24F freeze. Adjoins the tracked Morganford Fyler-Fairview outage (12/22, monitoring) and Morganford & Connecticut valve work, so may be a recurrence on the same corridor. ~3 mi SSW of Medical Campus; not a WashU-serving segment; no Ring 1 corridor. No boil advisory. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 9:40 PM CT 12/23 (Lane 1; supervisor confirmed live stlwater outages page updated 9:30 PM): the Morganford Rd (Potomac-Fairview) outage is no longer listed; only a Morgan Ford Rd valve repair work order from 12/19 remains. Consistent with restoration by its 8:59 PM estimate; no completion notice, so monitoring, not resolved. No boil advisory. About 3 mi SSW of Medical Campus; impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-23T15:45:00Z",
       "id": "stlwater-stlouiscity-morganford-potomac-20261223",
-      "last_updated": "2026-12-23T15:45:00Z",
+      "last_updated": "2026-12-24T03:40:00Z",
       "location": "Morganford Rd between Potomac St and Fairview Ave, south St. Louis City (Tower Grove South / Bevo area)",
       "ring": 2,
       "single_source": true,
       "sources": [
+        "https://www.stlwater.com/outages.php",
         "https://www.stlwater.com/outages/"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division water service outage, Morganford Rd between Potomac St and Fairview Ave (south City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -16155,6 +16156,27 @@
       ],
       "status": "monitoring",
       "title": "City Water fire hydrant repair work order, Prairie Ave & Dr. Martin Luther King Dr (north City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 9:40 PM CT 12/23 (Lane 1; supervisor confirmed on live stlwater outages page updated 9:30 PM): service off since 8:33 PM 12/23, estimated restoration 4:33 AM 12/24; a main repair work order at Queens & Harney was opened 1:02 PM 12/23 and is probably the same job (unconfirmed). No boil advisory listed. North City, about 6-7 mi NE of Danforth and North Campus; not a campus corridor and not a WashU-serving main. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "High",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-24T03:40:00Z",
+      "id": "stlwater-stlouiscity-queens-wflorissant-20261223",
+      "last_updated": "2026-12-24T03:40:00Z",
+      "location": "Queens Ave between W Florissant Ave and Thekla Ave; related main repair work order at Queens Ave & Harney Ave, north St. Louis City (Walnut Park area)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outage and main repair, Queens Ave between W Florissant Ave and Thekla Ave (north City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
