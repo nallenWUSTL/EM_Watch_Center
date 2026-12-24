@@ -1,0 +1,206 @@
+{
+  "bluf": "Normal posture on a closed-campus Christmas Eve. No NWS headlines; cold (low 30s), 30% AM snow, gusts to 30 mph, wind chills in teens, then mild and dry through Dec 30. No Ring 1 violence or WashU-named threat. Main exposures: slick morning surfaces, crane wind at 6200 Forsyth, late-found freeze damage in empty buildings, and a holiday ransomware window. Early H1N1 flu season will load the Medical Campus into January.",
+  "briefing_url": "https://claude.ai/artifact/1W82WcC7LUAoAYzdZ5mKPB",
+  "date": "2026-12-24",
+  "dissents": [
+    {
+      "note": "Raised to Today; severity held at 3 vs Red Team 4. Red Team's Dec 19 deadline not in CISA bulletin.",
+      "title": "Underrated: holiday cyber gap",
+      "verdict": "Partly adopted"
+    },
+    {
+      "note": "Converges with Public Health; top This-week item.",
+      "title": "Underrated: flu surge on thin staff",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "No NWS headline; slick surfaces kept at Sev 2.",
+      "title": "Overrated: Christmas Eve winter storm",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Conditions differ; Monitor. Outage maps not checked.",
+      "title": "Overrated: Ameren Thanksgiving repeat",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Convergent with Weather and Events cross-cues; 4 PM deadline.",
+      "title": "LPHC: freeze damage found late",
+      "verdict": "Adopted as Today action"
+    }
+  ],
+  "lanes_quiet": [
+    2,
+    6
+  ],
+  "lookahead": [
+    {
+      "date": "2026-12-24",
+      "dow": "Thu",
+      "loads": "University holiday; Fox matinee",
+      "stacked": false,
+      "wx": "Low 30s, AM snow 30%, gusts 30"
+    },
+    {
+      "date": "2026-12-25",
+      "dow": "Fri",
+      "loads": "University holiday; Metro Sunday/weekend schedule",
+      "stacked": false,
+      "wx": "Sunny, upper 40s"
+    },
+    {
+      "date": "2026-12-26",
+      "dow": "Sat",
+      "loads": "Forest Park run AM; Pageant 8 PM; Fox x2",
+      "stacked": false,
+      "wx": "Low 50s, PM rain 40%"
+    },
+    {
+      "date": "2026-12-27",
+      "dow": "Sun",
+      "loads": "Blues 4 PM; SLU basketball; Fox x2; Kwanzaa at Art Museum (Ring 1)",
+      "stacked": true,
+      "wx": "Upper 40s, dry"
+    },
+    {
+      "date": "2026-12-28",
+      "dow": "Mon",
+      "loads": "Fox 7:30 PM; post-holiday flu rise begins",
+      "stacked": false,
+      "wx": "Mid 40s, cloudy"
+    },
+    {
+      "date": "2026-12-29",
+      "dow": "Tue",
+      "loads": "History Museum AM; Fox 7:30 PM",
+      "stacked": false,
+      "wx": "Low 40s, dry"
+    },
+    {
+      "date": "2026-12-30",
+      "dow": "Wed",
+      "loads": "TSO x2 Enterprise Center; Wild Lights closing (Ring 1); Fox x2",
+      "stacked": true,
+      "wx": "Low 40s, dry"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "watch",
+      "summary": "No NWS product for St. Louis City/County. Cold, windy Christmas Eve; mild and dry after, 40% rain Sat evening. No regional quakes; AQI good; Tyson fire risk low."
+    },
+    {
+      "name": "Life safety",
+      "pir": 2,
+      "status": "quiet",
+      "summary": "Nothing at threshold. December WUPD log shows property crime only. Wellston bodycam release Dec 22, no protest calls yet."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "watch",
+      "summary": "H1N1 flu about 4x last year in Missouri; COVID wastewater very high statewide; 58 Missouri measles cases, none current in St. Louis. No advisory, college outbreak or diversion."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "watch",
+      "summary": "No CISA emergency directive or confirmed 24h university/hospital ransomware. Taylor Ave main break; Blue Line short-turn through Dec 27; holiday transit schedules."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "quiet",
+      "summary": "Campus closed; no Ring 1 event over 5,000. Wild Lights closing Dec 30 loads Skinker/Forest Park Pkwy. NYE events downtown."
+    },
+    {
+      "name": "Policy and funding",
+      "pir": 6,
+      "status": "quiet",
+      "summary": "CR to Mar 19, 2027; FY27 NSGP/HSGP NOFOs likely slip. MO pre-filed transit-carry bills, no campus carry. UAE Level 3 reissued, unchanged."
+    }
+  ],
+  "posture": "Normal",
+  "published_at": "2026-12-24T11:58:07Z",
+  "run_note": "All 7 lanes reported; charter read. Sev-4 items re-verified (NWS zone forecast stored copy issued 4:58 PM 12/23; CISA KEV bulletin Dec 16). Several live sources unreachable (NWS alerts API, SPC/WPC, river gauges, Ameren/Spire maps, MoDOT, BJC diversion).",
+  "title": "WashU EM Daily Intelligence Briefing, December 24, 2026",
+  "today_items": [
+    {
+      "action": "Treat walkways, stairs and garage ramps before 10 AM; confirm 6200 Forsyth crane weathervaned and site secured.",
+      "confidence": "High",
+      "likelihood": "High",
+      "owner": "Facilities/Grounds; 6200 Forsyth PM",
+      "pir": 1,
+      "rank": 1,
+      "severity": 2,
+      "source": "https://tgftp.ncep.noaa.gov/data/forecasts/zone/mo/moz063.txt",
+      "title": "Cold, wind and slick spots this morning; crane in 30 mph gusts",
+      "ttd": "Now"
+    },
+    {
+      "action": "Confirm repair status, building water service and closure footprint; buses #59/#95 rerouted through Dec 31. Single-source.",
+      "confidence": "Medium",
+      "likelihood": "Occurring",
+      "owner": "Medical Campus Facilities; EM",
+      "pir": 4,
+      "rank": 2,
+      "severity": 2,
+      "source": "https://metrostlouis.org/rider-alerts",
+      "title": "Water main break, Taylor Ave (Clayton to Scott), Medical Campus",
+      "ttd": "Today"
+    },
+    {
+      "action": "Confirm KEV patch status; MFA-fatigue and privileged sign-in watch; test SOC-to-EM on-call path through Jan 4.",
+      "confidence": "Medium",
+      "likelihood": "Medium",
+      "owner": "WashU IT Security (CISO); BJC IS",
+      "pir": 4,
+      "rank": 3,
+      "severity": 3,
+      "source": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/436ab52",
+      "title": "Holiday ransomware window (BYOD campaign, Orlando Health outage, 22 new KEVs)",
+      "ttd": "Today"
+    },
+    {
+      "action": "Visible patrol at Medical Campus/BJC entrances, CWE strip and Delmar Loop venues.",
+      "confidence": "Low",
+      "likelihood": "Medium",
+      "owner": "WUPD; Medical Campus Protective Services",
+      "pir": 2,
+      "rank": 4,
+      "severity": 3,
+      "source": "https://firstalert4.com/2026/12/24/man-shot-while-waiting-rideshare-south-st-louis-police-say",
+      "title": "Christmas Eve and weekend violence pattern (Ring 2)",
+      "ttd": "Today"
+    },
+    {
+      "action": "Walk air handlers, dry sprinkler lines, exterior piping and West Campus below-grade archives before 4 PM; confirm alarms route to a staffed point.",
+      "confidence": "Medium",
+      "likelihood": "Low",
+      "owner": "Facilities Operations; Libraries/Archives; Residential Life",
+      "pir": 1,
+      "rank": 5,
+      "severity": 4,
+      "source": "https://tgftp.ncep.noaa.gov/data/forecasts/zone/mo/moz063.txt",
+      "title": "Freeze damage in unoccupied buildings found late on the Christmas thaw",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "Cold, wind and slick spots this morning: treat walkways and garage ramps before 10 AM and confirm the 6200 Forsyth crane is secured for 30 mph gusts.",
+  "unreachable": [
+    "NWS alerts API and current LSX AFD",
+    "SPC and WPC",
+    "River gauges",
+    "AirNow",
+    "MoDOT work zones",
+    "Ameren and Spire outage maps",
+    "Lambert status",
+    "REN-ISAC and Health-ISAC",
+    "BJC diversion status",
+    "City of St. Louis Health news (stale)",
+    "SLMPD, University City and County PD releases",
+    "Federal Register and grants.gov"
+  ]
+}
