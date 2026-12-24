@@ -1,10 +1,10 @@
 {
   "latest": {
-    "alert_level": "normal",
-    "note": "4:45 PM CT 12/24 check. Nothing new since the 3:45 PM check. Missouri American Water's alert list (copy from about 1:34 PM) shows no new St. Louis area alerts; the Ladue, Warson Woods and Webster Groves repairs and the Dec 23 breaks in Ballwin, Florissant, Ellisville, Hazelwood, St. Ann, Bridgeton and unnamed St. Louis County locations are still listed, with no boil advisories. The Bel Nor and Maryland Heights low-pressure investigations no longer appear. The City Water Division outage list (updated 11:30 AM) shows no active main outages; the newest work orders are 59th St and Arsenal St and Christian Ave and Hall St, and the Kossuth Ave and Alaska Ave jobs are no longer listed. No boil advisories in St. Louis City or County or the Metro East, no WashU emergency alerts, and no water notices from WashU Medical Campus Facilities, University City or the City Water Division news page. The City Code Blue cold alert runs through Dec 25, so more breaks are possible. Unreachable: Missouri American Water water quality alerts page, Missouri DNR boil order report, Metropolitan St. Louis Sewer District, Kirkwood Water, City of Clayton news page, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, street closure feeds, several KSDK stories on main breaks, a University City Nextdoor post.",
-    "open_count": 560,
-    "run_at": "2026-12-24T22:45:00Z",
-    "top_incident": "No water problems near any WashU campus and no boil orders in St. Louis City or County. The closest active jobs are Missouri American Water main break repairs in Ladue and Warson Woods (streets not given), still listed with estimated restoration around 6:30 PM today."
+    "alert_level": "watch",
+    "note": "5:45 PM CT 12/24 check. New: Missouri American Water main break in University City, streets not published, possible low pressure or discolored water near North Campus and the Loop if it is on that side of the city. Missouri American Water's alert list still shows the Ladue, Warson Woods and Webster Groves repairs and the Dec 23 breaks elsewhere in St. Louis County, with no boil advisories. The City Water Division outage list (updated 11:30 AM) shows no active main outages; the 59th St and Arsenal St main repair is still listed and the Christian Ave and Hall St job is a hydrant repair. No WashU emergency alerts and no water notices from WashU Medical Campus Facilities or the City Water Division news page. The City Code Blue cold alert runs through Dec 25, so more breaks are possible overnight. Unreachable: Missouri American Water water quality alerts page, Missouri DNR boil order report, Metropolitan St. Louis Sewer District, Kirkwood Water, Illinois American Water, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, street closure feeds, KMOV, St. Louis Post-Dispatch, several FOX 2 and KSDK stories, Reddit, X, Nextdoor and Facebook.",
+    "open_count": 561,
+    "run_at": "2026-12-24T23:45:00Z",
+    "top_incident": "Missouri American Water is repairing a main break somewhere in University City (streets not given) that started at 2:30 PM, with estimated restoration around 8:30 PM tonight; it may be near North Campus, the Delmar Loop or the Danforth Campus. No boil advisory, and no boil orders in St. Louis City or County."
   },
   "incidents": [
     {
@@ -12248,6 +12248,32 @@
       "title": "Missouri American Water main break emergency repairs, University City (alert 149225; investigation 149224)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
+    },
+    {
+      "affected_assets": [
+        "North Campus",
+        "Delmar Loop properties",
+        "Danforth Campus (University City side)"
+      ],
+      "assessment": "New 5:45 PM CT 12/24 (utility alert only): Missouri American Water emergency main break repairs in University City, started 2:30 PM CT, about 6 hours of work, so estimated restoration around 8:30 PM CT. Customers may see discolored water, low pressure or no water; no boil advisory. Streets not given, so it may be in the part of University City near North Campus, the Delmar Loop properties and the University City side of Danforth. Possible effects if near campus: low pressure or water loss at residence and Loop buildings, fire suppression supply. Recommended: Facilities to watch for low-pressure or discolored-water reports at North Campus and Loop buildings; Emergency Management to confirm the location with Missouri American Water. No news coverage found. Owner: Facilities, Emergency Management.",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-24T23:45:00Z",
+      "id": "maw-universitycity-alert149735-20261224",
+      "last_updated": "2026-12-24T23:45:00Z",
+      "location": "University City, MO (St. Louis County; streets not published on the alert)",
+      "ring": 1,
+      "single_source": true,
+      "sources": [
+        "https://www.amwater.com/moaw/alerts",
+        "https://alertsdetail.awapps.com/alert/149735"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, University City (alert 149735)",
+      "utility": "Missouri American Water",
+      "washu_impact": "possible"
     },
     {
       "affected_assets": [
