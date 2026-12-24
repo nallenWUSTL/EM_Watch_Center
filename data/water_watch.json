@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "9:40 PM CT 12/23 check. The City Water Division outage page (updated 9:30 PM) shows a new outage on Queens Ave between W Florissant Ave and Thekla Ave in north St. Louis City, out since 8:33 PM with estimated restoration 4:33 AM, plus the Kossuth Ave outage still listed; the Alaska Ave, Eichelberger St, Hampton Ave, Hartford St and Morganford Rd outages are no longer listed and are now being monitored. No City boil advisories are posted. Missouri American Water's alert list, read only as a midday copy, showed no new St. Louis County alerts beyond those already tracked and no boil advisories. WashU's emergency page and Medical Campus facilities notices show no water alerts, and local news and social media had no new water stories. Unreachable: Missouri American Water live alert list, Illinois American Water alert list, Missouri DNR boil order report, FOX 2 news page on a County main break, Metropolitan St. Louis Sewer District, Kirkwood Water.",
+    "note": "10:40 PM CT 12/23 check. The City Water Division outage page (updated 10:30 PM) lists only two outages: Queens Ave between W Florissant Ave and Thekla Ave (estimated restoration 4:33 AM) and Kossuth Ave between Pleasant St and Grove St, which is now past its 9:50 PM estimated restoration and still shown as active. All other City outages tracked earlier remain off the list. No City or Missouri American Water boil advisories are posted, and Illinois American Water has lifted the Alton boil order. Missouri American Water's alert list was read only as a midday copy and showed no new St. Louis County alerts beyond those already tracked. WashU's emergency page, Medical Campus facilities notices, local news and social media had no new water stories. The City is under a Code Blue cold alert through Dec 24, which raises the chance of overnight main breaks. Unreachable: Missouri American Water live alert list, Missouri DNR boil order report, Metropolitan St. Louis Sewer District, Kirkwood Water, FOX 2 news page on a County main break.",
     "open_count": 565,
-    "run_at": "2026-12-24T03:40:00Z",
-    "top_incident": "No water problems near any WashU campus and no boil orders in St. Louis City or County. The one new outage, on Queens Ave in north St. Louis City, is far from any campus."
+    "run_at": "2026-12-24T04:40:00Z",
+    "top_incident": "No water problems near any WashU campus and no boil orders in St. Louis City or County. Two small City outages remain in north St. Louis City, on Queens Ave and Kossuth Ave, both far from any campus."
   },
   "incidents": [
     {
@@ -15058,12 +15058,12 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 9:40 PM CT 12/23 (Lane 1; supervisor confirmed live stlwater outages page updated 9:30 PM): still listed as an active outage, out since 9:50 AM 12/23, estimated restoration 9:50 PM 12/23 (not yet past at the page update). No boil advisory. About 3.5-4 mi NE of Medical Campus; impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 10:40 PM CT 12/23: the live City Water Division outage page (updated 10:30 PM) still lists this outage as active, now past its 9:50 PM estimated restoration with no new time given. No boil advisory. About 3.5-4 mi NE of Medical Campus, not on a campus corridor; impact none. Owner: Emergency Management (track only). Previous: out since 9:50 AM 12/23.",
       "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-23T16:45:00Z",
       "id": "stlwater-stlouiscity-kossuth-pleasant-20261223",
-      "last_updated": "2026-12-24T03:40:00Z",
+      "last_updated": "2026-12-24T04:40:00Z",
       "location": "Kossuth Ave between Pleasant St and Grove St, north St. Louis City (east of Fairground Park, College Hill / Fairground area)",
       "ring": 2,
       "single_source": true,
