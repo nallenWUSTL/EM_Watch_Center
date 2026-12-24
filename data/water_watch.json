@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "12:40 PM CT 12/24 check. Nothing new since the 11:35 AM check. The City Water Division outage page (updated 11:30 AM) shows no active water main outages and no boil advisory; its recent repairs at 59th St and Arsenal St, Christian Ave and Hall St, and Queens Ave and Harney Ave are already tracked. The City has a Code Blue cold-weather alert through Dec 25, so more freeze-related breaks are possible. The Missouri American Water main break repair in Webster Groves is still expected to finish around 4 PM today; its live alert list could only be read as a copy from Dec 23, so no earlier incident was changed or downgraded on that basis. Illinois American Water shows no active boil orders in the Metro East. The WashU emergency page shows no alerts, and local news and social media turned up nothing current. Unreachable: live Missouri American Water alert list, live Illinois American Water alert list, KSDK cold snap water main break story, FOX 2 St. Louis County road closure story, Berkeley water main break story, Missouri DNR boil order report, Metropolitan St. Louis Sewer District, Kirkwood Water, BJC hospital notices, Cortex and Delmar Loop notices, street closure feeds, recent social media posts.",
-    "open_count": 555,
-    "run_at": "2026-12-24T18:40:00Z",
-    "top_incident": "No water problems near any WashU campus and no boil orders in St. Louis City or County. The newest City Water Division job is still the main repair at 59th St and Arsenal St in south City, about 2 miles from South Campus, with no outage posted."
+    "note": "1:45 PM CT 12/24 check. Missouri American Water posted new main break repairs in Ladue and Warson Woods (both started 12:30 PM, estimated restoration around 6:30 PM, no boil advisory) and three older Dec 23 breaks in Florissant, Ballwin and an unnamed St. Louis County location. The City Water Division now shows one active outage, on Christian Ave between Hall St and N Broadway in north City, with estimated restoration 12:52 AM Dec 25. The Webster Groves repair is still listed. No boil advisories in St. Louis City or County, none in the Metro East, and no WashU alerts. The City Code Blue cold alert runs through Dec 25, so more breaks are possible. Unreachable: Missouri DNR boil order report, Missouri American Water advisory map, live Illinois American Water alert list, City Water Division news page, Metropolitan St. Louis Sewer District, Kirkwood Water, WashU Facilities notices, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, street closure feeds, several local news stories.",
+    "open_count": 560,
+    "run_at": "2026-12-24T19:45:00Z",
+    "top_incident": "No water problems near any WashU campus and no boil orders in St. Louis City or County. The closest new job is a Missouri American Water main break repair in Ladue, which borders Clayton (street not given), with estimated restoration around 6:30 PM today."
   },
   "incidents": [
     {
@@ -2616,6 +2616,27 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 1:45 PM CT 12/24 (Lane 1 only): main break posted 3:30 PM 12/23, separate from tracked Ballwin alert 149646; about 5 to 6 hours of work, likely finished overnight. No boil advisory. About 15 mi from Danforth and roughly 10 mi from Tyson; impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-24T19:45:00Z",
+      "id": "maw-ballwin-alert149689-20261223",
+      "last_updated": "2026-12-24T19:45:00Z",
+      "location": "Ballwin, MO (west St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149689"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Ballwin (alert 149689)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Resolved 9:40 AM CT 10/26: alert 142484 no longer appears on the MAW active alerts index (Lanes 1 and 3, all 12 previously tracked MAW IDs gone; Lanes 2 and 4 consistent). Treated as repair complete / alert expired per utility index. No street change, no boil advisory (MAW boil page none; MO DNR none in St. Louis City/County). No WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-10-23T11:40:00Z",
@@ -5199,6 +5220,28 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 1:45 PM CT 12/24 (Lanes 1 and 4): main break posted 2:30 PM 12/23, about 5 to 6 hours of work, likely finished overnight but still listed. No boil advisory. More than 8 mi from any WashU asset; impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-24T19:45:00Z",
+      "id": "maw-florissant-alert149686-20261223",
+      "last_updated": "2026-12-24T19:45:00Z",
+      "location": "Florissant, MO (north St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": false,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149686",
+        "https://amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Florissant (alert 149686)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 6:40 PM CT 11/17 (Lane 1 only, ID probe): MAW alert 145489, leak investigation, possible low or no pressure; no times or street; no boil advisory. ~10 mi N of North Campus; different pressure zone; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-11-18T00:40:00Z",
@@ -7067,6 +7110,29 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Ladue (alert 149217)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 1:45 PM CT 12/24 (Lanes 1 and 4, Missouri American Water alert pages): emergency main repair began 12:30 PM 12/24, about 6 hours, estimated restoration around 6:30 PM. No boil advisory; customers may see discolored water, low pressure or no water. No street given, so exact distance is unknown; Ladue borders Clayton, roughly 1 to 4 mi from West and South Campus. Ladue is a separate distribution area from the campuses as far as known; impact none unless the location proves to be at the Clayton line. Owner: Emergency Management (track; check the advisory map for the street).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-24T19:45:00Z",
+      "id": "maw-ladue-alert149730-20261224",
+      "last_updated": "2026-12-24T19:45:00Z",
+      "location": "Ladue, MO (St. Louis County, borders Clayton; streets not published)",
+      "ring": 2,
+      "single_source": false,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149730",
+        "https://alertsdetail.awapps.com/alert/149726",
+        "https://amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Ladue (alert 149730; investigation 149726)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -9997,6 +10063,28 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 1:45 PM CT 12/24 (Lanes 1 and 2): main break began 3:15 PM 12/23; no municipality or street given, likely finished overnight. No boil advisory. Location unknown; no sign it is near a WashU asset; impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-24T19:45:00Z",
+      "id": "maw-stlouiscounty-alert149688-20261223",
+      "last_updated": "2026-12-24T19:45:00Z",
+      "location": "St. Louis County, MO (municipality and streets not published)",
+      "ring": 2,
+      "single_source": false,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149688",
+        "https://amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, St. Louis County, municipality not named (alert 149688)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 7:45 AM CT 12/18 (Lanes 1, 2, 4): three County main-break repairs from 11:30 AM, 1:00 PM and 1:30 PM 12/17, each ~8 hr; no boil advisory. Cold-snap cluster; likely restored. Unlocated; cannot be placed against WashU assets. Impact none on current information. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-18T13:45:00Z",
@@ -12665,6 +12753,28 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 1:45 PM CT 12/24 (Lanes 1 and 4): emergency main repair began 12:30 PM 12/24, about 6 hours, estimated restoration around 6:30 PM. No boil advisory. About 6 to 7 mi from Danforth and West Campus; impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-24T19:45:00Z",
+      "id": "maw-warsonwoods-alert149729-20261224",
+      "last_updated": "2026-12-24T19:45:00Z",
+      "location": "Warson Woods, MO (mid St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": false,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149729",
+        "https://amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Warson Woods (alert 149729; investigation 149724)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 10:45 AM CT 12/10 (Lane 1 only, ID probe): main break from 8:00 AM 12/10, ~6-8 hr repair estimate; no street or boil order. ~5 mi S of Danforth; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-10T16:45:00Z",
@@ -14315,19 +14425,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 8:45 AM CT 12/24 (Lane 1 only, live City Water Division page updated 8:30 AM 12/24): hydrant repair work order opened 5:01 AM 12/24; no status or estimated restoration given, and no water outage listed with it. No boil advisory. About 6 mi or more from the Medical Campus; impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 1:45 PM CT 12/24 (Lane 1, City Water Division outage page updated 1:30 PM): the hydrant repair now has the City's only active service outage, water off on Christian Ave between Hall St and N Broadway from 12:52 PM 12/24, estimated restoration 12:52 AM 12/25. No boil advisory. North City, about 5 to 6 mi from the Medical Campus; impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-24T14:45:00Z",
       "id": "stlwater-stlouiscity-christian-hall-20261224",
-      "last_updated": "2026-12-24T14:45:00Z",
+      "last_updated": "2026-12-24T19:45:00Z",
       "location": "Christian Ave and Hall St, north St. Louis City",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages.php",
+        "https://www.stlwater.com/outages/"
       ],
       "status": "open",
       "title": "City Water Division fire hydrant repair, Christian Ave and Hall St (north City)",
