@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "5:45 PM CT 12/23 check. Illinois American Water posted two notices lifting the Alton boil order in Madison County; that incident moves to monitoring. No new water utility incidents were found. The City Water Division outage page still shows its 11:30 AM update: Kossuth Ave and Morganford Rd outages have estimated restoration tonight, Hampton Ave, Hartford St and Eichelberger St outages are past their estimated restoration but still listed, all elsewhere in St. Louis City and none near a campus, and no City boil advisories are posted. Missouri American Water's alert list (12:51 PM copy) shows no new St. Louis area alerts and no boil advisories. WashU's emergency page shows no water alerts, and no social media reports of new water problems were found. Unreachable: Missouri DNR boil order report, Missouri American Water outage map, MSD, FOX 2 and Yahoo news pages, KSDK video pages.",
-    "open_count": 568,
-    "run_at": "2026-12-23T23:45:00Z",
-    "top_incident": "No water problems near any WashU campus and no boil orders in St. Louis City or County. The Alton boil order in Madison County has been lifted."
+    "note": "6:33 PM CT 12/23 check. No new water utility incidents were found. The City Water Division outage page still shows its 11:30 AM update: Kossuth Ave and Morganford Rd outages have estimated restoration tonight, and the Hampton Ave, Hartford St and Eichelberger St outages are past their estimated restoration but still listed, all elsewhere in St. Louis City and none near a campus. The Union Blvd outage north of Forest Park is no longer listed; restoration is not confirmed. No City boil advisories are posted. Missouri American Water's alert list shows no new St. Louis area alerts and no boil advisories. The Alton boil order in Madison County remains lifted. WashU's emergency page and the Medical Campus facilities outage page show no water alerts, and no social media reports of new water problems were found. Unreachable: Missouri DNR boil order report, Missouri American Water water quality alerts page, Yahoo news page on a Berkeley main break, FOX 2 news pages, KSDK news pages.",
+    "open_count": 567,
+    "run_at": "2026-12-24T00:45:00Z",
+    "top_incident": "No water problems near any WashU campus and no boil orders in St. Louis City or County. All current outages are elsewhere in St. Louis City and County."
   },
   "incidents": [
     {
