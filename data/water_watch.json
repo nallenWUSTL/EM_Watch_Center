@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "7:33 AM CT 12/24 check. No new or changed water utility incidents were found in St. Louis City, St. Louis County or the bordering counties. The City Water Division outage page and the Missouri American Water alert list could again only be read as copies from Dec 23, so no incident was closed or downgraded from them. The City copy still lists small outages on Kossuth Ave, Morganford Rd, Hampton Ave, Hartford St, Alaska Ave and Eichelberger St in south and north St. Louis City; their estimated restoration times have passed but the City has not confirmed the repairs are done. The Union Blvd outage north of Forest Park is not on that copy and stays under watch until a current City page confirms it is fixed. The City has a Code Blue cold alert for Dec 24 and 25, which raises the chance of new main breaks today. No boil advisories are posted by the City or on the WashU emergency page, and local news and social media turned up only older stories. Unreachable: live City Water Division outage page, live Missouri American Water alert list, live Illinois American Water alert list, Metropolitan St. Louis Sewer District, Missouri DNR boil order report, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, city street closure feeds, one FOX 2 and two KSDK water main stories.",
-    "open_count": 565,
-    "run_at": "2026-12-24T13:33:00Z",
-    "top_incident": "No water problems near any WashU campus and no boil orders in St. Louis City or County. The open City outages are small ones in north and south St. Louis City, miles from any campus."
+    "note": "8:45 AM CT 12/24 check. Live utility pages could be read this time. The City Water Division outage page (updated 8:30 AM) lists no active water main outages, so the earlier outages on Kossuth Ave and Queens Ave were moved to monitoring; the Union Blvd outage north of Forest Park is still off the list, with no completion notice. All earlier Missouri American Water main break alerts in St. Louis County have dropped off its live alert list and were moved to monitoring, not closed. New: a Missouri American Water main break in Webster Groves (likely Summit Ave between Tuxedo Blvd and Greeley Ave), repairs about 8 AM to 4 PM today, no boil advisory, and a City hydrant repair at Christian Ave and Hall St in north St. Louis City. Illinois American Water lifted its Alton boil orders in Madison County. No boil advisories are posted by the City, Missouri American Water or the WashU emergency page. The City Code Blue cold alert for Dec 24 and 25 raises the chance of new main breaks. Unreachable: Metropolitan St. Louis Sewer District, Missouri DNR boil order report, Kirkwood water page, KSDK and FOX 2 water main stories, Cortex and Delmar Loop notices, BJC hospital notices, Clayton and St. Louis County street closure feeds, recent social media posts.",
+    "open_count": 554,
+    "run_at": "2026-12-24T14:45:00Z",
+    "top_incident": "No water problems near any WashU campus and no boil orders in St. Louis City or County. The one new main break is in Webster Groves, about 4 to 5 miles from South Campus, with repairs expected to finish around 4 PM today."
   },
   "incidents": [
     {
@@ -2597,19 +2597,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 11:45 AM CT 12/23 (Lane 1 only, live MAW list; detail page not opened): main break starting and expiring 12/23; no boil advisory seen. ~12 mi W of Danforth; Tyson on own well; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 AM CT 12/24: this alert is no longer on the live Missouri American Water active advisory list (opened in a browser 12/24). Consistent with repair, but no completion notice, so moved to monitoring, not resolved. No boil advisory. Impact none. Previous: New 11:45 AM CT 12/23 (Lane 1 only, live MAW list; detail page not opened): main break starting and expiring 12/23; no boil advisory seen. ~12 mi W of Danforth; Tyson on own well; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-23T17:45:00Z",
       "id": "maw-ballwin-alert149646-20261223",
-      "last_updated": "2026-12-23T17:45:00Z",
+      "last_updated": "2026-12-24T14:45:00Z",
       "location": "Ballwin, MO (west St. Louis County; streets not captured)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://amwater.com/moaw/alerts"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break, Ballwin (alert 149646)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -3253,19 +3253,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 6:45 PM CT 12/22 (Lane 1 only, ID probe): investigation of a possible service issue, low or no pressure possible; no street, start time, ETR or boil advisory. ~3-4 mi N of North Campus/Danforth; separate MAW area, not on a Ring 1 corridor. Impact none. Watch for a follow-on main-break alert with streets. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 AM CT 12/24: this alert is no longer on the live Missouri American Water active advisory list (opened in a browser 12/24). Consistent with repair, but no completion notice, so moved to monitoring, not resolved. No boil advisory. Impact none. Previous: New 6:45 PM CT 12/22 (Lane 1 only, ID probe): investigation of a possible service issue, low or no pressure possible; no street, start time, ETR or boil advisory. ~3-4 mi N of North Campus/Danforth; separate MAW area, not on a Ring 1 corridor. Impact none. Watch for a follow-on main-break alert with streets. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-23T00:45:00Z",
       "id": "maw-belnor-alert149595-20261222",
-      "last_updated": "2026-12-23T00:45:00Z",
+      "last_updated": "2026-12-24T14:45:00Z",
       "location": "Bel Nor, MO (north St. Louis County near UMSL/Natural Bridge; streets not published)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/149595"
+        "https://alertsdetail.awapps.com/alert/149595",
+        "https://amwater.com/moaw/alerts"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water service investigation, Bel Nor — possible low/no pressure (alert 149595)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -3565,19 +3566,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 11:45 AM CT 12/23 (Lane 1 only, live MAW list; detail page not opened): main break starting and expiring 12/23; no boil advisory seen. ~9-10 mi NW of Danforth; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 AM CT 12/24: this alert is no longer on the live Missouri American Water active advisory list (opened in a browser 12/24). Consistent with repair, but no completion notice, so moved to monitoring, not resolved. No boil advisory. Impact none. Previous: New 11:45 AM CT 12/23 (Lane 1 only, live MAW list; detail page not opened): main break starting and expiring 12/23; no boil advisory seen. ~9-10 mi NW of Danforth; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-23T17:45:00Z",
       "id": "maw-bridgeton-alert149648-20261223",
-      "last_updated": "2026-12-23T17:45:00Z",
+      "last_updated": "2026-12-24T14:45:00Z",
       "location": "Bridgeton, MO (NW St. Louis County near Lambert; streets not captured)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://amwater.com/moaw/alerts"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break, Bridgeton (alert 149648)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -4520,19 +4521,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 11:45 AM CT 12/23 (Lane 1 only, live MAW list; detail page not opened): main break starting and expiring 12/23; no boil advisory seen. ~15 mi W of Danforth; ~8-10 mi from Tyson (own well); no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 AM CT 12/24: this alert is no longer on the live Missouri American Water active advisory list (opened in a browser 12/24). Consistent with repair, but no completion notice, so moved to monitoring, not resolved. No boil advisory. Impact none. Previous: New 11:45 AM CT 12/23 (Lane 1 only, live MAW list; detail page not opened): main break starting and expiring 12/23; no boil advisory seen. ~15 mi W of Danforth; ~8-10 mi from Tyson (own well); no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-23T17:45:00Z",
       "id": "maw-ellisville-alert149666-20261223",
-      "last_updated": "2026-12-23T17:45:00Z",
+      "last_updated": "2026-12-24T14:45:00Z",
       "location": "Ellisville, MO (west St. Louis County; streets not captured)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://amwater.com/moaw/alerts"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break, Ellisville (alert 149666)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -6205,12 +6206,12 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 11:45 AM CT 12/23 (Lane 1 only): two Hazelwood main-break alerts, repairs ~8:05 AM-4 PM CT 12/23; may be one or two breaks; no boil advisory seen. Separate from expired 149530 (12/22). ~10 mi N of North Campus; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 AM CT 12/24: this alert is no longer on the live Missouri American Water active advisory list (opened in a browser 12/24). Consistent with repair, but no completion notice, so moved to monitoring, not resolved. No boil advisory. Impact none. Previous: New 11:45 AM CT 12/23 (Lane 1 only): two Hazelwood main-break alerts, repairs ~8:05 AM-4 PM CT 12/23; may be one or two breaks; no boil advisory seen. Separate from expired 149530 (12/22). ~10 mi N of North Campus; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-23T17:45:00Z",
       "id": "maw-hazelwood-springforestln-alert149651-20261223",
-      "last_updated": "2026-12-23T17:45:00Z",
+      "last_updated": "2026-12-24T14:45:00Z",
       "location": "Hazelwood, MO (north St. Louis County); 149652 mapped near Spring Forest Ln and Plum Tree (read from alert map, not stated)",
       "ring": 2,
       "single_source": true,
@@ -6219,7 +6220,7 @@
         "https://alertsdetail.awapps.com/alert/149651",
         "https://alertsdetail.awapps.com/alert/149652"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main breaks, Hazelwood, incl. Spring Forest Ln near Plum Tree (alerts 149651, 149652)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -7610,19 +7611,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 6:45 PM CT 12/22 (Lane 1 only, ID probe): investigation of a possible service issue, low or no pressure possible; no street, start time, ETR or boil advisory. ~9-10 mi NW of Danforth/West Campus; not a WashU-serving main; no Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 AM CT 12/24: this alert is no longer on the live Missouri American Water active advisory list (opened in a browser 12/24). Consistent with repair, but no completion notice, so moved to monitoring, not resolved. No boil advisory. Impact none. Previous: New 6:45 PM CT 12/22 (Lane 1 only, ID probe): investigation of a possible service issue, low or no pressure possible; no street, start time, ETR or boil advisory. ~9-10 mi NW of Danforth/West Campus; not a WashU-serving main; no Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-23T00:45:00Z",
       "id": "maw-marylandheights-alert149593-20261222",
-      "last_updated": "2026-12-23T00:45:00Z",
+      "last_updated": "2026-12-24T14:45:00Z",
       "location": "Maryland Heights, MO (west-central St. Louis County; streets not published)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/149593"
+        "https://alertsdetail.awapps.com/alert/149593",
+        "https://amwater.com/moaw/alerts"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water service investigation, Maryland Heights — possible low/no pressure (alert 149593)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -8895,19 +8897,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 11:45 AM CT 12/23 (Lane 1 only, live MAW list; detail page not opened): main break starting and expiring 12/23; no boil advisory seen. ~6-7 mi NW of North Campus; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 AM CT 12/24: this alert is no longer on the live Missouri American Water active advisory list (opened in a browser 12/24). Consistent with repair, but no completion notice, so moved to monitoring, not resolved. No boil advisory. Impact none. Previous: New 11:45 AM CT 12/23 (Lane 1 only, live MAW list; detail page not opened): main break starting and expiring 12/23; no boil advisory seen. ~6-7 mi NW of North Campus; no WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-23T17:45:00Z",
       "id": "maw-stann-alert149647-20261223",
-      "last_updated": "2026-12-23T17:45:00Z",
+      "last_updated": "2026-12-24T14:45:00Z",
       "location": "St. Ann, MO (north-central St. Louis County; streets not captured)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://amwater.com/moaw/alerts"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break, St. Ann (alert 149647)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -9975,12 +9977,12 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 11:45 AM CT 12/23 (Lane 1 only, live MAW list and alert page): customers notified 10:46 AM 12/23, repairs ~11 AM-7 PM CT; no boil advisory seen (alert text past 'Show More' not expanded). Location unconfirmed; no WashU asset identified; no Ring 1 corridor named. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 AM CT 12/24: this alert is no longer on the live Missouri American Water active advisory list (opened in a browser 12/24). Consistent with repair, but no completion notice, so moved to monitoring, not resolved. No boil advisory. Impact none. Previous: New 11:45 AM CT 12/23 (Lane 1 only, live MAW list and alert page): customers notified 10:46 AM 12/23, repairs ~11 AM-7 PM CT; no boil advisory seen (alert text past 'Show More' not expanded). Location unconfirmed; no WashU asset identified; no Ring 1 corridor named. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-23T17:45:00Z",
       "id": "maw-stlouiscounty-alert149664-20261223",
-      "last_updated": "2026-12-23T17:45:00Z",
+      "last_updated": "2026-12-24T14:45:00Z",
       "location": "St. Louis County, MO (municipality and street not published; alert map shows a residential street beside a rail line)",
       "ring": 2,
       "single_source": true,
@@ -9988,7 +9990,7 @@
         "https://amwater.com/moaw/alerts",
         "https://alertsdetail.awapps.com/alert/149664"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break emergency repairs, St. Louis County, municipality not named (alert 149664)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -10053,12 +10055,12 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 11:45 AM CT 12/23 (Lane 1 only): main break repairs ~8 AM-4 PM CT 12/23; no boil advisory seen. ~10+ mi N of North Campus; separate area; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 AM CT 12/24: this alert is no longer on the live Missouri American Water active advisory list (opened in a browser 12/24). Consistent with repair, but no completion notice, so moved to monitoring, not resolved. No boil advisory. Impact none. Previous: New 11:45 AM CT 12/23 (Lane 1 only): main break repairs ~8 AM-4 PM CT 12/23; no boil advisory seen. ~10+ mi N of North Campus; separate area; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-23T17:45:00Z",
       "id": "maw-stlouiscounty-betsyrossln-alert149649-20261223",
-      "last_updated": "2026-12-23T17:45:00Z",
+      "last_updated": "2026-12-24T14:45:00Z",
       "location": "12300 block of Betsy Ross Ln near Balance Dr, north St. Louis County (Spanish Lake/Florissant area; location read from alert map, not stated)",
       "ring": 2,
       "single_source": true,
@@ -10066,7 +10068,7 @@
         "https://amwater.com/moaw/alerts",
         "https://alertsdetail.awapps.com/alert/149649"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break emergency repairs, Betsy Ross Ln near Balance Dr, north St. Louis County (alert 149649)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -10091,12 +10093,12 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 11:45 AM CT 12/23 (Lane 1 only): main break repairs ~8 AM-4 PM CT 12/23; no boil advisory seen. ~6-8 mi W/NW of Danforth and West Campus; not a WashU-serving main known; no Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 AM CT 12/24: this alert is no longer on the live Missouri American Water active advisory list (opened in a browser 12/24). Consistent with repair, but no completion notice, so moved to monitoring, not resolved. No boil advisory. Impact none. Previous: New 11:45 AM CT 12/23 (Lane 1 only): main break repairs ~8 AM-4 PM CT 12/23; no boil advisory seen. ~6-8 mi W/NW of Danforth and West Campus; not a WashU-serving main known; no Ring 1 corridor. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Low",
       "first_seen": "2026-12-23T17:45:00Z",
       "id": "maw-stlouiscounty-chimneyrockdr-alert149650-20261223",
-      "last_updated": "2026-12-23T17:45:00Z",
+      "last_updated": "2026-12-24T14:45:00Z",
       "location": "Chimney Rock Dr near Guelbreth Ln, St. Louis County (Creve Coeur/Olivette area; location read from alert map, not stated)",
       "ring": 2,
       "single_source": true,
@@ -10104,7 +10106,7 @@
         "https://amwater.com/moaw/alerts",
         "https://alertsdetail.awapps.com/alert/149650"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break emergency repairs, Chimney Rock Dr near Guelbreth Ln, St. Louis County (alert 149650)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -11922,19 +11924,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 1:45 PM CT 12/21 (Lane 1 only, ID probe): planned cut and cap Wed 12/23, 9 AM to ~2 PM, weather permitting; low pressure, discoloration or no water possible; no boil order. Separate ID from tracked 148992. ~8-10 mi W of South/West Campus; MAW County system not known to feed a WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 AM CT 12/24: this alert is no longer on the live Missouri American Water active advisory list (opened in a browser 12/24). Consistent with repair, but no completion notice, so moved to monitoring, not resolved. No boil advisory. Impact none. Previous: New 1:45 PM CT 12/21 (Lane 1 only, ID probe): planned cut and cap Wed 12/23, 9 AM to ~2 PM, weather permitting; low pressure, discoloration or no water possible; no boil order. Separate ID from tracked 148992. ~8-10 mi W of South/West Campus; MAW County system not known to feed a WashU asset. Impact none. Resolve when dropped. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-21T19:45:00Z",
       "id": "maw-townandcountry-planned149468-20261223",
-      "last_updated": "2026-12-21T19:45:00Z",
+      "last_updated": "2026-12-24T14:45:00Z",
       "location": "Town and Country, MO (west St. Louis County; streets not published)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/149468"
+        "https://alertsdetail.awapps.com/alert/149468",
+        "https://amwater.com/moaw/alerts"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water planned cut and cap, Town and Country, Wed Dec 23 (alert 149468)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -12767,6 +12770,29 @@
       ],
       "status": "open",
       "title": "Missouri American Water service investigation, Webster Groves — possible service issue (alert 146691)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 8:45 AM CT 12/24 (Lane 1 only, live Missouri American Water alert pages): main break investigation posted 5:49 AM, customers notified 7:41 AM; repairs about 8 AM to 4 PM CT 12/24 (about 8 hours). No water, low pressure or discolored water possible. No boil advisory mentioned. About 4 to 5 mi from South Campus; separate service area; no WashU asset affected. Cold weather (City Code Blue Dec 24 and 25) raises the chance of more breaks. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-24T14:45:00Z",
+      "id": "maw-webstergroves-summitave-20261224",
+      "last_updated": "2026-12-24T14:45:00Z",
+      "location": "Webster Groves, St. Louis County; alert map places it on Summit Ave between Tuxedo Blvd and Greeley Ave (north Webster Groves), read from the map, not an exact address",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149711",
+        "https://alertsdetail.awapps.com/alert/149709",
+        "https://amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Webster Groves (alert 149711; investigations 149709, 149708)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -14268,6 +14294,27 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 8:45 AM CT 12/24 (Lane 1 only, live City Water Division page updated 8:30 AM 12/24): hydrant repair work order opened 5:01 AM 12/24; no status or estimated restoration given, and no water outage listed with it. No boil advisory. About 6 mi or more from the Medical Campus; impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-24T14:45:00Z",
+      "id": "stlwater-stlouiscity-christian-hall-20261224",
+      "last_updated": "2026-12-24T14:45:00Z",
+      "location": "Christian Ave and Hall St, north St. Louis City",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division fire hydrant repair, Christian Ave and Hall St (north City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Updated 9:45 PM CT 12/6 (Lane 1): Clara Ave & St. Louis Ave hydrant item no longer listed on the City Water Division outages page (page updated 9:30 PM 12/6); completion not stated, so moved to monitoring, not resolved. North City; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "confidence": "Medium",
       "first_seen": "2026-12-02T23:40:00Z",
@@ -15058,19 +15105,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 10:40 PM CT 12/23: the live City Water Division outage page (updated 10:30 PM) still lists this outage as active, now past its 9:50 PM estimated restoration with no new time given. No boil advisory. About 3.5-4 mi NE of Medical Campus, not on a campus corridor; impact none. Owner: Emergency Management (track only). Previous: out since 9:50 AM 12/23.",
+      "assessment": "Updated 8:45 AM CT 12/24: the live City Water Division outage page (updated 8:30 AM 12/24) lists no active water main outages; this outage is no longer listed. Consistent with restoration, but no completion notice, so moved to monitoring, not resolved. No boil advisory. Impact none. Previous: Updated 10:40 PM CT 12/23: the live City Water Division outage page (updated 10:30 PM) still lists this outage as active, now past its 9:50 PM estimated restoration with no new time given. No boil advisory. About 3.5-4 mi NE of Medical Campus, not on a campus corridor; impact none. Owner: Emergency Management (track only). Previous: out since 9:50 AM 12/23.",
       "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-23T16:45:00Z",
       "id": "stlwater-stlouiscity-kossuth-pleasant-20261223",
-      "last_updated": "2026-12-24T04:40:00Z",
+      "last_updated": "2026-12-24T14:45:00Z",
       "location": "Kossuth Ave between Pleasant St and Grove St, north St. Louis City (east of Fairground Park, College Hill / Fairground area)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division water service outage, Kossuth Ave between Pleasant St and Grove St (north City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -16161,21 +16208,21 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 9:40 PM CT 12/23 (Lane 1; supervisor confirmed on live stlwater outages page updated 9:30 PM): service off since 8:33 PM 12/23, estimated restoration 4:33 AM 12/24; a main repair work order at Queens & Harney was opened 1:02 PM 12/23 and is probably the same job (unconfirmed). No boil advisory listed. North City, about 6-7 mi NE of Danforth and North Campus; not a campus corridor and not a WashU-serving main. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 AM CT 12/24: the live City Water Division outage page (updated 8:30 AM 12/24) lists no active water main outages; this outage is no longer listed (a related Queens Ave and Harney Ave main repair still shows as a work order). Consistent with restoration, but no completion notice, so moved to monitoring, not resolved. No boil advisory. Impact none. Previous: New 9:40 PM CT 12/23 (Lane 1; supervisor confirmed on live stlwater outages page updated 9:30 PM): service off since 8:33 PM 12/23, estimated restoration 4:33 AM 12/24; a main repair work order at Queens & Harney was opened 1:02 PM 12/23 and is probably the same job (unconfirmed). No boil advisory listed. North City, about 6-7 mi NE of Danforth and North Campus; not a campus corridor and not a WashU-serving main. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "High",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-24T03:40:00Z",
       "id": "stlwater-stlouiscity-queens-wflorissant-20261223",
-      "last_updated": "2026-12-24T03:40:00Z",
+      "last_updated": "2026-12-24T14:45:00Z",
       "location": "Queens Ave between W Florissant Ave and Thekla Ave; related main repair work order at Queens Ave & Harney Ave, north St. Louis City (Walnut Park area)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division water service outage and main repair, Queens Ave between W Florissant Ave and Thekla Ave (north City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
