@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "10:33 AM CT 12/25 check. Nothing new in the watch area. Missouri American Water's alert list (copy from 6:34 AM CT 12/25) shows nothing newer than 2:30 PM 12/24; its University City, Ladue, Warson Woods, Webster Groves, Ballwin, Florissant, Ellisville, Hazelwood, Bridgeton, St. Ann and unnamed St. Louis County repairs are still listed with expired end dates and no boil advisories, and many older St. Louis County alerts have dropped off the list. The only copy of the City Water Division outage page reachable this run was from 11:30 AM 12/24, so City outages, including the Laclede's Landing riverfront outages elsewhere in St. Louis City and County, were left as recorded at the last check. Illinois American Water shows only the lifted Alton boil orders in Madison County. Kirkwood water, WashU emergency alerts, Medical Campus facilities notices, University City news, City water news, local news and social media show nothing new. Unreachable: City Water Division outage page (current copy), Missouri American Water advisory map, Metropolitan St. Louis Sewer District, Missouri DNR boil orders, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT work zones, FOX 2 water main stories, municipal pages for Clayton, Eureka, Richmond Heights, Brentwood, Maplewood and Ladue, X, Reddit, Nextdoor and Facebook.",
-    "open_count": 561,
-    "run_at": "2026-12-25T16:40:00Z",
-    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. Missouri American Water's University City main break repair (started 2:30 PM 12/24) is still on its alert list with no streets or end time, past its estimated restoration, and stays at no expected impact until it is closed out."
+    "note": "11:45 AM CT 12/25 check. Nothing new near a campus. The City Water Division outage page (updated 11:30 AM 12/25) shows a new main repair work order at 4619 Kossuth Ave in north St. Louis City (logged 10:36 AM), so that earlier Kossuth Ave incident was reopened; it is elsewhere in St. Louis City and County with no expected WashU impact. The Laclede's Landing riverfront outages remain listed past their estimated restoration. Missouri American Water's alert list (copy from about 6:34 AM CT 12/25) shows nothing newer than the University City repair from 2:30 PM 12/24, all with expired end dates and no boil advisories. Illinois American Water shows only Alton boil orders in Madison County, now lifted. WashU emergency alerts, Medical Campus facilities notices, University City news, City water news, local news and social media show nothing new. Unreachable: Missouri American Water advisory map, current Missouri American Water alert list, Missouri DNR boil orders, Metropolitan St. Louis Sewer District, Kirkwood water, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT work zones, FOX 2 water main stories, municipal pages for Clayton, Eureka, Richmond Heights, Brentwood, Maplewood and Ladue, X, Reddit, Nextdoor and Facebook.",
+    "open_count": 562,
+    "run_at": "2026-12-25T17:45:00Z",
+    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. The City Water Division's downtown riverfront outages at Laclede's Landing are still being worked on, more than five hours past their estimated restoration, about 3.5 miles east of the Medical Campus."
   },
   "incidents": [
     {
@@ -14510,19 +14510,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 7:45 AM CT 12/25 (live City Water Division outage page updated 7:30 AM 12/25): the main repair at N Commercial St and Dr. Martin Luther King Dr (started 5:46 PM 12/24) is still listed, and the three riverfront street outages (Morgan St, Dr. Martin Luther King Dr, N Leonor K Sullivan Blvd; out since about 10:17-10:21 PM 12/24) are still shown as being worked on, now more than an hour past their estimated restoration of about 6:17-6:21 AM. No boil advisory; the City boil advisory page shows none in effect. About 3.5 miles east of the Medical Campus and not on a campus corridor or Medical Campus supply route, so no expected WashU impact. Action: none beyond monitoring; Emergency Management to note for situational awareness.",
+      "assessment": "Updated 11:45 AM CT 12/25 (City Water Division outage page updated 11:30 AM 12/25): the main repair at N Commercial St and Dr. Martin Luther King Dr (started 5:46 PM 12/24) and the three riverfront street outages (Morgan St, Dr. Martin Luther King Dr, N Leonor K Sullivan Blvd; out since about 10:17-10:21 PM 12/24) are still listed as being worked on, now more than five hours past their estimated restoration of about 6:17-6:21 AM, with no new time given. No boil advisory; the City boil advisory page shows none in effect. About 3.5 miles east of the Medical Campus and not on a campus corridor or Medical Campus supply route, so no expected WashU impact. Action: none beyond monitoring; Emergency Management to note for situational awareness.",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-25T09:45:00Z",
       "id": "stlwater-stlouiscity-commercial-mlk-20261224",
-      "last_updated": "2026-12-25T13:45:00Z",
+      "last_updated": "2026-12-25T17:45:00Z",
       "location": "Main repair work order at N Commercial St & Dr. Martin Luther King Dr; outages on Morgan St (Commercial to N Leonor K Sullivan Blvd), Dr. Martin Luther King Dr (N Leonor K Sullivan Blvd to Commercial) and N Leonor K Sullivan Blvd (Flood Wall to Arch), downtown St. Louis City (Laclede's Landing)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php",
+        "https://www.stlwater.com/outages/",
         "https://stlwater.com/water-quality/boil-advisory.php"
       ],
       "status": "open",
@@ -15285,19 +15286,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 8:45 AM CT 12/24: the live City Water Division outage page (updated 8:30 AM 12/24) lists no active water main outages; this outage is no longer listed. Consistent with restoration, but no completion notice, so moved to monitoring, not resolved. No boil advisory. Impact none. Previous: Updated 10:40 PM CT 12/23: the live City Water Division outage page (updated 10:30 PM) still lists this outage as active, now past its 9:50 PM estimated restoration with no new time given. No boil advisory. About 3.5-4 mi NE of Medical Campus, not on a campus corridor; impact none. Owner: Emergency Management (track only). Previous: out since 9:50 AM 12/23.",
+      "assessment": "Updated 11:45 AM CT 12/25: the City Water Division outage page (updated 11:30 AM 12/25) shows a new main repair work order at 4619 Kossuth Ave, logged 10:36 AM 12/25, with no outage or restoration time listed. This may be a new or reopened job on the same stretch of Kossuth Ave, so the incident is reopened. No boil advisory. About 4 miles northeast of the Medical Campus and not on a campus corridor or Medical Campus supply route. Impact none. Owner: Emergency Management (track only). Previous: outage no longer listed as of 8:30 AM 12/24; out since 9:50 AM 12/23.",
       "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-23T16:45:00Z",
       "id": "stlwater-stlouiscity-kossuth-pleasant-20261223",
-      "last_updated": "2026-12-24T14:45:00Z",
+      "last_updated": "2026-12-25T17:45:00Z",
       "location": "Kossuth Ave between Pleasant St and Grove St, north St. Louis City (east of Fairground Park, College Hill / Fairground area)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages.php",
+        "https://www.stlwater.com/outages/"
       ],
-      "status": "monitoring",
+      "status": "open",
       "title": "City Water Division water service outage, Kossuth Ave between Pleasant St and Grove St (north City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
