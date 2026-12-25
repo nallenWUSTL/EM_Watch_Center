@@ -1,0 +1,187 @@
+{
+  "bluf": "Quiet Christmas across all six PIRs: no NWS hazard product for St. Louis City or County, no Ring 1 violent incident or WashU threat, no Ring 1 event over 5,000 this week. Today's one call is holiday cyber coverage after Orlando Health's Dec 24 confirmed cyberattack and documented holiday targeting of health systems. Facilities should run freeze-thaw leak checks and confirm the Taylor Ave water main break is not affecting the Medical Campus. This week: H1N1 flu surge on the Medical Campus and New Year's Eve downtown Thursday.",
+  "briefing_url": "https://claude.ai/artifact/FTiaiUpyJAZTTYta4d7k3P",
+  "date": "2026-12-25",
+  "dissents": [
+    {
+      "note": "Merged with Cyber lane's Orlando Health item; Severity 3 (no BYOD claims after Nov 9).",
+      "title": "Underrated: identity-based ransomware during holiday staffing",
+      "verdict": "Adopted in part"
+    },
+    {
+      "note": "Added as Today item 2; single-source, Low confidence.",
+      "title": "Underrated: freeze damage revealed by thaw",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Rain above freezing, no ice setup; Monitor.",
+      "title": "Overrated: Saturday rain and repeat Ameren outage",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Consistent with Public Safety lane; risk rises on NYE.",
+      "title": "Overrated: violent crime and demonstrations over break",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Severity 5, Likelihood Low; tabletop diversion/downtime handoff with BJC EM this week.",
+      "title": "LP/HC: ransomware forces Barnes-Jewish diversion during H1N1 surge",
+      "verdict": "Carried as dissent"
+    }
+  ],
+  "lanes_quiet": [
+    1,
+    2,
+    5,
+    6
+  ],
+  "lookahead": [
+    {
+      "date": "2026-12-25",
+      "dow": "Fri",
+      "loads": "Christmas; lowest campus population; thaw checks",
+      "stacked": false,
+      "wx": "Sunny, 50/36"
+    },
+    {
+      "date": "2026-12-26",
+      "dow": "Sat",
+      "loads": "Zoo Wild Lights possible (Forest Park)",
+      "stacked": false,
+      "wx": "Clouds 52; rain at night, low 35"
+    },
+    {
+      "date": "2026-12-27",
+      "dow": "Sun",
+      "loads": "Blues vs Rangers 4 PM, Enterprise Center (Ring 2); Blue Line cutback ends",
+      "stacked": false,
+      "wx": "Sunny, 48/30"
+    },
+    {
+      "date": "2026-12-28",
+      "dow": "Mon",
+      "loads": "MoDOT work resumes 6 AM; Wild Lights possible",
+      "stacked": false,
+      "wx": "Partly sunny 48; 20% rain at night"
+    },
+    {
+      "date": "2026-12-29",
+      "dow": "Tue",
+      "loads": "Wild Lights possible",
+      "stacked": false,
+      "wx": "Sunny, 45/28"
+    },
+    {
+      "date": "2026-12-30",
+      "dow": "Wed",
+      "loads": "Wild Lights final night",
+      "stacked": false,
+      "wx": "Partly sunny, 46/31"
+    },
+    {
+      "date": "2026-12-31",
+      "dow": "Thu",
+      "loads": "New Year's Eve downtown, fireworks 8 PM; week's peak regional load",
+      "stacked": false,
+      "wx": "Sunny, 49"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "quiet",
+      "summary": "No NWS product for St. Louis. Sunny, high near 50 today; rain likely Saturday night (60-70%), lows mid-30s. No M3.0+ within 150 mi."
+    },
+    {
+      "name": "Life-safety threats",
+      "pir": 2,
+      "status": "quiet",
+      "summary": "Nothing reportable in Ring 1. Last WUPD crime alert Nov 12. Dec 24 Dutchtown shooting is Ring 2, unrelated."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "watch",
+      "summary": "H1N1-driven flu surge in Missouri (about 4x last year), Region 7 admissions rising; Severity 3, This week. National norovirus high. No local advisory or diversion."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "active",
+      "summary": "Three Today items: holiday cyber coverage, thaw leak checks, Taylor Ave water main. This week: patch KEV-listed IIS, MiCollab, Acronis. Blue Line cutback through Dec 27."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "watch",
+      "summary": "New Year's Eve downtown Thu Dec 31 (Ring 2), late-night impaired-driver risk on Ring 1 corridors. Blues home Dec 27. No stacked days."
+    },
+    {
+      "name": "Policy, legal and funding",
+      "pir": 6,
+      "status": "quiet",
+      "summary": "Federal funding through Mar 19, 2027. No grant deadlines Dec 25-31. Missouri prefiled gun bills to review before January session."
+    }
+  ],
+  "posture": "Normal",
+  "published_at": "2026-12-25T11:58:07Z",
+  "run_note": "Charter read (rev 21). All seven lanes reported. No Severity 4-5 items published; Red Team BYOD item re-verified and reduced to Severity 3. Several live feeds unreachable (NWS alerts API, SPC/WPC, river gauges, Ameren/Spire maps, vendor status pages).",
+  "title": "WashU EM Daily Intelligence Briefing, December 25, 2026",
+  "today_items": [
+    {
+      "action": "Confirm IT security on-call and BJC cyber liaison through Jan 4; remind staff to deny unexpected MFA prompts; confirm downtime procedures.",
+      "confidence": "Medium",
+      "likelihood": "Medium",
+      "owner": "WashU IT; Medical Campus Security; EM",
+      "pir": 4,
+      "rank": 1,
+      "severity": 3,
+      "source": "https://heyday.news/articles/orlando-health-confirms-cyberattack-artex-ai-hacking-tool-bbef9027",
+      "title": "Holiday cyber exposure, healthcare and higher ed",
+      "ttd": "Today"
+    },
+    {
+      "action": "Check building-automation leak and temperature alarms; walk West Campus below-grade archives first, then residence halls and labs.",
+      "confidence": "Low",
+      "likelihood": "Low",
+      "owner": "Facilities",
+      "pir": 4,
+      "rank": 2,
+      "severity": 3,
+      "source": "https://tgftp.ncep.noaa.gov/data/forecasts/zone/mo/moz063.txt",
+      "title": "Freeze-thaw leaks in vacated buildings",
+      "ttd": "Today"
+    },
+    {
+      "action": "Ask City Water whether pressure or service to Medical Campus buildings is affected.",
+      "confidence": "Low",
+      "likelihood": "Low",
+      "owner": "Facilities; Medical Campus Security",
+      "pir": 4,
+      "rank": 3,
+      "severity": 2,
+      "source": "https://metrostlouis.org/rider-alerts",
+      "title": "Taylor Ave water main break near Medical Campus",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "Holiday cyber exposure: confirm WashU IT security on-call and BJC cyber liaison through Jan 4 after Orlando Health's Dec 24 confirmed attack.",
+  "unreachable": [
+    "NWS alerts API and LSX forecast discussion",
+    "SPC and WPC current outlooks",
+    "River gauges (Mississippi, Missouri, Meramec)",
+    "AirNow and Tyson fire weather (not checked)",
+    "Clayton PD weekly report",
+    "University City PD",
+    "Ameren and Spire outage maps",
+    "Missouri American Water",
+    "City Water news (stale)",
+    "Vendor status pages (M365, AWS, Workday, Canvas, Everbridge)",
+    "Missouri DHSS flu dashboard",
+    "Hospital diversion feed",
+    "Missouri prefiled bill lists",
+    "SEMA news",
+    "tech-insider UHSP article"
+  ]
+}
