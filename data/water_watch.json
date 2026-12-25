@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "6:45 AM CT 12/25 check. Nothing new in the watch area. The live City Water Division outage page (updated 6:30 AM 12/25) still lists the Laclede's Landing riverfront main repair elsewhere in St. Louis City and County; its three street outages still show as active just past their estimated restoration of about 6:20 AM, with no boil advisory and no expected WashU impact. No new City repair orders near a campus. Missouri American Water's University City alert detail page still shows the repair as active with no streets, no end time and no completion; only an older copy of its live alert list could be confirmed, so the repair stays rated as possible. No new Missouri American Water alerts in St. Louis County since 12/24. Illinois American Water shows only the Alton boil order lifted notices in Madison County. WashU emergency alerts, WashU Medical Campus facilities notices, University City news, City utilities news and local news show nothing new; no social posts found. Unreachable: Missouri American Water live alert list (current copy), Missouri American Water advisory map, Metropolitan St. Louis Sewer District, Kirkwood water, Missouri DNR boil orders, FOX 2, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, street closure feeds, X, Reddit, Nextdoor and Facebook.",
+    "note": "7:45 AM CT 12/25 check. Nothing new in the watch area. Missouri American Water's University City alert detail page still shows the repair as active, with no streets, no end time and no completion, so it stays rated as possible. Its Ladue, Warson Woods, Webster Groves, Ballwin, Florissant, Ellisville, Hazelwood, Bridgeton and St. Ann repairs are still listed; none is near a campus. Many older Missouri American Water alerts elsewhere in St. Louis County have dropped off the list without a completion notice. The City Water Division outage page (updated 7:30 AM 12/25) still lists the Laclede's Landing riverfront repair elsewhere in St. Louis City and County, now past its estimated restoration, with no boil advisory and no expected WashU impact. Illinois American Water shows only the lifted Alton boil order in Madison County. WashU emergency alerts, WashU Medical Campus facilities notices, University City news, City utilities news and local news show nothing new; no social posts found. Unreachable: Missouri American Water live alert list (current copy), Metropolitan St. Louis Sewer District, Kirkwood water, Missouri DNR boil orders, FOX 2, KMOV, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, street closure feeds, X, Reddit, Nextdoor and Facebook.",
     "open_count": 562,
-    "run_at": "2026-12-25T12:45:00Z",
-    "top_incident": "Missouri American Water's main break repair somewhere in University City (started 2:30 PM 12/24, streets still not given) still shows as active with no completion notice, and may be near North Campus, the Delmar Loop or the Danforth Campus; its estimated restoration of about 8:30 PM 12/24 has passed. No boil advisories or boil orders in St. Louis City or County."
+    "run_at": "2026-12-25T13:45:00Z",
+    "top_incident": "Missouri American Water's main break repair somewhere in University City (started 2:30 PM 12/24, streets still not given) is still on the utility's alert list with no completion notice, and may be near North Campus, the Delmar Loop or the Danforth Campus; its estimated restoration of about 8:30 PM 12/24 has passed. No boil advisories or boil orders in St. Louis City or County."
   },
   "incidents": [
     {
@@ -14510,14 +14510,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 6:45 AM CT 12/25 (live City Water Division outage page updated 6:30 AM 12/25): the main repair at N Commercial St and Dr. Martin Luther King Dr is still listed, and the three riverfront street outages (Morgan St, Dr. Martin Luther King Dr, N Leonor K Sullivan Blvd) still show as active although their estimated restoration of about 6:17-6:21 AM 12/25 has just passed. No boil advisory; the City boil advisory page shows none in effect. About 3.5 miles east of the Medical Campus and not on a campus corridor or Medical Campus supply route, so no expected WashU impact. Action: none beyond monitoring; Emergency Management to note for situational awareness.",
+      "assessment": "Updated 7:45 AM CT 12/25 (live City Water Division outage page updated 7:30 AM 12/25): the main repair at N Commercial St and Dr. Martin Luther King Dr (started 5:46 PM 12/24) is still listed, and the three riverfront street outages (Morgan St, Dr. Martin Luther King Dr, N Leonor K Sullivan Blvd; out since about 10:17-10:21 PM 12/24) are still shown as being worked on, now more than an hour past their estimated restoration of about 6:17-6:21 AM. No boil advisory; the City boil advisory page shows none in effect. About 3.5 miles east of the Medical Campus and not on a campus corridor or Medical Campus supply route, so no expected WashU impact. Action: none beyond monitoring; Emergency Management to note for situational awareness.",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-25T09:45:00Z",
       "id": "stlwater-stlouiscity-commercial-mlk-20261224",
-      "last_updated": "2026-12-25T12:45:00Z",
+      "last_updated": "2026-12-25T13:45:00Z",
       "location": "Main repair work order at N Commercial St & Dr. Martin Luther King Dr; outages on Morgan St (Commercial to N Leonor K Sullivan Blvd), Dr. Martin Luther King Dr (N Leonor K Sullivan Blvd to Commercial) and N Leonor K Sullivan Blvd (Flood Wall to Arch), downtown St. Louis City (Laclede's Landing)",
       "ring": 2,
       "single_source": true,
