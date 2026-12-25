@@ -1,10 +1,10 @@
 {
   "latest": {
-    "alert_level": "watch",
-    "note": "7:45 AM CT 12/25 check. Nothing new in the watch area. Missouri American Water's University City alert detail page still shows the repair as active, with no streets, no end time and no completion, so it stays rated as possible. Its Ladue, Warson Woods, Webster Groves, Ballwin, Florissant, Ellisville, Hazelwood, Bridgeton and St. Ann repairs are still listed; none is near a campus. Many older Missouri American Water alerts elsewhere in St. Louis County have dropped off the list without a completion notice. The City Water Division outage page (updated 7:30 AM 12/25) still lists the Laclede's Landing riverfront repair elsewhere in St. Louis City and County, now past its estimated restoration, with no boil advisory and no expected WashU impact. Illinois American Water shows only the lifted Alton boil order in Madison County. WashU emergency alerts, WashU Medical Campus facilities notices, University City news, City utilities news and local news show nothing new; no social posts found. Unreachable: Missouri American Water live alert list (current copy), Metropolitan St. Louis Sewer District, Kirkwood water, Missouri DNR boil orders, FOX 2, KMOV, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, street closure feeds, X, Reddit, Nextdoor and Facebook.",
+    "alert_level": "normal",
+    "note": "8:40 AM CT 12/25 check. Nothing new in the watch area. Missouri American Water's University City alert still shows only its original repair notice, with no streets, no end time and no completion; its estimated restoration of about 8:30 PM 12/24 passed more than 12 hours ago, so it was moved to monitoring with no expected WashU impact. Its Ladue, Warson Woods, Webster Groves, Ballwin, Florissant, Ellisville, Hazelwood, Bridgeton, St. Ann and unnamed St. Louis County repairs are still listed past their expiry dates; none is near a campus. The City Water Division outage page (updated 8:30 AM 12/25) still lists the Laclede's Landing riverfront repair elsewhere in St. Louis City and County, about two hours past its estimated restoration, with no boil advisory and no expected WashU impact; its 59th and Arsenal main repair and Christian and Hall hydrant repair are unchanged. Illinois American Water shows only the lifted Alton boil order in Madison County. WashU emergency alerts, WashU Medical Campus facilities notices, University City news and local news show nothing new; no social posts found. Unreachable: Illinois American Water live alert list (current copy), City water news releases (current copy), Metropolitan St. Louis Sewer District, Kirkwood water, Missouri DNR boil orders, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, street closure feeds, X, Reddit, Nextdoor and Facebook.",
     "open_count": 562,
-    "run_at": "2026-12-25T13:45:00Z",
-    "top_incident": "Missouri American Water's main break repair somewhere in University City (started 2:30 PM 12/24, streets still not given) is still on the utility's alert list with no completion notice, and may be near North Campus, the Delmar Loop or the Danforth Campus; its estimated restoration of about 8:30 PM 12/24 has passed. No boil advisories or boil orders in St. Louis City or County."
+    "run_at": "2026-12-25T14:40:00Z",
+    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. Missouri American Water's University City main break repair (started 2:30 PM 12/24) is now more than 12 hours past its estimated restoration with no sign of continuing work, so it has been lowered to no expected impact while the alert waits to be closed out."
   },
   "incidents": [
     {
@@ -12255,11 +12255,11 @@
         "Delmar Loop properties",
         "Danforth Campus (University City side)"
       ],
-      "assessment": "New 5:45 PM CT 12/24 (utility alert only): Missouri American Water emergency main break repairs in University City, started 2:30 PM CT, about 6 hours of work, so estimated restoration around 8:30 PM CT. Customers may see discolored water, low pressure or no water; no boil advisory. Streets not given, so it may be in the part of University City near North Campus, the Delmar Loop properties and the University City side of Danforth. Possible effects if near campus: low pressure or water loss at residence and Loop buildings, fire suppression supply. Recommended: Facilities to watch for low-pressure or discolored-water reports at North Campus and Loop buildings; Emergency Management to confirm the location with Missouri American Water. No news coverage found. Owner: Facilities, Emergency Management.",
+      "assessment": "Downgraded 8:40 AM CT 12/25: the estimated restoration of about 8:30 PM CT 12/24 passed more than 12 hours ago, and no source reports the work continuing or a revised time. As of this check the alert detail page still shows only the original emergency repair notice, with no streets, no end time, no last-updated time and no completion notice; the alert list shows it expiring 12/24, so it is probably done but not closed out. No news, University City, WashU or social reports of an outage. No boil advisory. Not marked resolved because Missouri American Water has not confirmed completion. If it turns out to be still active near North Campus, the Delmar Loop or the Danforth Campus, the rating will be restored. Original assessment (5:45 PM CT 12/24): emergency main break repairs in University City started 2:30 PM, about 6 hours of work; streets not given; possible low pressure or water loss at North Campus and Loop buildings if nearby. Owner: Facilities, Emergency Management (Emergency Management may confirm completion with Missouri American Water).",
       "boil_order": false,
       "confidence": "Medium",
-      "downgrade_reason": null,
-      "downgraded_at": null,
+      "downgrade_reason": "restoration time passed",
+      "downgraded_at": "2026-12-25T14:40:00Z",
       "first_seen": "2026-12-24T23:45:00Z",
       "id": "maw-universitycity-alert149735-20261224",
       "last_updated": "2026-12-24T23:45:00Z",
@@ -12270,10 +12270,10 @@
         "https://www.amwater.com/moaw/alerts",
         "https://alertsdetail.awapps.com/alert/149735"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break emergency repairs, University City (alert 149735)",
       "utility": "Missouri American Water",
-      "washu_impact": "possible"
+      "washu_impact": "none"
     },
     {
       "affected_assets": [
