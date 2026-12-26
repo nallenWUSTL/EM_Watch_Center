@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "8:50 AM CT 12/26 check. New: City Water Division main repair work order at Stephen Ave and Elizabeth Ave (no outage listed); Missouri American Water main break repairs in Riverview (estimated restoration about 4:00 PM), a leak investigation in Manchester, two St. Louis County investigations with no location given, and a Whitmoor Dr main break in Weldon Spring, St. Charles County (estimated restoration about noon). None is near a campus and none carries a boil advisory. The three Laclede's Landing riverfront outages are still listed on the City Water Division outage page (updated 8:30 AM), more than a day past their estimated restoration. Missouri American Water's Florissant repair (alert 149798) is no longer listed and has moved to monitoring. Illinois American Water shows nothing active in Madison, St. Clair or Monroe County. WashU emergency pages, Medical Campus facilities news and City Water Division news show nothing water-related, and no local news or social media reports dated December 25 or 26 were found. Unreachable: Metropolitan St. Louis Sewer District, Kirkwood water, Missouri DNR boil orders, WashU Alert, Danforth facilities notices, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT and city and county street closures, KMOV, Post-Dispatch, St. Louis Public Radio, Riverfront Times, X, Facebook, Nextdoor and Reddit.",
-    "open_count": 568,
-    "run_at": "2026-12-26T14:50:00Z",
-    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. The newest items are a City Water Division main repair at Stephen Ave and Elizabeth Ave opened 7:58 AM and a Missouri American Water main break repair in Riverview, far north St. Louis County, until about 4:00 PM."
+    "note": "9:47 AM CT 12/26 check. New: two Missouri American Water alerts in St. Louis County with no municipality named, a main break repair (alert 149884, about 8 hours) and a possible low pressure investigation (alert 149888). Updated: the Manchester leak investigation now has a main break repair (alert 149885, estimated restoration about 4:00 PM); the City Water Division 59th and Arsenal and Stephen and Elizabeth work orders now have customer outages; the Kossuth Ave outage is no longer listed and has moved to monitoring. The Laclede's Landing riverfront outages are still listed, more than a day past their estimated restoration. The Missouri American Water University City alert from 12/24 is still posted with no update; it was already downgraded and nothing new places it near a campus. Illinois American Water shows nothing new in Madison, St. Clair or Monroe County. WashU emergency pages, University City news, City Water Division news and KSDK, FOX 2 and KMOV show nothing current. Unreachable: Missouri American Water live alerts page and advisory map, Illinois American Water live alerts page, Missouri DNR boil orders, Metropolitan St. Louis Sewer District, Kirkwood water, WashU Alert, Medical Campus facilities news, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, city and county street closures, Post-Dispatch, St. Louis Public Radio, Riverfront Times, Reddit, X, Facebook and Nextdoor.",
+    "open_count": 569,
+    "run_at": "2026-12-26T15:47:00Z",
+    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. The newest items are City Water Division outages on Arsenal St at 59th St (estimated restoration 4:34 PM) and on Elizabeth Ave near Stephens (estimated restoration 5:28 PM), both in south St. Louis City and not near a campus."
   },
   "incidents": [
     {
@@ -7495,23 +7495,24 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 8:50 AM CT 12/26: leak investigation in Manchester, window 7:30 to 8:00 AM CT 12/26, possible low or no pressure; no streets, no boil advisory. West County, well away from all campuses and not on a campus corridor. No expected WashU impact. Owner: Emergency Management (track only).",
+      "assessment": "Updated 9:47 AM CT 12/26: the leak investigation has been followed by a main break emergency repair alert (149885), started 8:00 AM 12/26, repairs expected to take about 8 hours (estimated restoration around 4:00 PM). No streets and no boil advisory. West St. Louis County, about 12 miles from Danforth and not on a campus corridor. No expected WashU impact. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-26T14:50:00Z",
       "id": "maw-manchester-alert149879-20261226",
-      "last_updated": "2026-12-26T14:50:00Z",
+      "last_updated": "2026-12-26T15:47:00Z",
       "location": "Manchester, MO (west St. Louis County; streets not published)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://amwater.com/moaw/alerts",
-        "https://alertsdetail.awapps.com/alert/149879"
+        "https://alertsdetail.awapps.com/alert/149879",
+        "https://alertsdetail.awapps.com/alert/149885"
       ],
       "status": "open",
-      "title": "Missouri American Water leak investigation, Manchester (alert 149879)",
+      "title": "Missouri American Water leak investigation and main break repair, Manchester (alerts 149879, 149885)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -10191,6 +10192,48 @@
       ],
       "status": "open",
       "title": "Missouri American Water service investigation, St. Louis County, municipality not named (alert 149877)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 9:47 AM CT 12/26: Missouri American Water main break emergency repair somewhere in St. Louis County, started 12/26, repairs expected to take about 8 hours. No municipality, streets or boil advisory published. Nothing places it near a campus. No expected WashU impact. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-26T15:47:00Z",
+      "id": "maw-stlouiscounty-alert149884-20261226",
+      "last_updated": "2026-12-26T15:47:00Z",
+      "location": "St. Louis County, MO (municipality and streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149884"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, St. Louis County, municipality not named (alert 149884)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 9:47 AM CT 12/26: Missouri American Water service investigation for possible low or no pressure in St. Louis County; no municipality, streets, times or boil advisory published. Nothing places it near a campus. No expected WashU impact. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Low",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-26T15:47:00Z",
+      "id": "maw-stlouiscounty-alert149888-20261226",
+      "last_updated": "2026-12-26T15:47:00Z",
+      "location": "St. Louis County, MO (municipality and streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149888"
+      ],
+      "status": "open",
+      "title": "Missouri American Water service investigation, St. Louis County, municipality not named — possible low/no pressure (alert 149888)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -14245,22 +14288,23 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 11:35 AM CT 12/24 (Lanes 1-4, all from the same City outages page updated 11:30 AM): main repair work order opened 9:53 AM 12/24 at 59th St and Arsenal St. The page lists no active water main outages and no boil advisory, and gives no restoration estimate. Sits next to the tracked Hampton Ave / Hartford St repair (Hartford runs from Hampton to 59th), so it may be follow-on work on the same main. About 2 mi from South Campus and the Danforth Campus; not on a campus corridor. Cold weather (City Code Blue Dec 24-25) raises the chance of more breaks. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 9:47 AM CT 12/26: the City Water Division outage page (updated 9:30 AM 12/26) now lists a water service outage on Arsenal St between 59th St and Watson Rd, out since 8:34 AM, estimated restoration 4:34 PM 12/26, alongside the 59th and Arsenal main repair work order. No boil advisory. Lindenwood Park, about 2 to 3 miles south of the Danforth Campus and South Campus; not on a campus corridor. No expected WashU impact. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-24T17:35:00Z",
       "id": "stlwater-stlouiscity-59th-arsenal-20261224",
-      "last_updated": "2026-12-24T17:35:00Z",
+      "last_updated": "2026-12-26T15:47:00Z",
       "location": "59th St at Arsenal St, south St. Louis City (Lindenwood Park / Clifton Heights area)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages/"
+        "https://www.stlwater.com/outages/",
+        "https://www.stlwater.com/outages.php"
       ],
       "status": "open",
-      "title": "City Water Division main repair work order, 59th St & Arsenal St (south City)",
+      "title": "City Water Division main repair and water service outage, Arsenal St between 59th St and Watson Rd (south City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
@@ -15420,12 +15464,12 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 11:45 AM CT 12/25: the City Water Division outage page (updated 11:30 AM 12/25) shows a new main repair work order at 4619 Kossuth Ave, logged 10:36 AM 12/25, with no outage or restoration time listed. This may be a new or reopened job on the same stretch of Kossuth Ave, so the incident is reopened. No boil advisory. About 4 miles northeast of the Medical Campus and not on a campus corridor or Medical Campus supply route. Impact none. Owner: Emergency Management (track only). Previous: outage no longer listed as of 8:30 AM 12/24; out since 9:50 AM 12/23.",
+      "assessment": "Updated 9:47 AM CT 12/26: the City Water Division outage page (updated 9:30 AM 12/26) lists no outage on Kossuth Ave; only the main repair work order at 4619 Kossuth Ave (logged 10:36 AM 12/25) remains. Moved to monitoring; not marked resolved because the work order is still open. No boil advisory. About 4 miles northeast of the Medical Campus. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "first_seen": "2026-12-23T16:45:00Z",
       "id": "stlwater-stlouiscity-kossuth-pleasant-20261223",
-      "last_updated": "2026-12-25T17:45:00Z",
+      "last_updated": "2026-12-26T15:47:00Z",
       "location": "Kossuth Ave between Pleasant St and Grove St, north St. Louis City (east of Fairground Park, College Hill / Fairground area)",
       "ring": 2,
       "single_source": true,
@@ -15433,7 +15477,7 @@
         "https://www.stlwater.com/outages.php",
         "https://www.stlwater.com/outages/"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division water service outage, Kossuth Ave between Pleasant St and Grove St (north City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -16868,22 +16912,23 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 8:50 AM CT 12/26: a main repair work order at Stephen Ave and Elizabeth Ave was opened 7:58 AM 12/26 on the City Water Division outage page (updated 8:30 AM, opened live). It is not in the current outage table, so no customers are listed as out, no estimated restoration is given and no boil advisory applies. Not on a campus corridor or Medical Campus supply route as far as known; exact distance to campuses not confirmed. No expected WashU impact. Owner: Emergency Management (track only).",
+      "assessment": "Updated 9:47 AM CT 12/26: the City Water Division outage page (updated 9:30 AM 12/26) now lists a water service outage on Elizabeth Ave between Stephens and January, out since 9:28 AM, estimated restoration 5:28 PM 12/26, with the Stephen Ave and Elizabeth Ave main repair work order opened 7:58 AM. No boil advisory. South-central St. Louis City; not on a campus corridor or Medical Campus supply route. No expected WashU impact. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Low",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-26T14:50:00Z",
       "id": "stlwater-stlouiscity-stephen-elizabeth-20261226",
-      "last_updated": "2026-12-26T14:50:00Z",
+      "last_updated": "2026-12-26T15:47:00Z",
       "location": "Stephen Ave at Elizabeth Ave, St. Louis City (neighborhood not confirmed this run)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages/"
+        "https://www.stlwater.com/outages/",
+        "https://www.stlwater.com/outages.php"
       ],
       "status": "open",
-      "title": "City Water Division main repair work order, Stephen Ave & Elizabeth Ave (St. Louis City)",
+      "title": "City Water Division main repair and water service outage, Elizabeth Ave between Stephens and January (St. Louis City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
