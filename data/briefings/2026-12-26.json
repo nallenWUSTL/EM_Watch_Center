@@ -1,0 +1,170 @@
+{
+  "bluf": "No incident touching a WashU asset in the last 24 h and no NWS headlines for St. Louis. Two winter-break readiness checks today: confirm cyber patching and on-call against a holiday ransomware campaign aimed at universities, and walk unoccupied buildings (West Campus archives first) for delayed Dec 24 freeze leaks before about 0.1 in. of rain this evening. Regional flu A (H1N1) surge drives Medical Campus demand this week; NYE peak Thursday is downtown, not Ring 1.",
+  "briefing_url": "https://claude.ai/artifact/PJ8PbEVX1MKX39BCoy8qjm",
+  "date": "2026-12-26",
+  "dissents": [
+    {
+      "note": "Overrules Weather lane; single-source, Today item 2.",
+      "title": "Underrated: delayed freeze damage",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Severity 4 over Cyber lane's 2-3; Today item 1.",
+      "title": "Underrated: holiday ransomware against higher ed",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Forecast confirms no snow or ice this week.",
+      "title": "Overrated: winter precipitation",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Crowds downtown; kept at Sev 2 for gunfire and ED surge.",
+      "title": "Overrated: NYE mass-gathering threat in Ring 1",
+      "verdict": "adopted in part"
+    },
+    {
+      "note": "Hypothetical; mitigation folded into item 2.",
+      "title": "LPHC: undetected water event in West Campus archives",
+      "verdict": "carried"
+    }
+  ],
+  "lanes_quiet": [
+    2,
+    5,
+    6
+  ],
+  "lookahead": [
+    {
+      "date": "2026-12-26",
+      "dow": "Sat",
+      "loads": "Pageant 8 PM (Loop); Forest Park light shows; freeze-leak checks",
+      "stacked": true,
+      "wx": "52/33-36, evening rain ~0.1 in."
+    },
+    {
+      "date": "2026-12-27",
+      "dow": "Sun",
+      "loads": "Blues vs. Rangers 4 PM Enterprise Center; light shows; Lambert return travel",
+      "stacked": true,
+      "wx": "45-48/27-29, dry"
+    },
+    {
+      "date": "2026-12-28",
+      "dow": "Mon",
+      "loads": "Light shows; MoDOT work resumes; return travel",
+      "stacked": false,
+      "wx": "43-47/30-31, 20% evening rain"
+    },
+    {
+      "date": "2026-12-29",
+      "dow": "Tue",
+      "loads": "Light shows; CDC FluView update",
+      "stacked": false,
+      "wx": "42-46/28-31, sunny"
+    },
+    {
+      "date": "2026-12-30",
+      "dow": "Wed",
+      "loads": "Wild Lights final night; Garden Glow",
+      "stacked": true,
+      "wx": "46-48/upper 20s, dry"
+    },
+    {
+      "date": "2026-12-31",
+      "dow": "Thu",
+      "loads": "University holiday; NYE downtown; overnight celebratory gunfire and BJC ED surge",
+      "stacked": true,
+      "wx": "46-54/31-36, dry"
+    },
+    {
+      "date": "2027-01-01",
+      "dow": "Fri",
+      "loads": "New Year's Day; post-NYE ED load",
+      "stacked": false,
+      "wx": "46-54/30-39, dry"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "watch",
+      "summary": "No NWS headlines (Dec 25 zone forecast). Evening rain about 0.1 in., then dry and seasonable through Jan 1. Rivers low, no quakes, AQI good."
+    },
+    {
+      "name": "Life safety",
+      "pir": 2,
+      "status": "quiet",
+      "summary": "No Ring 1 violent incident, WashU Alert or threat naming WashU. NYE celebratory gunfire this week; hoax-threat wave likely returns with January classes."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "active",
+      "summary": "Regional flu A (H1N1) surge, County cases about 8x last year; COVID up. No diversion, college outbreak or recall found. MO measles 72 YTD, none current locally."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "watch",
+      "summary": "Holiday ransomware readiness item. No outage touching a WashU asset; water main work outside Ring 1; MoDOT holiday pause to Dec 28; Lambert on time."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "quiet",
+      "summary": "Low-load break week; Blues home Dec 27; Wild Lights final night Dec 30; NYE downtown Dec 31 (university holiday). Nothing at threshold."
+    },
+    {
+      "name": "Policy and funding",
+      "pir": 6,
+      "status": "quiet",
+      "summary": "CR funds government to Mar 19, 2027. UAE and Oman at Level 3. No grant program changes or deadlines through Jan 1."
+    }
+  ],
+  "posture": "Normal",
+  "published_at": "2026-12-26T11:58:21Z",
+  "run_note": "All seven lanes reported; charter read (rev 21). Current NWS LSX products, SPC/WPC, CISA KEV page and several local news sites unreachable or stale.",
+  "title": "WashU EM Daily Intelligence Briefing, December 26, 2026",
+  "today_items": [
+    {
+      "action": "Ask the CISO to confirm KEV and F5 items are patched, holiday on-call depth and offline or immutable backups; BJC liaison confirms Epic downtime procedures.",
+      "confidence": "Medium",
+      "likelihood": "Low",
+      "owner": "WashU IT/CISO, EM; Medical Campus Security",
+      "pir": 4,
+      "rank": 1,
+      "severity": 4,
+      "source": "https://thebrownandwhite.com/2026/12/23/lehighs-its-encourages-increased-vigilance-amid-cyber-threats-against-higher-education/",
+      "title": "Holiday ransomware and exploited-vulnerability readiness",
+      "ttd": "Today"
+    },
+    {
+      "action": "Walk mechanical rooms and perimeters in vacant buildings and 6200 Forsyth; check West Campus below-grade archives and sumps before 4 PM; review BAS leak and temperature alarms since Dec 23.",
+      "confidence": "Low",
+      "likelihood": "Low",
+      "owner": "Facilities, Libraries, EM",
+      "pir": 1,
+      "rank": 2,
+      "severity": 3,
+      "source": "https://tgftp.ncep.noaa.gov/data/forecasts/discussion/st_louis.txt",
+      "title": "Delayed freeze leaks in unoccupied buildings before tonight's rain",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "Holiday ransomware readiness: confirm CISA KEV/F5 BIG-IP patching, CISO on-call depth and offline backups; BJC liaison confirms Epic downtime procedures.",
+  "unreachable": [
+    "NWS LSX current AFD, alerts and point forecast",
+    "SPC and WPC outlooks",
+    "CISA KEV catalog page",
+    "fox2now.com",
+    "St. Louis Post-Dispatch",
+    "Student Life",
+    "SLMPD news (stale)",
+    "Ameren and Spire outage maps",
+    "Missouri DHSS flu dashboard",
+    "washubears.com composite calendar",
+    "MoDOT Dec 24-30 work-zone list"
+  ]
+}
