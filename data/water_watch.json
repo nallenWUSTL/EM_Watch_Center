@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "9:47 AM CT 12/26 check. New: two Missouri American Water alerts in St. Louis County with no municipality named, a main break repair (alert 149884, about 8 hours) and a possible low pressure investigation (alert 149888). Updated: the Manchester leak investigation now has a main break repair (alert 149885, estimated restoration about 4:00 PM); the City Water Division 59th and Arsenal and Stephen and Elizabeth work orders now have customer outages; the Kossuth Ave outage is no longer listed and has moved to monitoring. The Laclede's Landing riverfront outages are still listed, more than a day past their estimated restoration. The Missouri American Water University City alert from 12/24 is still posted with no update; it was already downgraded and nothing new places it near a campus. Illinois American Water shows nothing new in Madison, St. Clair or Monroe County. WashU emergency pages, University City news, City Water Division news and KSDK, FOX 2 and KMOV show nothing current. Unreachable: Missouri American Water live alerts page and advisory map, Illinois American Water live alerts page, Missouri DNR boil orders, Metropolitan St. Louis Sewer District, Kirkwood water, WashU Alert, Medical Campus facilities news, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, city and county street closures, Post-Dispatch, St. Louis Public Radio, Riverfront Times, Reddit, X, Facebook and Nextdoor.",
-    "open_count": 569,
-    "run_at": "2026-12-26T15:47:00Z",
-    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. The newest items are City Water Division outages on Arsenal St at 59th St (estimated restoration 4:34 PM) and on Elizabeth Ave near Stephens (estimated restoration 5:28 PM), both in south St. Louis City and not near a campus."
+    "note": "10:40 AM CT 12/26 check. New: Missouri American Water alert 149892, a main break in Ballwin with emergency repairs expected to take about 8 hours and no boil advisory. Other new Missouri American Water alerts this morning are outside the St. Louis area and were left out. No updates confirmed for tracked incidents: the Laclede's Landing riverfront outages were still listed on the last available copy of the City Water Division outage page, well past their estimated restoration; the Missouri American Water University City alert from 12/24 is still posted with no streets and stays downgraded. WashU emergency pages, University City news, City Water Division news and local TV searches show nothing current, and social media turned up no reports. Both utility outage lists came back only as copies 10 to 17 hours old, so tracked items were not checked against live lists. Unreachable: Missouri American Water live alerts page and water quality alerts page, City Water Division live outage page, Illinois American Water alerts page, Missouri DNR boil orders, Metropolitan St. Louis Sewer District, Kirkwood water, WashU Facilities notices, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, city and county street closures, Post-Dispatch, FOX 2, Reddit, X and Nextdoor.",
+    "open_count": 570,
+    "run_at": "2026-12-26T16:40:00Z",
+    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. The newest item is a Missouri American Water main break in Ballwin in west St. Louis County (about 8 hours of repairs), not near a campus."
   },
   "incidents": [
     {
@@ -2632,6 +2632,27 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Ballwin (alert 149689)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New Missouri American Water alert posted 12/26 for a main break in Ballwin; emergency repairs expected to take about 8 hours, and customers may see low pressure, no water or discolored water. No boil advisory stated. Ballwin is in west St. Louis County, about 13 to 15 miles west of West Campus and not near any WashU asset or route to the Medical Campus; Tyson Research Center is on well/rural water. No WashU action needed; Emergency Management to monitor only.",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-26T16:40:00Z",
+      "id": "maw-ballwin-alert149892-20261226",
+      "last_updated": "2026-12-26T16:40:00Z",
+      "location": "Ballwin, MO (west St. Louis County; streets not published on the alert)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149892"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Ballwin (alert 149892)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
