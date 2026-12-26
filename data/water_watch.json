@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "11:40 AM CT 12/26 check. Both utility outage lists were opened live this time. New: Missouri American Water alert 149895, a leak investigation in St. Louis County with no municipality or streets given and no boil advisory. The City Water Division list (updated 11:30 AM) shows the same five outages as before: Stephen Ave at Elizabeth Ave (estimated restoration 5:28 PM), Arsenal St at 59th St (estimated restoration 4:34 PM), and the three Laclede's Landing riverfront outages, still listed about 29 hours past their estimated restoration. The Missouri American Water active list shows no boil advisories in the St. Louis area; Manchester, Ballwin, Riverview and the unnamed St. Louis County alerts are still posted, and the Weldon Spring repair in St. Charles County continues. Local TV, WashU emergency and Medical Campus facilities pages, and social media show nothing new. Unreachable: WashU alerts page, Missouri DNR boil orders, Metropolitan St. Louis Sewer District, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, city and county street closures, FOX 2 article on a St. Louis County main break, Reddit, X and Nextdoor.",
+    "note": "12:40 PM CT 12/26 check. New: Illinois American Water alert 149894, a possible low-pressure investigation in Alton, Madison County, Illinois, with no boil order. The City Water Division list (updated 12:30 PM) shows five outages: Elizabeth Ave between Stephen and January (estimated restoration 5:28 PM), Arsenal St between 59th St and Watson Rd (estimated restoration 4:34 PM), and the three Laclede's Landing riverfront outages, still listed about 30 hours past their estimated restoration. The Kossuth Ave and Christian Ave hydrant outages are no longer listed and are likely finished. City boil advisory page lists none. The FOX 2 St. Louis County story from earlier runs is a December 15 main break on McKnight Rd south of I-64, repaired December 16. Local TV, WashU emergency page and social media show nothing new. Unreachable: Missouri American Water live alert list (only a copy from last evening loaded), Illinois American Water live alert list, Missouri DNR boil orders, Metropolitan St. Louis Sewer District, Kirkwood water, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, city and county street closures, current Medical Campus facilities news, Reddit, X and Nextdoor.",
     "open_count": 571,
-    "run_at": "2026-12-26T17:40:00Z",
-    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. The newest item is a Missouri American Water leak investigation somewhere in St. Louis County with no town or streets given, not known to be near a campus."
+    "run_at": "2026-12-26T18:40:00Z",
+    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. The newest item is an Illinois American Water pressure investigation in Alton (Madison County, Illinois), far from any campus."
   },
   "incidents": [
     {
@@ -477,6 +477,27 @@
       ],
       "status": "monitoring",
       "title": "Illinois American Water boil order lifted notices, Alton, IL (alerts 149692, 149693)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 12:40 PM CT 12/26: Illinois American Water is investigating a possible service issue in Alton (Madison County, IL); some customers may have low or no pressure. No streets, start or restoration time, and no boil order mentioned. More than 20 miles from any WashU asset and not a supply source for St. Louis City or County; impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-26T18:40:00Z",
+      "id": "ilaw-alton-alert149894-20261226",
+      "last_updated": "2026-12-26T18:40:00Z",
+      "location": "Alton, IL (Madison County); streets not published on the alert",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149894"
+      ],
+      "status": "open",
+      "title": "Illinois American Water service investigation, Alton, IL — possible low/no pressure (alert 149894)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
     },
@@ -14672,14 +14693,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 1:45 PM CT 12/24 (Lane 1, City Water Division outage page updated 1:30 PM): the hydrant repair now has the City's only active service outage, water off on Christian Ave between Hall St and N Broadway from 12:52 PM 12/24, estimated restoration 12:52 AM 12/25. No boil advisory. North City, about 5 to 6 mi from the Medical Campus; impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 12:40 PM CT 12/26: the Christian Ave hydrant repair outage no longer appears on the City Water Division outage list (updated 12:30 PM); likely complete, but no source confirms it, so not marked resolved. No boil advisory. North City, about 5 to 6 mi from the Medical Campus; impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-24T14:45:00Z",
       "id": "stlwater-stlouiscity-christian-hall-20261224",
-      "last_updated": "2026-12-24T19:45:00Z",
+      "last_updated": "2026-12-26T18:40:00Z",
       "location": "Christian Ave and Hall St, north St. Louis City",
       "ring": 2,
       "single_source": true,
@@ -14687,7 +14708,7 @@
         "https://www.stlwater.com/outages.php",
         "https://www.stlwater.com/outages/"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division fire hydrant repair, Christian Ave and Hall St (north City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
