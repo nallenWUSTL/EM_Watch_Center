@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "2:40 PM CT 12/26 check. Nothing new since the 1:40 PM check. The City Water Division list (still the 12:30 PM update) shows Arsenal St between 59th St and Watson Rd (estimated restoration 4:34 PM), Elizabeth Ave between Stephen and January (estimated restoration 5:28 PM), and the Laclede's Landing riverfront outages on Morgan St, Dr. Martin Luther King Dr and N Leonor K Sullivan Blvd, still listed more than 30 hours past their estimated restoration. The city boil advisory list shows none. Missouri American Water's newest alerts checked (149899 to 149903) are outside the St. Louis area. Local TV, the WashU emergency page, Medical Campus facilities news, University City news and social media show nothing new. Unreachable: Missouri American Water live alert list (only a copy from last evening loaded), Illinois American Water live alert list, Missouri DNR boil orders, City Water Division news page, Metropolitan St. Louis Sewer District, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, city and county street closures, X, Nextdoor and Facebook.",
-    "open_count": 571,
-    "run_at": "2026-12-26T20:40:00Z",
-    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. The nearest active work is two City Water Division outages in south St. Louis City (Arsenal St and Elizabeth Ave), both due back this afternoon."
+    "note": "3:40 PM CT 12/26 check. No new incidents. The City Water Division list (updated 3:30 PM) still shows Arsenal St between 59th St and Watson Rd (estimated restoration 4:34 PM) and Elizabeth Ave between Stephen and January (estimated restoration 5:28 PM), plus the Laclede's Landing riverfront outages, still listed long past their estimated restoration; Kossuth Ave, Christian Ave and Hall St, and several older south and north City outages have dropped off it. Missouri American Water's live list (newest alert 149895) still shows the Manchester main break repair (estimated restoration 4:00 PM) and other west and north St. Louis County work; the Ladue, Warson Woods and Webster Groves alerts are no longer listed and were moved to monitoring. Illinois American Water's Alton low-pressure investigation remains open, in Madison County. Local TV, the WashU emergency page, Medical Campus facilities news and social media show nothing new. Unreachable: Missouri DNR boil orders, Metropolitan St. Louis Sewer District, Kirkwood water, BJC hospital notices, Cortex and Delmar Loop notices, city and county street closures, X, Reddit, Nextdoor and Facebook.",
+    "open_count": 568,
+    "run_at": "2026-12-26T21:40:00Z",
+    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. The nearest active work is two City Water Division outages in south St. Louis City (Arsenal St and Elizabeth Ave), due back by 4:34 PM and 5:28 PM today."
   },
   "incidents": [
     {
@@ -7179,14 +7179,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 1:45 PM CT 12/24 (Lanes 1 and 4, Missouri American Water alert pages): emergency main repair began 12:30 PM 12/24, about 6 hours, estimated restoration around 6:30 PM. No boil advisory; customers may see discolored water, low pressure or no water. No street given, so exact distance is unknown; Ladue borders Clayton, roughly 1 to 4 mi from West and South Campus. Ladue is a separate distribution area from the campuses as far as known; impact none unless the location proves to be at the Clayton line. Owner: Emergency Management (track; check the advisory map for the street).",
+      "assessment": "Updated 3:40 PM CT 12/26: alert 149730 is no longer on Missouri American Water's live active advisory list, so the repair has most likely finished; no restoration notice was posted, so it is kept as monitoring rather than resolved. No boil advisory. Earlier: emergency main repair began 12:30 PM 12/24, estimated restoration around 6:30 PM; no street given; Ladue borders Clayton, roughly 1 to 4 mi from West and South Campus. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-24T19:45:00Z",
       "id": "maw-ladue-alert149730-20261224",
-      "last_updated": "2026-12-24T19:45:00Z",
+      "last_updated": "2026-12-26T21:40:00Z",
       "location": "Ladue, MO (St. Louis County, borders Clayton; streets not published)",
       "ring": 2,
       "single_source": false,
@@ -7195,7 +7195,7 @@
         "https://alertsdetail.awapps.com/alert/149726",
         "https://amwater.com/moaw/alerts"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break emergency repairs, Ladue (alert 149730; investigation 149726)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -12997,14 +12997,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 1:45 PM CT 12/24 (Lanes 1 and 4): emergency main repair began 12:30 PM 12/24, about 6 hours, estimated restoration around 6:30 PM. No boil advisory. About 6 to 7 mi from Danforth and West Campus; impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 3:40 PM CT 12/26: alert 149729 is no longer on Missouri American Water's live active advisory list, so the repair has most likely finished; kept as monitoring, not resolved, since no restoration notice was posted. No boil advisory. About 6 to 7 mi from Danforth and West Campus; impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-24T19:45:00Z",
       "id": "maw-warsonwoods-alert149729-20261224",
-      "last_updated": "2026-12-24T19:45:00Z",
+      "last_updated": "2026-12-26T21:40:00Z",
       "location": "Warson Woods, MO (mid St. Louis County; streets not published)",
       "ring": 2,
       "single_source": false,
@@ -13012,7 +13012,7 @@
         "https://alertsdetail.awapps.com/alert/149729",
         "https://amwater.com/moaw/alerts"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break emergency repairs, Warson Woods (alert 149729; investigation 149724)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -13129,14 +13129,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 8:45 AM CT 12/24 (Lane 1 only, live Missouri American Water alert pages): main break investigation posted 5:49 AM, customers notified 7:41 AM; repairs about 8 AM to 4 PM CT 12/24 (about 8 hours). No water, low pressure or discolored water possible. No boil advisory mentioned. About 4 to 5 mi from South Campus; separate service area; no WashU asset affected. Cold weather (City Code Blue Dec 24 and 25) raises the chance of more breaks. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 3:40 PM CT 12/26: alert 149711 is no longer on Missouri American Water's live active advisory list, so the repair has most likely finished; kept as monitoring, not resolved, since no restoration notice was posted. No boil advisory. Earlier: main break on or near Summit Ave between Tuxedo Blvd and Greeley Ave, north Webster Groves, about 4 to 5 mi from South Campus; separate service area. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-24T14:45:00Z",
       "id": "maw-webstergroves-summitave-20261224",
-      "last_updated": "2026-12-24T14:45:00Z",
+      "last_updated": "2026-12-26T21:40:00Z",
       "location": "Webster Groves, St. Louis County; alert map places it on Summit Ave between Tuxedo Blvd and Greeley Ave (north Webster Groves), read from the map, not an exact address",
       "ring": 2,
       "single_source": true,
@@ -13145,7 +13145,7 @@
         "https://alertsdetail.awapps.com/alert/149709",
         "https://amwater.com/moaw/alerts"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break emergency repairs, Webster Groves (alert 149711; investigations 149709, 149708)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
