@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "7:45 AM CT 12/26 check. Nothing new near a campus or elsewhere in St. Louis City and County. The live City Water Division outage page (updated 7:30 AM 12/26) lists only the three Laclede's Landing riverfront outages; the Union Blvd (Kingsbury to Pershing), S Kingshighway and Alaska Ave outages no longer appear, which suggests they are restored but is not confirmed. Missouri American Water's alert list could only be read as a copy from about 6:30 PM 12/25; its newest alert is still the Florissant main break repair (alert 149798), already tracked. An undated City Water Division boil advisory post that still turns up in searches matches the August 2026 advisory, which was lifted August 18; no current advisory is listed. Illinois American Water's Alton boil orders remain lifted. WashU emergency pages and City Public Utilities news show nothing water-related. No local news or social media reports dated December 25 or 26 were found. Unreachable: live Missouri American Water alert list and advisory map, Missouri DNR boil orders, Metropolitan St. Louis Sewer District, Kirkwood water, St. Louis City and County health departments, WashU Alert, WashU and Medical Campus facilities notices, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT and city and county street closures, KMOV, Post-Dispatch, St. Louis Public Radio, Riverfront Times, Patch, Reddit, X, Nextdoor and Facebook.",
-    "open_count": 563,
-    "run_at": "2026-12-26T13:45:00Z",
-    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. The City Water Division's three Laclede's Landing riverfront outages, about 3.5 miles east of the Medical Campus, are still listed as of 7:30 AM, more than a day past their estimated restoration."
+    "note": "8:50 AM CT 12/26 check. New: City Water Division main repair work order at Stephen Ave and Elizabeth Ave (no outage listed); Missouri American Water main break repairs in Riverview (estimated restoration about 4:00 PM), a leak investigation in Manchester, two St. Louis County investigations with no location given, and a Whitmoor Dr main break in Weldon Spring, St. Charles County (estimated restoration about noon). None is near a campus and none carries a boil advisory. The three Laclede's Landing riverfront outages are still listed on the City Water Division outage page (updated 8:30 AM), more than a day past their estimated restoration. Missouri American Water's Florissant repair (alert 149798) is no longer listed and has moved to monitoring. Illinois American Water shows nothing active in Madison, St. Clair or Monroe County. WashU emergency pages, Medical Campus facilities news and City Water Division news show nothing water-related, and no local news or social media reports dated December 25 or 26 were found. Unreachable: Metropolitan St. Louis Sewer District, Kirkwood water, Missouri DNR boil orders, WashU Alert, Danforth facilities notices, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT and city and county street closures, KMOV, Post-Dispatch, St. Louis Public Radio, Riverfront Times, X, Facebook, Nextdoor and Reddit.",
+    "open_count": 568,
+    "run_at": "2026-12-26T14:50:00Z",
+    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. The newest items are a City Water Division main repair at Stephen Ave and Elizabeth Ave opened 7:58 AM and a Missouri American Water main break repair in Riverview, far north St. Louis County, until about 4:00 PM."
   },
   "incidents": [
     {
@@ -5242,14 +5242,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 6:45 PM CT 12/25: Missouri American Water posted emergency main break repairs in Florissant dated 12/25, about 6 hours of work, with possible discolored water, low pressure or no water; no streets and no start time given, no boil advisory. Separate from the 12/23 Florissant alert 149686. About 10 to 12 miles north of North Campus and the Danforth Campus; not on a campus corridor or Medical Campus supply route, so no expected WashU impact. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:50 AM CT 12/26: alert 149798 no longer appears on Missouri American Water's live alert list (opened this run), which suggests the repair is complete; not confirmed, so moved to monitoring, not resolved. Original: emergency main break repairs in Florissant posted 12/25, about 6 hours of work, no streets, no boil advisory; about 10 to 12 miles north of North Campus and the Danforth Campus, no expected WashU impact. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-26T00:45:00Z",
       "id": "maw-florissant-alert149798-20261225",
-      "last_updated": "2026-12-26T00:45:00Z",
+      "last_updated": "2026-12-26T14:50:00Z",
       "location": "Florissant, MO (north St. Louis County; streets not published on the alert)",
       "ring": 2,
       "single_source": true,
@@ -5257,7 +5257,7 @@
         "https://www.amwater.com/moaw/alerts",
         "https://alertsdetail.awapps.com/alert/149798"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break emergency repairs, Florissant (alert 149798)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -7495,6 +7495,28 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 8:50 AM CT 12/26: leak investigation in Manchester, window 7:30 to 8:00 AM CT 12/26, possible low or no pressure; no streets, no boil advisory. West County, well away from all campuses and not on a campus corridor. No expected WashU impact. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-26T14:50:00Z",
+      "id": "maw-manchester-alert149879-20261226",
+      "last_updated": "2026-12-26T14:50:00Z",
+      "location": "Manchester, MO (west St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://amwater.com/moaw/alerts",
+        "https://alertsdetail.awapps.com/alert/149879"
+      ],
+      "status": "open",
+      "title": "Missouri American Water leak investigation, Manchester (alert 149879)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 5:40 PM CT 11/10 (Lane 1 only, ID probe): MAW alert 144639, investigation of a possible service issue; some customers may see low or no pressure; no street, start or end time. Not a confirmed break. No boil advisory (MO DNR none in St. Louis City/County). ~12 mi W of Danforth, West and South Campus; Tyson on well water; different pressure zone; no WashU asset; no Ring 1 corridor. Impact none. No news or social corroboration (Lanes 2, 4). Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-11-10T23:40:00Z",
@@ -8689,6 +8711,29 @@
       "title": "Missouri American Water main break, Richmond Heights — emergency repairs (alert 143300)",
       "utility": "Missouri American Water",
       "washu_impact": "possible"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 8:50 AM CT 12/26: Missouri American Water posted emergency main break repairs in Riverview, customers notified 7:59 AM, work about 8:05 AM to 4:00 PM CT 12/26, with possible discolored water, low pressure or no water; earlier alert 149881 (7:37 AM) covers the same break. No boil advisory. Far north St. Louis County, roughly 12 miles from North Campus and the Danforth Campus; not on a campus corridor or Medical Campus supply route. No expected WashU impact. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-26T14:50:00Z",
+      "id": "maw-riverview-alert149883-20261226",
+      "last_updated": "2026-12-26T14:50:00Z",
+      "location": "Riverview, MO (north St. Louis County); alert map shows the Dorothy Ave / McCartney Ln / Alcove Ave area, read from the map, not stated",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://amwater.com/moaw/alerts",
+        "https://alertsdetail.awapps.com/alert/149883",
+        "https://alertsdetail.awapps.com/alert/149881"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Riverview (alerts 149883, 149881)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
     },
     {
       "affected_assets": [],
@@ -10102,6 +10147,50 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, St. Louis County, municipality not named (alert 149688)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 8:50 AM CT 12/26: investigation alert, window 6:00 to 9:50 AM CT 12/26; no municipality, street or boil advisory given. Location cannot be placed relative to campuses; no indication of WashU impact. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Low",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-26T14:50:00Z",
+      "id": "maw-stlouiscounty-alert149875-20261226",
+      "last_updated": "2026-12-26T14:50:00Z",
+      "location": "St. Louis County, MO (municipality and streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://amwater.com/moaw/alerts",
+        "https://alertsdetail.awapps.com/alert/149875"
+      ],
+      "status": "open",
+      "title": "Missouri American Water service investigation, St. Louis County, municipality not named (alert 149875)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 8:50 AM CT 12/26: investigation alert, window 7:00 to 8:00 AM CT 12/26; no municipality, street or boil advisory given. Location cannot be placed relative to campuses; no indication of WashU impact. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Low",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-26T14:50:00Z",
+      "id": "maw-stlouiscounty-alert149877-20261226",
+      "last_updated": "2026-12-26T14:50:00Z",
+      "location": "St. Louis County, MO (municipality and streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://amwater.com/moaw/alerts",
+        "https://alertsdetail.awapps.com/alert/149877"
+      ],
+      "status": "open",
+      "title": "Missouri American Water service investigation, St. Louis County, municipality not named (alert 149877)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -13155,6 +13244,29 @@
       ],
       "status": "open",
       "title": "Missouri American Water emergency shutdown for main break, W Kirkham Ave between N Rock Hill Rd and Slocum (alert 148406)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 8:50 AM CT 12/26: main break on Whitmoor Dr in Weldon Spring began about 11:00 PM 12/25 (alert 149809); repair alert 149840 runs 12:25 AM to about noon CT 12/26, last updated 8:20 AM. No boil advisory. St. Charles County, about 20 miles west of the Danforth Campus; separate from St. Louis City and County supply. No expected WashU impact. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-26T14:50:00Z",
+      "id": "maw-weldonspring-whitmoordr-20261225",
+      "last_updated": "2026-12-26T14:50:00Z",
+      "location": "Whitmoor Dr, Weldon Spring, MO (St. Charles County)",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://amwater.com/moaw/alerts",
+        "https://alertsdetail.awapps.com/alert/149840",
+        "https://alertsdetail.awapps.com/alert/149809"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, Whitmoor Dr, Weldon Spring (alerts 149840, 149809)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -16751,6 +16863,27 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division main repair and service outage, S Spring Ave (Vista Ave to Park Ave)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 8:50 AM CT 12/26: a main repair work order at Stephen Ave and Elizabeth Ave was opened 7:58 AM 12/26 on the City Water Division outage page (updated 8:30 AM, opened live). It is not in the current outage table, so no customers are listed as out, no estimated restoration is given and no boil advisory applies. Not on a campus corridor or Medical Campus supply route as far as known; exact distance to campuses not confirmed. No expected WashU impact. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Low",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-26T14:50:00Z",
+      "id": "stlwater-stlouiscity-stephen-elizabeth-20261226",
+      "last_updated": "2026-12-26T14:50:00Z",
+      "location": "Stephen Ave at Elizabeth Ave, St. Louis City (neighborhood not confirmed this run)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages/"
+      ],
+      "status": "open",
+      "title": "City Water Division main repair work order, Stephen Ave & Elizabeth Ave (St. Louis City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
