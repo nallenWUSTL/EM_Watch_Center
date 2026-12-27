@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "10:32 PM CT 12/26 check. No new incidents and no confirmed changes. The City Water Division outage list still reads last updated 12:30 PM and shows Arsenal St between 59th St and Watson Rd, Elizabeth Ave between Stephens and January, and the three Laclede's Landing riverfront outages, all past their estimated restoration; Queens Ave and Kossuth Ave no longer appear there but no repair was confirmed. Missouri American Water's alerts in the watch area are all already tracked. A City Water Division headline about a main break at River Des Peres Blvd and Chippewa St carried no date and is not on the outage list, so it was treated as old. No boil advisory is posted by either utility. The WashU emergency page, Medical Campus facilities notices, local TV searches and social media searches show nothing new. Unreachable: Illinois American Water alerts, Missouri American Water water-quality alerts, Missouri DNR boil orders, Metropolitan St. Louis Sewer District, Kirkwood water, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, city and county street closures, a FOX 2 main break article, X, Nextdoor and Facebook.",
-    "open_count": 568,
-    "run_at": "2026-12-27T04:40:00Z",
-    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. The nearest active work is still two City Water Division outages in south St. Louis City (Arsenal St and Elizabeth Ave), both past their estimated restoration times with no confirmation of repair."
+    "note": "11:33 PM CT 12/26 check. No new incidents. The City Water Division outage list, last updated 11:30 PM, no longer shows the Arsenal St (59th St to Watson Rd) or Elizabeth Ave (Stephens to January) outages; both were moved to monitoring because no repair completion was confirmed. Only the three Laclede's Landing riverfront outages remain listed, still past their estimated restoration of early 12/25. Missouri American Water's newest alert in the watch area is still 149895, but only a copy from about 6:30 PM could be read, so later alerts are unconfirmed. Illinois American Water shows only the Alton investigation in the watch area, and its earlier Alton boil orders are lifted. No boil advisory is posted by any utility. The WashU emergency page, University City news, local TV searches and social media searches show nothing new. Unreachable: Missouri American Water live alerts, Missouri American Water water-quality alerts, Missouri DNR boil orders, Metropolitan St. Louis Sewer District, Kirkwood water, WashU Alert feed, current Medical Campus facilities notices, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, city and county street closures, Clayton and other municipal pages, X, Nextdoor and Facebook.",
+    "open_count": 566,
+    "run_at": "2026-12-27T05:45:00Z",
+    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. The City Water Division outages on Arsenal St and Elizabeth Ave in south St. Louis City are off the outage list, leaving only the three Laclede's Landing riverfront outages downtown, which are past their estimated restoration."
   },
   "incidents": [
     {
@@ -14352,14 +14352,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 9:47 AM CT 12/26: the City Water Division outage page (updated 9:30 AM 12/26) now lists a water service outage on Arsenal St between 59th St and Watson Rd, out since 8:34 AM, estimated restoration 4:34 PM 12/26, alongside the 59th and Arsenal main repair work order. No boil advisory. Lindenwood Park, about 2 to 3 miles south of the Danforth Campus and South Campus; not on a campus corridor. No expected WashU impact. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:45 PM CT 12/26: the live City Water Division outage page (last updated 11:30 PM 12/26) no longer lists the Arsenal St outage between 59th St and Watson Rd; service was probably restored after the 4:34 PM estimated restoration, but no completion notice was found, so it stays in monitoring rather than resolved. No boil advisory. Lindenwood Park, about 2 to 3 miles south of the Danforth Campus and South Campus; not on a campus corridor. No expected WashU impact. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-24T17:35:00Z",
       "id": "stlwater-stlouiscity-59th-arsenal-20261224",
-      "last_updated": "2026-12-26T15:47:00Z",
+      "last_updated": "2026-12-27T05:45:00Z",
       "location": "59th St at Arsenal St, south St. Louis City (Lindenwood Park / Clifton Heights area)",
       "ring": 2,
       "single_source": true,
@@ -14367,7 +14367,7 @@
         "https://www.stlwater.com/outages/",
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division main repair and water service outage, Arsenal St between 59th St and Watson Rd (south City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -16976,14 +16976,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 9:47 AM CT 12/26: the City Water Division outage page (updated 9:30 AM 12/26) now lists a water service outage on Elizabeth Ave between Stephens and January, out since 9:28 AM, estimated restoration 5:28 PM 12/26, with the Stephen Ave and Elizabeth Ave main repair work order opened 7:58 AM. No boil advisory. South-central St. Louis City; not on a campus corridor or Medical Campus supply route. No expected WashU impact. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:45 PM CT 12/26: the live City Water Division outage page (last updated 11:30 PM 12/26) no longer lists the Elizabeth Ave outage between Stephens and January; service was probably restored after the 5:28 PM estimated restoration, but no completion notice was found, so it stays in monitoring rather than resolved. No boil advisory. South-central St. Louis City; not on a campus corridor or Medical Campus supply route. No expected WashU impact. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Low",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-26T14:50:00Z",
       "id": "stlwater-stlouiscity-stephen-elizabeth-20261226",
-      "last_updated": "2026-12-26T15:47:00Z",
+      "last_updated": "2026-12-27T05:45:00Z",
       "location": "Stephen Ave at Elizabeth Ave, St. Louis City (neighborhood not confirmed this run)",
       "ring": 2,
       "single_source": true,
@@ -16991,7 +16991,7 @@
         "https://www.stlwater.com/outages/",
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division main repair and water service outage, Elizabeth Ave between Stephens and January (St. Louis City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
