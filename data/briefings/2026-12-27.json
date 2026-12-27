@@ -1,0 +1,187 @@
+{
+  "bluf": "Quiet in Ring 1: no NWS products, no violent incident near campus, no outage at a WashU asset; mild dry weather through Jan 1. Today's action is cyber: Orlando Health (since Dec 20) and University of Arizona (Dec 24) holiday incidents; confirm WashU IT and BJC security duty-officer reach through Jan 2. H1N1-led flu season is loading Medical Campus EDs; NYE celebratory gunfire Dec 31 is the week's life-safety window.",
+  "briefing_url": "https://claude.ai/artifact/JUkQYx62SxFBtmS8QxvJ17",
+  "date": "2026-12-27",
+  "dissents": [
+    {
+      "note": "Moved to top of today's actions; severity held at 3 absent a WashU/BJC-specific indicator; becomes 4 if a regional health system is hit.",
+      "title": "Red Team: holiday cyber should be Severity 4",
+      "verdict": "partly adopted"
+    },
+    {
+      "note": "Call-back roster depth and staff illness added to PIR 3 action.",
+      "title": "Red Team: flu plus thin holiday staffing underrated",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Current NWS forecast dry and mild.",
+      "title": "Red Team: stale winter-storm NYE headlines overrated",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Stale (Dec 7, deadline Dec 10); excluded.",
+      "title": "Red Team: Exchange zero-day CISA order overrated",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Sev 5, Low likelihood; only action is today's call-chain check.",
+      "title": "LPHC: ransomware forces BJC/WashU Medicine EHR downtime at flu peak, regional diversion",
+      "verdict": "carried"
+    }
+  ],
+  "lanes_quiet": [
+    1,
+    5,
+    6
+  ],
+  "lookahead": [
+    {
+      "date": "2026-12-27",
+      "dow": "Sun",
+      "loads": "Blues vs Rangers 16:00 Enterprise Center; SLU basketball 14:00 Chaifetz; Great Gatsby at the Fox",
+      "stacked": true,
+      "wx": "Sunny, 51/30"
+    },
+    {
+      "date": "2026-12-28",
+      "dow": "Mon",
+      "loads": "Great Gatsby at the Fox 19:30",
+      "stacked": false,
+      "wx": "Cloudy, 50/32; low chance light mix overnight"
+    },
+    {
+      "date": "2026-12-29",
+      "dow": "Tue",
+      "loads": "CDC FluView update expected",
+      "stacked": false,
+      "wx": "Sunny, 49/30"
+    },
+    {
+      "date": "2026-12-30",
+      "dow": "Wed",
+      "loads": "Possible final night Zoo Wild Lights",
+      "stacked": false,
+      "wx": "Partly sunny, 50/33"
+    },
+    {
+      "date": "2026-12-31",
+      "dow": "Thu",
+      "loads": "NYE Kiener Plaza fireworks 20:00; Ballpark Village 21:00–01:00; Powell Hall; gunfire window 22:00–02:00; holiday staffing",
+      "stacked": true,
+      "wx": "Sunny, 54; ~36 at midnight"
+    },
+    {
+      "date": "2027-01-01",
+      "dow": "Fri",
+      "loads": "University holiday; Snowball 5K Forest Park 08:30",
+      "stacked": true,
+      "wx": "Partly sunny, 55/40"
+    },
+    {
+      "date": "2027-01-02",
+      "dow": "Sat",
+      "loads": "SLU vs St. Bonaventure 15:00 Chaifetz",
+      "stacked": false,
+      "wx": "Partly sunny, 56"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "quiet",
+      "summary": "No NWS products; rivers far below action stage; low chance of light mix Mon night Dec 28; M3.7 Ridgely TN ~170 mi, outside threshold."
+    },
+    {
+      "name": "Life safety",
+      "pir": 2,
+      "status": "watch",
+      "summary": "Nothing in Ring 1 last 24–48 h. NYE celebratory gunfire Dec 31 22:00–Jan 1 02:00 (Sev 3, This week): pre-NYE safety message, ED readiness, WUPD patrol plan."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "watch",
+      "summary": "Early H1N1-dominant flu season (~4x last year in MO), COVID wastewater very high statewide; measles HAN. No local advisory, diversion or college outbreak."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "watch",
+      "summary": "Holiday cyber campaign and ServiceNow KEV (today actions). No outage at WashU assets; U City water main repair Dec 24, no boil advisory; MetroLink to Lambert restored Dec 23."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "quiet",
+      "summary": "Campus on break; no Ring 1 event >5,000. NYE downtown (Kiener 20:00 fireworks); Snowball 5K Forest Park Jan 1 08:30. 6200 Forsyth opening now early 2027."
+    },
+    {
+      "name": "Policy, legal, funding",
+      "pir": 6,
+      "status": "quiet",
+      "summary": "CR through Mar 19, 2027; Dec 14 ruling struck conditions on HSGP-type grants for plaintiff states (check MO status with SEMA/OHS); MO session opens early Jan."
+    }
+  ],
+  "posture": "Normal",
+  "published_at": "2026-12-27T11:57:37Z",
+  "run_note": "Charter read (rev 21). All 7 lanes reported. Run 05:52–06:05 CT. No item at Sev 4–5 after adjudication; Red Team Sev 4 cyber item re-verified against source.",
+  "title": "WashU EM Daily Intelligence Briefing, December 27, 2026",
+  "today_items": [
+    {
+      "action": "Confirm cyber escalation chain with WashU IT and BJC security duty officers through Jan 2; confirm Duo push-fatigue alerting and EHR downtime kits.",
+      "confidence": "Medium",
+      "likelihood": "Low–Medium",
+      "owner": "EM with WashU IT; Medical Campus Security",
+      "pir": 4,
+      "rank": 1,
+      "severity": 3,
+      "source": "https://www.trussvilletribune.com/2026/12/26/orlando-health-says-cyberattack-is-contained-prepares-for-system-restoration/",
+      "title": "Holiday cyber campaign against hospitals and universities (Orlando Health, Univ. of Arizona)",
+      "ttd": "Today"
+    },
+    {
+      "action": "Confirm whether WashU uses ServiceNow; if so verify patch and compromise triage; push iOS update.",
+      "confidence": "High",
+      "likelihood": "Low–Medium",
+      "owner": "WashU IT",
+      "pir": 4,
+      "rank": 2,
+      "severity": 3,
+      "source": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/4376506",
+      "title": "CISA KEV: actively exploited ServiceNow AI Platform RCE (plus iOS flaw)",
+      "ttd": "Today"
+    },
+    {
+      "action": "Check travel registry for WashU travelers in UAE/Oman; confirm STEP enrollment.",
+      "confidence": "Medium",
+      "likelihood": "Occurring",
+      "owner": "Global Programs / Provost",
+      "pir": 6,
+      "rank": 3,
+      "severity": 3,
+      "source": "https://travel.state.gov/en/international-travel/travel-advisories.html?cc=MC",
+      "title": "State Dept Level 3 advisories: UAE (Dec 21) and Oman (Dec 11)",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "Holiday cyber campaign against hospitals and universities: confirm cyber escalation chain with WashU IT and BJC through Jan 2, Duo push-fatigue alerting, EHR downtime kits.",
+  "unreachable": [
+    "SPC Day 1-3 outlooks (stale copies)",
+    "NWS active alerts API",
+    "AirNow / MO DNR AQI",
+    "WPC",
+    "Ameren and Spire outage maps",
+    "MoDOT closures",
+    "flystl.com",
+    "Workday/Canvas/Everbridge/M365 status pages",
+    "Health-ISAC / REN-ISAC",
+    "MO DHSS flu dashboard",
+    "CDC NWSS St. Louis sites",
+    "FDA recalls",
+    "several KSDK/FOX2 articles",
+    "events.washu.edu",
+    "MO House/Senate bill lists",
+    "Federal Register"
+  ]
+}
