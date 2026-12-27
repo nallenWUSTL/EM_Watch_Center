@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "8:40 AM CT 12/27 check. No new water utility incidents found and no changes to tracked ones. The live City Water Division outage page (updated 8:30 AM) still lists the Cora Ave outage in north St. Louis City (estimated restoration 10:51 AM today) and the three Laclede's Landing riverfront outages downtown, which are now more than two days past their estimated restoration; it shows no boil advisory. The Missouri American Water and Illinois American Water alert lists could only be read from copies older than the last check, so the Lila Ln main break in Florissant and the other St. Louis County alerts are carried forward unchanged; those copies show no boil advisories. The WashU emergency page, local news and social media searches show nothing new near a campus. Unreachable: live Missouri American Water alert list, live Illinois American Water alert list, Missouri American Water water alerts page, Missouri American Water customer advisory map, Missouri DNR boil order report, Metropolitan St. Louis Sewer District, Kirkwood Water, municipal pages for University City and nearby towns, BJC hospital notices, WashU Danforth Facilities notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT and city and county street closures, X, Reddit, Nextdoor and Facebook.",
-    "open_count": 558,
-    "run_at": "2026-12-27T14:40:00Z",
-    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. Nothing new was found near a campus since the 7:40 AM check."
+    "note": "9:40 AM CT 12/27 check. No new water utility incidents found. The live City Water Division outage page (updated 9:30 AM) no longer lists the Cora Ave outage in north St. Louis City, so it is now being monitored as likely restored; the three Laclede's Landing riverfront outages downtown are still listed, more than two days past their estimated restoration, and no boil advisory is shown. The Missouri American Water and Illinois American Water alert lists could only be read from copies older than the last check, so the Lila Ln main break in Florissant and the other St. Louis County alerts are carried forward unchanged; those copies show no boil advisories. The WashU emergency page, Medical Campus Facilities notices, local news and social media searches show nothing new near a campus. Unreachable: live Missouri American Water alert list, live Illinois American Water alert list, Missouri American Water water alerts page, Missouri DNR boil order report, Metropolitan St. Louis Sewer District, Kirkwood Water, municipal pages for University City and nearby towns, BJC hospital notices, WashU Danforth Facilities notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT and city and county street closures, X, Reddit, Nextdoor and Facebook.",
+    "open_count": 557,
+    "run_at": "2026-12-27T15:40:00Z",
+    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. The Cora Ave outage in north St. Louis City has dropped off the City Water Division outage list and is likely restored."
   },
   "incidents": [
     {
@@ -14840,21 +14840,22 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 3:40 AM CT 12/27: City Water Division lists a water service outage on Cora Ave between Lee and Farlin, out since 2:51 AM 12/27, estimated restoration 10:51 AM 12/27. No boil advisory posted. North St. Louis City, roughly 3.5 to 4.5 miles from the Medical Campus and not on a campus corridor or Medical Campus supply route. No expected WashU impact. Owner: Emergency Management (track only).",
+      "assessment": "Updated 9:40 AM CT 12/27: the live City Water Division outage page (updated 9:30 AM) no longer lists the Cora Ave outage; service is likely restored, not confirmed. No boil advisory posted. No WashU impact. Earlier: New 3:40 AM CT 12/27: City Water Division listed a water service outage on Cora Ave between Lee and Farlin, out since 2:51 AM 12/27, estimated restoration 10:51 AM 12/27. North St. Louis City, roughly 3.5 to 4.5 miles from the Medical Campus and not on a campus corridor or Medical Campus supply route. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-27T09:40:00Z",
       "id": "stlwater-stlouiscity-cora-lee-20261227",
-      "last_updated": "2026-12-27T09:40:00Z",
+      "last_updated": "2026-12-27T15:40:00Z",
       "location": "Cora Ave between Lee Ave and Farlin Ave (outage listed as Lee Ave & Cora Ave), north St. Louis City (Fairground / O'Fallon area)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages/"
+        "https://www.stlwater.com/outages/",
+        "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division water service outage, Cora Ave between Lee Ave and Farlin Ave (north City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
