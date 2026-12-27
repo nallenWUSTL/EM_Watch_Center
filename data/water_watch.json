@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "1:40 AM CT 12/27 check. Two new Missouri American Water items, both in Florissant in north St. Louis County: emergency main break repairs on Lila Ln that started 8 PM 12/26 with about 4 to 6 hours of work (alert 149912), and a leak investigation with possible low pressure (alert 149908); no WashU impact expected and no boil advisory. Weldon Spring, Ballwin, the unnamed St. Louis County leak investigation and the Alton, Illinois investigation are still listed with no change. The City Water Division outage list could only be read in a copy from 12:30 PM 12/26: Arsenal St, Elizabeth Ave and the three Laclede's Landing outages are still listed, all past their estimated restoration, while Kossuth Ave, Queens Ave and the Christian Ave hydrant no longer appear; none is confirmed fixed, so all stay as before. The WashU emergency page, University City news, Medical Campus facilities pages, local TV searches and social media searches show nothing new near a campus. Unreachable: live City Water Division outage list, Missouri American Water water-quality and boil advisory pages, Missouri American Water advisory map, Missouri DNR boil orders, Metropolitan St. Louis Sewer District, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, city and county street closures, Clayton and other municipal pages, X, Reddit, Nextdoor and Facebook.",
-    "open_count": 568,
-    "run_at": "2026-12-27T07:40:00Z",
-    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. The newest reports are a Missouri American Water main break on Lila Ln in Florissant and a related leak investigation there, both in north St. Louis County, far from any campus."
+    "note": "2:45 AM CT 12/27 check. New: a City Water Division main repair work order at Lansdowne Ave and Jamieson Ave in St. Louis Hills, logged at noon 12/26, with no outage or boil advisory and no expected WashU impact. The live City Water Division outage list still shows the three Laclede's Landing street outages downtown, now about 44 hours past their estimated restoration; Arsenal St and Elizabeth Ave remain off the outage list. Missouri American Water's live alert list shows no new items elsewhere in St. Louis City and County; the Lila Ln main break and leak investigation in Florissant are still listed, and the Ladue and Warson Woods investigations have dropped off while their main break repairs remain. Illinois American Water's Alton investigation in Madison County is still listed, and two earlier Alton boil orders are marked lifted. The WashU emergency page, University City news, local news and social media searches show nothing new near a campus. Unreachable: Missouri DNR boil orders, Missouri open data boil order report, Metropolitan St. Louis Sewer District, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, city and county street closures, Clayton and other municipal pages, X, Reddit, Nextdoor and Facebook.",
+    "open_count": 569,
+    "run_at": "2026-12-27T08:45:00Z",
+    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. The only new item is a City Water Division main repair work order at Lansdowne Ave and Jamieson Ave in south St. Louis City, about 4 miles from the nearest campus, with no service outage listed."
   },
   "incidents": [
     {
@@ -14794,18 +14794,19 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 11:40 AM CT 12/26 (City Water Division outage page, last updated 11:30 AM 12/26, opened live this run): the three riverfront street outages (Morgan St, Dr. Martin Luther King Dr, N Leonor K Sullivan Blvd between the Flood Wall and the Arch; out since about 10:17-10:21 PM 12/24) are still listed, with no new restoration time, now about 29 hours past the estimated restoration of about 6:20 AM 12/25. The main repair work order at N Commercial St and Dr. Martin Luther King Dr is still listed. No boil advisory. About 3.5 miles east of the Medical Campus and not on a campus corridor or Medical Campus supply route, so no expected WashU impact. Action: none beyond monitoring; Emergency Management to note for situational awareness.",
+      "assessment": "Updated 2:45 AM CT 12/27 (live City Water Division outage page, last updated 2:30 AM 12/27): the three riverfront street outages (Morgan St, Dr. Martin Luther King Dr, N Leonor K Sullivan Blvd between the Flood Wall and the Arch; out since about 10:20 PM 12/24) are still listed with no new restoration time, now about 44 hours past the estimated restoration of about 6:20 AM 12/25. No boil advisory. About 3.5 miles east of the Medical Campus and not on a campus corridor or Medical Campus supply route, so no expected WashU impact. Action: none beyond monitoring; Emergency Management to note for situational awareness.",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-25T09:45:00Z",
       "id": "stlwater-stlouiscity-commercial-mlk-20261224",
-      "last_updated": "2026-12-26T17:40:00Z",
+      "last_updated": "2026-12-27T08:45:00Z",
       "location": "Main repair work order at N Commercial St & Dr. Martin Luther King Dr; outages on Morgan St (Commercial to N Leonor K Sullivan Blvd), Dr. Martin Luther King Dr (N Leonor K Sullivan Blvd to Commercial) and N Leonor K Sullivan Blvd (Flood Wall to Arch), downtown St. Louis City (Laclede's Landing)",
       "ring": 2,
       "single_source": true,
       "sources": [
+        "https://www.stlwater.com/outages/?r=1",
         "https://www.stlwater.com/outages.php",
         "https://www.stlwater.com/outages/",
         "https://stlwater.com/water-quality/boil-advisory.php"
@@ -15603,6 +15604,27 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division service outage, Lansdowne Ave & River Des Peres Blvd (southwest City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 2:45 AM CT 12/27: the live City Water Division outage page (last updated 2:30 AM 12/27) lists a main repair work order at Lansdowne Ave and Jamieson Ave, logged 12/26 at 12:00 PM, with no matching water service outage and no boil advisory. St. Louis Hills, roughly 3.5 to 4.5 miles from the South Campus and Danforth Campus (estimate); not on a campus corridor or Medical Campus supply route. No expected WashU impact. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-27T08:45:00Z",
+      "id": "stlwater-stlouiscity-lansdowne-jamieson-20261226",
+      "last_updated": "2026-12-27T08:45:00Z",
+      "location": "Lansdowne Ave at Jamieson Ave, south St. Louis City (St. Louis Hills area)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages/?r=1"
+      ],
+      "status": "open",
+      "title": "City Water Division main repair work order, Lansdowne Ave and Jamieson Ave (south City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
