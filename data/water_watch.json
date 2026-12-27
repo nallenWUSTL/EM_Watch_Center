@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "12:45 PM CT 12/27 check. No new or changed water utility incidents. The City Water Division outage page (copy from 12:30 PM 12/26) and the Missouri American Water and Illinois American Water alert lists (copies from early this morning) were no newer than at the last check, so tracked incidents are carried forward unchanged. Those copies show no boil advisories in the watch area; the two Missouri American Water alerts in Florissant (Lila Ln repair and a nearby leak investigation) are already tracked and expire today, and the Illinois American Water investigation in Alton, Madison County, is still listed. The WashU emergency page, Medical Campus Facilities notices, City Water Division news, local news and social media searches show nothing new near a campus. Older boil advisories that surfaced in searches are from past months and are not current. Unreachable: live City Water Division outage page, live Missouri American Water alert list, live Illinois American Water alert list, Missouri American Water water alerts page, American Water customer advisory map, Missouri DNR boil order report, Metropolitan St. Louis Sewer District, Kirkwood Water, municipal pages for Clayton and nearby towns, BJC hospital notices, WashU Danforth Facilities notices, Cortex and Delmar Loop notices, MoDOT and city and county street closures, KSDK, X, Reddit, Nextdoor and Facebook.",
-    "open_count": 557,
-    "run_at": "2026-12-27T18:45:00Z",
-    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. Nothing new was found near a campus this check."
+    "note": "1:40 PM CT 12/27 check. One new incident: a City Water Division outage on Queens Ave between W Florissant Ave and Thekla Ave in north St. Louis City (elsewhere in St. Louis City and County), out since 12:41 PM with estimated restoration 6:41 PM today and no boil advisory. The live City Water Division outage page (updated 1:30 PM 12/27) also still lists the three Laclede's Landing riverfront outages from 12/24, which are already tracked and well past their estimated restoration. The other City repairs (Lansdowne and Jamieson, Stephen and Elizabeth, Kossuth, 59th and Arsenal, Christian and Hall) now appear only as work orders, not active outages, and the Cora Ave outage is no longer listed; none is marked resolved without a completion notice. The Missouri American Water alert list (copy from early this morning) shows no boil advisories and no new municipalities in the watch area; the Illinois American Water investigation in Alton, Madison County, is still listed through 12/28. The WashU emergency page, local news and social media show nothing new near a campus. Unreachable: live Missouri American Water alert list, live Illinois American Water alert list, American Water customer advisory map, Missouri DNR boil order report, Metropolitan St. Louis Sewer District, Kirkwood Water, municipal pages for Clayton and nearby towns, BJC hospital notices, WashU Facilities notices, Cortex and Delmar Loop notices, MoDOT and city and county street closures, St. Louis Post-Dispatch, X, Reddit, Nextdoor and Facebook.",
+    "open_count": 558,
+    "run_at": "2026-12-27T19:40:00Z",
+    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. A new City Water Division outage on Queens Ave at W Florissant Ave in north St. Louis City, about 6 miles from the nearest campus, began at 12:41 PM with estimated restoration at 6:41 PM today."
   },
   "incidents": [
     {
@@ -16738,6 +16738,27 @@
       ],
       "status": "monitoring",
       "title": "City Water Division water service outage and main repair, Queens Ave between W Florissant Ave and Thekla Ave (north City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 1:40 PM CT 12/27 (reported by three lanes; supervisor confirmed on the live City Water Division outage page updated 1:30 PM 12/27): service off since 12:41 PM 12/27, estimated restoration 6:41 PM 12/27. Same block as the 12/23 outage (tracked separately) and the Queens Ave & Harney Ave main repair work order, so likely a recurring failure on this main. No boil advisory listed. North City, about 6 mi northeast of the Danforth and North Campus and not on a campus corridor or a main that serves WashU. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "High",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-27T19:40:00Z",
+      "id": "stlwater-stlouiscity-queens-wflorissant-20261227",
+      "last_updated": "2026-12-27T19:40:00Z",
+      "location": "Queens Ave between W Florissant Ave and Thekla Ave, north St. Louis City (Walnut Park area)",
+      "ring": 2,
+      "single_source": false,
+      "sources": [
+        "https://www.stlwater.com/outages/"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outage, Queens Ave between W Florissant Ave and Thekla Ave (north City), new outage 12/27",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
