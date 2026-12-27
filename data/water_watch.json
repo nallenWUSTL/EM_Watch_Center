@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "12:33 AM CT 12/27 check. No new incidents and no changes to tracked ones. Missouri American Water's newest alert in the watch area is still 149895, from a copy read about 6:30 PM 12/26; nothing dated 12/27 was seen. The City Water Division outage list could only be read in a copy from 12:30 PM 12/26, older than the one checked last run, so the Arsenal St and Elizabeth Ave outages stay in monitoring as before. An undated City Water Division page describing an old boil advisory from the August Chain of Rocks power outage, and an undated report of a main break at River Des Peres Blvd and Chippewa St, were judged not current. Illinois American Water shows only the Alton investigation in the watch area; its earlier Alton boil orders are lifted. The WashU emergency page, Medical Campus facilities news, local TV searches and social media searches show nothing new. Unreachable: live City Water Division outage list, live Missouri American Water alerts, Missouri American Water water-quality alerts, Missouri DNR boil orders, Metropolitan St. Louis Sewer District, Kirkwood water, KSDK, FOX 2, BJC hospital notices, Cortex and Delmar Loop notices, city and county street closures, Clayton and other municipal pages, X, Nextdoor and Facebook.",
-    "open_count": 566,
-    "run_at": "2026-12-27T06:45:00Z",
-    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. The only City Water Division outages still listed are the three Laclede's Landing riverfront outages downtown, which are well past their estimated restoration."
+    "note": "1:40 AM CT 12/27 check. Two new Missouri American Water items, both in Florissant in north St. Louis County: emergency main break repairs on Lila Ln that started 8 PM 12/26 with about 4 to 6 hours of work (alert 149912), and a leak investigation with possible low pressure (alert 149908); no WashU impact expected and no boil advisory. Weldon Spring, Ballwin, the unnamed St. Louis County leak investigation and the Alton, Illinois investigation are still listed with no change. The City Water Division outage list could only be read in a copy from 12:30 PM 12/26: Arsenal St, Elizabeth Ave and the three Laclede's Landing outages are still listed, all past their estimated restoration, while Kossuth Ave, Queens Ave and the Christian Ave hydrant no longer appear; none is confirmed fixed, so all stay as before. The WashU emergency page, University City news, Medical Campus facilities pages, local TV searches and social media searches show nothing new near a campus. Unreachable: live City Water Division outage list, Missouri American Water water-quality and boil advisory pages, Missouri American Water advisory map, Missouri DNR boil orders, Metropolitan St. Louis Sewer District, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, city and county street closures, Clayton and other municipal pages, X, Reddit, Nextdoor and Facebook.",
+    "open_count": 568,
+    "run_at": "2026-12-27T07:40:00Z",
+    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. The newest reports are a Missouri American Water main break on Lila Ln in Florissant and a related leak investigation there, both in north St. Louis County, far from any campus."
   },
   "incidents": [
     {
@@ -5306,6 +5306,27 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 1:40 AM CT 12/27: Missouri American Water leak investigation in Florissant; some customers may have low or no pressure. No start time, estimated restoration or streets given, and no boil advisory. May be the same event as the Lila Ln main break (alert 149912), but the alert does not say so. About 10+ miles north of WashU campuses; no expected WashU impact. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-27T07:40:00Z",
+      "id": "maw-florissant-alert149908-20261226",
+      "last_updated": "2026-12-27T07:40:00Z",
+      "location": "Florissant, MO (north St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149908"
+      ],
+      "status": "open",
+      "title": "Missouri American Water leak investigation, Florissant (alert 149908)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 6:40 PM CT 11/17 (Lane 1 only, ID probe): MAW alert 145489, leak investigation, possible low or no pressure; no times or street; no boil advisory. ~10 mi N of North Campus; different pressure zone; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-11-18T00:40:00Z",
@@ -5355,6 +5376,27 @@
       ],
       "status": "open",
       "title": "Missouri American Water service investigation, Florissant — possible low/no pressure (alert 149009)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 1:40 AM CT 12/27: Missouri American Water posted emergency main break repairs on Lila Ln in Florissant starting 8:00 PM 12/26, with about 4 to 6 hours of work (estimated finish roughly midnight to 2 AM 12/27). No boil advisory. Roughly 10+ miles north of North Campus and the Danforth Campus, on a separate part of the system; no expected WashU impact. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-27T07:40:00Z",
+      "id": "maw-florissant-lilaln-alert149912-20261226",
+      "last_updated": "2026-12-27T07:40:00Z",
+      "location": "Lila Ln, Florissant, MO (north St. Louis County; no cross street published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/149912"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Lila Ln, Florissant (alert 149912)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
