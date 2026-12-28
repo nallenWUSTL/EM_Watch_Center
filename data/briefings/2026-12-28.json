@@ -1,0 +1,154 @@
+{
+  "bluf": "No threat to a WashU asset today; weather dry and mild through Sat. One precautionary action: confirm holiday SOC coverage and Epic downtime readiness given AI-driven Artex intrusions against health systems (Orlando Health on downtime ~1 week). Early H1N1 flu surge strains BJC this week. Wed Dec 30 and NYE are stacked days.",
+  "briefing_url": "https://claude.ai/artifact/TwtvrkEypEYn5iabHVxhpp",
+  "date": "2026-12-28",
+  "dissents": [
+    {
+      "note": "Overrules Cyber lane Monitor; now top action.",
+      "title": "Holiday cyber intrusion underrated",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Crowd risk adopted; fire risk carried—light winds, no drought. Tyson check Dec 30-31.",
+      "title": "Warm windy NYE underrated (fireworks grass fire, crowds)",
+      "verdict": "Partly adopted / dissent"
+    },
+    {
+      "note": "Matches Weather lane; stale Dec 2025 zone file flagged.",
+      "title": "Winter storm overrated",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Kept Sev 3 This week for Medical Campus; reassess ~Jan 4.",
+      "title": "Respiratory surge overrated as campus ops problem",
+      "verdict": "Partly adopted"
+    },
+    {
+      "note": "Mitigation folded into today's cyber action.",
+      "title": "LPHC: shared-EHR downtime during flu surge",
+      "verdict": "Carried as dissent"
+    }
+  ],
+  "lanes_quiet": [
+    1,
+    2,
+    6
+  ],
+  "lookahead": [
+    {
+      "date": "2026-12-28",
+      "dow": "Mon",
+      "loads": "Garden Glow; Winterfest; Wild Lights (if open)",
+      "stacked": false,
+      "wx": "Fog early; mid-40s, dry"
+    },
+    {
+      "date": "2026-12-29",
+      "dow": "Tue",
+      "loads": "Garden Glow; Winterfest; women's basketball away",
+      "stacked": false,
+      "wx": "Fog early; mid-40s, dry"
+    },
+    {
+      "date": "2026-12-30",
+      "dow": "Wed",
+      "loads": "TSO Enterprise Center 7:30 PM; Wild Lights final night; Garden Glow",
+      "stacked": true,
+      "wx": "Sunny; upper 40s"
+    },
+    {
+      "date": "2026-12-31",
+      "dow": "Thu",
+      "loads": "NYE: Kiener fireworks 8 PM; Loop/CWE/Clayton crowds; gunfire and DUI risk; ED load",
+      "stacked": true,
+      "wx": "Partly cloudy; mid-50s"
+    },
+    {
+      "date": "2027-01-01",
+      "dow": "Fri",
+      "loads": "New Year's Day; men's basketball away",
+      "stacked": false,
+      "wx": "Partly cloudy; mid-50s"
+    },
+    {
+      "date": "2027-01-02",
+      "dow": "Sat",
+      "loads": "Garden Glow final night",
+      "stacked": false,
+      "wx": "Partly sunny; mid-50s; 20% rain night"
+    },
+    {
+      "date": "2027-01-03",
+      "dow": "Sun",
+      "loads": "Blues vs Calgary 6 PM; Winterfest closes; West Campus archive rain check",
+      "stacked": true,
+      "wx": "Mostly cloudy; 50% rain, breezy"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "quiet",
+      "summary": "Dry, mild through Sat; patchy morning fog Mon-Tue; ~50% rain Sun Jan 3. River low. No M3.0+ within 150 mi."
+    },
+    {
+      "name": "Life safety",
+      "pir": 2,
+      "status": "watch",
+      "summary": "Nothing in Ring 1. Fatal shooting Dec 27, 7400 Liberty Ave, University City (Ring 2). NYE crowds and celebratory gunfire risk Dec 31."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "active",
+      "summary": "Early H1N1 flu surge well above normal in MO/St. Louis County; COVID wastewater very high; MO measles 72 cases (rural). No diversion confirmed."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "watch",
+      "summary": "Artex holiday cyber risk; Orlando Health downtime. No CISA ED. No Ring 1 utility or transit disruption found."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "watch",
+      "summary": "No Ring 1 event >5,000; winter break. TSO Dec 30, Kiener NYE fireworks Dec 31, Blues Jan 3, Garden Glow nightly."
+    },
+    {
+      "name": "Policy, legal, funding",
+      "pir": 6,
+      "status": "quiet",
+      "summary": "CR funds government to Mar 19, 2027. UAE L3 renewed Dec 21, Oman L3. MO prefiled transit-carry bills."
+    }
+  ],
+  "posture": "Normal",
+  "published_at": "2026-12-28T11:57:20Z",
+  "run_note": "Charter read (rev 21). All 7 lanes reported by ~6:00 AM CT; published ~6:00 AM CT. Lanes 1, 2 (Ring 1) and 6 nothing at threshold. NWS active-alerts API blocked; outage maps, ISACs, Metro and MoDOT unreadable.",
+  "title": "WashU EM Daily Intelligence Briefing, December 28, 2026",
+  "today_items": [
+    {
+      "action": "Confirm SOC/on-call coverage through Jan 2 and offline backups; watch outbound AI-API traffic; confirm Epic downtime kits and call trees with BJC; patch Dec 22 KEV items.",
+      "confidence": "Medium",
+      "likelihood": "Low",
+      "owner": "WashU IT Security / WashU Medicine IT with BJC liaison",
+      "pir": 4,
+      "rank": 1,
+      "severity": 4,
+      "source": "https://chiefhealthcareexecutive.com/view/orlando-health-wrestles-with-cyberattack",
+      "title": "Holiday cyber intrusion against health and university systems (Artex)",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "Holiday cyber intrusion (Artex): confirm SOC coverage through Jan 2, offline backups and Epic downtime readiness with BJC.",
+  "unreachable": [
+    "api.weather.gov active alerts (proxy blocked)",
+    "SPC outlooks (stale), WPC, AirNow AQI",
+    "Clayton PD weekly report",
+    "REN-ISAC, Health-ISAC",
+    "Ameren/Spire outage maps, Metro alerts, MoDOT",
+    "BJC diversion status (not public)",
+    "events.wustl.edu, WashU holiday closure dates"
+  ]
+}
