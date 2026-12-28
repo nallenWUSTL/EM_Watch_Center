@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "12:40 PM CT 12/28 check. No new water utility incidents in St. Louis City or County or the bordering counties, and nothing near a campus. The City Water Division outage page again came back only as a copy from 1:30 PM on 12/27; it still lists the Queens Ave outage (estimated restoration 6:41 PM on 12/27, now past) and three Laclede's Landing riverfront segments (estimated restoration early 12/25, now past), neither confirmed restored, and no longer lists the Cora Ave outage. The City's homepage mentions crews restoring service after a main break near River Des Peres, with no date or street; it could not be confirmed as new. Missouri American Water's alerts page, seen only as a copy from 6:33 AM today, lists only alerts already tracked in Fenton, Florissant, Ballwin, Manchester, Riverview and unlocated St. Louis County, none near a campus; several earlier alerts in Ladue, Warson Woods, Webster Groves and Weldon Spring are no longer listed. No boil advisories from the City or Missouri American Water; two older Alton boil orders from Illinois American Water show as lifted. A KSDK story about a main break on Haplin Dr in Ferguson could not be opened and may be old. A Code Blue cold period starts 12/29, so more freeze-related breaks are likely. WashU emergency notices, Medical Campus Facilities notices, University City news and social media show nothing new. Unreachable: live City Water Division outage page, live Missouri American Water alerts page, Missouri American Water water quality alerts page, Missouri American Water advisory map, Missouri DNR boil order table, MSD, Kirkwood water, BJC hospital notices, Cortex and Delmar Loop district notices, MoDOT and city street closure feeds, a KSDK news page, two FOX 2 news pages, X, Reddit, Nextdoor and Facebook.",
-    "open_count": 559,
-    "run_at": "2026-12-28T18:40:00Z",
-    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. Nothing new has been reported in the last 24 hours."
+    "note": "1:45 PM CT 12/28 check. The live City Water Division outage page (updated 1:30 PM today) again lists an outage on Queens Ave between W Florissant Ave and Thekla Ave in north St. Louis City, out since 11:49 AM today with estimated restoration at 11:49 PM; no boil advisory, not near a campus. Two Laclede's Landing riverfront outages downtown are still listed although their estimated restoration passed on 12/25, so the listing may be stale. The Cora Ave outage is no longer listed. The City homepage item about a main break near River Des Peres is dated May 2026, so it is not current. Missouri American Water's alerts page, seen only as a copy from about 6:33 AM today, lists only alerts already tracked elsewhere in St. Louis County (Fenton, Florissant, Ballwin, Manchester, Riverview and unlocated), none near a campus. No boil advisories from the City or Missouri American Water; Illinois American Water's two Alton boil orders in Madison County remain lifted. A City boil advisory page marked in effect matches the August 2026 advisory and appears stale. WashU emergency notices, Medical Campus Facilities notices, University City news and local news show nothing new. Code Blue cold weather starts 12/29, so more freeze-related main breaks are likely. Unreachable: live Missouri American Water alerts page, Missouri American Water water quality alerts page, Missouri American Water advisory map, Missouri DNR boil order table, MSD, Kirkwood water, BJC hospital notices, Cortex and Delmar Loop district notices, Forest Park Forever, MoDOT and city street closure feeds, a KSDK story about a main break on Haplin Dr in Ferguson, three FOX 2 news pages, X, Reddit, Nextdoor and Facebook.",
+    "open_count": 560,
+    "run_at": "2026-12-28T19:45:00Z",
+    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. The only change today is a new water service outage on Queens Ave in north St. Louis City, about 4 miles from the Medical Campus, with estimated restoration at 11:49 PM tonight."
   },
   "incidents": [
     {
@@ -16788,14 +16788,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 9:40 PM CT 12/27: the live City Water Division outage page (updated 9:30 PM 12/27) no longer lists the Queens Ave outage between W Florissant Ave and Thekla Ave; service was probably restored around its 6:41 PM estimated restoration, but no completion notice was posted, so it is in monitoring, not resolved. The Queens Ave and Harney Ave main repair work order from 12/23 is still listed. No boil advisory. North City, about 6 miles from the Danforth and North Campus and about 4 miles from the Medical Campus; not on a campus corridor. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 1:45 PM CT 12/28: the live City Water Division outage page (updated 1:30 PM 12/28) lists the Queens Ave outage between W Florissant Ave and Thekla Ave again, out of service since 11:49 AM 12/28 with estimated restoration 11:49 PM 12/28; this is a fresh outage on the same block after the 12/27 listing dropped off, likely a repeat break near the Queens Ave and Harney Ave repair. No boil advisory posted. North City, about 6 miles from the Danforth and North Campus and about 4 miles from the Medical Campus; not on a campus corridor. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "High",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-27T19:40:00Z",
       "id": "stlwater-stlouiscity-queens-wflorissant-20261227",
-      "last_updated": "2026-12-28T03:40:00Z",
+      "last_updated": "2026-12-28T19:45:00Z",
       "location": "Queens Ave between W Florissant Ave and Thekla Ave, north St. Louis City (Walnut Park area)",
       "ring": 2,
       "single_source": false,
@@ -16803,8 +16803,8 @@
         "https://www.stlwater.com/outages/",
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "monitoring",
-      "title": "City Water Division water service outage, Queens Ave between W Florissant Ave and Thekla Ave (north City), new outage 12/27",
+      "status": "open",
+      "title": "City Water Division water service outage, Queens Ave between W Florissant Ave and Thekla Ave (north City), outage again 12/28",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
