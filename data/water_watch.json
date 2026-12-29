@@ -1,9 +1,9 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "2:45 PM CT 12/29 check. No new water utility incidents near WashU. The City Water Division West End outages on Union Blvd, Waterman Ave and Lake Ave sit just south of Delmar (not north, as first recorded), about 1 mile east of the Delmar Loop; estimated restoration is still about 6:15 PM, with no WashU impact expected. The Missouri American Water Richmond Heights and Clayton alerts still show no streets; the Clayton alert remains downgraded. Undated KSDK and FOX 2 stories about main breaks on Hanley Rd in Clayton and Brentwood Blvd by the Galleria could not be tied to this week and are not recorded. No boil advisories on City Water Division, Missouri American Water or Illinois American Water pages. The cold-weather alert for 12/29 to 12/31 raises the chance of new main breaks. Unreachable: live Missouri American Water alert list (only a morning copy was readable), Missouri American Water alert detail page, Missouri American Water advisory map, Missouri DNR boil order table, MSD, Kirkwood water, Clayton city news, FOX 2 and KSDK articles, Post-Dispatch, Nextdoor, BJC hospital notices, Cortex and Forest Park Forever notices, MoDOT closures, X, Facebook, Reddit.",
-    "open_count": 565,
-    "run_at": "2026-12-29T20:45:00Z",
+    "note": "3:45 PM CT 12/29 check. Nothing new near WashU. Richmond Heights and Florissant Missouri American Water main breaks are still listed, estimated restoration around 4 PM. City Water Division outages on Union Blvd, Waterman Ave and Lake Ave in the West End, about 1 mile east of the Delmar Loop, are still listed with estimated restoration about 6:15 PM; no WashU impact expected. New in St. Clair County: an Illinois American Water main break in Belleville with a boil order once service returns; no WashU property there. New in St. Charles County: an American Water investigation of possible low pressure in St. Charles. No boil advisories in St. Louis City or County. KSDK stories on Hanley Rd in Clayton and Brentwood Blvd by the Galleria are still undated and not recorded. Cold-weather alert through 12/31 raises the chance of new breaks. Unreachable: live Missouri American Water alert list (only a morning copy was readable), Missouri American Water advisory map, Missouri DNR boil order table, MSD, Kirkwood water, Post-Dispatch, Yahoo news, BJC hospital notices, Cortex and Forest Park Forever notices, MoDOT closures, X, Facebook, Reddit, Nextdoor.",
+    "open_count": 567,
+    "run_at": "2026-12-29T21:45:00Z",
     "top_incident": "The Missouri American Water main break in Richmond Heights, next to Clayton, is still listed with estimated restoration around 4 PM and still no street published; it could lower water pressure at South Campus or West Campus. No boil orders are in effect in St. Louis City or County."
   },
   "incidents": [
@@ -634,6 +634,27 @@
       ],
       "status": "monitoring",
       "title": "Illinois American Water emergency repairs with boil order, Belleville, IL (alert 148977)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "Illinois American Water posted a main break in Belleville starting 10:30 AM CT 12/29 with about 4.5 hours of repairs (estimated restoration around 3 PM CT). A boil order applies to affected customers once water is restored, until the utility says it is lifted. No street published. WashU holds no property in Belleville and the Illinois American Water system does not supply St. Louis City or County; no WashU impact expected. Recommended: Emergency Management to note it for any Metro East staff or students; no Facilities action. Single source (utility alert), confirmed by the supervisor.",
+      "boil_order": true,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-29T21:45:00Z",
+      "id": "ilaw-belleville-alert150154-20261229",
+      "last_updated": "2026-12-29T21:45:00Z",
+      "location": "Belleville, IL (St. Clair County); streets not published",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/150154"
+      ],
+      "status": "open",
+      "title": "Illinois American Water emergency repairs with boil order on restoration, Belleville, IL (alert 150154)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
     },
@@ -9165,6 +9186,27 @@
       ],
       "status": "open",
       "title": "Missouri American Water planned water system improvements, St. Charles (alert 150050)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "American Water is investigating a possible service issue in St. Charles; customers may have low or no pressure. No street, start or end time is given. The alert does not name the state; it is placed in St. Charles, MO, which Missouri American Water serves. No boil advisory. No WashU asset nearby; no WashU impact expected. Recommended: none beyond monitoring. Single source.",
+      "boil_order": false,
+      "confidence": "Low",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-29T21:45:00Z",
+      "id": "maw-saintcharles-alert150149-20261229",
+      "last_updated": "2026-12-29T21:45:00Z",
+      "location": "St. Charles, MO (St. Charles County; state not printed on the alert, placed by service territory); streets not published",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/150149"
+      ],
+      "status": "open",
+      "title": "American Water service investigation, St. Charles (alert 150149), possible low or no pressure",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
