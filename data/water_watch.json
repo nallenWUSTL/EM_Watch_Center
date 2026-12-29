@@ -1,10 +1,10 @@
 {
   "latest": {
-    "alert_level": "normal",
-    "note": "12:33 AM CT 12/29 check. No new or changed water utility incidents near a campus, elsewhere in St. Louis City and County, or in the bordering counties. The City Water Division outage page could again be read only as a copy from 1:30 PM 12/28; it still shows the Queens Ave outage (estimated restoration 11:49 PM 12/28, now passed) and the two Laclede's Landing riverfront outages downtown whose estimated restoration passed on 12/25, so their status is unconfirmed. Missouri American Water's alerts page, seen only as a copy from about 6:30 AM 12/28, shows nothing newer than the tracked Fenton alerts and no boil advisories. Illinois American Water shows the Alton investigation expired 12/28 and no boil orders. WashU emergency page, Medical Campus Facilities, University City news, City Water Division news and the St. Charles city alert center show no new water items. Code Blue cold weather starts today, so freeze-related main breaks are more likely this morning. Unreachable: live City Water Division outage page, live Missouri American Water alerts page, Missouri American Water water quality alerts page, live Illinois American Water alerts page, Missouri DNR boil order table, MSD, Kirkwood water, BJC hospital notices, Cortex and Delmar Loop district notices, Forest Park Forever, MoDOT closures, KSDK, KMOV, social media posts.",
-    "open_count": 559,
-    "run_at": "2026-12-29T06:33:00Z",
-    "top_incident": "No water utility incident is currently expected to affect WashU, and there are no boil advisories or boil orders in St. Louis City or County. Nothing new has been reported near a campus or elsewhere in St. Louis City and County since the 11:33 PM check."
+    "alert_level": "watch",
+    "note": "1:36 AM CT 12/29 check. New on Missouri American Water's live alert list: the Clayton main break (still listed, no update posted after its roughly 3:45 PM estimated finish), a main break in Frontenac (about 8 hours from 11:30 AM 12/28), a main break in Northwoods and one or more unlocated main breaks elsewhere in St. Louis County from 8:30 AM 12/28, and planned work in St. Charles County ending today. None has a boil advisory. The Florissant leak investigation is no longer listed. The City Water Division outage page (updated 1:30 AM) shows no new outages; the two Laclede's Landing riverfront outages are still listed with an estimated restoration that passed on 12/25. Illinois American Water shows no boil orders in Madison, St. Clair or Monroe County. Code Blue cold continues, so more overnight main breaks are likely. Unreachable: City of St. Louis water outages page on stlouis-mo.gov, Missouri American Water water quality alerts page, Missouri American Water customer advisory map, live Illinois American Water alerts page, Missouri DNR boil order table, MSD, Kirkwood water, BJC hospital notices, Cortex and Delmar Loop district notices, Forest Park Forever, MoDOT closures, KSDK, FOX 2, Nextdoor, Reddit, X and Facebook.",
+    "open_count": 564,
+    "run_at": "2026-12-29T07:36:00Z",
+    "top_incident": "Missouri American Water has a main break under emergency repair in Clayton, started 10:45 AM Monday with about 5 hours of work expected, but the alert gives no street, so it may or may not be near West Campus, South Campus or 6200 Forsyth. No boil advisory, and no boil orders are in effect in St. Louis City or County."
   },
   "incidents": [
     {
@@ -4015,6 +4015,33 @@
     {
       "affected_assets": [
         "West Campus",
+        "South Campus",
+        "6200 Forsyth construction site",
+        "Danforth Campus (Clayton side)"
+      ],
+      "assessment": "New 1:36 AM CT 12/29: Missouri American Water posted a main break needing emergency repairs in Clayton, started 10:45 AM 12/28, about 5 hours of work (roughly 3:45 PM 12/28); still listed, with no end time or update posted. Customers may see low pressure, no water or discolored water. No boil advisory. Clayton holds West Campus (Forsyth / Big Bend), South Campus (Clayton Rd), 6200 Forsyth and the Clayton side of the Danforth Campus, but the alert gives no street, so whether it touches a WashU building cannot be confirmed. Recommended: Facilities to check for any pressure or discoloration complaints at West and South Campus and 6200 Forsyth and confirm the location with Missouri American Water; Emergency Management to track. Single source (utility alert).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-29T07:36:00Z",
+      "id": "maw-clayton-alert150065-20261228",
+      "last_updated": "2026-12-29T07:36:00Z",
+      "location": "Clayton, MO (St. Louis County); streets and boundary not published on the alert",
+      "ring": 1,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/150065",
+        "https://www.amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Clayton (alert 150065)",
+      "utility": "Missouri American Water",
+      "washu_impact": "possible"
+    },
+    {
+      "affected_assets": [
+        "West Campus",
         "6200 Forsyth construction site",
         "Danforth Campus (Clayton portion)",
         "South Campus"
@@ -5331,21 +5358,21 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 1:40 AM CT 12/27: Missouri American Water leak investigation in Florissant; some customers may have low or no pressure. No start time, estimated restoration or streets given, and no boil advisory. May be the same event as the Lila Ln main break (alert 149912), but the alert does not say so. About 10+ miles north of WashU campuses; no expected WashU impact. Owner: Emergency Management (track only).",
+      "assessment": "Updated 1:36 AM CT 12/29: alert 149908 is no longer on Missouri American Water's live alert list, so the leak investigation has likely ended; not confirmed, so moved to monitoring, not resolved. No WashU impact. Earlier: New 1:40 AM CT 12/27: leak investigation in Florissant, possibly the same event as the Lila Ln main break (alert 149912); no boil advisory.",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-27T07:40:00Z",
       "id": "maw-florissant-alert149908-20261226",
-      "last_updated": "2026-12-27T07:40:00Z",
+      "last_updated": "2026-12-29T07:36:00Z",
       "location": "Florissant, MO (north St. Louis County; streets not published)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/149908"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water leak investigation, Florissant (alert 149908)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -6136,6 +6163,28 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break, Frontenac (alert 149092)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 1:36 AM CT 12/29: main break emergency repairs in Frontenac from 11:30 AM 12/28, about 8 hours of work (roughly 7:30 PM 12/28); two alerts appear to be the same job. No boil advisory. A few miles west of West Campus and Clayton; no WashU asset served. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-29T07:36:00Z",
+      "id": "maw-frontenac-alerts150070-150071-20261228",
+      "last_updated": "2026-12-29T07:36:00Z",
+      "location": "Frontenac, MO (St. Louis County); streets not published",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/150070",
+        "https://www.amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Frontenac (alerts 150070, 150071)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -8325,6 +8374,28 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 1:36 AM CT 12/29: main break emergency repairs in Northwoods from 8:30 AM 12/28, about 8 hours of work. No boil advisory. About 4 to 5 miles north of North Campus and the Danforth Campus; no WashU asset served. Impact none.",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-29T07:36:00Z",
+      "id": "maw-northwoods-alert150041-20261228",
+      "last_updated": "2026-12-29T07:36:00Z",
+      "location": "Northwoods, MO (north St. Louis County); streets not published",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/150041",
+        "https://www.amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Northwoods (alert 150041)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 4:40 AM CT 11/10 (Lane 1 only, ID probe): MAW 144404 emergency repairs with discoloration, dated 11/8, ~8 hr estimate; 144402 and 144410 are investigations, likely the same event. Last Updated blank; start date may be a placeholder. No street; no boil advisory. ~3-4 mi N of North Campus and Danforth (estimate); different pressure zone; no WashU asset; no Ring 1 corridor. Impact none. No news or social corroboration (Lanes 2, 4). Escalate if a street toward Delmar/University City is published. Monitor; resolve when dropped. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-11-10T10:40:00Z",
@@ -9024,6 +9095,27 @@
       ],
       "status": "open",
       "title": "Missouri American Water planned water system improvements, Saint Ann (alert 149114)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 1:36 AM CT 12/29: planned system work in St. Charles, weather permitting, ending 12/29. No boil advisory. St. Charles County; no WashU asset. Impact none.",
+      "boil_order": false,
+      "confidence": "Low",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-29T07:36:00Z",
+      "id": "maw-saintcharles-alert150050-20261228",
+      "last_updated": "2026-12-29T07:36:00Z",
+      "location": "St. Charles, MO (St. Charles County); streets not published",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://www.amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water planned water system improvements, St. Charles (alert 150050)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -10428,6 +10520,28 @@
       ],
       "status": "open",
       "title": "Missouri American Water emergency repairs, unlocated St. Louis County (alerts 149131, 149132)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 1:36 AM CT 12/29: three alerts appear to describe one main break that began 8:30 AM 12/28 with about 8 hours of repair; no location or boil advisory. May be the Northwoods break (alert 150041), not confirmed. Cannot be placed relative to a campus. Impact none on current evidence; monitor for a location.",
+      "boil_order": false,
+      "confidence": "Low",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-29T07:36:00Z",
+      "id": "maw-stlouiscounty-alerts150042-150046-20261228",
+      "last_updated": "2026-12-29T07:36:00Z",
+      "location": "St. Louis County, MO (municipality and streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/150046",
+        "https://www.amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break, St. Louis County, municipality not named (alerts 150042, 150044, 150046)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
