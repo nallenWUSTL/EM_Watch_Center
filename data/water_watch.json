@@ -1,9 +1,9 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "12:45 PM CT 12/29 check. No new water utility incidents found. Missouri American Water's alert list (copy from 9:33 AM) still shows today's Richmond Heights and Florissant breaks and the older Clayton, Frontenac, Northwoods and unnamed St. Louis County alerts; the Richmond Heights alert still names no street. A Richmond Heights city video about a break on Dale Ave west of Big Bend Blvd could not be opened or dated, so it is not linked to today's alert. Undated KSDK and FOX 2 stories (including a Ferguson break and a Brentwood Blvd break by the Galleria) could not be confirmed as current and are not recorded. Illinois American Water shows nothing active in the Metro East, and the Missouri DNR boil order list showed no entries. WashU emergency pages show no water notices. Weather is warming through the week, which should ease the risk of new main breaks. Unreachable: live Missouri American Water alert list, Missouri American Water advisory map, live City Water Division outage page, MSD, Kirkwood water, KSDK and FOX 2 articles, St. Louis Post-Dispatch, St. Louis Public Radio, municipal pages for Clayton, Richmond Heights, Brentwood, Maplewood and Ladue, BJC hospital notices, Cortex and Delmar Loop district notices, Forest Park Forever, Facebook, Nextdoor, X, Reddit.",
-    "open_count": 564,
-    "run_at": "2026-12-29T18:45:00Z",
+    "note": "1:45 PM CT 12/29 check. New: the City Water Division lists three linked water service outages in the West End, on Union Blvd, Waterman Ave and Lake Ave just north of Delmar, about 1 to 1.5 miles east of the Danforth Campus; service has been off since about 10:15 AM with estimated restoration around 6:15 PM, and no WashU impact is expected. The Missouri American Water detail page for the Richmond Heights break still shows no street and no update; the Florissant break is also still listed with estimated restoration around 4 PM. No boil advisories on the City Water Division page, and Illinois American Water shows nothing active in the Metro East. A Richmond Heights city video about a break on Dale Ave west of Big Bend Blvd, and a KSDK story about a break on Brentwood Blvd by the Galleria, still could not be dated and are not recorded. The cold-weather alert for 12/29 to 12/31 raises the chance of new main breaks. Unreachable: live Missouri American Water alert list, Missouri American Water advisory map, MSD, Kirkwood water, Missouri DNR boil order list, FOX 2 and KSDK articles, St. Louis Public Radio, Riverfront Times, municipal pages for Clayton, Richmond Heights, Brentwood, University City, Maplewood and Ladue, WashU emergency pages, BJC hospital notices, Cortex and Delmar Loop district notices, Forest Park Forever, Facebook, Nextdoor, X, Reddit.",
+    "open_count": 565,
+    "run_at": "2026-12-29T19:45:00Z",
     "top_incident": "The Missouri American Water main break in Richmond Heights, next to Clayton, is still listed with estimated restoration around 4 PM and still no street published; it could lower water pressure at South Campus or West Campus. No boil orders are in effect in St. Louis City or County."
   },
   "incidents": [
@@ -17568,6 +17568,27 @@
       ],
       "status": "monitoring",
       "title": "City Water Division water service outage, Union Blvd between Kingsbury Ave and Pershing Ave (Skinker-DeBaliviere / DeBaliviere Place)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "The City Water Division outages page (updated 1:30 PM CT 12/29) lists three water service outages that began between 10:12 and 10:15 AM CT, with estimated restoration around 6:12 to 6:15 PM CT. The timing suggests one valve shutdown for a repair, but the page does not say so. No boil advisory is posted. The area is about 1 to 1.5 miles east of the Danforth Campus at Skinker and of the Delmar Loop and North Campus properties, and about 1 to 1.5 miles north of the Medical Campus; distances are estimates. The outage is limited to a few residential blocks and is not expected to affect water supply or pressure at any WashU site. Recommended: Emergency Management to note it and confirm restoration after 6:15 PM; no Facilities action expected. Reported by two analysts from the same City Water Division page.",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-29T19:45:00Z",
+      "id": "stlwater-stlouiscity-union-waterman-lake-20261229",
+      "last_updated": "2026-12-29T19:45:00Z",
+      "location": "Three linked outages in St. Louis City (West End / Visitation Park area): Union Blvd between Delmar Blvd and Kingsbury Ave (listed as Nina Pl & Kingsbury Ave); Waterman Ave between Lake Ave and Union Blvd; Lake Ave between Waterman Ave and Delmar Blvd",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages/"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outages, Union Blvd / Waterman Ave / Lake Ave (West End, north of Delmar)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
