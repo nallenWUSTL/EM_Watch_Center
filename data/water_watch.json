@@ -1,10 +1,10 @@
 {
   "latest": {
-    "alert_level": "normal",
-    "note": "8:33 AM CT 12/29 check. No new water utility incidents in St. Louis City, St. Louis County or the bordering counties, and no new boil advisories. Missouri American Water's alert list (copy from about 1:30 AM) shows only alerts already tracked in the area (Clayton, Frontenac, Northwoods, Fenton, Florissant, unnamed St. Louis County alerts and St. Charles planned work); several are past their posted end times with no restoration notice. Illinois American Water shows nothing new in Madison, St. Clair or Monroe counties. The City Water Division outage page (last updated 1:30 PM 12/28) still lists the Queens Avenue outage in north City, past its estimated restoration of 11:49 PM 12/28, and the older Laclede's Landing outages downtown; none is near a campus. WashU Medical Campus facilities outage notices show nothing about water. A cold-weather alert runs 12/29 to 12/31, so more main breaks are likely. Unreachable: live Missouri American Water and City Water Division pages, Missouri American Water advisory map and alert detail pages, Missouri DNR boil order list, MSD, Kirkwood water, FOX 2 and KSDK main break articles, BJC hospital notices, Cortex and Delmar Loop district notices, Forest Park Forever, MoDOT closures, Reddit, X and Nextdoor.",
-    "open_count": 562,
-    "run_at": "2026-12-29T14:40:00Z",
-    "top_incident": "No water utility incident is currently rated as possibly affecting WashU, and no boil orders are in effect in St. Louis City or County. The Missouri American Water main break in Clayton from Monday morning stays in monitoring; it is still on the alert list with no street or estimated restoration published."
+    "alert_level": "watch",
+    "note": "9:45 AM CT 12/29 check. New: Missouri American Water main break in Richmond Heights near a campus (rated possible impact) and a main break in Florissant elsewhere in St. Louis County (no WashU impact); both began at 8:30 AM with estimated restoration around 4 PM. Missouri American Water's live alert list still shows the Clayton, Frontenac, Northwoods and Fenton alerts and several unnamed St. Louis County alerts past their posted end times; many older alerts (Ballwin, Ladue, Warson Woods, Manchester, Riverview, earlier Florissant) are no longer on the list, which shows only 20 entries, so they are kept in monitoring until restoration is confirmed. The City Water Division outage page (copy last updated 1:30 PM 12/28) still lists the Queens Avenue outage in north City and the Laclede's Landing outages downtown; none is near a campus. No local news reports of new breaks; WashU alerts and Medical Campus facilities notices show nothing about water. A cold-weather alert runs through 12/31. Unreachable: live City Water Division outage page, live Illinois American Water list, Missouri American Water advisory map and boil advisory page, Missouri DNR boil order list, MSD, Kirkwood water, several KSDK and FOX 2 articles, BJC hospital notices, Cortex and Delmar Loop district notices, Forest Park Forever, MoDOT closures, Nextdoor.",
+    "open_count": 564,
+    "run_at": "2026-12-29T15:45:00Z",
+    "top_incident": "A Missouri American Water main break in Richmond Heights, next to Clayton, began at 8:30 AM with estimated restoration around 4 PM; it could lower water pressure at South Campus or West Campus, but the street has not been published. No boil advisory is posted, and no boil orders are in effect in St. Louis City or County."
   },
   "incidents": [
     {
@@ -5379,6 +5379,29 @@
     },
     {
       "affected_assets": [],
+      "assessment": "Two identical Missouri American Water postings for a main break in Florissant, starting 8:30 AM CT 12/29 with about 7.5 hours of repair (estimated restoration around 4:00 PM CT); probably one break. Low pressure, no water or discolored water possible; no boil advisory. About 8 to 10 miles from the nearest WashU asset; no WashU impact expected.",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-29T15:45:00Z",
+      "id": "maw-florissant-alerts150141-150142-20261229",
+      "last_updated": "2026-12-29T15:45:00Z",
+      "location": "Florissant, MO (north St. Louis County); streets not published",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://amwater.com/moaw/alerts",
+        "https://alertsdetail.awapps.com/alert/150141",
+        "https://alertsdetail.awapps.com/alert/150142"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Florissant (alerts 150141, 150142)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 6:40 PM CT 11/17 (Lane 1 only, ID probe): MAW alert 145489, leak investigation, possible low or no pressure; no times or street; no boil advisory. ~10 mi N of North Campus; different pressure zone; no WashU asset; no Ring 1 corridor. Impact none. Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-11-18T00:40:00Z",
@@ -8850,6 +8873,32 @@
       "title": "Missouri American Water main break emergency repairs, headed Richmond Heights (body text names Hazelwood) (alert 149427)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
+    },
+    {
+      "affected_assets": [
+        "South Campus",
+        "West Campus",
+        "Danforth Campus"
+      ],
+      "assessment": "Missouri American Water posted a main break with emergency repairs in Richmond Heights starting 8:30 AM CT 12/29, with about 7.5 hours of work (estimated restoration around 4:00 PM CT). Customers may see low pressure, no water or discolored water; no boil advisory is posted. No street is published, so the exact location is unknown. Richmond Heights borders Clayton, and South Campus (Clayton Rd), West Campus (Forsyth/Big Bend) and the County side of the Danforth Campus are roughly 0.5 to 2.5 miles away on the same Missouri American Water system; a break on or near the Clayton Rd or Big Bend corridors could lower pressure at South or West Campus. Recommended: Facilities to watch for pressure or discoloration complaints at South and West Campus this afternoon and check the Missouri American Water advisory map for the street; Emergency Management to confirm restoration after 4 PM. Seen independently by three analysts, all from the same utility posting; no news coverage yet.",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-29T15:45:00Z",
+      "id": "maw-richmondheights-alert150139-20261229",
+      "last_updated": "2026-12-29T15:45:00Z",
+      "location": "Richmond Heights, MO (St. Louis County, borders Clayton); streets and boundary not published",
+      "ring": 1,
+      "single_source": true,
+      "sources": [
+        "https://amwater.com/moaw/alerts",
+        "https://alertsdetail.awapps.com/alert/150139"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Richmond Heights (alert 150139)",
+      "utility": "Missouri American Water",
+      "washu_impact": "possible"
     },
     {
       "affected_assets": [
