@@ -1,0 +1,189 @@
+{
+  "bluf": "Posture is Normal. No threshold item came up in any lane in the last 24 hours: no NWS products, no Ring 1 violent incident, no threat naming WashU, and no outage at a WashU asset. Today's only action is a holiday cyber-readiness check, because ARTEX, an AI-enabled intrusion tool, has kept Orlando Health on paper charting since Dec 20. Loads this week are off campus and peak Thu Dec 31 night with New Year's Eve gunfire and impaired driving near the CWE and Medical Campus. Weather is dry and mild until rain Sun Jan 3 to Mon Jan 4. Regional H1N1 flu is high: it is a Medical Campus demand and staffing issue, not a campus outbreak.",
+  "briefing_url": "https://claude.ai/artifact/JFNZaANztdtmUJVxEzRUab",
+  "date": "2026-12-29",
+  "dissents": [
+    {
+      "note": "Overrules Lane 4 (Sev 2, This week). Set at Sev 3, Today. Sev 4 rejected: there is no WashU or BJC-specific targeting.",
+      "title": "Underrated: AI-enabled intrusion in the holiday staffing gap",
+      "verdict": "Adopted in part"
+    },
+    {
+      "note": "Added to the PIR 3 action. County figures from a low-reliability outlet were not used.",
+      "title": "Underrated: respiratory surge as a staffing problem",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Matches the NWS mild forecast. Water attention moves to the Jan 3-4 rain.",
+      "title": "Overrated: freeze and pipe-burst risk",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Kept at Sev 3 / High, but scoped to the Medical Campus ED, the CWE and outdoor lone workers.",
+      "title": "Overrated: NYE gunfire as a campus-wide event",
+      "verdict": "Adopted in part"
+    },
+    {
+      "note": "Sev 5, Low likelihood, Low confidence. Its readiness steps are folded into Today item 1.",
+      "title": "Low-probability, high-consequence: Epic outage on the Medical Campus on NYE",
+      "verdict": "Carried as dissent"
+    }
+  ],
+  "lanes_quiet": [
+    1,
+    2,
+    4,
+    5,
+    6
+  ],
+  "lookahead": [
+    {
+      "date": "2026-12-29",
+      "dow": "Tue",
+      "loads": [
+        "History Museum Winter Carnival 10 AM-1 PM"
+      ],
+      "stacked": false,
+      "wx": "Sunny, upper 40s; fog after midnight"
+    },
+    {
+      "date": "2026-12-30",
+      "dow": "Wed",
+      "loads": [
+        "Zoo Wild Lights closing night 5-8:30 PM (Forest Park)",
+        "Trans-Siberian Orchestra, Enterprise Center 3 PM and 7:30 PM",
+        "Blue Line evening cutback",
+        "NYE advisory/staffing deadline"
+      ],
+      "stacked": true,
+      "wx": "AM fog, then mostly sunny, ~50"
+    },
+    {
+      "date": "2026-12-31",
+      "dow": "Thu",
+      "loads": [
+        "Noon Year's Eve, History Museum",
+        "NYE downtown fireworks, Ballpark Village, Soulard, Powell Hall",
+        "Celebratory gunfire window ~22:00-02:00",
+        "Taylor Ave bus reroute ends"
+      ],
+      "stacked": true,
+      "wx": "Sunny, mid 50s, dry"
+    },
+    {
+      "date": "2027-01-01",
+      "dow": "Fri",
+      "loads": [
+        "Holiday",
+        "Post-NYE roof and vehicle checks"
+      ],
+      "stacked": false,
+      "wx": "Mostly cloudy, upper 50s"
+    },
+    {
+      "date": "2027-01-02",
+      "dow": "Sat",
+      "loads": [
+        "SLU vs St. Bonaventure, Chaifetz Arena 3 PM"
+      ],
+      "stacked": false,
+      "wx": "Mostly sunny, mid 50s"
+    },
+    {
+      "date": "2027-01-03",
+      "dow": "Sun",
+      "loads": [
+        "Blues vs Calgary, Enterprise Center evening (6 or 7 PM)",
+        "West Campus below-grade water exposure"
+      ],
+      "stacked": true,
+      "wx": "Rain likely PM (60%) and night (90%)"
+    },
+    {
+      "date": "2027-01-04",
+      "dow": "Mon",
+      "loads": [
+        "Wet morning commute"
+      ],
+      "stacked": false,
+      "wx": "Rain 50% early, upper 50s"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "watch",
+      "summary": "No NWS products are in effect. Dry and mild through Jan 2. Rain Sun Jan 3 PM to Mon Jan 4 AM, with a 30-50% chance of 0.5 in or more; check the West Campus sumps before Sunday. Patchy fog Wed AM. The Mississippi is low and falling. No M3.0+ earthquake within 150 mi."
+    },
+    {
+      "name": "Life safety",
+      "pir": 2,
+      "status": "watch",
+      "summary": "No violent incident in Ring 1. A fatal shooting Dec 27 in University City, about 1-1.5 mi north of the Loop, has two arrests reported. NYE celebratory gunfire is expected Dec 31 ~22:00 to Jan 1 ~02:00. Send the staff advisory and confirm WUPD and MCS staffing by Wed. WUPD should confirm an undated report of a carjacking at the Delmar Loop Park-Ride lot."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "active",
+      "summary": "Flu is high, mostly H1N1; Missouri's count is about 4x last year. CDC measles and clade Ib mpox health alerts have been reposted by the City. COVID wastewater is very high statewide. No college outbreak and no hospital diversion found. Confirm BJC surge posture and on-call depth, and check MMR status before the Jan 19 return."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "watch",
+      "summary": "Holiday cyber check (see Today). The Taylor Ave water main break reroutes Metro buses 8, 59 and 95 through Dec 31; no boil advisory. Blue Line is cut back on weekday evenings. Springer Nature has been down since Dec 24, and phishing is using it as a lure. Windows SMB flaw: workarounds only so far."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "watch",
+      "summary": "No WashU home events this week; classes resume Jan 19. Off-campus loads: Zoo Wild Lights closing night and TSO on Dec 30, NYE downtown events Dec 31, SLU at Chaifetz Jan 2, Blues at home Jan 3. Nothing above 5,000 in Ring 1."
+    },
+    {
+      "name": "Policy, legal, funding",
+      "pir": 6,
+      "status": "quiet",
+      "summary": "The FY27 continuing resolution runs to Mar 19, 2027. The Missouri session opens in early January, with the State of the State on Jan 12. Prefiled bills: SB 541 on gun-free zones and HB 426/SB 288 on transit carry. UAE travel advisory renewed at Level 3 on Dec 21. HMGP and BRIC awards Dec 7; Missouri not confirmed as a recipient."
+    }
+  ],
+  "posture": "Normal",
+  "published_at": "2026-12-29T11:58:51Z",
+  "run_note": "Charter read OK (rev 21). All seven lanes returned. Fired 05:52 CT; page created ~05:59 CT. The Orlando Health / ARTEX item (Sev 4 per the Red Team) was rechecked against two sources and set at Sev 3. Several live feeds were unreachable; see unreachable.",
+  "title": "WashU EM Daily Intelligence Briefing, December 29, 2026",
+  "today_items": [
+    {
+      "action": "Ask WashU IT and WashU Medicine IT to confirm three things: the CISA KEV items added Dec 16 (Cisco ASA/FTD, F5 BIG-IP, FortiWeb, Veeam) are patched; on-call escalation is covered through Jan 2; Epic downtime kits and the downtime and diversion communications tree with BJC are current.",
+      "confidence": "Medium",
+      "likelihood": "Low-Medium",
+      "owner": "EM with WashU IT; Medical Campus Security",
+      "pir": 4,
+      "rank": 1,
+      "severity": 3,
+      "source": "https://bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
+      "title": "Holiday cyber posture: AI-enabled (ARTEX) intrusion against healthcare",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "Holiday cyber posture: confirm the CISA KEV patches from Dec 16, on-call IT coverage through Jan 2, and Epic downtime and diversion readiness with BJC.",
+  "unreachable": [
+    "AirNow live AQI",
+    "SPC current outlooks",
+    "NWS fire weather",
+    "weather.gov / api.weather.gov",
+    "Meramec river forecast",
+    "stltoday.com (paywall)",
+    "Several KSDK articles",
+    "SLMPD, Clayton PD, County PD releases (not checked)",
+    "Ameren and Spire outage maps",
+    "poweroutage.us",
+    "MoDOT current work zones",
+    "REN-ISAC / Health-ISAC",
+    "Vendor status pages",
+    "BJC diversion/visitor status",
+    "Missouri wastewater dashboard",
+    "WashU events calendar",
+    "WashU HR closure dates",
+    "FBI ARTEX advisory (primary)"
+  ]
+}
