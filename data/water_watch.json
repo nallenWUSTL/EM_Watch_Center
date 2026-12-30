@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "2:35 PM CT 12/30 check. No new incidents near a campus. New elsewhere in St. Louis City and County: a City Water Division outage on N 20th St between Cass Ave and O'Fallon St (estimated restoration 9:51 PM), and Missouri American Water main breaks in St. Ann and Breckenridge Hills; none affect WashU. The City outage list (updated 2:30 PM) still shows Union Blvd and the north City outages near N Taylor Ave and on Newstead Ave, with estimated restoration about 6 to 6:30 PM; the Fairview Ave, Queens Ave, Laclede's Landing and Bulwer Ave outages are no longer listed. No City boil advisories. Missouri American Water also posted planned work in University City for January 18 to April 19, 2027, not yet located. In St. Clair County, one Belleville boil order is lifted and the newest Belleville break still carries a boil order; the Collinsville boil order in Madison County has not been confirmed lifted. WashU Emergency Management and Medical Campus Facilities pages show no water notices. Unreachable: Missouri American Water live alerts list (only an 8:34 AM copy), Illinois American Water live alerts list (only an 11:34 AM copy), Missouri DNR boil order table, MSD, Kirkwood Water, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT and city street closures, several KSDK and FOX 2 stories, Reddit, X, Nextdoor.",
+    "note": "3:45 PM CT 12/30 check. No new incidents in the watch area and none near a campus. The City outage list (updated 3:30 PM) still shows Union Blvd, the north City outages near N Taylor Ave and on Newstead Ave (estimated restoration about 6 to 6:30 PM), and N 20th St at Cass Ave (estimated restoration 9:51 PM); no City boil advisories. Missouri American Water alerts elsewhere in St. Louis County are unchanged and none affect WashU. In St. Clair County, the newest Belleville break still carries a boil order; the Collinsville boil order in Madison County has not been confirmed lifted. No WashU, BJC or campus-district notices mention water work. Unreachable: Missouri American Water live alerts list (only an 8:34 AM copy), Missouri DNR boil order table, MSD, Kirkwood Water, City Water Division news releases, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT and city street closures, a FOX 2 story, Riverfront Times, Patch, Reddit, X, Nextdoor, Facebook.",
     "open_count": 573,
-    "run_at": "2026-12-30T20:35:00Z",
-    "top_incident": "No water utility incident is expected to affect WashU, and no boil orders are in effect in St. Louis City or County. The closest outage, on Union Blvd between Delmar Blvd and Kingsbury Ave about 1 mile east of the Delmar Loop, was still listed at 2:30 PM, about 20 hours past its estimated restoration, and serves only a few residential blocks."
+    "run_at": "2026-12-30T21:45:00Z",
+    "top_incident": "No water utility incident is expected to affect WashU, and no boil orders are in effect in St. Louis City or County. The closest outage, on Union Blvd between Delmar Blvd and Kingsbury Ave about 1 mile east of the Delmar Loop, was still listed at 3:30 PM, about 21 hours past its estimated restoration, and serves only a few residential blocks."
   },
   "incidents": [
     {
@@ -18112,14 +18112,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 2:35 PM CT 12/30: the live City Water Division outages page (updated 2:30 PM) still lists the Union Blvd segment between Delmar Blvd and Kingsbury Ave (Nina Pl & Kingsbury Ave), out since 10:15 AM 12/29 and now about 20 hours past its unrevised 6:15 PM estimated restoration; no source reports a revised time. Waterman Ave and Lake Ave segments remain off the list. No boil advisory. About 1 mile east of the Delmar Loop and North Campus; WashU sites are on separate service and no campus corridor is affected. Impact none. Recommended: Emergency Management keep watching; Facilities aware in case the work spreads toward Delmar. Seen by all four lanes this run.",
+      "assessment": "Updated 3:45 PM CT 12/30: the live City Water Division outages page (updated 3:30 PM) still lists the Union Blvd segment between Delmar Blvd and Kingsbury Ave (Nina Pl & Kingsbury Ave), out since 10:15 AM 12/29 and now about 21 hours past its unrevised 6:15 PM estimated restoration; no source reports a revised time or the cause of the delay. Waterman Ave and Lake Ave segments remain off the list. No boil advisory. About 1 mile east of the Delmar Loop and North Campus; WashU sites are on separate service and no campus corridor is affected. Impact none. Recommended: Emergency Management keep watching; Facilities aware in case the work spreads toward Delmar. Seen by all four lanes this run.",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-29T19:45:00Z",
       "id": "stlwater-stlouiscity-union-waterman-lake-20261229",
-      "last_updated": "2026-12-30T20:35:00Z",
+      "last_updated": "2026-12-30T21:45:00Z",
       "location": "Three linked outages in St. Louis City (West End / Skinker-DeBaliviere edge, just south of Delmar Blvd): Union Blvd between Delmar Blvd and Kingsbury Ave (listed as Nina Pl & Kingsbury Ave); Waterman Ave between Lake Ave and Union Blvd; Lake Ave between Waterman Ave and Delmar Blvd",
       "ring": 2,
       "single_source": true,
