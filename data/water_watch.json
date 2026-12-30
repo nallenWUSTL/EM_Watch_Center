@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "12:40 PM CT 12/30 check. No new incidents found. The City Water Division outage list (updated 12:30 PM) still shows the Union Blvd outage and the north City outages near N Taylor Ave and on Newstead Ave, with estimated restoration about 6 to 6:30 PM today; no City boil advisories. Missouri American Water main breaks in Creve Coeur, Ellisville, Town and Country and Woodson Terrace continue, far from WashU. In St. Clair County, Illinois American Water's Belleville main break from 10:45 AM (boil order once service returns) and the earlier E Main St boil order are still treated as in effect; the Collinsville boil order in Madison County has not been confirmed lifted. WashU Alert shows no active alerts. Unreachable: Missouri American Water live alerts list (only an 8:34 AM copy), Missouri DNR boil order table, Collinsville city news, MSD, Kirkwood Water, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT and city street closures, KSDK, Post-Dispatch, St. Louis Public Radio, Reddit, X, Facebook, Nextdoor.",
+    "note": "1:40 PM CT 12/30 check. No new incidents near a campus or elsewhere in St. Louis City and County. The City Water Division outage list (updated 1:30 PM) still shows the Union Blvd outage and the north City outages on Cora, Kossuth, Dryden and Aldine Ave near N Taylor Ave and on Newstead Ave, with estimated restoration about 6 to 6:30 PM today; no City boil advisories. Missouri American Water main breaks in Creve Coeur, Ellisville, Town and Country, Kirkwood, Rock Hill, Florissant, Richmond Heights and Woodson Terrace continue, far from WashU. In St. Clair County, a new Illinois American Water alert in Belleville already shows its boil order lifted, while the two other Belleville boil orders remain in effect; the Collinsville boil order in Madison County has not been confirmed lifted. WashU Alert and Medical Campus Facilities show no water notices. Unreachable: Missouri American Water live alerts list (only an 8:34 AM copy), Missouri DNR boil order table, MSD, Kirkwood Water, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT and city street closures, KMOV, FOX 2, Post-Dispatch, St. Louis Public Radio, Reddit, X, Facebook, Nextdoor.",
     "open_count": 571,
-    "run_at": "2026-12-30T18:40:00Z",
-    "top_incident": "No water utility incident is expected to affect WashU, and no boil orders are in effect in St. Louis City or County. The closest outage, on Union Blvd between Delmar Blvd and Kingsbury Ave about 1 mile east of the Delmar Loop, was still listed at 12:30 PM, about 18 hours past its estimated restoration, and serves only a few residential blocks."
+    "run_at": "2026-12-30T19:40:00Z",
+    "top_incident": "No water utility incident is expected to affect WashU, and no boil orders are in effect in St. Louis City or County. The closest outage, on Union Blvd between Delmar Blvd and Kingsbury Ave about 1 mile east of the Delmar Loop, was still listed at 1:30 PM, about 19 hours past its estimated restoration, and serves only a few residential blocks."
   },
   "incidents": [
     {
@@ -678,6 +678,27 @@
       ],
       "status": "open",
       "title": "Illinois American Water emergency repairs with boil order on restoration, Belleville, IL (alert 150154)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 1:40 PM CT 12/30 (utility lane, saved copy of the Illinois American Water alerts list from about 11:34 AM CT): an emergency alert posted 12/30 for Belleville is shown with its boil order lifted; no streets published. Separate from alerts 150154 and 150277. St. Clair County system; WashU holds no property in Belleville and it does not supply St. Louis City or County. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Low",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-30T19:40:00Z",
+      "id": "ilaw-belleville-alert150276-20261230",
+      "last_updated": "2026-12-30T19:40:00Z",
+      "location": "Belleville, IL (St. Clair County); streets not published",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://amwater.com/ilaw/alerts"
+      ],
+      "status": "resolved",
+      "title": "Illinois American Water emergency alert with boil order lifted, Belleville, IL (alert 150276)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
     },
