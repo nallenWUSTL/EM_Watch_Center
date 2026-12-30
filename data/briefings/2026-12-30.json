@@ -1,0 +1,205 @@
+{
+  "bluf": "Quiet holiday week with no Ring 1 incident or threat naming WashU and dry, mild weather through New Year's Day. Today's decision is preparing for NYE night: SLMPD has warned on celebratory gunfire (532 calls last year), and Barnes-Jewish faces NYE trauma on top of a regional flu surge running about 4x last year. Confirm cyber on-call coverage through Jan 4 for the holiday ransomware window.",
+  "briefing_url": "https://claude.ai/artifact/R9T7kV74tNdumfQVFwo3uk",
+  "date": "2026-12-30",
+  "dissents": [
+    {
+      "note": "Converges with Public Safety; leads the briefing.",
+      "title": "NYE gunfire underrated",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Overrules Cyber lane's nothing-reportable; carried Sev 4, Low likelihood, Today action.",
+      "title": "Holiday ransomware window underrated",
+      "verdict": "adopted in part"
+    },
+    {
+      "note": "Reference case; no path to St. Louis.",
+      "title": "Orlando Health as direct BJC threat overrated",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Sev 3 Medical Campus demand; Sev 2 Danforth until January return.",
+      "title": "Flu as campus-wide disruptor overrated",
+      "verdict": "adopted in part"
+    },
+    {
+      "note": "Sev 4, Low likelihood; drives pre-scripted messaging.",
+      "title": "Scenario: falling round strike plus ED crush after midnight Jan 1",
+      "verdict": "carried"
+    }
+  ],
+  "lanes_quiet": [],
+  "lookahead": [
+    {
+      "date": "2026-12-30",
+      "dow": "Wed",
+      "loads": [
+        "Trans-Siberian Orchestra, Enterprise Center (Ring 2)",
+        "Evening Blue Line cut-back",
+        "Taylor Ave restrictions"
+      ],
+      "stacked": false,
+      "wx": "Fog early, low 50s"
+    },
+    {
+      "date": "2026-12-31",
+      "dow": "Thu",
+      "loads": [
+        "NYE parties CWE, Clayton, Loop; Kiener Plaza fireworks",
+        "Celebratory gunfire window 22:00-02:00",
+        "Impaired-driving risk on corridors"
+      ],
+      "stacked": true,
+      "wx": "Dry 50-55F; NYE night mid-30s"
+    },
+    {
+      "date": "2027-01-01",
+      "dow": "Fri",
+      "loads": [
+        "Holiday staffing",
+        "Falling-round damage sweep",
+        "Snowball 5K Forest Park 8:30 AM"
+      ],
+      "stacked": true,
+      "wx": "Dry, low-mid 50s"
+    },
+    {
+      "date": "2027-01-02",
+      "dow": "Sat",
+      "loads": [
+        "Nothing in Ring 1"
+      ],
+      "stacked": false,
+      "wx": "Mild; 20% rain at night"
+    },
+    {
+      "date": "2027-01-03",
+      "dow": "Sun",
+      "loads": [
+        "Blues vs Calgary, Enterprise Center, 6 PM"
+      ],
+      "stacked": false,
+      "wx": "Rain develops afternoon"
+    },
+    {
+      "date": "2027-01-04",
+      "dow": "Mon",
+      "loads": [
+        "Likely staff return (unconfirmed)"
+      ],
+      "stacked": false,
+      "wx": "Rain ends morning; wet commute"
+    },
+    {
+      "date": "2027-01-05",
+      "dow": "Tue",
+      "loads": [
+        "Missouri session opens ~Jan 6"
+      ],
+      "stacked": false,
+      "wx": "No detail"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "quiet",
+      "summary": "No hazard in 72 h. Illinois-only dense fog this morning. Dry, 50-55F Thu; NYE night dry, mid-30s. Rain Sun pm to Mon am (0.25 in likely), wet Monday commute. No M3.0+ within 150 mi."
+    },
+    {
+      "name": "Life safety",
+      "pir": 2,
+      "status": "active",
+      "summary": "NYE celebratory gunfire window Thu 22:00-Fri 02:00. No WUPD alert since Nov 12; no Ring 1 violent incident Dec 28-30. Dec 27 University City domestic homicide (Ring 2), suspects in custody."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "watch",
+      "summary": "H1N1-led flu ~4x last year, COVID rising; Sev 3 for Medical Campus ED/staffing demand, Sev 2 for empty Danforth. Measles HAN and MO congenital case, no local exposures. No diversion confirmed."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "watch",
+      "summary": "Holiday cyber window (Orlando Health downtime as reference). Taylor Ave lane restrictions and Metro #8/#59/#95 reroutes through Dec 31. Evening Blue Line cut-back Dec 28-31. No CISA ED; no 24-h university/hospital ransomware."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "watch",
+      "summary": "Stacked Thu Dec 31 (NYE parties CWE/Clayton/Loop, Kiener fireworks) and Fri Jan 1 (holiday, Forest Park 5K 8:30 AM). Blues home Sun Jan 3 6 PM. Winter break; nothing over 5,000 in Ring 1."
+    },
+    {
+      "name": "Policy, legal, funding",
+      "pir": 6,
+      "status": "quiet",
+      "summary": "CR funds DHS/FEMA to Mar 19, 2027. Missouri session opens ~Jan 6 (unconfirmed) with prefiled firearm bills HB 426, SB 288, SB 541; no campus-carry language seen. Level 3 advisories Cuba, UAE."
+    }
+  ],
+  "posture": "Normal",
+  "published_at": "2026-12-30T11:58:08Z",
+  "run_note": "Charter rev 21 read; all 7 lanes reported; Sev 4 holiday-cyber item re-verified at source (Orlando Health, Dec 27). Elevated window Thu Dec 31 22:00 to Fri Jan 1 02:00 CT.",
+  "title": "WashU EM Daily Intelligence Briefing, December 30, 2026",
+  "today_items": [
+    {
+      "action": "Stay-indoors message to remaining residents and Medical Campus night staff; WUPD patrol plan; Jan 1 morning sweep of roofs, garages, vehicles; pre-script timely-warning language.",
+      "confidence": "Medium",
+      "likelihood": "High",
+      "owner": "WUPD, EM, Medical Campus Protective Services, Communications",
+      "pir": 2,
+      "rank": 1,
+      "severity": 3,
+      "source": "https://www.stl.news/st-louis-celebratory-gunfire-warning-2027/",
+      "title": "NYE celebratory gunfire and falling rounds",
+      "ttd": "Today"
+    },
+    {
+      "action": "Check travel registry for travelers in or bound for Cuba or the UAE over break.",
+      "confidence": "Medium",
+      "likelihood": "Occurring",
+      "owner": "Global Safety / Office of International Programs, with EM",
+      "pir": 6,
+      "rank": 2,
+      "severity": 2,
+      "source": "https://travel.state.gov/_res/rss/TAsTWs.xml",
+      "title": "State Dept Level 3 advisories: Cuba (Dec 28), UAE (Dec 21)",
+      "ttd": "Today"
+    },
+    {
+      "action": "Brief WUPD and BJC Security on corridor traffic (I-64/US-40, Kingshighway, Skinker) and ED posture 23:00-03:00.",
+      "confidence": "Medium",
+      "likelihood": "High",
+      "owner": "WUPD, BJC Security",
+      "pir": 5,
+      "rank": 3,
+      "severity": 2,
+      "source": "https://explorestlouis.com/whats-new/where-to-celebrate-new-years-eve-in-st-louis",
+      "title": "NYE impaired driving and ED load",
+      "ttd": "Today"
+    },
+    {
+      "action": "Confirm cyber on-call leadership and SOC coverage through Jan 4; verify backups and Epic downtime readiness with BJC IS; patch Dec 18 CISA KEV Mitel and Acronis CVEs.",
+      "confidence": "Medium",
+      "likelihood": "Low",
+      "owner": "WashU IT Security, BJC IS",
+      "pir": 4,
+      "rank": 4,
+      "severity": 4,
+      "source": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/this-certainly-wasnt-a-coincidence-why-hackers-hit-health-systems-over-the-holidays/",
+      "title": "Holiday-window cyber exposure (university and health system)",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "NYE celebratory gunfire: message remaining residents and Medical Campus night staff to stay indoors around midnight; WUPD patrol plan and Jan 1 roof/garage/vehicle sweep; pre-script timely-warning language.",
+  "unreachable": [
+    "api.weather.gov alerts (blocked)",
+    "SPC outlooks (stale copy)",
+    "AirNow (no data)",
+    "BleepingComputer (server error)",
+    "congress.gov appropriations table (blocked)",
+    "Regional hospital diversion board (no access)"
+  ]
+}
