@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "7:45 PM CT 12/29 check. Live utility pages were read this run. Nothing new near a campus or elsewhere in St. Louis City and County. In the West End, about 1 mile from the Delmar Loop, the City Water Division outage on Union Blvd between Delmar and Kingsbury is still listed, 1.5 hours past its 6:15 PM estimated restoration. The Laclede's Landing riverfront outages are off the City list and moved to monitoring. Missouri American Water still lists the main breaks in Rock Hill (past its 7 PM estimated restoration), Kirkwood (about 10 PM), Town and Country (about 10 PM) and Florissant, investigations in Wellston and near Huntleigh, and planned work in Creve Coeur on 12/30. In St. Clair County, the Illinois American Water break in Belleville still carries a boil order once service returns; no WashU property there. Cold-weather alert through 12/31 raises the chance of new breaks. Unreachable: Missouri DNR boil order table, MSD, Kirkwood water, Medical Campus facilities notices, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT and city street closures, some municipal news pages, KMOV, FOX 2, Post-Dispatch, Reddit, X, Facebook, Nextdoor.",
-    "open_count": 568,
-    "run_at": "2026-12-30T01:45:00Z",
-    "top_incident": "The Missouri American Water main break in Richmond Heights, next to Clayton, is still listed as active about 3.5 hours past its 4 PM estimated restoration; it may be on Brentwood Blvd near the Galleria (not confirmed) and could lower water pressure at South Campus or West Campus. No boil orders are in effect in St. Louis City or County."
+    "note": "8:40 PM CT 12/29 check. Alert detail pages were read live, but the utility outage lists came back only as copies from earlier today. One new item: Missouri American Water planned work in Town and Country on Jan 4, 9 AM to about 2 PM, not an active outage. Missouri American Water still shows active repairs in Richmond Heights, Rock Hill (about an hour past its estimated restoration) and Kirkwood (estimated restoration about 10:30 PM), and investigations in Wellston and near Huntleigh. The City Water Division outages on Union Blvd, Waterman Ave and Lake Ave in the West End, about 1 mile from the Delmar Loop, had a 6:15 PM estimated restoration and are not yet confirmed restored. In St. Clair County, the Illinois American Water break in Belleville still carries a boil order once service returns; no WashU property there. Cold weather raises the chance of new breaks. Unreachable: live Missouri American Water alert list, live City Water Division outage list, Missouri DNR boil order table, MSD, Kirkwood water, Illinois American Water Metro East list, KMOV, FOX 2, Post-Dispatch, St. Louis Public Radio, Riverfront Times, municipal news pages, Reddit, X, Facebook, Nextdoor.",
+    "open_count": 569,
+    "run_at": "2026-12-30T02:40:00Z",
+    "top_incident": "The Missouri American Water main break in Richmond Heights, next to Clayton, still shows active repairs about 4.5 hours past its 4 PM estimated restoration and could lower water pressure at South Campus or West Campus. No boil orders are in effect in St. Louis City or County."
   },
   "incidents": [
     {
@@ -8964,14 +8964,14 @@
         "West Campus",
         "Danforth Campus"
       ],
-      "assessment": "Updated 7:45 PM CT 12/29: the live Missouri American Water alert list still shows this main break as active; the alert page was last updated 3:48 PM and still gives a 4:00 PM estimated restoration, now about 3.5 hours overdue, with no street and no boil advisory. The KSDK story placing a Richmond Heights break on Brentwood Blvd between Darst Rd and Antler Dr at the Galleria entrance is still undated and names no utility, so the location remains unconfirmed. Earlier: break from 8:30 AM 12/29 in Richmond Heights, which borders Clayton; South Campus, West Campus and the County side of the Danforth Campus are about 1 to 2.5 miles away on the same Missouri American Water system. Recommended: Facilities to watch for pressure or discoloration complaints at South and West Campus tonight; Emergency Management to confirm restoration in the morning.",
+      "assessment": "Updated 8:40 PM CT 12/29: the Missouri American Water alert detail page still shows active emergency repairs, now about 4.5 hours past its 4:00 PM estimated restoration, with no street and no boil advisory; the live alert list could not be read this run, so whether it is still listed was not confirmed. KSDK places a Richmond Heights break on Brentwood Blvd between Darst Rd and Antler Dr by the Galleria entrance, but that story is undated and names no utility. Earlier: break from 8:30 AM 12/29 in Richmond Heights, which borders Clayton; South Campus, West Campus and the County side of the Danforth Campus are about 1 to 2.5 miles away on the same Missouri American Water system. Recommended: Facilities to watch for pressure or discoloration complaints at South and West Campus tonight; Emergency Management to confirm restoration in the morning.",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-29T15:45:00Z",
       "id": "maw-richmondheights-alert150139-20261229",
-      "last_updated": "2026-12-30T01:45:00Z",
+      "last_updated": "2026-12-30T02:40:00Z",
       "location": "Richmond Heights, MO (St. Louis County, borders Clayton); streets and boundary not published",
       "ring": 1,
       "single_source": true,
@@ -12572,6 +12572,27 @@
       ],
       "status": "open",
       "title": "Missouri American Water main break emergency repairs, Town and Country (alerts 150168, 150167)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 8:40 PM CT 12/29: planned work scheduled Jan 4 from 9 AM to about 2 PM, weather permitting; no streets and no boil advisory on the alert. Not an active outage. Town and Country is roughly 8 to 10 miles west of West Campus on a different part of the Missouri American Water system; no WashU impact expected. No action needed.",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-30T02:40:00Z",
+      "id": "maw-townandcountry-alert150182-20261229",
+      "last_updated": "2026-12-30T02:40:00Z",
+      "location": "Town and Country, MO (St. Louis County); streets not published",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/150182"
+      ],
+      "status": "open",
+      "title": "Missouri American Water planned water system improvements, Town and Country (alert 150182), Jan 4",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
