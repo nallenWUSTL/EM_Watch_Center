@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "10:40 AM CT 12/30 check. New City Water Division outages in north St. Louis City: a cluster on Kossuth, Cora, Dryden and Aldine Aves near N Taylor Ave, and Newstead Ave between MLK Dr and N Market St, all since about 10 AM with estimated restoration about 6 PM today, 2 to 4 miles north of the Medical Campus, no boil advisory. Missouri American Water posted planned work in St. Peters (St. Charles County) this morning. The Fairview Ave outage in south St. Louis City is still listed, estimated restoration 2:35 PM. Boil orders remain in St. Clair County (Belleville, once service returns, reconfirmed on the utility alert) and Madison County (parts of Collinsville, not lifted as far as found). WashU Alert shows no active alerts. Unreachable: Missouri American Water alerts list, Missouri DNR boil order table, Collinsville city news, MSD, Kirkwood Water, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT and city street closures, Post-Dispatch, St. Louis Public Radio, Reddit, X, Facebook, Nextdoor.",
+    "note": "11:45 AM CT 12/30 check. Illinois American Water posted a new Belleville main break (St. Clair County) from 10:45 AM with a boil order once service returns, plus a Belleville boil order lift that does not say which order it covers, so the earlier E Main St boil order is still treated as in effect. The Fairview Ave outage in south St. Louis City has dropped off the City Water Division list. The north City outages near N Taylor Ave and on Newstead Ave remain, estimated restoration about 6 to 6:30 PM today. Missouri American Water main breaks in Creve Coeur, Ellisville and Town and Country continue, estimated restoration around 4 PM, far from WashU. The Collinsville boil order in Madison County has not been lifted as far as found. WashU Alert shows no active alerts. Unreachable: Missouri American Water live alerts list (only an 8:34 AM copy), Missouri DNR boil order table, Collinsville city news, MSD, Kirkwood Water, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT and city street closures, Post-Dispatch, St. Louis Public Radio, Reddit, X, Facebook, Nextdoor.",
     "open_count": 571,
-    "run_at": "2026-12-30T16:40:00Z",
-    "top_incident": "No water utility incident is currently expected to affect WashU, and no boil orders are in effect in St. Louis City or County. The closest outage, on Union Blvd between Delmar Blvd and Kingsbury Ave about 1 mile east of the Delmar Loop, was still listed at 10:30 AM, about 16 hours past its estimated restoration, and serves only a few residential blocks."
+    "run_at": "2026-12-30T17:45:00Z",
+    "top_incident": "No water utility incident is currently expected to affect WashU, and no boil orders are in effect in St. Louis City or County. The closest outage, on Union Blvd between Delmar Blvd and Kingsbury Ave about 1 mile east of the Delmar Loop, was still listed at 11:30 AM, about 17 hours past its estimated restoration, and serves only a few residential blocks."
   },
   "incidents": [
     {
@@ -660,24 +660,46 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 10:40 AM CT 12/30: Illinois American Water alert 150154 is still live, showing emergency repairs with a boil order for affected customers once water is restored; no lift notice. KSDK reports the break on E Main St between High St and Charles St, water back around 8 PM Monday, main repair possibly taking several days (article undated). WashU holds no property in Belleville and this system does not supply St. Louis City or County; no WashU impact expected. Recommended: Emergency Management to note it for any Metro East staff or students; no Facilities action.",
+      "assessment": "Updated 11:45 AM CT 12/30: alert 150154 is still on Illinois American Water's live list with its boil order on restoration. The utility also posted alert 150276, a Belleville boil order lift that names no streets and no order number, so it is unclear whether it covers this E Main St break; kept as in effect until a lift is tied to it. Earlier: KSDK placed the break on E Main St between High St and Charles St. WashU holds no property in Belleville and this system does not supply St. Louis City or County. Impact none. Owner: Emergency Management (track only).",
       "boil_order": true,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-29T21:45:00Z",
       "id": "ilaw-belleville-alert150154-20261229",
-      "last_updated": "2026-12-30T16:40:00Z",
+      "last_updated": "2026-12-30T17:45:00Z",
       "location": "Belleville, IL (St. Clair County); streets not published",
       "ring": 3,
       "single_source": false,
       "sources": [
-        "https://alertsdetail.awapps.com/alert/150154",
         "https://amwater.com/ilaw/alerts",
-        "https://www.ksdk.com/article/news/local/illinois/water-main-break-belleville-illinois/63-0063c674-f35e-4611-9a68-383f8e60cecb"
+        "https://alertsdetail.awapps.com/alert/150154",
+        "https://alertsdetail.awapps.com/alert/150276"
       ],
       "status": "open",
       "title": "Illinois American Water emergency repairs with boil order on restoration, Belleville, IL (alert 150154)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 11:45 AM CT 12/30 (utility lane; detail page opened): Illinois American Water posted a new Belleville main break from about 10:45 AM today, about 4 hours of repairs (estimated restoration around 2:45 PM), with a boil order for affected customers once service returns. No streets published; separate from the E Main St break (alert 150154). St. Clair County system; WashU holds no property in Belleville and it does not supply St. Louis City or County. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": true,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-30T17:45:00Z",
+      "id": "ilaw-belleville-alert150277-20261230",
+      "last_updated": "2026-12-30T17:45:00Z",
+      "location": "Belleville, IL (St. Clair County); streets not published",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://amwater.com/ilaw/alerts",
+        "https://alertsdetail.awapps.com/alert/150277"
+      ],
+      "status": "open",
+      "title": "Illinois American Water main break with boil order on restoration, Belleville, IL (alert 150277)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
     },
@@ -15686,21 +15708,21 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 9:40 AM CT 12/30: the live City Water Division outages page (updated 9:30 AM) lists a service outage on Fairview Ave between Morganford Rd and Alfred Ave, out since 8:35 AM with estimated restoration 2:35 PM today. No boil advisory. About 4 miles south-southeast of the Medical Campus; a few residential blocks, not expected to affect any WashU site. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:45 AM CT 12/30: the Fairview Ave outage between Morganford Rd and Alfred Ave is no longer on the live City Water Division outages or repair lists (updated 11:30 AM), ahead of its 2:35 PM estimated restoration; probably restored, not confirmed, so monitoring, not resolved. No boil advisory. About 4 miles south-southeast of the Medical Campus. Impact none.",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-30T15:40:00Z",
       "id": "stlwater-stlouiscity-fairview-morganford-20261230",
-      "last_updated": "2026-12-30T15:40:00Z",
+      "last_updated": "2026-12-30T17:45:00Z",
       "location": "Fairview Ave between Morganford Rd and Alfred Ave (listed as Fairview Ave & Morganford Rd), south St. Louis City",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division water service outage, Fairview Ave between Morganford Rd and Alfred Ave (south City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -16195,19 +16217,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 10:40 AM CT 12/30: the live City Water Division outages page (updated 10:30 AM) lists five linked service outages posted 9:57 to 10:07 AM today, estimated restoration about 6:00 PM today (no times on the Farlin segment). Likely one valve-isolation shutdown; it may relate to the earlier 4619 Kossuth Ave main repair, which is unconfirmed. No boil advisory. About 2.5 to 4 miles north of the Medical Campus; residential blocks only, no WashU site or campus corridor affected. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:45 AM CT 12/30: the live City Water Division outages page (updated 11:30 AM) now lists six linked segments; the Cora Ave segment between Farlin Ave and Kossuth Ave shows out since 10:30 AM with estimated restoration 6:30 PM. The others (Kossuth, Cora between Kossuth and Lee, Dryden, Aldine) run about 5:57 to 6:07 PM today. No boil advisory. About 2.5 to 4 miles north of the Medical Campus; not on a campus corridor. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-30T16:40:00Z",
       "id": "stlwater-stlouiscity-kossuth-ntaylor-20261230",
-      "last_updated": "2026-12-30T16:40:00Z",
+      "last_updated": "2026-12-30T17:45:00Z",
       "location": "North St. Louis City (Fairground / O'Fallon area): Kossuth Ave between N Taylor Ave and Cora Ave; Cora Ave between Kossuth Ave and Lee Ave; Cora Ave between Farlin Ave and Kossuth Ave; Dryden Ave between Margaretta Ave and Lee Ave; Aldine Ave between N Taylor Ave and Billups Ave",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages.php",
+        "https://www.stlwater.com/outages/?r=1230"
       ],
       "status": "open",
       "title": "City Water Division water service outages, Kossuth Ave / Cora Ave / Dryden Ave / Aldine Ave near N Taylor Ave (north City)",
@@ -18005,20 +18028,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 10:40 AM CT 12/30: the live City Water Division outages page (updated 10:30 AM 12/30) still lists the Union Blvd segment between Delmar Blvd and Kingsbury Ave (Nina Pl & Kingsbury Ave), out since 10:15 AM 12/29 and now about 16 hours past its unrevised 6:15 PM estimated restoration. The Waterman Ave and Lake Ave segments are no longer on the live list. No boil advisory. About 1 mile east of the Delmar Loop and the Danforth Campus; a few residential blocks, not expected to affect any WashU site. Recommended: Emergency Management to recheck this afternoon; no Facilities action.",
+      "assessment": "Updated 11:45 AM CT 12/30: the live City Water Division outages page (updated 11:30 AM) still lists the Union Blvd segment between Delmar Blvd and Kingsbury Ave (Nina Pl & Kingsbury Ave), out since 10:15 AM 12/29 and now about 17 hours past its unrevised 6:15 PM estimated restoration. The Waterman Ave and Lake Ave segments remain off the list (likely restored). No boil advisory. About 1 mile east of the Delmar Loop and North Campus; WashU sites are on separate service and no campus corridor is affected. Impact none. Recommended: Emergency Management keep watching; Facilities aware in case the work spreads toward Delmar. Corroborated by three lanes.",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-29T19:45:00Z",
       "id": "stlwater-stlouiscity-union-waterman-lake-20261229",
-      "last_updated": "2026-12-30T16:40:00Z",
+      "last_updated": "2026-12-30T17:45:00Z",
       "location": "Three linked outages in St. Louis City (West End / Skinker-DeBaliviere edge, just south of Delmar Blvd): Union Blvd between Delmar Blvd and Kingsbury Ave (listed as Nina Pl & Kingsbury Ave); Waterman Ave between Lake Ave and Union Blvd; Lake Ave between Waterman Ave and Delmar Blvd",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php",
-        "https://www.stlwater.com/outages/"
+        "https://www.stlwater.com/outages/?r=1230"
       ],
       "status": "open",
       "title": "City Water Division water service outages, Union Blvd / Waterman Ave / Lake Ave (West End, just south of Delmar)",
