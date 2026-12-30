@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "12:40 AM CT 12/30 check. No new incidents. The Missouri American Water main break on Gordon Ave in Woodson Terrace, elsewhere in St. Louis County, now has an estimated restoration of 3:00 AM. Kirkwood, Town and Country and Wellston alerts are still listed past their estimated restoration. Missouri American Water's active list now shows only five alerts in the area; Florissant (Lila Ln), Rock Hill, Huntleigh, Clayton, Richmond Heights, St. Charles and the planned Jan 4 Town and Country work are off it, not confirmed complete. City Water Division: Union Blvd is the only current outage; repairs at Bulwer and Gano, Lansdowne and Jamieson, and Laclede's Landing are still listed. In St. Clair County, the Illinois American Water break in Belleville still carries a boil order once service returns; no WashU property there. Unreachable: Missouri DNR boil order table, MSD, Kirkwood water, KMOV, FOX 2, St. Louis Public Radio, Riverfront Times, City of Clayton news, BJC hospital notices, Cortex and Delmar Loop notices, MoDOT and city street closures, Reddit, X, Facebook, Nextdoor.",
-    "open_count": 562,
-    "run_at": "2026-12-30T06:40:00Z",
-    "top_incident": "No water utility incident is currently expected to affect WashU, and no boil orders are in effect in St. Louis City or County. The closest outage, on Union Blvd between Delmar Blvd and Kingsbury Ave about 1 mile east of the Delmar Loop, is still out past its 6:15 PM estimated restoration but serves only a few residential blocks."
+    "note": "1:40 AM CT 12/30 check. One new item: a boil order issued 12/27 for parts of Collinsville in Madison County, IL (West Point Ave, Fairway Blvd, College St, Yale Ave), reported only by a news aggregator and not yet confirmed by the city; no WashU property there. City Water Division's 1:30 AM outage list still shows only the Union Blvd segment between Delmar and Kingsbury. No new Missouri American Water alerts in the area; the Gordon Ave break in Woodson Terrace, elsewhere in St. Louis County, still carries a 3:00 AM estimated restoration. In St. Clair County, the Illinois American Water break in Belleville still carries a boil order once service returns. Freezing temperatures (city Code Blue through 12/31) raise the chance of new main breaks. Unreachable: Missouri DNR boil order table, Missouri American Water outage map, MSD, FOX 2, KSDK, St. Louis Post-Dispatch, City of Collinsville news, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT and city street closures, Reddit, X, Facebook, Nextdoor.",
+    "open_count": 563,
+    "run_at": "2026-12-30T07:40:00Z",
+    "top_incident": "No water utility incident is currently expected to affect WashU, and no boil orders are in effect in St. Louis City or County. The closest outage, on Union Blvd between Delmar Blvd and Kingsbury Ave about 1 mile east of the Delmar Loop, is still listed past its 6:15 PM estimated restoration but serves only a few residential blocks."
   },
   "incidents": [
     {
@@ -227,6 +227,27 @@
       "status": "monitoring",
       "title": "City of Collinsville boil order after water main break, area between I-255 and I-55",
       "utility": "City of Collinsville, IL",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 1:40 AM CT 12/30 (local news lane): a news aggregator reports a boil order issued 12/27 for parts of Collinsville in Madison County, IL; no lift notice found. The city's own notice page could not be opened, so this is unconfirmed and single-source. Separate system from any WashU supply; no WashU property in Collinsville (about 12+ miles from Danforth). Impact none. Owner: Emergency Management (track only).",
+      "boil_order": true,
+      "confidence": "Low",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-30T07:40:00Z",
+      "id": "collinsville-collinsville-westpointave-20261227",
+      "last_updated": "2026-12-30T07:40:00Z",
+      "location": "Some addresses on West Point Ave, Fairway Blvd, College St and Yale Ave, Collinsville, IL (Madison County); house numbers and cross streets not published",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://www.newsbreak.com/illinois-daily-brief-373189122/5094205022406-boil-order-for-parts-of-collinsville-issued-12-27-2026"
+      ],
+      "status": "open",
+      "title": "Boil order for parts of Collinsville, IL (West Point Ave, Fairway Blvd, College St, Yale Ave)",
+      "utility": "City of Collinsville water system (likely; contacts listed are Collinsville Public Works, utility not named in source)",
       "washu_impact": "none"
     },
     {
