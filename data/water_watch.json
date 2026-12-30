@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "6:35 PM CT 12/29 check. Live utility pages were read this run. Nothing new near a campus or elsewhere in St. Louis City and County. In the West End, about 1 mile from the Delmar Loop, the City Water Division outage on Union Blvd between Delmar and Kingsbury is still listed past its 6:15 PM estimated restoration; the Waterman Ave and Lake Ave segments are off the list. Missouri American Water still lists the main breaks in Rock Hill (estimated restoration about 7:30 PM), Kirkwood (about 10:30 PM), Town and Country (about 10 PM) and Florissant, investigations in Wellston and near Huntleigh, and planned work in Creve Coeur on 12/30. The City Water Division valve repair at Bulwer and Gano is still listed; the Cora Ave outage is no longer listed. In St. Clair County, the Illinois American Water break in Belleville still carries a boil order once service returns; no WashU property there. Cold-weather alert through 12/31 raises the chance of new breaks. Unreachable: Missouri American Water outage map, Missouri DNR boil order table, MSD, Kirkwood water, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT and city street closures, municipal news pages, some KSDK and FOX 2 pages, Reddit, X, Facebook, Nextdoor.",
-    "open_count": 569,
-    "run_at": "2026-12-30T00:35:00Z",
-    "top_incident": "The Missouri American Water main break in Richmond Heights, next to Clayton, is still listed as active about 2.5 hours past its 4 PM estimated restoration; it may be on Brentwood Blvd near the Galleria (not confirmed) and could lower water pressure at South Campus or West Campus. No boil orders are in effect in St. Louis City or County."
+    "note": "7:45 PM CT 12/29 check. Live utility pages were read this run. Nothing new near a campus or elsewhere in St. Louis City and County. In the West End, about 1 mile from the Delmar Loop, the City Water Division outage on Union Blvd between Delmar and Kingsbury is still listed, 1.5 hours past its 6:15 PM estimated restoration. The Laclede's Landing riverfront outages are off the City list and moved to monitoring. Missouri American Water still lists the main breaks in Rock Hill (past its 7 PM estimated restoration), Kirkwood (about 10 PM), Town and Country (about 10 PM) and Florissant, investigations in Wellston and near Huntleigh, and planned work in Creve Coeur on 12/30. In St. Clair County, the Illinois American Water break in Belleville still carries a boil order once service returns; no WashU property there. Cold-weather alert through 12/31 raises the chance of new breaks. Unreachable: Missouri DNR boil order table, MSD, Kirkwood water, Medical Campus facilities notices, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT and city street closures, some municipal news pages, KMOV, FOX 2, Post-Dispatch, Reddit, X, Facebook, Nextdoor.",
+    "open_count": 568,
+    "run_at": "2026-12-30T01:45:00Z",
+    "top_incident": "The Missouri American Water main break in Richmond Heights, next to Clayton, is still listed as active about 3.5 hours past its 4 PM estimated restoration; it may be on Brentwood Blvd near the Galleria (not confirmed) and could lower water pressure at South Campus or West Campus. No boil orders are in effect in St. Louis City or County."
   },
   "incidents": [
     {
@@ -8964,14 +8964,14 @@
         "West Campus",
         "Danforth Campus"
       ],
-      "assessment": "Updated 6:35 PM CT 12/29: the live Missouri American Water alert list and the alert page still show this main break as active emergency repairs, now about 2.5 hours past its 4:00 PM estimated restoration, with no street, no update time and no boil advisory. An undated KSDK traffic story places a Richmond Heights break on Brentwood Blvd between Darst Rd and Antler Dr at the Galleria entrance, with that stretch closed; likely this job but not confirmed. Earlier: break from 8:30 AM 12/29 in Richmond Heights, which borders Clayton; South Campus, West Campus and the County side of the Danforth Campus are about 0.5 to 2.5 miles away on the same Missouri American Water system. Recommended: Facilities to watch for pressure or discoloration complaints at South and West Campus tonight; Emergency Management to confirm restoration.",
+      "assessment": "Updated 7:45 PM CT 12/29: the live Missouri American Water alert list still shows this main break as active; the alert page was last updated 3:48 PM and still gives a 4:00 PM estimated restoration, now about 3.5 hours overdue, with no street and no boil advisory. The KSDK story placing a Richmond Heights break on Brentwood Blvd between Darst Rd and Antler Dr at the Galleria entrance is still undated and names no utility, so the location remains unconfirmed. Earlier: break from 8:30 AM 12/29 in Richmond Heights, which borders Clayton; South Campus, West Campus and the County side of the Danforth Campus are about 1 to 2.5 miles away on the same Missouri American Water system. Recommended: Facilities to watch for pressure or discoloration complaints at South and West Campus tonight; Emergency Management to confirm restoration in the morning.",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-29T15:45:00Z",
       "id": "maw-richmondheights-alert150139-20261229",
-      "last_updated": "2026-12-30T00:35:00Z",
+      "last_updated": "2026-12-30T01:45:00Z",
       "location": "Richmond Heights, MO (St. Louis County, borders Clayton); streets and boundary not published",
       "ring": 1,
       "single_source": true,
@@ -9070,14 +9070,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 5:45 PM CT 12/29 (Lane 1, live alert page): main break from 11:30 AM, estimated restoration 7:00 PM CT; no boil advisory. About 4 miles southwest of the Danforth Campus; no WashU asset nearby and no campus corridor. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 7:45 PM CT 12/29: still on the live Missouri American Water alert list; its 7:00 PM estimated restoration has passed and the alert has not been updated since 11:44 AM. No boil advisory. Earlier: main break from 11:30 AM 12/29, about 3 to 4 miles southwest of the Danforth Campus; no WashU asset nearby and no campus corridor. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-29T23:45:00Z",
       "id": "maw-rockhill-alert150164-20261229",
-      "last_updated": "2026-12-29T23:45:00Z",
+      "last_updated": "2026-12-30T01:45:00Z",
       "location": "Rock Hill, MO (St. Louis County), map area near N Berry Rd, Des Peres Ave and Hensley Park",
       "ring": 2,
       "single_source": true,
@@ -15196,14 +15196,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 9:40 PM CT 12/27 (live City Water Division outage page, updated 9:30 PM 12/27): the Dr. Martin Luther King Dr outage is no longer listed, so that street is probably back in service. Two outages remain listed, Morgan St (Commercial to N Leonor K Sullivan Blvd) and N Leonor K Sullivan Blvd (Flood Wall to Arch), both out since about 10:20 PM 12/24 and still showing an estimated restoration of about 6:20 AM 12/25, now long past; the N Commercial and MLK main repair work order is still open. No boil advisory. About 3.5 to 4 miles east of the Medical Campus and not on a campus corridor or Medical Campus supply route, so no expected WashU impact. Owner: Emergency Management (track only).",
+      "assessment": "Updated 7:45 PM CT 12/29: the live City Water Division outages page (updated 7:30 PM CT) no longer lists the Morgan St or N Leonor K Sullivan Blvd outages; N Commercial St and Dr. Martin Luther King Dr appears only as a 12/24 repair work order. Probably back in service, not confirmed, so moved to monitoring, not resolved. Earlier: main repair and outages on the Laclede's Landing riverfront from about 10:20 PM 12/24; no boil advisory; downtown, far from any WashU asset. Impact none.",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-25T09:45:00Z",
       "id": "stlwater-stlouiscity-commercial-mlk-20261224",
-      "last_updated": "2026-12-28T03:40:00Z",
+      "last_updated": "2026-12-30T01:45:00Z",
       "location": "Main repair work order at N Commercial St & Dr. Martin Luther King Dr; outages on Morgan St (Commercial to N Leonor K Sullivan Blvd), Dr. Martin Luther King Dr (N Leonor K Sullivan Blvd to Commercial) and N Leonor K Sullivan Blvd (Flood Wall to Arch), downtown St. Louis City (Laclede's Landing)",
       "ring": 2,
       "single_source": true,
@@ -15213,7 +15213,7 @@
         "https://www.stlwater.com/outages/",
         "https://stlwater.com/water-quality/boil-advisory.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division main repair and water service outages, Laclede's Landing riverfront (N Commercial St & Dr. Martin Luther King Dr)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -17763,14 +17763,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 6:35 PM CT 12/29: the live City Water Division outages page (updated 6:30 PM CT) still lists the Union Blvd segment between Delmar Blvd and Kingsbury Ave (Nina Pl), now past its 6:15 PM estimated restoration; it is the only current outage on the page. Waterman Ave and Lake Ave remain off the list and are presumed restored. No boil advisory. About 1 mile from the Delmar Loop, North Campus and the Medical Campus; a few residential blocks, not expected to affect any WashU site. Recommended: Emergency Management to confirm restoration; no Facilities action.",
+      "assessment": "Updated 7:45 PM CT 12/29: the live City Water Division outages page (updated 7:30 PM CT) still lists the Union Blvd segment between Delmar Blvd and Kingsbury Ave (Nina Pl) as the only current outage, now 1.5 hours past its 6:15 PM estimated restoration. Waterman Ave and Lake Ave remain off the live list (an older cached copy from 1:30 PM still showed them). No boil advisory. About 1 mile from the Delmar Loop, North Campus and the Medical Campus; a few residential blocks, not expected to affect any WashU site. Recommended: Emergency Management to confirm restoration; no Facilities action.",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-29T19:45:00Z",
       "id": "stlwater-stlouiscity-union-waterman-lake-20261229",
-      "last_updated": "2026-12-30T00:35:00Z",
+      "last_updated": "2026-12-30T01:45:00Z",
       "location": "Three linked outages in St. Louis City (West End / Skinker-DeBaliviere edge, just south of Delmar Blvd): Union Blvd between Delmar Blvd and Kingsbury Ave (listed as Nina Pl & Kingsbury Ave); Waterman Ave between Lake Ave and Union Blvd; Lake Ave between Waterman Ave and Delmar Blvd",
       "ring": 2,
       "single_source": true,
