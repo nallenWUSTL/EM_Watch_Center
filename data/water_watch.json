@@ -1,9 +1,9 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "6:40 AM CT 12/31 check: no new or changed incidents. The live City Water Division outage list (updated 6:30 AM) shows only three outages: Union Blvd between Delmar Blvd and Kingsbury Ave, about a mile east of the Delmar Loop, now about 36 hours past its estimated restoration; Kossuth Ave in north St. Louis City; and Pleasant St, also past its 5:28 AM estimated restoration. None affects WashU service, and the city lists no boil advisories. The Missouri American Water notice for the University City planned work still shows no street list. The Belleville boil orders in St. Clair County are still treated as in effect until a lift is tied to them; the Collinsville boil order in Madison County could not be reconfirmed. No water notices from WashU Medical Campus Facilities or University City, and no local news or social reports of new breaks or boil orders. Unreachable: live Missouri American Water and Illinois American Water alert lists, Missouri DNR boil order table, MSD, Kirkwood Water, WashU Alert, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT and City street closures, KSDK, municipal pages for Clayton, Eureka, Richmond Heights, Brentwood, Maplewood and Ladue.",
+    "note": "7:50 AM CT 12/31 check: one new item, a 12-inch City Water Division main break at River Des Peres Blvd and Chippewa St in south St. Louis City, reported by KSDK for a Wednesday evening with overnight repairs, no boil advisory and only nearby businesses affected; it is about 2 to 3 miles from South Campus and does not affect WashU, and its date is unconfirmed. Sources opened this run were cached copies from December 30, older than the 6:30 AM City outage list read by the previous check, so outage statuses were left as they were: Union Blvd between Delmar Blvd and Kingsbury Ave, about a mile east of the Delmar Loop, was still listed past its estimated restoration at last live read. No boil advisories from the City or Missouri American Water. An undated report of a lifted Metro-East boil order could not be tied to the Belleville orders, which stay in effect; the Collinsville boil order in Madison County was not reconfirmed. No WashU Alert notices. Unreachable: live City Water Division outage list, live Missouri American Water alert list, Illinois American Water alert list, Missouri DNR boil order table, Kirkwood Water, WashU Facilities and Medical Campus notices, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT and City street closures, KMOV, St. Louis Post-Dispatch, St. Louis Public Radio, Nextdoor, X, Reddit, Facebook, municipal pages for Clayton, Eureka, Richmond Heights, Brentwood, Maplewood and Ladue.",
     "open_count": 581,
-    "run_at": "2026-12-31T12:40:00Z",
+    "run_at": "2026-12-31T13:50:00Z",
     "top_incident": "Missouri American Water's planned water system work in University City from January 18 to April 19, 2027 may cause low pressure or shutoffs near the University City part of the Danforth Campus and the Delmar Loop properties; streets are still not published. No current outage affects WashU and no boil orders are in effect in St. Louis City or County."
   },
   "incidents": [
@@ -17781,6 +17781,28 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division service outage, Rhodes Ave between Childress Ave and January Ave (south City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 7:50 AM CT 12/31: KSDK reports a 12-inch main break early on a Wednesday evening (likely 12/30; the article carries no date), affecting only businesses at or near the intersection, with crews repairing overnight and no boil advisory. The City Water Division home page carries an undated headline about restoring service after a break near River Des Peres; the break was not on the outage list seen at 6:30 AM. About 2 to 3 miles from South Campus and 4 miles from Danforth; separate local main, no WashU asset served. Impact none. Owner: Emergency Management (track only). Date and current status unconfirmed.",
+      "boil_order": false,
+      "confidence": "Low",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-31T13:50:00Z",
+      "id": "stlwater-stlouiscity-riverdesperes-chippewa-20261230",
+      "last_updated": "2026-12-31T13:50:00Z",
+      "location": "River Des Peres Blvd at Chippewa St, south St. Louis City (St. Louis Hills / Lindenwood Park edge)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.ksdk.com/article/news/local/water-main-break-south-st-louis/63-3bb34cb0-aaa6-47e2-9496-af7d3bdfd842",
+        "https://www.stlwater.com/"
+      ],
+      "status": "monitoring",
+      "title": "City Water Division 12-inch water main break, River Des Peres Blvd & Chippewa St (south City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
