@@ -1,9 +1,9 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "7:50 AM CT 12/31 check: one new item, a 12-inch City Water Division main break at River Des Peres Blvd and Chippewa St in south St. Louis City, reported by KSDK for a Wednesday evening with overnight repairs, no boil advisory and only nearby businesses affected; it is about 2 to 3 miles from South Campus and does not affect WashU, and its date is unconfirmed. Sources opened this run were cached copies from December 30, older than the 6:30 AM City outage list read by the previous check, so outage statuses were left as they were: Union Blvd between Delmar Blvd and Kingsbury Ave, about a mile east of the Delmar Loop, was still listed past its estimated restoration at last live read. No boil advisories from the City or Missouri American Water. An undated report of a lifted Metro-East boil order could not be tied to the Belleville orders, which stay in effect; the Collinsville boil order in Madison County was not reconfirmed. No WashU Alert notices. Unreachable: live City Water Division outage list, live Missouri American Water alert list, Illinois American Water alert list, Missouri DNR boil order table, Kirkwood Water, WashU Facilities and Medical Campus notices, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT and City street closures, KMOV, St. Louis Post-Dispatch, St. Louis Public Radio, Nextdoor, X, Reddit, Facebook, municipal pages for Clayton, Eureka, Richmond Heights, Brentwood, Maplewood and Ladue.",
+    "note": "8:40 AM CT 12/31 check: one new item, a City Water Division main repair at Wilmington Ave and Livingston Dr in south St. Louis City, opened at 5:47 AM with no outage or boil advisory posted; it does not affect WashU. The live City outage list still shows Union Blvd between Delmar Blvd and Kingsbury Ave, about a mile east of the Delmar Loop, now about 38 hours past its estimated restoration, and Pleasant St in north St. Louis City, also past its estimated restoration. The Kossuth Ave area outages in north St. Louis City are off the list, likely restored. KSDK reports the River Des Peres Blvd and Chippewa St main in south St. Louis City repaired with the road still closed. Belleville boil orders in St. Clair County remain in effect with no lift posted; the Collinsville boil order in Madison County was not reconfirmed. No WashU Alert notices. Unreachable: live Missouri American Water alert list, live Illinois American Water alert list, Collinsville city news, Missouri DNR boil order table, MSD, Kirkwood Water, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, FOX 2, KMOV, St. Louis Post-Dispatch, St. Louis Public Radio, X, Reddit, Facebook, municipal pages for University City, Clayton, Eureka, Richmond Heights, Brentwood, Maplewood and Ladue.",
     "open_count": 581,
-    "run_at": "2026-12-31T13:50:00Z",
+    "run_at": "2026-12-31T14:40:00Z",
     "top_incident": "Missouri American Water's planned water system work in University City from January 18 to April 19, 2027 may cause low pressure or shutoffs near the University City part of the Danforth Campus and the Delmar Loop properties; streets are still not published. No current outage affects WashU and no boil orders are in effect in St. Louis City or County."
   },
   "incidents": [
@@ -16495,14 +16495,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 12:40 AM CT 12/31: the live City Water Division outages page (updated 12:30 AM 12/31) still lists Kossuth Ave between N Taylor Ave and Cora Ave, out since 9:57 AM 12/30 and now about 6.5 hours past its 5:57 PM 12/30 estimated restoration; no revised time. The Cora, Dryden and Aldine segments remain off the list (not confirmed restored). No boil advisory. About 2.5 to 4 miles north of the Medical Campus; not on a campus corridor. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:40 AM CT 12/31: the live City Water Division page (updated 8:30 AM 12/31) no longer lists the Kossuth Ave segment or the Cora, Dryden and Aldine segments; likely restored but not confirmed by the utility, so kept in monitoring. No boil advisory. About 2.5 to 4 miles north of the Medical Campus; not on a campus corridor. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-30T16:40:00Z",
       "id": "stlwater-stlouiscity-kossuth-ntaylor-20261230",
-      "last_updated": "2026-12-31T06:40:00Z",
+      "last_updated": "2026-12-31T14:40:00Z",
       "location": "North St. Louis City (Fairground / O'Fallon area): Kossuth Ave between N Taylor Ave and Cora Ave; Cora Ave between Kossuth Ave and Lee Ave; Cora Ave between Farlin Ave and Kossuth Ave; Dryden Ave between Margaretta Ave and Lee Ave; Aldine Ave between N Taylor Ave and Billups Ave",
       "ring": 2,
       "single_source": true,
@@ -16510,7 +16510,7 @@
         "https://www.stlwater.com/outages.php",
         "https://www.stlwater.com/outages/"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division water service outages, Kossuth Ave / Cora Ave / Dryden Ave / Aldine Ave near N Taylor Ave (north City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -17594,14 +17594,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 12:40 AM CT 12/31: the live City Water Division outages page (updated 12:30 AM 12/31) still lists Pleasant St between Kossuth Ave and Lee Ave, out since 9:28 PM 12/30, estimated restoration 5:28 AM 12/31. No boil advisory. About 3 to 4 miles northeast of the Medical Campus; not on a campus corridor. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:40 AM CT 12/31: the live City Water Division page (updated 8:30 AM 12/31) still lists Pleasant St between Kossuth Ave and Lee Ave, out since 9:28 PM 12/30; its 5:28 AM 12/31 estimated restoration has passed with no revised time. No boil advisory. About 3 to 4 miles northeast of the Medical Campus; not on a campus corridor. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "High",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-31T04:40:00Z",
       "id": "stlwater-stlouiscity-pleasant-lee-20261230",
-      "last_updated": "2026-12-31T06:40:00Z",
+      "last_updated": "2026-12-31T14:40:00Z",
       "location": "Pleasant St between Kossuth Ave and Lee Ave (listed as Pleasant St & Lee Ave), north St. Louis City, Fairground Park area",
       "ring": 2,
       "single_source": false,
@@ -17786,20 +17786,21 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 7:50 AM CT 12/31: KSDK reports a 12-inch main break early on a Wednesday evening (likely 12/30; the article carries no date), affecting only businesses at or near the intersection, with crews repairing overnight and no boil advisory. The City Water Division home page carries an undated headline about restoring service after a break near River Des Peres; the break was not on the outage list seen at 6:30 AM. About 2 to 3 miles from South Campus and 4 miles from Danforth; separate local main, no WashU asset served. Impact none. Owner: Emergency Management (track only). Date and current status unconfirmed.",
+      "assessment": "Updated 8:40 AM CT 12/31: KSDK's story now carries a headline saying the main was repaired and the road remains closed (page still undated); the break is not on the live City Water Division outage list (updated 8:30 AM 12/31). No boil advisory. About 2 to 3 miles from South Campus and 4 miles from Danforth; separate local main, no WashU asset served. Impact none. Owner: Emergency Management (track only). Repair reported but not confirmed by the utility.",
       "boil_order": false,
       "confidence": "Low",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-31T13:50:00Z",
       "id": "stlwater-stlouiscity-riverdesperes-chippewa-20261230",
-      "last_updated": "2026-12-31T13:50:00Z",
+      "last_updated": "2026-12-31T14:40:00Z",
       "location": "River Des Peres Blvd at Chippewa St, south St. Louis City (St. Louis Hills / Lindenwood Park edge)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.ksdk.com/article/news/local/water-main-break-south-st-louis/63-3bb34cb0-aaa6-47e2-9496-af7d3bdfd842",
-        "https://www.stlwater.com/"
+        "https://www.stlwater.com/",
+        "https://www.stlwater.com/outages.php"
       ],
       "status": "monitoring",
       "title": "City Water Division 12-inch water main break, River Des Peres Blvd & Chippewa St (south City)",
@@ -18371,14 +18372,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 12:40 AM CT 12/31: the live City Water Division outages page (updated 12:30 AM 12/31) still lists the Union Blvd segment between Delmar Blvd and Kingsbury Ave (Nina Pl & Kingsbury Ave), out since 10:15 AM 12/29 and now about 30 hours past its unrevised 6:15 PM 12/29 estimated restoration; no revised time or cause given. Waterman Ave and Lake Ave segments remain off the list. No boil advisory. About 1 mile east of the Delmar Loop and North Campus; WashU sites are on separate service and no campus corridor is affected. Impact none. Recommended: Emergency Management keep watching; Facilities aware in case the work spreads toward Delmar.",
+      "assessment": "Updated 8:40 AM CT 12/31: the live City Water Division page (updated 8:30 AM 12/31) still lists the Union Blvd segment between Delmar Blvd and Kingsbury Ave (Nina Pl & Kingsbury Ave), out since 10:15 AM 12/29 and now about 38 hours past its unrevised 6:15 PM 12/29 estimated restoration; no revised time or cause. Waterman Ave and Lake Ave segments remain off the list. No boil advisory. About a mile east of the Delmar Loop and North Campus; WashU sites are on separate service and no campus corridor is affected. Impact none. Recommended: Emergency Management keep watching; Facilities aware in case the work spreads toward Delmar.",
       "boil_order": false,
       "confidence": "High",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-29T19:45:00Z",
       "id": "stlwater-stlouiscity-union-waterman-lake-20261229",
-      "last_updated": "2026-12-31T06:40:00Z",
+      "last_updated": "2026-12-31T14:40:00Z",
       "location": "Three linked outages in St. Louis City (West End / Skinker-DeBaliviere edge, just south of Delmar Blvd): Union Blvd between Delmar Blvd and Kingsbury Ave (listed as Nina Pl & Kingsbury Ave); Waterman Ave between Lake Ave and Union Blvd; Lake Ave between Waterman Ave and Delmar Blvd",
       "ring": 2,
       "single_source": false,
@@ -18516,6 +18517,27 @@
       ],
       "status": "resolved",
       "title": "City of St. Louis Water Division service outage, William Pl between Ashland Ave and Lexington Ave (north City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 8:40 AM CT 12/31 (utility lane): the live City Water Division page (updated 8:30 AM 12/31) shows a main repair work order at Wilmington Ave and Livingston Dr, opened 5:47 AM 12/31. It is on the recent work-order list, not the outage list; no estimated restoration and no boil advisory posted. Several miles from the Medical Campus and South Campus on a separate local main; no WashU asset served and no campus corridor affected. Impact none. Owner: Emergency Management (track only). Single source.",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-31T14:40:00Z",
+      "id": "stlwater-stlouiscity-wilmington-livingston-20261231",
+      "last_updated": "2026-12-31T14:40:00Z",
+      "location": "Wilmington Ave at Livingston Dr, south St. Louis City",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division main repair, Wilmington Ave & Livingston Dr (south City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
