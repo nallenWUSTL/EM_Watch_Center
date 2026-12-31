@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "10:50 AM CT 12/31 check: nothing new or changed since the 9:45 AM check. The seven Missouri American Water main break repairs that began this morning in Creve Coeur, Webster Groves, Hazelwood, Town and Country, Fenton and two unnamed parts of St. Louis County remain listed, each expected to finish around 4 PM, with no streets or boil advisories posted. Missouri American Water's planned Brentwood main replacement (January 4 to April 5, 2027) is still posted; its streets are not published. No local news or social reports of water problems, and no WashU Alert notices. Belleville boil orders in St. Clair County remain listed; the Collinsville boil order in Madison County was not reconfirmed. Unreachable: City Water Division live outage list (only a December 30 copy loaded), Illinois American Water live alert list (only a December 30 copy loaded), Missouri DNR boil order table, Missouri American Water advisory map, MSD, Kirkwood Water, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT and City street-closure feeds, FOX 2, X, Reddit, Nextdoor.",
-    "open_count": 587,
-    "run_at": "2026-12-31T16:50:00Z",
-    "top_incident": "No water utility incident is affecting WashU and no boil orders are in effect in St. Louis City or County. The City Water Division outage on Union Blvd between Delmar Blvd and Kingsbury Ave, about a mile east of the Delmar Loop, was last seen listed this morning, about 40 hours past its estimated restoration."
+    "note": "11:36 AM CT 12/31 check: two new City Water Division jobs elsewhere in St. Louis City, an outage on Wilmington Ave between Arendas and Coronado (estimated restoration 6:25 PM today) and a main repair at Hornsby Ave and Halls Ferry Rd, neither near a campus. Several north City outages have dropped off the City list. Missouri American Water's seven main break repairs from this morning in St. Louis County remain listed, with no streets or boil advisories posted; two planned Missouri American Water projects were added to tracking (an unnamed St. Louis County site, January 6 to April 7, and Town and Country through April 5). Illinois American Water posted another Belleville boil order lift in St. Clair County that does not say which order it covers, so both Belleville boil orders stay listed as in effect; the Collinsville boil order in Madison County was not reconfirmed. No local news, social or WashU Alert reports of water problems. Unreachable: Missouri American Water live alert page (only a 9:34 AM copy loaded), Missouri DNR boil order table, MSD, Kirkwood Water, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT and City street-closure feeds, FOX 2, KSDK, Reddit, X, Nextdoor.",
+    "open_count": 589,
+    "run_at": "2026-12-31T17:36:00Z",
+    "top_incident": "No water utility incident is affecting WashU and no boil orders are in effect in St. Louis City or County. The City Water Division outage on Union Blvd between Delmar Blvd and Kingsbury Ave, about a mile east of the Delmar Loop, is still listed, now about 41 hours past its estimated restoration."
   },
   "incidents": [
     {
@@ -660,21 +660,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 11:45 AM CT 12/30: alert 150154 is still on Illinois American Water's live list with its boil order on restoration. The utility also posted alert 150276, a Belleville boil order lift that names no streets and no order number, so it is unclear whether it covers this E Main St break; kept as in effect until a lift is tied to it. Earlier: KSDK placed the break on E Main St between High St and Charles St. WashU holds no property in Belleville and this system does not supply St. Louis City or County. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:36 AM CT 12/31: alert 150154 is still on Illinois American Water's list. The utility posted another Belleville boil order lift today (alert 150392) that names no streets or order, so it is still unclear whether it covers this E Main St break; kept as in effect until a lift is tied to it. Earlier: KSDK placed the break on E Main St between High St and Charles St. WashU holds no property in Belleville and this system does not supply St. Louis City or County. Impact none. Owner: Emergency Management (track only).",
       "boil_order": true,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-29T21:45:00Z",
       "id": "ilaw-belleville-alert150154-20261229",
-      "last_updated": "2026-12-30T17:45:00Z",
+      "last_updated": "2026-12-31T17:36:00Z",
       "location": "Belleville, IL (St. Clair County); streets not published",
       "ring": 3,
       "single_source": false,
       "sources": [
-        "https://amwater.com/ilaw/alerts",
-        "https://alertsdetail.awapps.com/alert/150154",
-        "https://alertsdetail.awapps.com/alert/150276"
+        "https://amwater.com/moaw/alerts",
+        "https://alertsdetail.awapps.com/alert/150392"
       ],
       "status": "open",
       "title": "Illinois American Water emergency repairs with boil order on restoration, Belleville, IL (alert 150154)",
@@ -704,20 +703,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 11:45 AM CT 12/30 (utility lane; detail page opened): Illinois American Water posted a new Belleville main break from about 10:45 AM today, about 4 hours of repairs (estimated restoration around 2:45 PM), with a boil order for affected customers once service returns. No streets published; separate from the E Main St break (alert 150154). St. Clair County system; WashU holds no property in Belleville and it does not supply St. Louis City or County. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:36 AM CT 12/31: alert 150277 is still listed and still says affected customers boil once service returns. A Belleville lift notice posted today (alert 150392) does not say which order it lifts, so this one is kept in effect. St. Clair County system; WashU holds no property in Belleville and it does not supply St. Louis City or County. Impact none. Owner: Emergency Management (track only).",
       "boil_order": true,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-30T17:45:00Z",
       "id": "ilaw-belleville-alert150277-20261230",
-      "last_updated": "2026-12-30T17:45:00Z",
+      "last_updated": "2026-12-31T17:36:00Z",
       "location": "Belleville, IL (St. Clair County); streets not published",
       "ring": 3,
       "single_source": true,
       "sources": [
-        "https://amwater.com/ilaw/alerts",
-        "https://alertsdetail.awapps.com/alert/150277"
+        "https://alertsdetail.awapps.com/alert/150277",
+        "https://alertsdetail.awapps.com/alert/150392"
       ],
       "status": "open",
       "title": "Illinois American Water main break with boil order on restoration, Belleville, IL (alert 150277)",
@@ -11855,6 +11854,28 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 11:36 AM CT 12/31 (utility lane; detail page 150068 opened): planned main work from about January 6 to April 7, 2027 at an unnamed St. Louis County location. Not an outage now; no boil order. Streets not published, so distance to any campus is unknown. Impact none now. Recommended: Emergency Management check the Missouri American Water map before January 6 for work near Clayton, University City or Big Bend.",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-31T17:36:00Z",
+      "id": "maw-stlouiscounty-planned150068-150069-20270106",
+      "last_updated": "2026-12-31T17:36:00Z",
+      "location": "St. Louis County; municipality and streets not published",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://amwater.com/moaw/alerts",
+        "https://alertsdetail.awapps.com/alert/150068"
+      ],
+      "status": "monitoring",
+      "title": "Missouri American Water planned water system improvements, St. Louis County, municipality not named (alerts 150068, 150069), about Jan 6 to Apr 7, 2027",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Cleared: at ~10:40 AM CT 10/21 alerts 142100 and 142108 no longer appear on the MAW active alerts index (Lane 1; detail pages still load unchanged, 6 hr estimates from 10/20 morning, no streets, no boil advisory). Treated as repair complete / alert expired per utility index. Municipality never published; no WashU impact observed.",
       "confidence": "Low",
       "first_seen": "2026-10-20T21:40:00Z",
@@ -13187,6 +13208,27 @@
       ],
       "status": "monitoring",
       "title": "Missouri American Water planned work, Town and Country (alert 148992), through 12/21",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 11:36 AM CT 12/31 (utility lane): planned main work in Town and Country running through April 5, 2027. Not an outage; no boil order. West St. Louis County, several miles from Danforth and well away from Tyson. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-31T17:36:00Z",
+      "id": "maw-townandcountry-planned149022-20270405",
+      "last_updated": "2026-12-31T17:36:00Z",
+      "location": "Town and Country, St. Louis County; streets not published",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://amwater.com/moaw/alerts"
+      ],
+      "status": "monitoring",
+      "title": "Missouri American Water planned water system improvements, Town and Country (alert 149022), through Apr 5, 2027",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -16417,6 +16459,27 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 11:36 AM CT 12/31 (utility and campus lanes; live page updated 11:30 AM 12/31): main repair work order logged 10:48 AM 12/31 at Hornsby Ave and Halls Ferry Rd. Listed as a repair, not an outage; no estimated restoration and no boil advisory. More than 5 miles from the Medical Campus; no WashU asset served and no campus corridor. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-31T17:36:00Z",
+      "id": "stlwater-stlouiscity-hornsby-hallsferry-20261231",
+      "last_updated": "2026-12-31T17:36:00Z",
+      "location": "Hornsby Ave at Halls Ferry Rd, north St. Louis City",
+      "ring": 2,
+      "single_source": false,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division main repair, Hornsby Ave & Halls Ferry Rd (north City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Resolved 7:45 AM CT 12/2 (Lane 1): stlwater.com outages page (updated 7:30 AM 12/2) states no active water main outages; this outage is cleared. No WashU asset; impact none. Owner: Emergency Management (closed).",
       "confidence": "Medium",
       "first_seen": "2026-11-19T16:40:00Z",
@@ -17745,14 +17808,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 8:40 AM CT 12/31: the live City Water Division page (updated 8:30 AM 12/31) still lists Pleasant St between Kossuth Ave and Lee Ave, out since 9:28 PM 12/30; its 5:28 AM 12/31 estimated restoration has passed with no revised time. No boil advisory. About 3 to 4 miles northeast of the Medical Campus; not on a campus corridor. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 11:36 AM CT 12/31: the live City Water Division page (updated 11:30 AM 12/31) still lists Pleasant St between Kossuth Ave and Lee Ave, out since 9:28 PM 12/30; its 5:28 AM 12/31 estimated restoration is now about 6 hours past with no revised time. No boil advisory. About 3 to 4 miles northeast of the Medical Campus; not on a campus corridor. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "High",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-31T04:40:00Z",
       "id": "stlwater-stlouiscity-pleasant-lee-20261230",
-      "last_updated": "2026-12-31T14:40:00Z",
+      "last_updated": "2026-12-31T17:36:00Z",
       "location": "Pleasant St between Kossuth Ave and Lee Ave (listed as Pleasant St & Lee Ave), north St. Louis City, Fairground Park area",
       "ring": 2,
       "single_source": false,
@@ -18523,14 +18586,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 8:40 AM CT 12/31: the live City Water Division page (updated 8:30 AM 12/31) still lists the Union Blvd segment between Delmar Blvd and Kingsbury Ave (Nina Pl & Kingsbury Ave), out since 10:15 AM 12/29 and now about 38 hours past its unrevised 6:15 PM 12/29 estimated restoration; no revised time or cause. Waterman Ave and Lake Ave segments remain off the list. No boil advisory. About a mile east of the Delmar Loop and North Campus; WashU sites are on separate service and no campus corridor is affected. Impact none. Recommended: Emergency Management keep watching; Facilities aware in case the work spreads toward Delmar.",
+      "assessment": "Updated 11:36 AM CT 12/31: the live City Water Division page (updated 11:30 AM 12/31) still lists the Union Blvd segment between Delmar Blvd and Kingsbury Ave (Nina Pl & Kingsbury Ave), out since 10:15 AM 12/29 and now about 41 hours past its unrevised 6:15 PM 12/29 estimated restoration; no revised time or cause. Waterman Ave and Lake Ave segments remain off the list. No boil advisory. About a mile east of the Delmar Loop and North Campus; WashU sites are on separate service and no campus corridor is affected. Impact none. Recommended: Emergency Management keep watching; Facilities aware in case the work spreads toward Delmar.",
       "boil_order": false,
       "confidence": "High",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-29T19:45:00Z",
       "id": "stlwater-stlouiscity-union-waterman-lake-20261229",
-      "last_updated": "2026-12-31T14:40:00Z",
+      "last_updated": "2026-12-31T17:36:00Z",
       "location": "Three linked outages in St. Louis City (West End / Skinker-DeBaliviere edge, just south of Delmar Blvd): Union Blvd between Delmar Blvd and Kingsbury Ave (listed as Nina Pl & Kingsbury Ave); Waterman Ave between Lake Ave and Union Blvd; Lake Ave between Waterman Ave and Delmar Blvd",
       "ring": 2,
       "single_source": false,
@@ -18673,17 +18736,38 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 8:40 AM CT 12/31 (utility lane): the live City Water Division page (updated 8:30 AM 12/31) shows a main repair work order at Wilmington Ave and Livingston Dr, opened 5:47 AM 12/31. It is on the recent work-order list, not the outage list; no estimated restoration and no boil advisory posted. Several miles from the Medical Campus and South Campus on a separate local main; no WashU asset served and no campus corridor affected. Impact none. Owner: Emergency Management (track only). Single source.",
+      "assessment": "New 11:36 AM CT 12/31 (utility and campus lanes; live page updated 11:30 AM 12/31): water off on Wilmington Ave between Arendas and Coronado since 10:25 AM 12/31, estimated restoration 6:25 PM 12/31. No boil advisory. Likely related to the main repair work order at Wilmington Ave & Livingston Dr opened 5:47 AM. About 6 miles from the Medical Campus and farther from Danforth; separate local main, no campus corridor. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
+      "confidence": "High",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-31T17:36:00Z",
+      "id": "stlwater-stlouiscity-wilmington-coronado-20261231",
+      "last_updated": "2026-12-31T17:36:00Z",
+      "location": "Wilmington Ave between Arendas and Coronado Ave (listed as Wilmington Ave & Coronado Ave), southwest St. Louis City",
+      "ring": 2,
+      "single_source": false,
+      "sources": [
+        "https://www.stlwater.com/outages.php"
+      ],
+      "status": "open",
+      "title": "City Water Division main break outage, Wilmington Ave between Arendas and Coronado Ave (south City)",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "Updated 11:36 AM CT 12/31: the live City Water Division page (updated 11:30 AM 12/31) still shows the main repair work order at Wilmington Ave and Livingston Dr from 5:47 AM 12/31, and a new outage on Wilmington between Arendas and Coronado from 10:25 AM (tracked separately, estimated restoration 6:25 PM). No boil advisory. Several miles from the Medical Campus and South Campus; no WashU asset served and no campus corridor affected. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-31T14:40:00Z",
       "id": "stlwater-stlouiscity-wilmington-livingston-20261231",
-      "last_updated": "2026-12-31T14:40:00Z",
+      "last_updated": "2026-12-31T17:36:00Z",
       "location": "Wilmington Ave at Livingston Dr, south St. Louis City",
       "ring": 2,
-      "single_source": true,
+      "single_source": false,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
