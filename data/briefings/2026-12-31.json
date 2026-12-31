@@ -1,0 +1,212 @@
+{
+  "bluf": "Normal posture. No NWS product for St. Louis City/County and no incident, threat or outage at a WashU asset in 24 h. Tonight's risk is NYE celebratory gunfire around midnight over a mostly empty Danforth and a staffed Medical Campus. IT should verify this week's 8 CISA KEV additions before the holiday weekend. An early H1N1 flu surge is building Medical Campus load toward the January return.",
+  "briefing_url": "https://claude.ai/artifact/BwwqrSWRCGwMrZ2qRSAQoF",
+  "date": "2026-12-31",
+  "dissents": [
+    {
+      "note": "Convergent with PIR 3; likelihood of rising load set High, This week.",
+      "title": "Underrated: flu surge peaking at Medical Campus Jan 2-10",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "On-call confirmation folded into KEV item; supervisor holds Sev 3 absent a WashU/BJC indicator.",
+      "title": "Underrated: holiday cyber intrusion found late (Red Team Sev 4)",
+      "verdict": "Partly adopted; dissent carried"
+    },
+    {
+      "note": "No hazard; stale Jan 2025 storm article excluded.",
+      "title": "Overrated: NYE/New Year's Day weather",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "Low campus population; gunfire remains the Ring 1 item; no closure posture.",
+      "title": "Overrated: NYE crowd violence on/next to campus",
+      "verdict": "Adopted"
+    },
+    {
+      "note": "No indicator; hedge by confirming WashU-BJC notification path and Medical Campus security staffing before 22:00.",
+      "title": "LPHC: multi-victim NYE trauma surge on flu-loaded EDs during an EHR outage (Sev 5, Low)",
+      "verdict": "Carried as dissent"
+    }
+  ],
+  "lanes_quiet": [],
+  "lookahead": [
+    {
+      "date": "2026-12-31",
+      "dow": "Thu",
+      "loads": "Holiday closure, no shuttles; downtown NYE and fireworks; CWE rooftop party; gunfire window 22:00-02:00; Blue Line cutback",
+      "stacked": true,
+      "wx": "52/38, dry"
+    },
+    {
+      "date": "2027-01-01",
+      "dow": "Fri",
+      "loads": "NYE dispersal; Snowball 5K Forest Park 08:30; no shuttles",
+      "stacked": false,
+      "wx": "57/43, dry; front PM"
+    },
+    {
+      "date": "2027-01-02",
+      "dow": "Sat",
+      "loads": "Quiet",
+      "stacked": false,
+      "wx": "55/45, drizzle 30% night"
+    },
+    {
+      "date": "2027-01-03",
+      "dow": "Sun",
+      "loads": "Blues home 18:00 (Ring 2); Winterfest last day; rain begins ~18:00",
+      "stacked": false,
+      "wx": "58/49, rain 90% night"
+    },
+    {
+      "date": "2027-01-04",
+      "dow": "Mon",
+      "loads": "Wet AM commute; holiday posture ends",
+      "stacked": false,
+      "wx": "61/45, rain 40% AM"
+    },
+    {
+      "date": "2027-01-05",
+      "dow": "Tue",
+      "loads": "Missouri bill prefiling closes",
+      "stacked": false,
+      "wx": "58/42, 20-30%"
+    },
+    {
+      "date": "2027-01-06",
+      "dow": "Wed",
+      "loads": "Missouri General Assembly convenes",
+      "stacked": false,
+      "wx": "55, 20%"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "watch",
+      "summary": "No NWS product for St. Louis City/County; NYE dry ~38F. SW Illinois dense fog until 09:00. Rain likely Sun night-Mon AM (~0.5 in); check West Campus drains before Sunday."
+    },
+    {
+      "name": "Life-safety threats",
+      "pir": 2,
+      "status": "active",
+      "summary": "NYE celebratory gunfire is the only Today item. No dated Ring 1 violent incident in 24 h; WUPD log quiet. No planned demonstrations."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "watch",
+      "summary": "Early H1N1-predominant flu surge plus elevated COVID; expect rising BJC/Medical Campus load through January return. Measles statewide, no current St. Louis exposures. No diversion or advisory."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "active",
+      "summary": "8 CISA KEV additions to verify today; Blue Line cut back tonight; Taylor Ave main at Medical Campus edge. Care New England and Orlando Health incidents are Ring 3 monitor items."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "watch",
+      "summary": "Today is the only stacked day (closure, downtown NYE, CWE party, gunfire window). Snowball 5K Forest Park Jan 1 08:30; Blues home Jan 3 18:00. No WashU home athletics."
+    },
+    {
+      "name": "Policy, legal, funding",
+      "pir": 6,
+      "status": "quiet",
+      "summary": "No change to programs WashU draws on; CR through Mar 19, 2027. Missouri General Assembly convenes Jan 6 (transit-carry and LPR bills prefiled)."
+    }
+  ],
+  "posture": "Normal",
+  "published_at": "2026-12-31T11:57:41Z",
+  "run_note": "Charter read (rev 21). All 7 lanes reported; no Sev 4-5 items published. Several primary sources unreachable (cisa.gov, NWS CAP, river gauges, AirNow); KEV and gunfire figures single-source secondary.",
+  "title": "WashU EM Daily Intelligence Briefing, December 31, 2026",
+  "today_items": [
+    {
+      "action": "Stay-indoors note to residents and Medical Campus night staff 23:30-00:30; track Ring 1 gunfire calls; Jan 1 damage sweep",
+      "confidence": "Medium",
+      "likelihood": "High (regional) / Low (campus hit)",
+      "owner": "WUPD, Medical Campus Security, Communications",
+      "pir": 2,
+      "rank": 1,
+      "severity": 3,
+      "source": "https://www.stl.news/st-louis-celebratory-gunfire-warning-2027/",
+      "title": "NYE celebratory gunfire, ~22:00 Thu-02:00 Fri",
+      "ttd": "Today"
+    },
+    {
+      "action": "Confirm presence in WashU/BJC estate; patch or isolate; confirm IT security on-call through Jan 4",
+      "confidence": "Medium (single-source)",
+      "likelihood": "Medium",
+      "owner": "WashU IT / CISO",
+      "pir": 4,
+      "rank": 2,
+      "severity": 3,
+      "source": "https://shattered.io/cisa-kev-eight-exploited-flaws-trellix-hx-papercut-vcenter-jan-2-deadline-dec-31/",
+      "title": "CISA KEV: 8 exploited flaws added 12/30 (PaperCut, Trellix HX, VMware vCenter)",
+      "ttd": "Today"
+    },
+    {
+      "action": "Confirm WUPD patrol of empty buildings and break-housing census",
+      "confidence": "High",
+      "likelihood": "Occurring",
+      "owner": "WUPD, Student Affairs",
+      "pir": 5,
+      "rank": 3,
+      "severity": 2,
+      "source": "https://universityservices.washu.edu/our-services/parking-transportation/washu-shuttles/shuttle-service-breaks/",
+      "title": "Holiday closure: no shuttles Dec 31-Jan 1, halls near empty",
+      "ttd": "Today"
+    },
+    {
+      "action": "Add Forest Park-DeBaliviere transfer to tonight's transit note",
+      "confidence": "Medium",
+      "likelihood": "High",
+      "owner": "Communications",
+      "pir": 4,
+      "rank": 4,
+      "severity": 2,
+      "source": "https://metrostlouis.org/rider-alerts",
+      "title": "MetroLink Blue Line Shrewsbury-Forest Park only after 18:00",
+      "ttd": "Today"
+    },
+    {
+      "action": "Verify street/curb status and building service impact",
+      "confidence": "Low-Medium (single-source)",
+      "likelihood": "Occurring",
+      "owner": "Facilities, Medical Campus Security",
+      "pir": 4,
+      "rank": 5,
+      "severity": 2,
+      "source": "https://metrostlouis.org/rider-alerts",
+      "title": "Taylor Ave water main, Clayton-Scott Ave, Medical Campus edge",
+      "ttd": "Today"
+    },
+    {
+      "action": "Check travel registry for Cuba travelers; confirm OFAC licensing",
+      "confidence": "Medium (aggregator)",
+      "likelihood": "Occurring",
+      "owner": "Global Programs / Provost; EM supports",
+      "pir": 6,
+      "rank": 6,
+      "severity": 2,
+      "source": "https://www.defconlevel.com/alert/2026-12-29-u-s-raises-cuba-travel-advisory-to-level-3",
+      "title": "Cuba raised to Level 3 with unrest indicator",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "NYE celebratory gunfire ~22:00-02:00: message remaining residents and Medical Campus night staff to stay indoors around midnight; WUPD tracks Ring 1 calls; Jan 1 sweep.",
+  "unreachable": [
+    "cisa.gov alert pages",
+    "alerts.weather.gov CAP feed",
+    "water.noaa.gov river gauges",
+    "AirNow AQI",
+    "SPC Day 1 (stale copy)",
+    "Missouri DHSS flu dashboard (no figures)",
+    "City of St. Louis flu reports (none posted)",
+    "Regional hospital diversion (no public source)",
+    "Not checked: travel.state.gov, WashU Alert archive, Clayton/UCity/County PD, Ameren/Spire maps, Lambert, MoDOT, vendor status pages"
+  ]
+}
