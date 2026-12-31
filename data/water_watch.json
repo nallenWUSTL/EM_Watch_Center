@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "12:45 PM CT 12/31 check: one new Missouri American Water main break somewhere in St. Louis County (no streets posted, estimated restoration about 5:45 PM, no boil advisory). Nine older Missouri American Water and Illinois American Water jobs (Maplewood, Breckenridge Hills, St. Ann, Wellston, Kirkwood, Woodson Terrace, Town and Country, Creve Coeur, and Granite City in Madison County) have dropped off the utility lists and were moved to monitoring. The City Water Division list now shows only three outages: Union Blvd in the West End, Wilmington Ave in south City (estimated restoration 6:25 PM today) and Pleasant St in north City. Both Belleville boil orders in St. Clair County are still counted as in effect: one has dropped off Illinois American Water's list and the other is still listed, and the utility's lift notices do not say which order they cover; the Collinsville boil order in Madison County was not reconfirmed. No local news, social or WashU Alert reports of water problems near a campus. Unreachable: Collinsville city website, Missouri DNR boil order table, Missouri American Water advisory map, MSD, Kirkwood Water, BJC hospital notices, Cortex and Delmar Loop notices, MoDOT and City street-closure feeds, Reddit, X, Facebook, Nextdoor.",
-    "open_count": 581,
-    "run_at": "2026-12-31T18:45:00Z",
-    "top_incident": "No water utility incident is affecting WashU and no boil orders are in effect in St. Louis City or County. The City Water Division outage on Union Blvd between Delmar Blvd and Kingsbury Ave, about a mile east of the Delmar Loop, is still listed, now about 42 hours past its estimated restoration."
+    "note": "1:40 PM CT 12/31 check: one new Missouri American Water main break in Manchester in west St. Louis County (no streets posted, estimated restoration about 9 PM, no boil advisory). Six older Missouri American Water jobs (an unnamed St. Louis County break, three Creve Coeur breaks, two Town and Country breaks including Pebble Valley Dr, Ellisville, and planned work in St. Peters in St. Charles County) have dropped off the utility list and were moved to monitoring. The City Water Division list still shows three outages: Union Blvd in the West End, Wilmington Ave in south City (estimated restoration 6:25 PM today) and Pleasant St in north City, plus repair work at Hornsby Ave and Halls Ferry Rd and at Wilmington Ave and Livingston Dr. Both Belleville boil orders in St. Clair County are still counted as in effect because the utility's lift notices do not say which order they cover; the Collinsville boil order in Madison County was not reconfirmed. No local news, social or WashU Alert reports of water problems near a campus. Unreachable: Missouri American Water advisory map, Missouri DNR boil order table, MSD, Kirkwood Water, Collinsville city website, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT and City street-closure feeds, KSDK and FOX 2 articles, Reddit, X, Facebook, Nextdoor.",
+    "open_count": 576,
+    "run_at": "2026-12-31T19:40:00Z",
+    "top_incident": "No water utility incident is affecting WashU and no boil orders are in effect in St. Louis City or County. The City Water Division outage on Union Blvd between Delmar Blvd and Kingsbury Ave, about a mile east of the Delmar Loop, is still listed, now about 43 hours past its estimated restoration."
   },
   "incidents": [
     {
@@ -4591,14 +4591,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 8:40 AM CT 12/30: three separate emergency main break alerts for Creve Coeur on Missouri American Water's live list, all started 8:00 AM 12/30 with about 8 hours of work (estimated restoration around 4 PM). No streets or boil advisory published; unclear whether they relate to the planned Creve Coeur work (alert 150166) near Olive Blvd. Central St. Louis County, about 5 to 6 miles northwest of the Danforth Campus; no WashU site expected to be affected. Recommended: routine monitoring by Emergency Management.",
+      "assessment": "Updated 1:40 PM CT 12/31: alerts 150247, 150248 and 150251 no longer appear on Missouri American Water's live alert list; likely repaired but not confirmed, so moved to monitoring. Earlier: three emergency main break alerts in Creve Coeur started 8:00 AM 12/30; no streets or boil advisory. About 5 to 6 miles northwest of the Danforth Campus. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-30T14:40:00Z",
       "id": "maw-crevecoeur-alerts150247-150248-150251-20261230",
-      "last_updated": "2026-12-30T14:40:00Z",
+      "last_updated": "2026-12-31T19:40:00Z",
       "location": "Creve Coeur, MO (St. Louis County); streets not published",
       "ring": 2,
       "single_source": true,
@@ -4608,7 +4608,7 @@
         "https://alertsdetail.awapps.com/alert/150251",
         "https://www.amwater.com/moaw/alerts/"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break emergency repairs, Creve Coeur (alerts 150247, 150248, 150251)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -4872,14 +4872,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 8:40 AM CT 12/30: Missouri American Water emergency main break alert for Ellisville, started 8:00 AM 12/30, about 8 hours of work (estimated restoration around 4 PM). No streets or boil advisory published. Ellisville is the closest of today's breaks to Tyson Research Center (several miles north of it), but Tyson relies on well and rural water, so no impact expected. Recommended: routine monitoring by Emergency Management.",
+      "assessment": "Updated 1:40 PM CT 12/31: alert 150246 no longer appears on Missouri American Water's live alert list; likely repaired but not confirmed, so moved to monitoring. Earlier: emergency main break in Ellisville started 8:00 AM 12/30; no streets or boil advisory. Several miles north of Tyson Research Center, which relies on well and rural water. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-30T14:40:00Z",
       "id": "maw-ellisville-alert150246-20261230",
-      "last_updated": "2026-12-30T14:40:00Z",
+      "last_updated": "2026-12-31T19:40:00Z",
       "location": "Ellisville, MO (St. Louis County); streets not published",
       "ring": 2,
       "single_source": true,
@@ -4887,7 +4887,7 @@
         "https://alertsdetail.awapps.com/alert/150246",
         "https://www.amwater.com/moaw/alerts/"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break emergency repairs, Ellisville (alert 150246)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -8047,6 +8047,28 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 1:40 PM CT 12/31: emergency main break repairs began 1:00 PM today, about 8 hours of work (estimated restoration around 9 PM). No streets or boil advisory published. West St. Louis County, roughly 8 miles from Tyson Research Center (which relies on well and rural water) and farther from the core campuses; no WashU site expected to be affected. Impact none. Owner: Emergency Management (track only). Single source.",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-31T19:40:00Z",
+      "id": "maw-manchester-alert150411-20261231",
+      "last_updated": "2026-12-31T19:40:00Z",
+      "location": "Manchester, MO (west St. Louis County; streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/150411",
+        "https://amwater.com/moaw/alerts"
+      ],
+      "status": "open",
+      "title": "Missouri American Water main break emergency repairs, Manchester (alert 150411)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "New 5:40 PM CT 11/10 (Lane 1 only, ID probe): MAW alert 144639, investigation of a possible service issue; some customers may see low or no pressure; no street, start or end time. Not a confirmed break. No boil advisory (MO DNR none in St. Louis City/County). ~12 mi W of Danforth, West and South Campus; Tyson on well water; different pressure zone; no WashU asset; no Ring 1 corridor. Impact none. No news or social corroboration (Lanes 2, 4). Resolve when dropped from MAW alerts. Owner: Emergency Management (track only).",
       "confidence": "Low",
       "first_seen": "2026-11-10T23:40:00Z",
@@ -10991,21 +11013,21 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 4:45 PM CT 12/30 (utility lane; detail page opened by supervisor): main break repairs began 2:00 PM today, about 8 hours of work (estimated restoration around 10 PM). No municipality, streets or boil order given. Location cannot be tied to any WashU site. Impact none. Owner: Emergency Management (track only). Single source.",
+      "assessment": "Updated 1:40 PM CT 12/31: alert 150304 no longer appears on Missouri American Water's live alert list; likely repaired but not confirmed, so moved to monitoring. Earlier: main break repairs began 2:00 PM 12/30 with about 8 hours of work; no municipality, streets or boil order given. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-30T22:45:00Z",
       "id": "maw-stlouiscounty-alert150304-20261230",
-      "last_updated": "2026-12-30T22:45:00Z",
+      "last_updated": "2026-12-31T19:40:00Z",
       "location": "St. Louis County, MO (municipality and streets not published)",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/150304"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break emergency repairs, St. Louis County, municipality not named (alert 150304)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -12982,21 +13004,21 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 10:40 AM CT 12/30: Missouri American Water alert 150265 announces planned system work in St. Peters from 9:30 to 11:30 AM today; no streets given and no boil advisory. St. Charles County system; WashU holds no property there and it does not supply St. Louis City or County. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 1:40 PM CT 12/31: planned-work alert 150265 no longer appears on Missouri American Water's live alert list; its 9:30 to 11:30 AM 12/30 window has passed, so moved to monitoring. St. Charles County system; WashU holds no property there and it does not supply St. Louis City or County. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-30T16:40:00Z",
       "id": "maw-stpeters-alert150265-20261230",
-      "last_updated": "2026-12-30T16:40:00Z",
+      "last_updated": "2026-12-31T19:40:00Z",
       "location": "St. Peters, MO (St. Charles County); streets not published",
       "ring": 3,
       "single_source": true,
       "sources": [
         "https://alertsdetail.awapps.com/alert/150265"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water planned water system improvements, St. Peters (alert 150265)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -13122,14 +13144,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 8:40 AM CT 12/30: Missouri American Water emergency main break alert for Town and Country, started 8:00 AM 12/30, about 8 hours of work (estimated restoration around 4 PM). No streets or boil advisory published. West St. Louis County, several miles from any WashU site; no impact expected. Recommended: routine monitoring by Emergency Management.",
+      "assessment": "Updated 1:40 PM CT 12/31: alert 150245 no longer appears on Missouri American Water's live alert list; likely repaired but not confirmed, so moved to monitoring. Earlier: emergency main break in Town and Country started 8:00 AM 12/30; no streets or boil advisory. Several miles from any WashU site. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-30T14:40:00Z",
       "id": "maw-townandcountry-alert150245-20261230",
-      "last_updated": "2026-12-30T14:40:00Z",
+      "last_updated": "2026-12-31T19:40:00Z",
       "location": "Town and Country, MO (St. Louis County); streets not published",
       "ring": 2,
       "single_source": true,
@@ -13137,7 +13159,7 @@
         "https://alertsdetail.awapps.com/alert/150245",
         "https://www.amwater.com/moaw/alerts/"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break emergency repairs, Town and Country (alert 150245)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
@@ -13201,14 +13223,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 8:40 AM CT 12/30: Missouri American Water's live alert list shows a main break on Pebble Valley Dr in Town and Country, started 3:30 AM 12/30, repair estimated at 4 to 6 hours (about 7:30 to 9:30 AM). No boil advisory. West St. Louis County, roughly 7 miles west of the Danforth Campus and well north of Tyson Research Center; no WashU site expected to be affected. Recommended: none beyond routine monitoring by Emergency Management.",
+      "assessment": "Updated 1:40 PM CT 12/31: the Pebble Valley Dr main break no longer appears on Missouri American Water's live alert list; likely repaired but not confirmed, so moved to monitoring. Earlier: started 3:30 AM 12/30 with 4 to 6 hours of repair; no boil advisory. About 7 miles west of the Danforth Campus. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-30T14:40:00Z",
       "id": "maw-townandcountry-pebblevalleydr-20261230",
-      "last_updated": "2026-12-30T14:40:00Z",
+      "last_updated": "2026-12-31T19:40:00Z",
       "location": "Pebble Valley Dr, Town and Country, MO (St. Louis County); no cross street published",
       "ring": 2,
       "single_source": true,
@@ -13216,7 +13238,7 @@
         "https://alertsdetail.awapps.com/alert/150237",
         "https://www.amwater.com/moaw/alerts/"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Missouri American Water main break emergency repairs, Pebble Valley Dr, Town and Country (alert 150237)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
