@@ -1,9 +1,9 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "5:45 PM CT 12/30 check. No new water utility incidents found inside the watch area since the 4:45 PM check; local news, campus and hospital sources, and social media showed nothing new. The copies of the City outage list and the Missouri American Water and Illinois American Water alert lists available this run were older than those used at 4:45 PM, so tracked incidents were left as they were. The City outage on Union Blvd near the Delmar Loop is still listed well past its estimated restoration; the north City outages near N Taylor Ave and Newstead Ave were due back about 6 PM. The City lists no boil advisories. The Belleville boil orders in St. Clair County and the Collinsville boil order in Madison County have not been confirmed lifted. Unreachable: current City outage list (only an earlier copy), current Missouri American Water and Illinois American Water alert lists (only earlier copies), Missouri DNR boil order table, MSD, Kirkwood Water, WashU Alert, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT and city street closures, municipal pages for Clayton, Eureka, Richmond Heights, Brentwood, Maplewood and Ladue, Post-Dispatch, St. Louis Public Radio, Riverfront Times, Patch, X, Reddit, Nextdoor, Facebook.",
-    "open_count": 579,
-    "run_at": "2026-12-30T23:45:00Z",
+    "note": "6:40 PM CT 12/30 check. The City outage list (updated 6:30 PM) still shows the outage on Union Blvd between Delmar Blvd and Kingsbury Ave, about a mile east of the Delmar Loop, now more than 24 hours past its estimated restoration; it does not affect WashU service. Kossuth Ave in north City is still out past its estimated restoration; Newstead Ave and Aldine Ave are off the list, and five City repairs (Lansdowne Ave, Elizabeth Ave, Arsenal St, Laclede's Landing, Bulwer Ave) are marked complete. Missouri American Water posted three new low-pressure investigations, two in St. Louis County with no streets and one in St. Charles; none is tied to a WashU site. The City lists no boil advisories and none were found in St. Louis County. The Belleville boil order on restoration in St. Clair County remains in effect, and the Collinsville boil order in Madison County has not been confirmed lifted. Unreachable: Missouri American Water alert list, Illinois American Water alert list, Missouri DNR boil order table, MSD, Kirkwood Water, WashU Alert, Danforth Facilities notices, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT and city street closures, municipal pages for University City, Clayton, Eureka, Richmond Heights, Brentwood, Maplewood and Ladue, KSDK, Post-Dispatch, St. Louis Public Radio, Riverfront Times, Patch, X, Reddit, Nextdoor, Facebook.",
+    "open_count": 580,
+    "run_at": "2026-12-31T00:40:00Z",
     "top_incident": "Missouri American Water's planned water system work in University City from January 18 to April 19, 2027 may cause low pressure or shutoffs near the University City part of the Danforth Campus and the Delmar Loop properties; streets are not yet published. No current outage affects WashU and no boil orders are in effect in St. Louis City or County."
   },
   "incidents": [
@@ -9494,6 +9494,27 @@
     },
     {
       "affected_assets": [],
+      "assessment": "New 6:40 PM CT 12/30 (utility lane, detail page opened): Missouri American Water service investigation, possible low or no water pressure. No streets, start time or estimated restoration published; no boil order. Location cannot be tied to any WashU site. Impact none. Owner: Emergency Management (track only). Single source.",
+      "boil_order": false,
+      "confidence": "Low",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-31T00:40:00Z",
+      "id": "maw-saintcharles-alert150314-20261230",
+      "last_updated": "2026-12-31T00:40:00Z",
+      "location": "St. Charles, MO (St. Charles County); streets not published",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/150314"
+      ],
+      "status": "open",
+      "title": "Missouri American Water service investigation, St. Charles (alert 150314), possible low or no pressure",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
       "assessment": "Updated 9:45 AM CT 12/22 (Lanes 1 and 4, MAW alert list stored copy 05:33 UTC 12/22): alert 149460 shown as posted and expired 12/21 (start 12:15 PM 12/21), no ETR, no street, no boil advisory. Probably repaired, not confirmed, so moved to monitoring, not resolved. St. Charles County, ~20 mi NW of Danforth; separate system; no WashU asset. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
@@ -10917,6 +10938,48 @@
       ],
       "status": "open",
       "title": "Missouri American Water service investigation, St. Louis County, municipality not named (alert 150305)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 6:40 PM CT 12/30 (utility lane, detail page opened): Missouri American Water service investigation, possible low or no water pressure. No streets, start time or estimated restoration published; no boil order. Location cannot be tied to any WashU site. Impact none. Owner: Emergency Management (track only). Single source.",
+      "boil_order": false,
+      "confidence": "Low",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-31T00:40:00Z",
+      "id": "maw-stlouiscounty-alert150311-20261230",
+      "last_updated": "2026-12-31T00:40:00Z",
+      "location": "St. Louis County, MO (municipality and streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/150311"
+      ],
+      "status": "open",
+      "title": "Missouri American Water service investigation, St. Louis County, municipality not named (alert 150311)",
+      "utility": "Missouri American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 6:40 PM CT 12/30 (utility lane, detail page opened): Missouri American Water service investigation, possible low or no water pressure. No streets, start time or estimated restoration published; no boil order. Location cannot be tied to any WashU site. Impact none. Owner: Emergency Management (track only). Single source.",
+      "boil_order": false,
+      "confidence": "Low",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-31T00:40:00Z",
+      "id": "maw-stlouiscounty-alert150312-20261230",
+      "last_updated": "2026-12-31T00:40:00Z",
+      "location": "St. Louis County, MO (municipality and streets not published)",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/150312"
+      ],
+      "status": "open",
+      "title": "Missouri American Water service investigation, St. Louis County, municipality not named (alert 150312)",
       "utility": "Missouri American Water",
       "washu_impact": "none"
     },
@@ -15169,14 +15232,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 11:45 PM CT 12/26: the live City Water Division outage page (last updated 11:30 PM 12/26) no longer lists the Arsenal St outage between 59th St and Watson Rd; service was probably restored after the 4:34 PM estimated restoration, but no completion notice was found, so it stays in monitoring rather than resolved. No boil advisory. Lindenwood Park, about 2 to 3 miles south of the Danforth Campus and South Campus; not on a campus corridor. No expected WashU impact. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 6:40 PM CT 12/30: the live City Water Division outages page (updated 6:30 PM) shows this main repair under completed repairs and no related outage is listed. No boil advisory. Impact none.",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-24T17:35:00Z",
       "id": "stlwater-stlouiscity-59th-arsenal-20261224",
-      "last_updated": "2026-12-27T05:45:00Z",
+      "last_updated": "2026-12-31T00:40:00Z",
       "location": "59th St at Arsenal St, south St. Louis City (Lindenwood Park / Clifton Heights area)",
       "ring": 2,
       "single_source": true,
@@ -15184,7 +15247,7 @@
         "https://www.stlwater.com/outages/",
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "monitoring",
+      "status": "resolved",
       "title": "City Water Division main repair and water service outage, Arsenal St between 59th St and Watson Rd (south City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -15381,21 +15444,22 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 2:35 PM CT 12/30: the utility lane found the Bulwer Ave and Gano Ave valve repair no longer on the live City Water Division outages page (updated 2:30 PM); the local news lane, reading the 1:30 PM version, saw it only as a valve repair work order. Repair not confirmed complete, so moved to monitoring rather than resolved. No boil advisory. Far from any WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 6:40 PM CT 12/30: the live City Water Division outages page (updated 6:30 PM) shows this valve repair under completed repairs and no related outage is listed. No boil advisory. Impact none.",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-29T23:45:00Z",
       "id": "stlwater-stlouiscity-bulwer-gano-20261229",
-      "last_updated": "2026-12-30T20:35:00Z",
+      "last_updated": "2026-12-31T00:40:00Z",
       "location": "Bulwer Ave at Gano Ave, north St. Louis City riverfront",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages/"
+        "https://www.stlwater.com/outages/",
+        "https://www.stlwater.com/outages.php"
       ],
-      "status": "monitoring",
+      "status": "resolved",
       "title": "City Water Division valve repair, Bulwer Ave and Gano Ave (north riverfront)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -15590,14 +15654,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 7:45 PM CT 12/29: the live City Water Division outages page (updated 7:30 PM CT) no longer lists the Morgan St or N Leonor K Sullivan Blvd outages; N Commercial St and Dr. Martin Luther King Dr appears only as a 12/24 repair work order. Probably back in service, not confirmed, so moved to monitoring, not resolved. Earlier: main repair and outages on the Laclede's Landing riverfront from about 10:20 PM 12/24; no boil advisory; downtown, far from any WashU asset. Impact none.",
+      "assessment": "Resolved 6:40 PM CT 12/30: the live City Water Division outages page (updated 6:30 PM) shows this main repair under completed repairs and no related outage is listed. No boil advisory. Impact none.",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-25T09:45:00Z",
       "id": "stlwater-stlouiscity-commercial-mlk-20261224",
-      "last_updated": "2026-12-30T01:45:00Z",
+      "last_updated": "2026-12-31T00:40:00Z",
       "location": "Main repair work order at N Commercial St & Dr. Martin Luther King Dr; outages on Morgan St (Commercial to N Leonor K Sullivan Blvd), Dr. Martin Luther King Dr (N Leonor K Sullivan Blvd to Commercial) and N Leonor K Sullivan Blvd (Flood Wall to Arch), downtown St. Louis City (Laclede's Landing)",
       "ring": 2,
       "single_source": true,
@@ -15607,7 +15671,7 @@
         "https://www.stlwater.com/outages/",
         "https://stlwater.com/water-quality/boil-advisory.php"
       ],
-      "status": "monitoring",
+      "status": "resolved",
       "title": "City Water Division main repair and water service outages, Laclede's Landing riverfront (N Commercial St & Dr. Martin Luther King Dr)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -16410,14 +16474,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 4:45 PM CT 12/30: the live City Water Division outages page (updated 4:30 PM) now lists only Kossuth Ave between N Taylor Ave and Cora Ave (estimated restoration 5:57 PM) and Aldine Ave between N Taylor Ave and Billups Ave (estimated restoration 6:07 PM); the Cora Ave and Dryden Ave segments have dropped off since the 1:30 PM version. No boil advisory. About 2.5 to 4 miles north of the Medical Campus; not on a campus corridor. Impact none. Owner: Emergency Management (track only). Seen by three lanes.",
+      "assessment": "Updated 6:40 PM CT 12/30: the live City Water Division outages page (updated 6:30 PM) still lists Kossuth Ave between N Taylor Ave and Cora Ave past its 5:57 PM estimated restoration; the Aldine Ave segment is no longer listed. No boil advisory. About 2.5 to 4 miles north of the Medical Campus; not on a campus corridor. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-30T16:40:00Z",
       "id": "stlwater-stlouiscity-kossuth-ntaylor-20261230",
-      "last_updated": "2026-12-30T22:45:00Z",
+      "last_updated": "2026-12-31T00:40:00Z",
       "location": "North St. Louis City (Fairground / O'Fallon area): Kossuth Ave between N Taylor Ave and Cora Ave; Cora Ave between Kossuth Ave and Lee Ave; Cora Ave between Farlin Ave and Kossuth Ave; Dryden Ave between Margaretta Ave and Lee Ave; Aldine Ave between N Taylor Ave and Billups Ave",
       "ring": 2,
       "single_source": true,
@@ -16470,21 +16534,22 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 2:45 AM CT 12/27: the live City Water Division outage page (last updated 2:30 AM 12/27) lists a main repair work order at Lansdowne Ave and Jamieson Ave, logged 12/26 at 12:00 PM, with no matching water service outage and no boil advisory. St. Louis Hills, roughly 3.5 to 4.5 miles from the South Campus and Danforth Campus (estimate); not on a campus corridor or Medical Campus supply route. No expected WashU impact. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 6:40 PM CT 12/30: the live City Water Division outages page (updated 6:30 PM) shows this main repair under completed repairs and no related outage is listed. No boil advisory. Impact none.",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-27T08:45:00Z",
       "id": "stlwater-stlouiscity-lansdowne-jamieson-20261226",
-      "last_updated": "2026-12-27T08:45:00Z",
+      "last_updated": "2026-12-31T00:40:00Z",
       "location": "Lansdowne Ave at Jamieson Ave, south St. Louis City (St. Louis Hills area)",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://www.stlwater.com/outages/?r=1"
+        "https://www.stlwater.com/outages/?r=1",
+        "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "resolved",
       "title": "City Water Division main repair work order, Lansdowne Ave and Jamieson Ave (south City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -17114,21 +17179,21 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 10:40 AM CT 12/30: the live City Water Division outages page (updated 10:30 AM) lists a service outage on Newstead Ave between MLK Dr and N Market St, out since 10:05 AM with estimated restoration 6:05 PM today. Posted alongside the Kossuth / Taylor outages and possibly part of the same work. No boil advisory. About 2 miles north of the Medical Campus; not on a campus corridor and not expected to affect any WashU site. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 6:40 PM CT 12/30: no longer listed on the live City Water Division outages page (updated 6:30 PM); restoration not separately confirmed, so moved to monitoring rather than resolved. No boil advisory. North St. Louis City, away from WashU sites. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-30T16:40:00Z",
       "id": "stlwater-stlouiscity-newstead-mlk-20261230",
-      "last_updated": "2026-12-30T16:40:00Z",
+      "last_updated": "2026-12-31T00:40:00Z",
       "location": "Newstead Ave between Dr. Martin Luther King Dr and N Market St (listed as Newstead Cutoff & Dr. Martin Luther King Dr), north St. Louis City",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division water service outage, Newstead Ave between Dr. Martin Luther King Dr and N Market St (north City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -17965,14 +18030,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 11:45 PM CT 12/26: the live City Water Division outage page (last updated 11:30 PM 12/26) no longer lists the Elizabeth Ave outage between Stephens and January; service was probably restored after the 5:28 PM estimated restoration, but no completion notice was found, so it stays in monitoring rather than resolved. No boil advisory. South-central St. Louis City; not on a campus corridor or Medical Campus supply route. No expected WashU impact. Owner: Emergency Management (track only).",
+      "assessment": "Resolved 6:40 PM CT 12/30: the live City Water Division outages page (updated 6:30 PM) shows this main repair under completed repairs and no related outage is listed. No boil advisory. Impact none.",
       "boil_order": false,
       "confidence": "Low",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-26T14:50:00Z",
       "id": "stlwater-stlouiscity-stephen-elizabeth-20261226",
-      "last_updated": "2026-12-27T05:45:00Z",
+      "last_updated": "2026-12-31T00:40:00Z",
       "location": "Stephen Ave at Elizabeth Ave, St. Louis City (neighborhood not confirmed this run)",
       "ring": 2,
       "single_source": true,
@@ -17980,7 +18045,7 @@
         "https://www.stlwater.com/outages/",
         "https://www.stlwater.com/outages.php"
       ],
-      "status": "monitoring",
+      "status": "resolved",
       "title": "City Water Division main repair and water service outage, Elizabeth Ave between Stephens and January (St. Louis City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -18242,14 +18307,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 4:45 PM CT 12/30: the live City Water Division outages page (updated 4:30 PM) still lists the Union Blvd segment between Delmar Blvd and Kingsbury Ave (Nina Pl & Kingsbury Ave), out since 10:15 AM 12/29 and now about 22 hours past its unrevised 6:15 PM estimated restoration; no source gives a revised time or cause. Waterman Ave and Lake Ave segments remain off the list. No boil advisory. About 1 mile east of the Delmar Loop and North Campus; WashU sites are on separate service and no campus corridor is affected. Impact none. Recommended: Emergency Management keep watching; Facilities aware in case the work spreads toward Delmar. Seen by all four lanes this run.",
+      "assessment": "Updated 6:40 PM CT 12/30: the live City Water Division outages page (updated 6:30 PM) still lists the Union Blvd segment between Delmar Blvd and Kingsbury Ave (Nina Pl & Kingsbury Ave), out since 10:15 AM 12/29 and now more than 24 hours past its unrevised 6:15 PM 12/29 estimated restoration; no revised time or cause given. Waterman Ave and Lake Ave segments remain off the list. No boil advisory. About 1 mile east of the Delmar Loop and North Campus; WashU sites are on separate service and no campus corridor is affected. Impact none. Recommended: Emergency Management keep watching; Facilities aware in case the work spreads toward Delmar. Reported by all four lanes (three from an earlier copy).",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-29T19:45:00Z",
       "id": "stlwater-stlouiscity-union-waterman-lake-20261229",
-      "last_updated": "2026-12-30T22:45:00Z",
+      "last_updated": "2026-12-31T00:40:00Z",
       "location": "Three linked outages in St. Louis City (West End / Skinker-DeBaliviere edge, just south of Delmar Blvd): Union Blvd between Delmar Blvd and Kingsbury Ave (listed as Nina Pl & Kingsbury Ave); Waterman Ave between Lake Ave and Union Blvd; Lake Ave between Waterman Ave and Delmar Blvd",
       "ring": 2,
       "single_source": true,
