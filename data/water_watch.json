@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "1:40 PM CT 12/31 check: one new Missouri American Water main break in Manchester in west St. Louis County (no streets posted, estimated restoration about 9 PM, no boil advisory). Six older Missouri American Water jobs (an unnamed St. Louis County break, three Creve Coeur breaks, two Town and Country breaks including Pebble Valley Dr, Ellisville, and planned work in St. Peters in St. Charles County) have dropped off the utility list and were moved to monitoring. The City Water Division list still shows three outages: Union Blvd in the West End, Wilmington Ave in south City (estimated restoration 6:25 PM today) and Pleasant St in north City, plus repair work at Hornsby Ave and Halls Ferry Rd and at Wilmington Ave and Livingston Dr. Both Belleville boil orders in St. Clair County are still counted as in effect because the utility's lift notices do not say which order they cover; the Collinsville boil order in Madison County was not reconfirmed. No local news, social or WashU Alert reports of water problems near a campus. Unreachable: Missouri American Water advisory map, Missouri DNR boil order table, MSD, Kirkwood Water, Collinsville city website, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT and City street-closure feeds, KSDK and FOX 2 articles, Reddit, X, Facebook, Nextdoor.",
-    "open_count": 576,
-    "run_at": "2026-12-31T19:40:00Z",
-    "top_incident": "No water utility incident is affecting WashU and no boil orders are in effect in St. Louis City or County. The City Water Division outage on Union Blvd between Delmar Blvd and Kingsbury Ave, about a mile east of the Delmar Loop, is still listed, now about 43 hours past its estimated restoration."
+    "note": "2:40 PM CT 12/31 check: one new City Water Division outage on Hampton Ave at Wilson Ave in south City (began 1:40 PM; the posted estimated restoration of February 11 looks like an entry error; no boil advisory). The City list still shows the Union Blvd outage between Delmar Blvd and Kingsbury Ave, about a mile east of the Delmar Loop and now about 44 hours past its estimated restoration, plus Wilmington Ave (estimated restoration 6:25 PM today) and Pleasant St in north City, and repair work at Hornsby Ave and Halls Ferry Rd and at Wilmington Ave and Livingston Dr. Missouri American Water still lists nine 12/31 main breaks in St. Louis County (Manchester, Creve Coeur, Hazelwood, Webster Groves, Fenton, Town and Country and three with no town named), none with a boil advisory and none placed near a campus. Both Belleville boil orders in St. Clair County are still counted as in effect because the lift notices do not say which order they cover; the Collinsville boil order in Madison County is no longer on Illinois American Water's list but has not been confirmed lifted. No local news, social or WashU reports of water problems near a campus. Unreachable: Missouri American Water advisory map, Missouri DNR boil order table, MSD, BJC hospital notices, Cortex and Delmar Loop notices, MoDOT and City street-closure feeds, KSDK and FOX 2 articles, Reddit, X, Facebook, Nextdoor.",
+    "open_count": 577,
+    "run_at": "2026-12-31T20:40:00Z",
+    "top_incident": "No water utility incident is affecting WashU and no boil orders are in effect in St. Louis City or County. A new City Water Division outage on Hampton Ave between Wilson Ave and Eveline St in south City began at 1:40 PM, roughly two miles from South Campus."
   },
   "incidents": [
     {
@@ -16506,6 +16506,27 @@
       ],
       "status": "monitoring",
       "title": "City Water Division water service outage, Hampton Ave between Watson Rd and Columbia Ave",
+      "utility": "City of St. Louis Water Division",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 2:40 PM CT 12/31: the City Water Division outage page (updated 2:30 PM 12/31) lists Hampton Ave between Wilson Ave and Eveline St out of service since 1:40 PM today. The estimated restoration shown, 5:40 AM on February 11, 2027, is probably a data-entry error; confirm with the Water Division. No boil advisory listed on the utility page; a KSDK search headline about a Hampton main break boil advisory could not be opened and its date is unknown, so it is not counted. Roughly 1.5 to 2.5 miles from South Campus and about 3 miles from Danforth and the Medical Campus; WashU sites are on separate mains and no campus corridor is affected. Impact none. Recommended: Emergency Management keep watching; note possible Hampton Ave lane closures for South Campus travel.",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-31T20:40:00Z",
+      "id": "stlwater-stlouiscity-hampton-wilson-20261231",
+      "last_updated": "2026-12-31T20:40:00Z",
+      "location": "Hampton Ave between Wilson Ave and Eveline St (listed as Hampton Ave & Wilson Ave), south St. Louis City",
+      "ring": 2,
+      "single_source": true,
+      "sources": [
+        "https://www.stlwater.com/outages/"
+      ],
+      "status": "open",
+      "title": "City Water Division water service outage, Hampton Ave between Wilson Ave and Eveline St (south St. Louis City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
     },
