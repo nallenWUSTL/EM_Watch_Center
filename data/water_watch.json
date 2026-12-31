@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "2:40 PM CT 12/31 check: one new City Water Division outage on Hampton Ave at Wilson Ave in south City (began 1:40 PM; the posted estimated restoration of February 11 looks like an entry error; no boil advisory). The City list still shows the Union Blvd outage between Delmar Blvd and Kingsbury Ave, about a mile east of the Delmar Loop and now about 44 hours past its estimated restoration, plus Wilmington Ave (estimated restoration 6:25 PM today) and Pleasant St in north City, and repair work at Hornsby Ave and Halls Ferry Rd and at Wilmington Ave and Livingston Dr. Missouri American Water still lists nine 12/31 main breaks in St. Louis County (Manchester, Creve Coeur, Hazelwood, Webster Groves, Fenton, Town and Country and three with no town named), none with a boil advisory and none placed near a campus. Both Belleville boil orders in St. Clair County are still counted as in effect because the lift notices do not say which order they cover; the Collinsville boil order in Madison County is no longer on Illinois American Water's list but has not been confirmed lifted. No local news, social or WashU reports of water problems near a campus. Unreachable: Missouri American Water advisory map, Missouri DNR boil order table, MSD, BJC hospital notices, Cortex and Delmar Loop notices, MoDOT and City street-closure feeds, KSDK and FOX 2 articles, Reddit, X, Facebook, Nextdoor.",
-    "open_count": 577,
-    "run_at": "2026-12-31T20:40:00Z",
-    "top_incident": "No water utility incident is affecting WashU and no boil orders are in effect in St. Louis City or County. A new City Water Division outage on Hampton Ave between Wilson Ave and Eveline St in south City began at 1:40 PM, roughly two miles from South Campus."
+    "note": "3:45 PM CT 12/31 check: nothing new in the watch area. The City Water Division list (updated 3:30 PM) now shows three outages: Union Blvd between Delmar Blvd and Kingsbury Ave (since 12/29, estimated restoration long past), Hampton Ave between Wilson Ave and Eveline St in south City (since 1:40 PM; the posted estimated restoration of February 11 looks like an entry error) and Pleasant St in north City. The Wilmington Ave outage in south City has dropped off the list and was probably restored; repair work orders at Wilmington Ave and Livingston Dr and at Hornsby Ave and Halls Ferry Rd are still open. Missouri American Water still lists its nine 12/31 main breaks in St. Louis County, none with a boil advisory and none near a campus; several older 12/29 and 12/30 alerts, including the University City planned work, are no longer listed. Both Belleville boil orders in St. Clair County are still counted as in effect because the lift notices do not say which order they cover; the Collinsville boil order in Madison County has not been confirmed lifted. No local news, social or WashU reports of water problems near a campus. Unreachable: MSD, Kirkwood Water, Missouri DNR boil order table, BJC hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT and City street-closure feeds, KSDK and FOX 2 articles, Reddit, X, Nextdoor.",
+    "open_count": 576,
+    "run_at": "2026-12-31T21:45:00Z",
+    "top_incident": "No water utility incident is affecting WashU and no boil orders are in effect in St. Louis City or County. The closest outage is still the City Water Division outage on Union Blvd between Delmar Blvd and Kingsbury Ave, about a mile east of the Delmar Loop, now about two days past its estimated restoration."
   },
   "incidents": [
     {
@@ -18809,21 +18809,22 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 11:36 AM CT 12/31 (utility and campus lanes; live page updated 11:30 AM 12/31): water off on Wilmington Ave between Arendas and Coronado since 10:25 AM 12/31, estimated restoration 6:25 PM 12/31. No boil advisory. Likely related to the main repair work order at Wilmington Ave & Livingston Dr opened 5:47 AM. About 6 miles from the Medical Campus and farther from Danforth; separate local main, no campus corridor. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 3:45 PM CT 12/31: the outage is no longer on the City Water Division list (updated 3:30 PM 12/31), before its 6:25 PM estimated restoration, so service was probably restored; not confirmed. The related main repair work order at Wilmington Ave & Livingston Dr is still open. No boil advisory. Earlier: water off on Wilmington Ave between Arendas and Coronado since 10:25 AM 12/31. About 6 miles from the Medical Campus and farther from Danforth; separate local main, no campus corridor. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "High",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-31T17:36:00Z",
       "id": "stlwater-stlouiscity-wilmington-coronado-20261231",
-      "last_updated": "2026-12-31T17:36:00Z",
+      "last_updated": "2026-12-31T21:45:00Z",
       "location": "Wilmington Ave between Arendas and Coronado Ave (listed as Wilmington Ave & Coronado Ave), southwest St. Louis City",
       "ring": 2,
       "single_source": false,
       "sources": [
-        "https://www.stlwater.com/outages.php"
+        "https://www.stlwater.com/outages.php",
+        "https://www.stlwater.com/outages/"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division main break outage, Wilmington Ave between Arendas and Coronado Ave (south City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
