@@ -1,9 +1,9 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "8:40 PM CT 12/30 check: no new or changed incidents. The City outage list (updated 8:30 PM) shows only three outages: Union Blvd between Delmar Blvd and Kingsbury Ave, about a mile east of the Delmar Loop and more than 26 hours past its estimated restoration, which does not affect WashU service; Kossuth Ave in north City, past its estimated restoration; and N 20th St near Cass Ave, with estimated restoration at 9:51 PM. The City lists no boil advisories and none were found in St. Louis County. No water notices were found from WashU or WashU Medicine Facilities. The Belleville boil orders on restoration in St. Clair County and the Collinsville boil order in Madison County could not be rechecked. Unreachable: Missouri American Water alert list, Illinois American Water alert list, Missouri DNR boil order table, MSD, Kirkwood Water, current WashU Alert and WashU Medicine Facilities pages, BJC hospital notices, Cortex and Delmar Loop notices, MoDOT closures, KSDK, KMOV, Post-Dispatch, St. Louis Public Radio, Riverfront Times, Patch, municipal pages for Clayton, Eureka, Richmond Heights, Brentwood, Maplewood and Ladue, X, Facebook.",
-    "open_count": 580,
-    "run_at": "2026-12-31T02:40:00Z",
+    "note": "9:40 PM CT 12/30 check: one new incident, an Illinois American Water low-pressure investigation in Swansea in St. Clair County, with no WashU impact. No new incidents were found near a campus or elsewhere in St. Louis City and County. The Belleville boil orders on restoration in St. Clair County remain listed with no lift notice for either. The City outage list could be read only as an earlier copy from 1:30 PM, so the 8:40 PM picture stands: the Union Blvd outage between Delmar Blvd and Kingsbury Ave, about a mile east of the Delmar Loop, is still listed well past its estimated restoration and does not affect WashU service. No water notices from WashU Alert or WashU Medicine Facilities, and no local news or social reports of new breaks or boil orders. Unreachable: current City Water Division outage list, current Missouri American Water alert list, current Illinois American Water alert list, Missouri DNR boil order table, MSD, Kirkwood Water, Collinsville city notices, BJC hospital notices, Cortex and Delmar Loop notices, MoDOT closures, KSDK, FOX 2, X, Reddit, Nextdoor, Facebook.",
+    "open_count": 581,
+    "run_at": "2026-12-31T03:40:00Z",
     "top_incident": "Missouri American Water's planned water system work in University City from January 18 to April 19, 2027 may cause low pressure or shutoffs near the University City part of the Danforth Campus and the Delmar Loop properties; streets are still not published. No current outage affects WashU and no boil orders are in effect in St. Louis City or County."
   },
   "incidents": [
@@ -2372,6 +2372,27 @@
       ],
       "status": "open",
       "title": "Illinois American Water boil order, Streator, IL (alert 146300)",
+      "utility": "Illinois American Water",
+      "washu_impact": "none"
+    },
+    {
+      "affected_assets": [],
+      "assessment": "New 9:40 PM CT 12/30 (utility lane, alert detail page opened): Illinois American Water is investigating a possible service issue in Swansea in St. Clair County; customers may see low or no pressure. No streets, start time or boil order given. Swansea is in the Metro East about 15 miles east of the Medical Campus and has no WashU property; no WashU impact. No action needed.",
+      "boil_order": false,
+      "confidence": "Medium",
+      "downgrade_reason": null,
+      "downgraded_at": null,
+      "first_seen": "2026-12-31T03:40:00Z",
+      "id": "ilaw-swansea-alert150316-20261230",
+      "last_updated": "2026-12-31T03:40:00Z",
+      "location": "Swansea, IL (St. Clair County); streets not published",
+      "ring": 3,
+      "single_source": true,
+      "sources": [
+        "https://alertsdetail.awapps.com/alert/150316"
+      ],
+      "status": "open",
+      "title": "Illinois American Water service investigation, Swansea, IL (alert 150316), possible low or no pressure",
       "utility": "Illinois American Water",
       "washu_impact": "none"
     },
