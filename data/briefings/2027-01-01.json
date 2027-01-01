@@ -1,0 +1,174 @@
+{
+  "bluf": "Quiet holiday morning: no NWS products for St. Louis City/County, no Ring 1 violent incident, no threat naming WashU. Top action is confirming patch/exposure status for actively exploited PaperCut, vCenter and edge/backup flaws during the thin-staffed holiday window. Flu (H1N1) still rising; expect post-holiday Medical Campus/BJC demand. Sunday night rain and 25-35 mph gusts warrant a West Campus drain and sump check.",
+  "briefing_url": "https://claude.ai/artifact/FKnQuMLFirhiVvu4Sj6Qdr",
+  "date": "2027-01-01",
+  "dissents": [
+    {
+      "note": "Red Team; supervisor keeps Sev 3 (nothing names WashU/BJC) but ranks it first.",
+      "title": "Holiday-window exploitation should be Severity 4",
+      "verdict": "carried"
+    },
+    {
+      "note": "Converges with PIR 3; action item 2.",
+      "title": "Flu surge underrated",
+      "verdict": "adopted"
+    },
+    {
+      "note": "NWS forecast mild all week; Sev 1.",
+      "title": "Freeze/pipe-burst overrated",
+      "verdict": "adopted"
+    },
+    {
+      "note": "CR to Mar 19; agrees with PIR 6.",
+      "title": "Shutdown/grant cliff overrated",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Sev 4, Low likelihood; hedge with Saturday drain/sump walk and alarm routing check.",
+      "title": "Scenario: Sunday wind/rain floods West Campus below-grade archives in unoccupied buildings",
+      "verdict": "carried"
+    }
+  ],
+  "lanes_quiet": [
+    1,
+    2,
+    5,
+    6
+  ],
+  "lookahead": [
+    {
+      "date": "2027-01-01",
+      "dow": "Fri",
+      "loads": "Holiday; Snowball 5K Forest Park 8:30 AM",
+      "stacked": false,
+      "wx": "57/43 mostly cloudy, patchy fog late"
+    },
+    {
+      "date": "2027-01-02",
+      "dow": "Sat",
+      "loads": "Nothing confirmed; West Campus drain/sump walk",
+      "stacked": false,
+      "wx": "52/43 fog AM, cloudy"
+    },
+    {
+      "date": "2027-01-03",
+      "dow": "Sun",
+      "loads": "Blues vs. Calgary, Enterprise Center 6 PM",
+      "stacked": false,
+      "wx": "58/50 drizzle AM, gusts 25-35 mph, rain tonight ~0.5 in"
+    },
+    {
+      "date": "2027-01-04",
+      "dow": "Mon",
+      "loads": "Likely first staffed day after holiday closure (unconfirmed); building checks",
+      "stacked": false,
+      "wx": "62/45 30% rain AM, breezy"
+    },
+    {
+      "date": "2027-01-05",
+      "dow": "Tue",
+      "loads": "Missouri bill pre-filing closes",
+      "stacked": false,
+      "wx": "59/41 20% showers PM"
+    },
+    {
+      "date": "2027-01-06",
+      "dow": "Wed",
+      "loads": "Missouri General Assembly opens",
+      "stacked": false,
+      "wx": "58/41 partly sunny"
+    },
+    {
+      "date": "2027-01-07",
+      "dow": "Thu",
+      "loads": "Possible early student returns; prep for Jan 8-9 stack",
+      "stacked": false,
+      "wx": "60 mostly sunny"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "watch",
+      "summary": "No NWS LSX products; mild 50s-60s all week. Sunday night front: ~0.5 in rain, gusts 25-35 mph; rivers far below flood stage."
+    },
+    {
+      "name": "Life safety",
+      "pir": 2,
+      "status": "watch",
+      "summary": "No Ring 1 violent incident or WashU threat. Small Cuba-strike protests in CWE (Dec 28) below threshold; NYE homicides in Ring 2 only."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "active",
+      "summary": "Flu surge rising (H1N1). Missouri measles at 58 cases; confirm MMR compliance before return. Mpox clade Ib HAN, monitor."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "active",
+      "summary": "Actively exploited PaperCut/vCenter/edge flaws; Harvard research computing credential attack. No Ring 1 utility, water or transit disruption found."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "quiet",
+      "summary": "Low-load week; Blues home game Sun 6 PM (Ring 2). First stacked period Jan 8-9 (student return, UAA home opener, Blues, Frostbite race). Classes begin Jan 19."
+    },
+    {
+      "name": "Policy, legal, funding",
+      "pir": 6,
+      "status": "watch",
+      "summary": "Cuba advisory raised to Level 3 (Dec 28). CR runs to Mar 19, 2027. Missouri session opens Jan 6; pre-filing closes Jan 5."
+    }
+  ],
+  "posture": "Normal",
+  "published_at": "2027-01-01T11:57:46Z",
+  "run_note": "All seven lanes reported; charter read (rev 21). No Severity 4-5 items; cyber sources re-checked anyway. Several sources unreachable or stale (NWS alerts API, SPC, AQI, CISA direct, outage maps, hospital diversion data).",
+  "title": "WashU EM Daily Intelligence Briefing, January 1, 2027",
+  "today_items": [
+    {
+      "action": "Confirm PaperCut and vCenter versions and exposure; block internet access to unpatched hosts; verify VPN, firewall, backup patching and on-call coverage through Jan 4.",
+      "confidence": "Medium",
+      "likelihood": "Medium",
+      "owner": "WashU IT Security (EM coordinates)",
+      "pir": 4,
+      "rank": 1,
+      "severity": 3,
+      "source": "https://bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks",
+      "title": "Exploited PaperCut, vCenter and edge/backup flaws during holiday window",
+      "ttd": "Today"
+    },
+    {
+      "action": "Ask BJC/WashU Medicine liaison for ED census, surge and diversion status; pre-stage return-to-campus respiratory message.",
+      "confidence": "High",
+      "likelihood": "Occurring",
+      "owner": "EM, Medical Campus Security, Student Affairs (Habif), Communications",
+      "pir": 3,
+      "rank": 2,
+      "severity": 3,
+      "source": "https://www.cdc.gov/fluview/surveillance/2026-week-50.html",
+      "title": "H1N1-dominant flu surge into post-holiday demand",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "Holiday-window exploitation: WashU IT to confirm PaperCut (26.0.8/25.0.15), vCenter, VPN/firewall/backup patch status and on-call coverage today.",
+  "unreachable": [
+    "api.weather.gov alerts",
+    "SPC outlooks (stale)",
+    "WPC not checked",
+    "AirNow / MO DNR AQI",
+    "cisa.gov direct",
+    "REN-ISAC / Health-ISAC",
+    "Ameren and Spire outage maps",
+    "MoDOT / city closures",
+    "flystl.com",
+    "vendor status pages",
+    "regional hospital diversion data",
+    "St. Louis City flu report (empty)",
+    "Fox 2 NYE story",
+    "WashU 2026-27 holiday closure dates"
+  ]
+}
