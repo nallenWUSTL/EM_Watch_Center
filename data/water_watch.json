@@ -1,10 +1,10 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "2:40 PM CT 1/1 check: five new incidents elsewhere in St. Louis City and County, none near a campus and none with a boil order: a City Water Division outage on Partridge Ave in north City (estimated restoration 10:16 PM), and Missouri American Water repairs in Maryland Heights (two alerts), Ballwin and Chesterfield, each expected to take about 6 hours. The Hornsby Ave and Halls Ferry Rd repair in north City is now a customer outage (estimated restoration 8:45 PM). The Waterman Ave and Lake Ave parts of the Union Blvd outage are no longer listed; Union Blvd itself still is. The McKelvey Rd (Maryland Heights) and Spring Oaks Dr (Ballwin) repairs dropped off the Missouri American Water list and were moved to monitoring. Belleville boil orders in St. Clair County remain in effect per an older saved copy of the Illinois American Water list. Local news, campus and social searches found nothing new; the WashU emergency page shows no active alerts. Unreachable: current Illinois American Water alert list, Missouri DNR boil order data, MSD, Kirkwood water, St. Louis Post-Dispatch, St. Louis Public Radio, Riverfront Times, current KSDK and FOX 2 coverage, BJC and hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, City street-closure feed, X, Reddit, Nextdoor, Facebook.",
-    "open_count": 581,
-    "run_at": "2027-01-01T20:40:00Z",
-    "top_incident": "No water utility incident is affecting WashU and no boil orders are in effect in St. Louis City or County. The closest outage is still the City Water Division outage on Union Blvd between Delmar Blvd and Kingsbury Ave, about a mile east of the Delmar Loop and North Campus, now about 68 hours past its estimated restoration; confirming with Water Division dispatch is advised."
+    "note": "3:45 PM CT 1/1 check: no new incidents. The City Water Division outage page (updated 3:30 PM) still lists Union Blvd, Partridge Ave, Halls Ferry Rd and Pleasant St, all elsewhere in St. Louis City; the Hampton Ave outage in south City now shows an estimated restoration of Feb 11, which may be an error. Six older City repairs in north and south City are no longer listed. Illinois American Water has posted boil order lifted notices for Belleville in St. Clair County, so both Belleville boil orders are now treated as lifted. The Collinsville boil order in Madison County remains on file. An undated City boil advisory page about the Chain of Rocks plant appears to be left over from an earlier 2026 event and is not treated as current. Local news, campus and social searches found nothing new; the WashU emergency page shows no water notices. Unreachable: current Missouri American Water alert list, Missouri DNR boil order data, MSD, Kirkwood water, KMOV, St. Louis Post-Dispatch, St. Louis Public Radio, Riverfront Times, BJC and hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, City street-closure feed, X, Reddit, Nextdoor, Facebook.",
+    "open_count": 579,
+    "run_at": "2027-01-01T21:45:00Z",
+    "top_incident": "No water utility incident is affecting WashU and no boil orders are in effect in St. Louis City or County. The closest outage is still the City Water Division outage on Union Blvd between Delmar Blvd and Kingsbury Ave, about a mile east of the Delmar Loop and North Campus, now about 69 hours past its estimated restoration; confirming with Water Division dispatch is advised."
   },
   "incidents": [
     {
@@ -660,14 +660,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 12:45 PM CT 12/31: alert 150154 no longer appears on Illinois American Water's active list. Belleville lift notices were posted 12/30 (150276) and 12/31 (150392), but neither names the order or streets it lifts, so this boil order is kept as in effect until a lift is tied to it; it may well be lifted. Earlier: Updated 11:36 AM CT 12/31: alert 150154 is still on Illinois American Water's list. The utility posted another Belleville boil order lift today (alert 150392) that names no streets or order, so it is still unclear whether it covers this E Main St break; kept as in effect until a lift is tied to it. Earlier: KSDK placed the break on E Main St between High St and Charles St. WashU holds no property in Belleville and this system does not supply St. Louis City or County. Impact none. Owner: Emergency Management (track only).",
-      "boil_order": true,
+      "assessment": "Updated 3:45 PM CT 1/1 (social/community lane reading the Illinois American Water alert list, saved copy from 6:34 AM CT 1/1): the list shows a boil order lifted notice posted 12/30 (alert 150276) and a later Belleville boil order lifted notice posted 12/31 (alert 150392), so the boil order is treated as lifted; the notices do not name streets, so the match to this alert is not certain. Moved to monitoring, not resolved. St. Clair County, IL; separate system; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-29T21:45:00Z",
       "id": "ilaw-belleville-alert150154-20261229",
-      "last_updated": "2026-12-31T18:45:00Z",
+      "last_updated": "2027-01-01T21:45:00Z",
       "location": "Belleville, IL (St. Clair County); streets not published",
       "ring": 3,
       "single_source": false,
@@ -675,7 +675,7 @@
         "https://amwater.com/moaw/alerts",
         "https://alertsdetail.awapps.com/alert/150392"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Illinois American Water emergency repairs with boil order on restoration, Belleville, IL (alert 150154)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
@@ -703,14 +703,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 8:35 AM CT 1/1: the live Illinois American Water alert list, read at about 8:34 AM 1/1, no longer shows alert 150277; the Belleville lift notices (150276 on 12/30, 150392 on 12/31) name no streets, so this boil order is still counted as in effect until a lift is tied to it, though it is probably lifted. WashU holds no property in Belleville. Impact none. Earlier: Updated 11:36 AM CT 12/31: alert 150277 is still listed and still says affected customers boil once service returns. A Belleville lift notice posted today (alert 150392) does not say which order it lifts, so this one is kept in effect. St. Clair County system; WashU holds no property in Belleville and it does not supply St. Louis City or County. Impact none. Owner: Emergency Management (track only).",
-      "boil_order": true,
+      "assessment": "Updated 3:45 PM CT 1/1 (social/community lane reading the Illinois American Water alert list, saved copy from 6:34 AM CT 1/1): a Belleville boil order lifted notice was posted 12/31 (alert 150392), after this 12/30 boil order, so the boil order is treated as lifted; the notice does not name streets, so the match is not certain. Moved to monitoring, not resolved. St. Clair County, IL; separate system; no WashU asset. Impact none. Owner: Emergency Management (track only).",
+      "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-30T17:45:00Z",
       "id": "ilaw-belleville-alert150277-20261230",
-      "last_updated": "2027-01-01T14:35:00Z",
+      "last_updated": "2027-01-01T21:45:00Z",
       "location": "Belleville, IL (St. Clair County); streets not published",
       "ring": 3,
       "single_source": true,
@@ -719,7 +719,7 @@
         "https://alertsdetail.awapps.com/alert/150392",
         "https://amwater.com/ilaw/alerts"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "Illinois American Water main break with boil order on restoration, Belleville, IL (alert 150277)",
       "utility": "Illinois American Water",
       "washu_impact": "none"
@@ -16885,14 +16885,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 8:35 AM CT 1/1: the live City Water Division outage page (updated 8:30 AM 1/1) still lists Hampton Ave between Wilson Ave and Eveline St with an estimated restoration of February 11, 2027. No boil advisory. Impact none. Earlier: Updated 6:45 AM CT 1/1: the live City Water Division page (updated 6:30 AM 1/1) still lists Hampton Ave between Wilson Ave and Eveline St, out since 1:40 PM 12/31, with an estimated restoration of 5:40 AM on February 11, 2027, possibly a data-entry error or a long repair; confirm with the Water Division. Seen independently by two analysts this run. No boil advisory on the utility page or in local news. Roughly 1.5 to 2.5 miles from South Campus and about 3 miles from Danforth and the Medical Campus; WashU sites are on separate service and no campus corridor is affected. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 3:45 PM CT 1/1 (utility and campus lanes; live outage page updated 3:30 PM 1/1): the Hampton Ave outage between Wilson Ave and Eveline St, out since 1:40 PM 12/31, now shows an estimated restoration of 5:40 AM 2/11/2027, about six weeks out; this may be a data-entry error and is not confirmed. No boil advisory. South City, more than 2 miles from any WashU asset. Impact none. Owner: Emergency Management (track only).",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-31T20:40:00Z",
       "id": "stlwater-stlouiscity-hampton-wilson-20261231",
-      "last_updated": "2027-01-01T14:35:00Z",
+      "last_updated": "2027-01-01T21:45:00Z",
       "location": "Hampton Ave between Wilson Ave and Eveline St (listed as Hampton Ave & Wilson Ave), south St. Louis City",
       "ring": 2,
       "single_source": false,
@@ -19142,14 +19142,14 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 2:40 PM CT 1/1: the live City Water Division outage page (updated 2:30 PM 1/1) still lists Union Blvd between Delmar Blvd and Kingsbury Ave (Nina Pl & Kingsbury Ave), out since 10:15 AM 12/29 and about 68 hours past its unrevised 6:15 PM 12/29 estimated restoration. The Waterman Ave and Lake Ave segments are no longer listed, which suggests they are restored; not confirmed by the utility. No boil advisory. About a mile east of the Delmar Loop and North Campus; no campus corridor affected. Impact none. Recommended: Emergency Management confirm status with Water Division dispatch. Earlier: Updated 12:50 PM CT 1/1: still listed, about 66 hours past its estimate.",
+      "assessment": "Updated 3:45 PM CT 1/1 (utility and campus lanes; live outage page updated 3:30 PM 1/1): Union Blvd between Delmar Blvd and Kingsbury Ave (listed as Nina Pl & Kingsbury Ave) is still listed, out since 10:15 AM 12/29 and now about 69 hours past its unrevised 6:15 PM 12/29 estimated restoration. Waterman Ave and Lake Ave segments remain off the list. No boil advisory. About a mile east of the Delmar Loop and North Campus; no campus corridor affected. Impact none. Recommended: Emergency Management confirm status with Water Division dispatch. Earlier: Updated 2:40 PM CT 1/1: still listed, about 68 hours past its estimate.",
       "boil_order": false,
       "confidence": "High",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-29T19:45:00Z",
       "id": "stlwater-stlouiscity-union-waterman-lake-20261229",
-      "last_updated": "2027-01-01T20:40:00Z",
+      "last_updated": "2027-01-01T21:45:00Z",
       "location": "Three linked outages in St. Louis City (West End / Skinker-DeBaliviere edge, just south of Delmar Blvd): Union Blvd between Delmar Blvd and Kingsbury Ave (listed as Nina Pl & Kingsbury Ave); Waterman Ave between Lake Ave and Union Blvd; Lake Ave between Waterman Ave and Delmar Blvd",
       "ring": 2,
       "single_source": false,
