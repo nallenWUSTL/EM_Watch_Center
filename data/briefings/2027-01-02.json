@@ -1,0 +1,191 @@
+{
+  "bluf": "State Dept raised six or seven Gulf states to Level 4 on Jan 1 after renewed strikes on Iran; account for WashU travelers today. Local picture quiet: no Ring 1 violence, no NWS products, no outages, no health advisory, no large Ring 1 events. Get ahead of holiday-weekend ransomware risk to WashU Medicine/BJC and the H1N1 flu surge ahead of Jan 19 return. Sunday night rain/wind is a nuisance.",
+  "briefing_url": "https://claude.ai/artifact/CqZAmaMJM7TTPDDUVtn7sj",
+  "date": "2027-01-02",
+  "dissents": [
+    {
+      "note": "Moved to Today at Severity 4; no current incident.",
+      "title": "Underrated: holiday-weekend ransomware on academic medicine",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Converges with Public Health; held at This week.",
+      "title": "Underrated: flu and measles surge into return",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Severity 2; only pre-event drain check kept.",
+      "title": "Overrated: weather",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Monitor; Iran soft-target concern carried separately.",
+      "title": "Overrated: NYE violence and national spillover",
+      "verdict": "adopted"
+    },
+    {
+      "note": "Today #2 actions are the mitigation.",
+      "title": "LPHC: weekend ransomware forcing EHR downtime and diversion amid H1N1 load",
+      "verdict": "carried"
+    },
+    {
+      "note": "Lows 39-49F all week; freeze not the driver.",
+      "title": "Water-main freeze-stress inference",
+      "verdict": "rejected"
+    },
+    {
+      "note": "Historical incident, not a new attack.",
+      "title": "Reported UHSP LockBit attack",
+      "verdict": "rejected"
+    }
+  ],
+  "lanes_quiet": [
+    2,
+    4,
+    5
+  ],
+  "lookahead": [
+    {
+      "date": "2027-01-02",
+      "dow": "Sat",
+      "loads": "SLU basketball at Chaifetz 3 PM; Gatsby at Fox 2 and 7:30 PM (Ring 2)",
+      "stacked": true,
+      "wx": "High 52F, dry"
+    },
+    {
+      "date": "2027-01-03",
+      "dow": "Sun",
+      "loads": "Blues vs Calgary 6 PM; Gatsby at Fox 1 and 6:30 PM (Ring 2)",
+      "stacked": true,
+      "wx": "Drizzle/fog, high 53F, gusts 28 mph; showers at night"
+    },
+    {
+      "date": "2027-01-04",
+      "dow": "Mon",
+      "loads": "None found",
+      "stacked": false,
+      "wx": "Rain ending early, high 62F"
+    },
+    {
+      "date": "2027-01-05",
+      "dow": "Tue",
+      "loads": "Missouri prefiling deadline; FluView Week 51",
+      "stacked": false,
+      "wx": "Mostly cloudy, high 58F"
+    },
+    {
+      "date": "2027-01-06",
+      "dow": "Wed",
+      "loads": "Missouri General Assembly convenes; Colored Museum opens at Edison 7 PM",
+      "stacked": false,
+      "wx": "Mostly cloudy, high 59F"
+    },
+    {
+      "date": "2027-01-07",
+      "dow": "Thu",
+      "loads": "Edison Theatre 7 PM",
+      "stacked": false,
+      "wx": "Mostly sunny, high 62F"
+    },
+    {
+      "date": "2027-01-08",
+      "dow": "Fri",
+      "loads": "Blues vs Ottawa 7 PM; Edison 7 PM; Pageant 8 PM; Delmar Hall 9:30 PM; possible end of break housing",
+      "stacked": true,
+      "wx": "Partly sunny, high 64F, 20% rain"
+    }
+  ],
+  "pirs": [
+    {
+      "name": "Weather and natural hazards",
+      "pir": 1,
+      "status": "watch",
+      "summary": "No NWS products for St. Louis through Tue; Sunday night showers and gusts 25-35 mph; rivers low; no M3.0+ quakes; mild week."
+    },
+    {
+      "name": "Life safety",
+      "pir": 2,
+      "status": "quiet",
+      "summary": "No Ring 1 violence since Jan 1; NYE gunfire confined to North City; no threats naming WashU. Monitor Iran-linked soft-target and demonstration risk."
+    },
+    {
+      "name": "Public health and Medical Campus",
+      "pir": 3,
+      "status": "watch",
+      "summary": "H1N1 flu high and rising in MO/Region 7; plan for Jan 19 return. Measles and norovirus background. No diversion or college outbreak found."
+    },
+    {
+      "name": "Cyber and infrastructure",
+      "pir": 4,
+      "status": "watch",
+      "summary": "Holiday ransomware risk (adopted Red Team). No outages at WashU assets; Jan 1 County water main cluster away from campus; no corridor closures."
+    },
+    {
+      "name": "Scheduled activity",
+      "pir": 5,
+      "status": "quiet",
+      "summary": "No Ring 1 event over 5,000. Colored Museum at Edison from Jan 6. Fri Jan 8 stacked in Loop and Danforth; Sat Jan 9 heaviest day ahead."
+    },
+    {
+      "name": "Policy, legal, funding",
+      "pir": 6,
+      "status": "active",
+      "summary": "Gulf Level 4 advisories. Federal CR through Mar 19. Missouri General Assembly convenes Jan 6; transit-carry bills prefiled, no campus-carry yet."
+    }
+  ],
+  "posture": "Elevated",
+  "published_at": "2027-01-02T11:57:38Z",
+  "run_note": "All seven lanes reported; charter read (rev 21). Posture Elevated driven by Ring 3 Middle East escalation; Rings 1-2 Normal. Several sources unreachable (NWS alerts API, SPC, CISA, AirNow, NWSS, MO DHSS dashboard).",
+  "title": "WashU EM Daily Intelligence Briefing, January 2, 2027",
+  "today_items": [
+    {
+      "action": "Pull travel registry for Gulf states, Israel and Dubai/Doha transit; confirm travelers accounted for, STEP enrollment, return routing.",
+      "confidence": "High",
+      "likelihood": "Occurring",
+      "owner": "Provost (Global Programs); EM; WashU Medicine",
+      "pir": 6,
+      "rank": 1,
+      "severity": 3,
+      "source": "https://travel.state.gov/traveladvisories/advisory/",
+      "title": "State Dept Level 4 Do Not Travel for six or seven Gulf states",
+      "ttd": "Today"
+    },
+    {
+      "action": "Confirm WashU IT / Medical Campus IT and security on-call through Monday, EHR downtime procedures, IIS/HTTP.sys KEV patch status.",
+      "confidence": "Medium",
+      "likelihood": "Low",
+      "owner": "EM with WashU IT / Medical Campus Security",
+      "pir": 4,
+      "rank": 2,
+      "severity": 4,
+      "source": "https://cyberpress.org/byod-ransomware-diverts-ambulances/",
+      "title": "Holiday-weekend ransomware risk to academic medicine (UNM precedent; Iran cyber risk)",
+      "ttd": "Today"
+    },
+    {
+      "action": "Check sump pumps/drains at West Campus below-grade archives; secure loose material at 6200 Forsyth before Sunday evening.",
+      "confidence": "Medium-High",
+      "likelihood": "High",
+      "owner": "Facilities",
+      "pir": 1,
+      "rank": 3,
+      "severity": 2,
+      "source": "https://forecast.weather.gov/product.php?site=LSX&issuedby=LSX&product=AFD&format=txt&version=1",
+      "title": "Rain and wind Sun Jan 3 6 PM - Mon Jan 4 9 AM, gusts 25-35 mph",
+      "ttd": "Today"
+    }
+  ],
+  "top_item": "State Dept Level 4 for Gulf states (Jan 1): Global Programs to account for WashU travelers and Gulf transit routing today.",
+  "unreachable": [
+    "api.weather.gov alerts (robots)",
+    "SPC outlooks (stale)",
+    "CISA advisories (stale)",
+    "AirNow",
+    "CDC NWSS wastewater",
+    "MO DHSS flu dashboard",
+    "St. Louis County DPH",
+    "KSDK articles",
+    "REN-ISAC, Ameren, Spire, Metro, Lambert, vendor status pages",
+    "NTAS Jan 2027"
+  ]
+}
