@@ -1,9 +1,9 @@
 {
   "latest": {
     "alert_level": "watch",
-    "note": "7:45 AM CT 1/2 check: nothing new near a campus. The City Water Division outage on Union Blvd between Delmar Blvd and Kingsbury Ave, about a mile east of the Delmar Loop and North Campus, is still listed as of 7:30 AM and more than three days past its estimated restoration; confirming with Water Division dispatch is advised. Hampton Ave and Pleasant St outages elsewhere in St. Louis City remain, with no boil advisory. Missouri American Water alerts elsewhere in St. Louis County are unchanged, none with a boil advisory. Illinois American Water shows a Belleville boil notice in St. Clair County lifted; the Collinsville boil order in Madison County is still not confirmed lifted. WashU Alert shows no water notices. Unreachable: Missouri American Water live alert list, Missouri DNR boil orders, MSD, Kirkwood water, Collinsville city notices, KSDK, FOX 2, Post-Dispatch, BJC and hospital notices, Danforth Facilities outages, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT closures, X, Reddit, Nextdoor, Facebook.",
-    "open_count": 583,
-    "run_at": "2027-01-02T13:45:00Z",
+    "note": "8:45 AM CT 1/2 check: nothing new near a campus. The City Water Division outage on Union Blvd between Delmar Blvd and Kingsbury Ave, about a mile east of the Delmar Loop and North Campus, is still listed as of 8:30 AM and more than three days past its estimated restoration; confirming with Water Division dispatch is advised. The Stephen Ave and Elizabeth Ave repair elsewhere in St. Louis City is off the list and moved to monitoring. Hampton Ave and Pleasant St outages elsewhere in St. Louis City remain, with no boil advisory. Missouri American Water alerts elsewhere in St. Louis County are unchanged, none with a boil advisory. The Collinsville boil order in Madison County is still not confirmed lifted. WashU Alert shows no water notices. Unreachable: Missouri American Water live alert list, Missouri DNR boil orders, MSD, Kirkwood water, Collinsville city notices, KMOV, Post-Dispatch, BJC and hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT closures, FOX 2, X, Reddit, Nextdoor.",
+    "open_count": 582,
+    "run_at": "2027-01-02T14:45:00Z",
     "top_incident": "WashU Facilities will shut down the South 40 Chiller Plant on Tuesday, Jan 5, from 5 AM to 7 PM to connect McLeod House, so South 40 buildings on that plant will lose chilled water and air conditioning for the day. No public water utility incident is affecting WashU and no boil orders are in effect in St. Louis City or County."
   },
   "incidents": [
@@ -18954,21 +18954,21 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 8:35 AM CT 1/1: Newly seen on the City Water Division repair list; not on the outage list, so no confirmed loss of service. No boil advisory. Not near a campus. Impact none. Owner: Emergency Management (track only).",
+      "assessment": "Updated 8:45 AM CT 1/2 (utility and news lanes; live City repair list updated 8:30 AM 1/2): Stephen Ave & Elizabeth Ave no longer appears on the City Water Division repair list; probably complete, not confirmed, so moved to monitoring, not resolved. Never on the outage list; no boil advisory. Not near a campus. Impact none. Owner: Emergency Management (track only). Earlier: New 8:35 AM CT 1/1: newly seen on the repair list.",
       "boil_order": false,
       "confidence": "Low",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2027-01-01T14:35:00Z",
       "id": "stlwater-stlouiscity-stephen-elizabeth-20270101",
-      "last_updated": "2027-01-01T14:35:00Z",
+      "last_updated": "2027-01-02T14:45:00Z",
       "location": "Stephen Ave & Elizabeth Ave, south St. Louis City",
       "ring": 2,
       "single_source": true,
       "sources": [
         "https://www.stlwater.com/outages/"
       ],
-      "status": "open",
+      "status": "monitoring",
       "title": "City Water Division main repair, Stephen Ave & Elizabeth Ave (south City)",
       "utility": "City of St. Louis Water Division",
       "washu_impact": "none"
@@ -19230,20 +19230,21 @@
     },
     {
       "affected_assets": [],
-      "assessment": "Updated 6:45 AM CT 1/2 (utility lane; live City outage page updated 6:30 AM 1/2): Union Blvd between Delmar Blvd and Kingsbury Ave (listed as Nina Pl & Kingsbury Ave) is still listed, out since 10:15 AM 12/29 and now about 84 hours past its unrevised 6:15 PM 12/29 estimated restoration; the entry may be stale but completion is not confirmed. Waterman Ave and Lake Ave segments remain off the list. No boil advisory posted. About a mile east of the Delmar Loop and North Campus; no campus corridor affected; no WashU Alert notice. Impact none. Recommended: Emergency Management confirm status with Water Division dispatch.",
+      "assessment": "Updated 8:45 AM CT 1/2 (utility, news and social lanes; live City outage page updated 8:30 AM 1/2): Union Blvd between Delmar Blvd and Kingsbury Ave (listed as Nina Pl & Kingsbury Ave) is still listed, out since 10:15 AM 12/29 and about 86 hours past its unrevised 6:15 PM 12/29 estimated restoration; the entry may be stale but completion is not confirmed. Waterman Ave and Lake Ave segments remain off the list. No boil advisory posted. About a mile east of the Delmar Loop and North Campus; no campus corridor affected; no WashU Alert notice. Impact none. Recommended: Emergency Management confirm status with Water Division dispatch.",
       "boil_order": false,
       "confidence": "High",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2026-12-29T19:45:00Z",
       "id": "stlwater-stlouiscity-union-waterman-lake-20261229",
-      "last_updated": "2027-01-02T12:45:00Z",
+      "last_updated": "2027-01-02T14:45:00Z",
       "location": "Three linked outages in St. Louis City (West End / Skinker-DeBaliviere edge, just south of Delmar Blvd): Union Blvd between Delmar Blvd and Kingsbury Ave (listed as Nina Pl & Kingsbury Ave); Waterman Ave between Lake Ave and Union Blvd; Lake Ave between Waterman Ave and Delmar Blvd",
       "ring": 2,
       "single_source": false,
       "sources": [
         "https://www.stlwater.com/outages.php",
-        "https://www.stlwater.com/outages/"
+        "https://www.stlwater.com/outages/",
+        "https://www.stlwater.com/wateroos.php"
       ],
       "status": "open",
       "title": "City Water Division water service outages, Union Blvd / Waterman Ave / Lake Ave (West End, just south of Delmar)",
