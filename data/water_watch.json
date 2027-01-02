@@ -1,9 +1,9 @@
 {
   "latest": {
     "alert_level": "normal",
-    "note": "9:40 PM CT 1/1 check: no new incidents in the watch area. The copies of the utility pages available this run were several hours old (City Water Division outage page as of 2:30 PM, Missouri American Water alerts as of 6:33 PM), so no tracked incident was closed. The City outage page still lists Union Blvd (Delmar to Kingsbury), Partridge Ave (estimated restoration 10:16 PM tonight), Halls Ferry Rd (estimated restoration 8:45 PM tonight), Pleasant St and Hampton Ave (estimated restoration shown as Feb 11, possibly an error); no boil advisories. Missouri American Water lists 20 alerts, all already tracked, none with a boil advisory. Illinois American Water shows boil-order-lifted notices for Belleville in St. Clair County. An undated news report of a main break on S Hanley Rd in Clayton could not be confirmed as current and was not added. Local news, campus, MoDOT and social searches found nothing new; the WashU emergency page shows no water notices. Unreachable: Missouri DNR boil order data, MSD, Kirkwood water, Missouri American Water advisory map, Clayton city news, WashU Medicine Facilities outage notices, BJC and hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, X, Reddit, Nextdoor, Facebook.",
+    "note": "10:45 PM CT 1/1 check: no new incidents in the watch area. A KMOV report at 10:01 PM of a water main break closing the Lazy River Grill in Manchester (west St. Louis County, far from any campus) was added to the tracked Manchester Missouri American Water repair; no boil advisory. The utility pages available this run were still several hours old (City Water Division outage page as of 2:30 PM, Missouri American Water alerts as of 6:33 PM), so no tracked incident was closed. The City outage page still lists Union Blvd (Delmar to Kingsbury), Partridge Ave, Halls Ferry Rd, Pleasant St and Hampton Ave; no boil advisories. The S Hanley Rd main break report in Clayton is an old, undated news story and was not added. Campus, hospital and social searches found nothing new. Unreachable: Missouri DNR boil order data, MSD, Kirkwood water, Missouri American Water advisory map, KMOV and Post-Dispatch pages, St. Louis Public Radio, municipal news pages other than University City, WashU Alert main page, WashU Facilities notices, BJC and hospital notices, Cortex and Delmar Loop notices, Forest Park Forever, MoDOT closures, X, Reddit, Nextdoor, Facebook.",
     "open_count": 580,
-    "run_at": "2027-01-02T03:40:00Z",
+    "run_at": "2027-01-02T04:45:00Z",
     "top_incident": "No water utility incident is affecting WashU and no boil orders are in effect in St. Louis City or County. The closest outage is still the City Water Division outage on Union Blvd between Delmar Blvd and Kingsbury Ave, about a mile east of the Delmar Loop and North Campus, still listed well past its estimated restoration; confirming with Water Division dispatch is advised."
   },
   "incidents": [
@@ -8245,19 +8245,20 @@
     },
     {
       "affected_assets": [],
-      "assessment": "New 12:50 PM CT 1/1: repair from 9:30 AM, and a second alert with a crew on the way. No boil advisory. No WashU asset nearby. Impact none. Track only.",
+      "assessment": "Updated 10:45 PM CT 1/1: a KMOV (First Alert 4) report posted at 10:01 PM says a water main break closed the Lazy River Grill in Manchester; the report gives no street and no utility, so it may belong to this break or to Manchester alert 150509 (not confirmed). Missouri American Water's alert list, as of 6:33 PM, still shows the Manchester alerts with no boil advisory. New 12:50 PM CT 1/1: repair from 9:30 AM, and a second alert with a crew on the way. No WashU asset nearby (about 10 to 12 miles from West Campus). Impact none. Track only.",
       "boil_order": false,
       "confidence": "Medium",
       "downgrade_reason": null,
       "downgraded_at": null,
       "first_seen": "2027-01-01T18:50:00Z",
       "id": "maw-manchester-alert150489-20270101",
-      "last_updated": "2027-01-01T18:50:00Z",
+      "last_updated": "2027-01-02T04:45:00Z",
       "location": "Manchester, MO (west St. Louis County); streets not published",
       "ring": 2,
       "single_source": true,
       "sources": [
-        "https://amwater.com/moaw/alerts"
+        "https://amwater.com/moaw/alerts",
+        "https://www.firstalert4.com/2027/01/02/lazy-river-grill-closed-due-water-main-break/"
       ],
       "status": "open",
       "title": "Missouri American Water emergency repair, Manchester (alerts 150489, 150488)",
